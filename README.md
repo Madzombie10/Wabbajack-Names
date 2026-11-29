@@ -17,8 +17,14 @@ they are needed, so the app itself stays small. Everything here is plain data (J
   (`{"kit": [...], "tales": [...], …}`). Phrases contain slots such as `{maker}` or `{once|long ago}`, which the app
   fills in; the app shows the result as plain text.
 - `changelog/older.json` — older entries of the app's "What's new" list, shown when someone asks to see them.
-- `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected), and in
-  `source/forge/` the hand-written Fable Forge story files that `forge/text.json` is taken from.
+- `scenes/` — the animated background scenes, as recordings: `<scene>-dark.json` and `<scene>-light.json`, each
+  `{v, w, h, takes, still}`. A take lists the SVG and HTML markup to place, the animation keyframes to play and when
+  things appear, change and go away; `still` is the version shown with Reduce motion. The app plays them back and
+  refuses anything that is not plain drawing (no scripts, event handlers or outside addresses; pictures only as
+  embedded webp or png). `scenes/scenes.css` holds the style rules only the scenes use.
+- `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected), in
+  `source/forge/` the hand-written Fable Forge story files that `forge/text.json` is taken from, and in
+  `source/scenes/` the scenes' original drawing code, which the recordings were made from (the app never loads it).
 
 The app asks for one fixed commit of this repository through jsDelivr, for example:
 
