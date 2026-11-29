@@ -13,8 +13,12 @@ they are needed, so the app itself stays small. Everything here is plain data (J
   country's capital (`capitals`), as `[latitude, longitude]`.
 - `maps/regions.json` — the small map shapes on the Real World region tabs (SVG paths in a 512 × 512 box, also
   drawn from Natural Earth).
+- `forge/text.json` — the phrase lists the Fable Forge writes its short stories from, as plain text grouped by part
+  (`{"kit": [...], "tales": [...], …}`). Phrases contain slots such as `{maker}` or `{once|long ago}`, which the app
+  fills in; the app shows the result as plain text.
 - `changelog/older.json` — older entries of the app's "What's new" list, shown when someone asks to see them.
-- `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected).
+- `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected), and in
+  `source/forge/` the hand-written Fable Forge story files that `forge/text.json` is taken from.
 
 The app asks for one fixed commit of this repository through jsDelivr, for example:
 
@@ -37,5 +41,6 @@ These are lists of common names, not information about any particular person.
 ## Updating
 
 The files in `real/` are made by the app's build script (`tools/build-lazy.js` in the Wabbajack app's repository),
-which reads `source/`, applies the app's corrections and writes one JSON file per country. After a rebuild, commit
-and push here, then point the app at the new commit.
+which reads `source/`, applies the app's corrections and writes one JSON file per country. The Forge's phrase lists are
+edited in `source/forge/` and split out by `tools/build-forge-text.js`. After a rebuild, commit and push here, then
+point the app at the new commit.

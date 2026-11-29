@@ -1,0 +1,498 @@
+// Fable Forge, part 6: taverns, spells and monsters. Each also gives short lists under headings, like pathogens do.
+(() => {
+  const {pick, chance, nameFrom, compose, lines, shuffle, THEMES} = FORGE;
+  const some = (list, n, used) => shuffle(lines(list).filter(x => !used.has(x))).slice(0, n).map(x => (used.add(x), x));
+
+  // ---- Taverns and inns ----
+  const TAVERNS = {
+    'Fantasy Inn': {
+      known: `its roaring fire\nits honey cakes\nthe brawls on market day\nits soft beds and thin walls`,
+      desc: `a crooked inn at the crossroads
+a smoky tavern beneath the castle walls
+a three-storey inn that leans a little further every year
+a cosy roadside inn with a sign that creaks in the wind
+an old coaching inn on the pilgrim road`,
+      keeper: () => nameFrom('Real Names', ['United Kingdom', 'Irish']) || nameFrom('Fantasy', 'Dwarven Names'),
+      keeperIs: `a retired adventurer with one good eye
+a half-giant who never raises their voice, and never needs to
+a former court wizard who is not allowed to talk about it
+a widow who knows every rumour in the county
+a cheerful halfling-sized cook with an enormous ladle`,
+      drink: `Dragon’s Breath Ale
+Old Grumbling Stout
+Honeyed Mead
+Wizard’s Folly, which glows faintly
+Goblin Cider, best not asked about`,
+      food: `mutton stew with dumplings
+a whole roast chicken, if you get there early
+black bread and blue cheese
+pies of uncertain filling
+apple cake with clotted cream`,
+      regular: `an old knight who tells the same story every night
+a hooded stranger who pays in foreign coins
+a bard who knows nine songs and plays them all badly
+a pair of dwarves arguing about a map
+a talking crow that drinks from the slops bucket`,
+      rule: `No spells after midnight
+Swords stay at the door
+No dragons, however polite
+Pay before you sing
+Whoever starts the fight pays for the window`,
+      legend: `the night a dragon stopped in for a drink and paid in gold
+the cellar door that opens onto somewhere else on full-moon nights
+the ghost who still waits for a table by the fire
+the wager that won the inn from its first owner`},
+    'Village Pub': {
+      known: `its Sunday roast\nits fiercely fought quiz night\nits beer garden by the river\nits famously grumpy cat`,
+      desc: `a thatched village pub on the green
+a low-beamed pub by the river bridge
+a whitewashed pub with roses round the door
+the oldest pub in the county, or so the sign claims
+a cheerful pub opposite the church`,
+      keeper: () => nameFrom('Real Names', ['United Kingdom', 'Irish', 'Australian']),
+      keeperIs: `who has pulled pints here for forty years
+who took over from their grandmother
+a former footballer who never stops talking about one goal
+who bakes the best pies in three villages
+who runs the pub quiz with an iron fist`,
+      drink: `the local bitter
+cloudy farmhouse cider
+a dark porter brewed down the lane
+elderflower cordial for the walkers
+a very strong winter ale`,
+      food: `Sunday roast with all the trimmings
+fish and chips on Fridays
+a ploughman's lunch with pickled onions
+steak and ale pie
+sticky toffee pudding`,
+      regular: `a retired vicar who does the crossword in pen
+three farmers who have sat on the same stools since 1989
+a dog that is technically nobody's
+a darts team that has never won anything
+a walker who came in out of the rain ten years ago and stayed`,
+      rule: `Muddy boots off at the door
+Dogs welcome, people tolerated
+Last orders means last orders
+No phones at the quiz
+Mind the low beam`,
+      legend: `the night the whole village was snowed in and the pub ran out of everything but crisps
+the highwayman who is said to have hidden in the chimney
+the ghost of a former landlord who still calls last orders
+the year the pub won the village show by accident`},
+    'Pirate Tavern': {
+      known: `its rum\nits card games, which nobody wins twice\nits secret trapdoor\nits parrot, which swears in four languages`,
+      desc: `a ramshackle tavern on stilts above the harbour
+a smugglers' den behind a fish market
+a crooked tavern built from the timbers of a wrecked ship
+a rowdy dockside tavern lit by whale-oil lamps
+a hidden tavern in a sea cave, reached only at low tide`,
+      keeper: () => nameFrom('Real Names', ['United Kingdom', 'Irish', 'Portugal', 'Spain']),
+      keeperIs: `a retired pirate captain with a hook and a soft heart
+who lost a leg to a shark and won the tavern in the same week
+who keeps a loaded pistol under the bar, and a parrot on it
+a former navy cook who switched sides
+who swears the tavern is cursed, and charges extra for it`,
+      drink: `black rum by the bucket
+grog, mostly water, partly rum, slightly gunpowder
+Kraken’s Ink, a very dark spiced rum
+coconut wine from somewhere nobody names
+seawater ale, which is exactly as bad as it sounds`,
+      food: `salt pork and ship's biscuit
+crab stew
+fried fish of every kind
+limes, for the scurvy
+whatever came in on the last ship`,
+      regular: `a one-eyed navigator who sells maps that might be real
+a monkey that steals rings
+an old sailor who swears he has seen a sea serpent
+a pair of rival captains who only drink at opposite ends of the bar
+a quiet woman who is definitely a spy`,
+      rule: `No cheating at cards, unless you are better at it than the dealer
+Parrots must be kept on a lead
+No fighting on the balcony, it is held up with rope
+All treasure maps sold here are final
+Leave your cutlass at the bar, or at least keep it sheathed`,
+      legend: `the treasure chest buried under the floorboards that nobody has found
+the night the navy raided and found only a cat playing the fiddle
+the captain who drank the cellar dry and sailed off with the landlord
+the ghost ship that is said to dock at the tavern every seven years`},
+    'Dwarven Alehouse': {
+      known: `its stout\nits drinking songs, which last for hours\nits stone tankards, too heavy for most people to lift\nits roaring forge-fire`,
+      desc: `a dwarven alehouse carved into the rock beneath the mountain
+a vast mead hall with tables hewn from single stones
+a deep taproom lit by forge-light and lanterns
+a dwarven alehouse at the bottom of a mine shaft
+a brewhall where the kegs are bigger than the customers`,
+      keeper: () => nameFrom('Fantasy', 'Dwarven Names'),
+      keeperIs: `a brewmaster whose recipe is older than the hold
+a retired miner with a beard that touches the floor
+who settles every argument with an arm-wrestle
+who has never once let a keg run dry
+a former king's guard who still stands to attention at closing time`,
+      drink: `Deep Seam Stout, thick enough to stand a spoon in
+Anvil Ale, brewed on the same anvil for three hundred years
+mushroom mead
+Granite Porter
+a pale ale for visiting elves, served with obvious pity`,
+      food: `roast cave boar
+mushroom pie the size of a cartwheel
+stone-baked bread
+salted cave fish
+a cheese so strong it is kept in a locked box`,
+      regular: `a row of miners still covered in dust
+an old runesmith who carves a mark on the table every night
+two dwarves who have been arguing about the same tunnel for sixty years
+a lost-looking elf who wandered in and was too polite to leave
+a goblin who sweeps the floor in exchange for scraps`,
+      rule: `Beards out of the beer
+No digging in the cellar
+Mugs are not weapons, however tempting
+Every guest must try the stout once
+Songs must be sung in full, every verse`,
+      legend: `the keg that has never been emptied in five hundred years
+the night the mountain shook and nobody spilled a drop
+the drinking contest between a dwarf and a dragon, which ended in a draw
+the secret tunnel behind the biggest barrel`},
+    'Western Saloon': {
+      known: `its poker table\nits out-of-tune piano\nits Saturday dances\nits whiskey, which is strong enough to clean a gun`,
+      desc: `a dusty frontier saloon with swinging doors
+a two-storey saloon with a piano that only knows three tunes
+a saloon at the end of the railroad line
+a rough saloon in a gold-rush town
+the only saloon for a hundred miles`,
+      keeper: () => nameFrom('Real Names', 'American'),
+      keeperIs: `a former sheriff who keeps the badge in a drawer
+who came west with nothing and struck it lucky at cards
+who runs the poker table and never seems to lose
+a widow who keeps a shotgun behind the bar and order in the room
+who has patched the bullet holes in the bar so often it is mostly patches`,
+      drink: `rotgut whiskey
+sarsaparilla for the sheriff
+cold beer, when the ice wagon comes
+cactus tequila
+coffee strong enough to wake a horse`,
+      food: `beans and cornbread
+steak and eggs
+chilli that could strip paint
+peach cobbler
+hard-boiled eggs from the jar`,
+      regular: `a piano player who has not stopped since 1871
+a gambler in a silk waistcoat
+a cowhand asleep in the corner
+an old prospector who swears he knows where the gold is
+a stranger in black who never takes off his hat`,
+      rule: `Guns at the bar
+No fighting on the piano
+Credit for nobody
+Wipe your boots, and your opinions
+Whoever breaks the mirror buys the next one`,
+      legend: `the shoot-out that left a bullet in the ceiling nobody will take out
+the night the whole town bet on a horse race and won
+the outlaw who hid in the piano
+the gold nugget nailed above the bar`},
+    'Spaceport Bar': {
+      known: `its view of the docking bays\nits jukebox, which plays music from forty worlds\nits cocktails, some of which are alive\nits zero-gravity dance floor`,
+      desc: `a neon-lit bar on the edge of a spaceport
+a bar in a converted cargo container on the outer ring
+a smoky lounge where every species drinks something different
+a bar with a view of the docking bays and ships coming in
+a dive bar at the bottom of an orbital station`,
+      keeper: () => nameFrom('Sci Fi', ['Spacefarer', 'Alien']),
+      keeperIs: `a four-armed bartender who can pour four drinks at once
+a retired pilot with a robot arm
+an android who remembers every order ever placed
+who runs a little smuggling on the side
+who used to fly for the navy and will not say why they stopped`,
+      drink: `Nebula Fizz, which changes colour as you drink it
+recycled-water whiskey
+a blue drink nobody can name
+Zero-G Gin, served in a sealed bulb
+synthetic coffee, strong and slightly metallic`,
+      food: `protein noodles
+fried algae
+a real burger, at a terrible price
+mystery dumplings from the vending wall
+moon-grown apples`,
+      regular: `a smuggler who is always about to leave the system
+a pair of aliens playing a game nobody understands
+a ship's engineer who fixes the jukebox in exchange for drinks
+a bounty hunter who never sits with their back to the door
+a robot that comes in every night and orders nothing`,
+      rule: `No blasters at the bar
+No acid-blooded customers on the soft seats
+Pay before you leave the atmosphere
+Translators on at all times
+Fights are taken outside, and outside is space`,
+      legend: `the night a famous captain lost their ship in a card game here
+the bar stool nobody will sit on
+the alien who has been asleep in the corner booth for three years
+the drink so strong it has been banned on six planets`}
+  };
+  FORGE.tales.tavern = (ctx, key) => {
+    const T = TAVERNS[key] || TAVERNS['Fantasy Inn'];
+    const keeper = T.keeper() || 'a very old innkeeper';
+    Object.assign(ctx, T, {keeper, keeperFirst: FORGE.firstName(keeper), place: nameFrom('Town', ['Medieval', 'Rural', 'Coastal']) || 'the old town'});
+    ctx.notes = [
+      {title: 'On tap', items: some(T.drink, 2, ctx.used).map(text => ({tag: 'Drink', text})).concat(some(T.food, 2, ctx.used).map(text => ({tag: 'Food', text})))},
+      {title: 'House rules', items: some(T.rule, 2, ctx.used).map(text => ({text}))}
+    ];
+    return compose(ctx, [
+      `{lead} is {desc}
+{lead} is {desc}, known for {known}
+Ask anyone the way to {mid}, and they will tell you it is {desc}`,
+      `It is run by {keeper}, {keeperIs}
+The landlord is {keeper}, {keeperIs}
+Behind the bar you will find {keeper}, {keeperIs}`,
+      {p: .7, s: `Every night, you will find {regular} by the fire
+On any given night, you will find {regular} in the corner
+The best seat in the house is always taken by {regular}`},
+      {p: .6, s: `Locals still talk about {legend}
+Ask about {legend}, and {keeperFirst} will tell you the whole story
+The tavern is famous for {legend}`}
+    ], 2);
+  };
+
+  // ---- Spells ----
+  const SPELLS = {
+    Fire: {school: 'fire magic', effect: `a lance of white-hot flame that leaps from the caster's palm
+a ring of fire that spreads from the caster's feet
+a single spark that becomes a roaring blaze
+a wave of heat that melts iron and dries rivers`},
+    Frost: {school: 'frost magic', effect: `a spear of ice that freezes whatever it touches
+a breath of winter that frosts a whole room in an instant
+a sheet of ice across water, strong enough to walk on
+a cold so deep that time itself seems to slow`},
+    Storm: {school: 'storm magic', effect: `a bolt of lightning called down from a clear sky
+a gust of wind strong enough to knock down a door
+a thunderclap that deafens everyone but the caster
+a storm cloud that follows the caster's enemy for a day`},
+    Healing: {school: 'healing magic', effect: `a warm light that closes wounds and mends bones
+a gentle touch that draws out poison and fever
+a song that eases pain for everyone who hears it
+a rain that brings dying plants back to life`},
+    Shadow: {school: 'shadow magic', effect: `a step through one shadow and out of another
+a cloak of darkness that hides the caster completely
+chains of shadow that hold a target still
+a darkness that swallows every light in a room`},
+    Illusion: {school: 'illusion', effect: `a perfect double of the caster that moves on its own
+a false door painted on a solid wall, convincing enough to fool a king
+a feast that looks and smells delicious, and is made of nothing
+a mask that gives the caster someone else's face for an hour`},
+    Divination: {school: 'divination', effect: `a glimpse of the next minute, or the next year
+a vision of a faraway place, seen as if through a window
+the true answer to one question, and only one
+a thread of light that leads to whatever was lost`},
+    Warding: {school: 'warding', effect: `a circle that nothing evil can cross
+a shield of light that turns aside arrows and spells
+a seal that keeps a door shut for a hundred years
+a wall of runes that glows when danger comes near`},
+    Necromancy: {school: 'necromancy', effect: `the dead rising to obey the caster for a single night
+a whisper from a ghost, answering one question
+a chill that drains the strength from the living
+a corpse that walks and talks, but remembers nothing`},
+    Nature: {school: 'nature magic', effect: `roots bursting from the ground to bind the caster's enemies
+a wall of thorns that grows in seconds
+bark that covers the caster's skin like armour
+seeds that sprout, flower and fruit in a single minute`}
+  };
+  const SPELL_WORDS = {
+    found: `in a spellbook found in a drowned library
+scratched on the wall of a prison cell
+in the margins of a cookbook, of all places
+in the diary of a wizard who vanished
+carved into the bones of an old dragon
+in a dream that three different wizards had on the same night`,
+    words: `“Ignis, ignis, veritas”
+“By the old roots, rise”
+a single word that cannot be written down
+the first line of a forgotten lullaby
+the caster's own true name, whispered backwards
+a word in a dead tongue meaning “enough”`,
+    gesture: `a snap of the fingers
+both palms pressed together, then thrown apart
+a circle traced in the air with one finger
+a fist pressed to the heart
+a slow bow towards the target
+a flick of the wrist, like scattering seed`,
+    component: `a pinch of salt
+a feather from a living bird
+a drop of the caster's blood
+a silver coin, which is used up
+a candle stub
+a lock of hair
+a handful of grave dirt
+a pressed flower`,
+    cost: `A headache that lasts until sunset
+One grey hair for every casting
+The caster forgets a small happy memory
+Exhaustion: one long sleep afterwards
+A nosebleed if cast twice in one day
+Nothing at all, which worries scholars more than anything`,
+    rumour: `Some say it was the first spell ever written
+It was banned by the College of Magic for a hundred years, then quietly allowed again
+Apprentices are not supposed to learn it, and all of them do
+A famous duel was won with it, and the loser has never forgiven anyone
+It works best on rainy days, for reasons nobody understands`
+  };
+  const CASTER_FOR = {Fire: 'Pyromancer', Frost: 'Cryomancer', Storm: 'Stormcaller', Healing: 'Healer', Shadow: 'Shadowmancer', Illusion: 'Illusionist', Divination: 'Seer', Warding: 'Warden', Necromancy: 'Necromancer', Nature: 'Druid'};
+  const SCHOOL_OF = Object.fromEntries(Object.entries(CASTER_FOR).map(([school, caster]) => [caster, school]));
+  FORGE.tales.spell = (ctx, key) => {
+    const S = SPELLS[key] || SPELLS.Fire;
+    // Spells are credited to a caster of their own school, from the Spell Casters category: necromancy to a necromancer.
+    const casterKey = CASTER_FOR[key], caster = nameFrom('Caster', casterKey) || nameFrom('Fantasy', 'Wizard') || 'a forgotten archmage';
+    const inventor = casterKey && chance(.5) ? `the ${casterKey.toLowerCase()} ${caster}` : caster;
+    Object.assign(ctx, SPELL_WORDS, S, {inventor, holder: 'the caster', power: [...lines(S.effect), ...ctx.t.power.map(p => 'magic that ' + p)]});
+    ctx.notes = [
+      {title: 'Casting', items: [{tag: 'Words', text: pick(lines(SPELL_WORDS.words))}, {tag: 'Gesture', text: pick(lines(SPELL_WORDS.gesture))}, {tag: 'Component', text: pick(lines(SPELL_WORDS.component))}]},
+      {title: 'Cost', items: [{text: pick(lines(SPELL_WORDS.cost))}]}
+    ];
+    return compose(ctx, [
+      `{lead} is a spell of {school}, first written down by {inventor}
+{lead} was invented by {inventor}, {t.when}
+{lead} is an old spell of {school}, found {found}
+{inventor} created {mid}, {t.when}, and taught it to no one`,
+      `When cast, it calls up {effect}
+It calls up {effect}
+In skilled hands, it calls up {power}`,
+      {p: .5, s: `Its first caster said that it {t.power}
+Those who master it say it also {t.power}`},
+      {p: .65, s: SPELL_WORDS.rumour}
+    ], 2);
+  };
+
+
+  // ---- Spell casters ----
+  const CASTERS = {
+    Pyromancer: {role: `a pyromancer\na fire-mage of the old school\na battle pyromancer\na pyromancer who mostly lights festival bonfires`, home: `who lives in a tower with scorched windows\nfrom the volcanic isles\nwho keeps a forge-shop in {city}\nwho was thrown out of three academies for setting them alight`,
+      familiar: `a salamander that sleeps in the hearth\na phoenix chick, still small and grumpy\na cat with singed whiskers\na tiny fire sprite in a lantern`},
+    Cryomancer: {role: `a cryomancer\nan ice-mage of the north\na frost witch\na cryomancer who runs an ice-cream stall in summer`, home: `who lives in a palace of ice above the fjords\nfrom the far north\nwho keeps a cold cellar beneath {city}\nwho has not felt warm in forty years`,
+      familiar: `a snow fox\na white owl\na tiny ice drake\na penguin, which nobody can explain`},
+    Stormcaller: {role: `a stormcaller\na weather-mage\na sea witch who sells winds to sailors\na stormcaller of the cliff towers`, home: `who lives in a lighthouse struck by lightning a hundred times\nfrom the windswept islands\nwho keeps a weather-tower above {city}\nwho follows the storms from coast to coast`,
+      familiar: `a storm petrel\na hawk that rides the gales\na crackling spark that never goes out\na goat that is never, ever blown over`},
+    Healer: {role: `a healer\na temple healer\na hedge-healer\na battlefield medic with a gift for magic`, home: `who runs a house of healing in {city}\nfrom a mountain monastery\nwho walks from village to village\nwho never turns anyone away`,
+      familiar: `a white dove\na very patient old dog\na hare that sits with the dying\na bee that finds every herb`},
+    Shadowmancer: {role: `a shadowmancer\na spy who works in shadow magic\na night-mage\na shadowmancer who swears they are one of the good ones`, home: `who lives in the shadows of {city}\nfrom the city of endless night\nwho has no fixed address, which is rather the point\nwho is never quite where you expect`,
+      familiar: `a raven\na black cat with no reflection\na shadow that is not their own\na moth the size of a hand`},
+    Illusionist: {role: `an illusionist\na stage magician with real magic\na court trickster\nan illusionist who paints doors on walls for fun`, home: `who performs at the theatre in {city}\nfrom a travelling circus\nwho lives in a house that is much bigger than it looks\nwho has three addresses, two of them imaginary`,
+      familiar: `a magpie\na fox who may or may not be real\na rabbit that keeps escaping the hat\na pair of identical cats`},
+    Seer: {role: `a seer\nan oracle\na fortune-teller with a real gift\nan astrologer to the royal court`, home: `who lives at the top of the observatory in {city}\nfrom a cave behind a waterfall\nwho reads fortunes at the crossroads\nwho always knows you are coming`,
+      familiar: `an owl\na white raven\na blind cat that sees everything\na goldfish that swims in patterns`},
+    Warden: {role: `a warden\na ward-mage of the city walls\na keeper of the old seals\na warden who guards a door nobody else remembers`, home: `who guards the gates of {city}\nfrom the fortress-monastery on the pass\nwho walks the bounds of the old forest\nwho has not left their post in twenty years`,
+      familiar: `a loyal hound\na stone gargoyle that comes alive at night\na tortoise older than the walls\na sparrow that sings when danger comes`},
+    Necromancer: {role: `a necromancer\na grave-singer of the old school\na reluctant necromancer\na necromancer who only raises the dead to ask them questions`, home: `who lives in the old crypt beneath {city}\nfrom the barrow moors\nwho keeps a very quiet house by the graveyard\nwho is never seen in daylight`,
+      familiar: `a skeletal cat\na raven with a missing eye\na ghost who refuses to leave\na very polite skull that gives advice`},
+    Druid: {role: `a druid\na keeper of the sacred grove\na hedge-druid\na druid who talks to trees, and listens`, home: `who lives in the heart of the old forest\nfrom the standing stones on the moor\nwho tends the gardens outside {city}\nwho has slept under the same oak for a century`,
+      familiar: `a badger\na stag with moss on its antlers\na hedgehog\na crow who brings them gossip`}
+  };
+  const CASTER_LIFE = {
+    deed: `once won a duel against three rival mages at once\nonce ended a drought with a single spell\nwas once banished from the College of Magic, then begged to come back\nonce saved a whole city and never told anyone\nonce lost a bet with a demon and is still paying it off\nonce wrote a spellbook that is now banned in four kingdoms`,
+    quirk: `cannot cast a single spell without humming\nkeeps every letter they have ever received\nis terrified of moths\nhas never once used a door when a window would do\ntalks to their staff as if it can hear, and it might\nalways arrives exactly when they mean to`,
+    want: `master a spell no one has cast in a thousand years\nfind an apprentice worth teaching\nundo one terrible mistake\nretire somewhere quiet, with a garden\nfinally beat their rival\nlearn what is behind the last locked door of the old library`
+  };
+  FORGE.tales.caster = (ctx, key) => {
+    const C = CASTERS[key] || CASTERS.Necromancer, school = SCHOOL_OF[key] || 'Necromancy';
+    const spells = catalog.Spell?.[school]?.titles || [], S = SPELLS[school] || SPELLS.Fire;
+    const pickSpells = FORGE.shuffle(spells).slice(0, 2);
+    const role = FORGE.fill(pick(lines(C.role)), ctx), home = FORGE.fill(pick(lines(C.home)), ctx);
+    ctx.calling = role;
+    const clause = /^who /.test(home), joiner = / who /.test(role) ? (clause ? ', and ' : ', ') : role.split(' ').length > 3 ? ', ' : ' ';
+    Object.assign(ctx, CASTER_LIFE, {roleHome: role + joiner + home, school: school.toLowerCase(), effect: S.effect,
+      spell: pickSpells[0] ? 'the ' + pickSpells[0] : 'a spell of their own making', rival: () => nameFrom('Caster', key) || 'an old rival'});
+    ctx.notes = [
+      {title: 'Signature spells', items: pickSpells.map(text => ({text}))},
+      {title: 'Familiar', items: [{text: pick(lines(C.familiar))}]}
+    ].filter(n => n.items.length);
+    return compose(ctx, [
+      `{name} is {roleHome}
+{name}, {roleHome}, is known in every school of magic
+Every apprentice has heard of {name}, {roleHome}`,
+      `Their signature spell is {spell}, which calls up {effect}
+{first} is best known for {spell}, which calls up {effect}
+Nobody casts {spell} quite like {first}`,
+      {p: .6, s: `{first} {deed}\nThe story everyone tells is how {first} {deed}`},
+      {p: .5, s: `{first} {quirk}\nFew know that {first} {quirk}`},
+      `More than anything, {first} wants to {want}
+{first} has a bitter rival in {rival}
+{first} is still trying to {want}`
+    ], 2);
+  };
+
+  // ---- Monsters ----
+  const MONSTERS = {
+    Swamp: {lives: 'that lurks in the deep marsh|that waits beneath the black water|that hunts along the reed beds', kind: 'a hulking swamp creature|a long, flat thing with too many teeth|a hag of the deep marsh|a giant toad with a taste for travellers',
+      habitat: `deep, still pools in the marsh\nreed beds where the mist never lifts\nthe sunken ruins of an old village\nthe roots of drowned trees`,
+      sign: `bubbles rising where there is no fish\nfrogs falling silent all at once\nthe smell of rot on a dry day\nreeds bent in a path no animal made`,
+      weak: `fire, which it fears more than anything\nsalt thrown in its eyes\nsunlight on dry ground\nthe sound of church bells`,
+      look: `It is the colour of mud and moves like it, too|Its eyes sit just above the water, like two pale lanterns|It is covered in weed and old bones`},
+    Cave: {lives: 'that hunts the deep tunnels|that lives where no light has ever reached|that nests in the abandoned mines', kind: 'a blind, pale hunter of the deep tunnels|a giant spider the size of a cart|a slow, patient troll that hates daylight|a worm as wide as a mine shaft',
+      habitat: `the deepest tunnels of abandoned mines\ncaves where no light has ever reached\nunderground rivers\nthe ruins of a fallen dwarf hold`,
+      sign: `lanterns that gutter for no reason\nthe click of claws on stone\nwebs thick enough to walk on\nbones gnawed clean and stacked`,
+      weak: `bright light, which blinds it\nloud noise, which confuses it\nrunning water, which it will not cross\nthe smell of burning sage`,
+      look: `It has no eyes, only a wide, wet mouth|Its skin is white and almost see-through|It glows faintly in the dark`},
+    Forest: {lives: 'that haunts the oldest part of the wood|that hunts between the trees without a sound|that lives in the heart of the forest', kind: 'a stalker that moves between the trees without a sound|a wolf the size of a horse|a hag who lives in a hollow oak|a walking tangle of thorn and bone',
+      habitat: `the oldest, darkest part of the forest\nclearings where no birds sing\nthe roots of a giant hollow tree\npaths that are not on any map`,
+      sign: `bark scratched in long lines at head height\nbirdsong stopping all at once\nmushrooms growing in a perfect circle\nthe sound of your own footsteps echoed behind you`,
+      weak: `cold iron\nan axe blessed by a woodcutter's priest\nfire, though it spreads fast\nbeing called by its true name`,
+      look: `Moss and lichen grow along its back|It stands perfectly still, and is very easy to mistake for a tree|Its eyes glow green between the leaves`},
+    Sea: {lives: 'that rises from the deep|that hunts the shipping lanes|that sleeps beneath the reef', kind: 'a serpent long enough to circle a ship|a crab as big as a fishing boat|a thing that sings sailors over the side|an eel with a mouth like a cave',
+      habitat: `the deep trenches beyond the reef\nshipwrecks at the bottom of the bay\nthe cold currents of the northern sea\nsea caves that flood at high tide`,
+      sign: `fish leaping out of the water all at once\nthe sea going suddenly glassy and still\nscratches on the hull below the waterline\nsinging, far off, on a calm night`,
+      weak: `harpoons tipped with silver\nthe light of a lighthouse\nshallow water, where it cannot turn\na whistle that only it can hear`,
+      look: `Its scales shine like wet tar|Barnacles cover its back like armour|Its eyes are the size of shields`},
+    Mountain: {lives: 'that rules the high peaks|that nests above the snow line|that guards the mountain pass', kind: 'a wyvern that nests on the highest crag|a troll that sleeps as stone by day|a great white ape of the snowfields|a roc big enough to carry off a cow',
+      habitat: `the highest peaks above the snow line\nice caves under the glacier\nnarrow passes where avalanches fall\nthe ruins of an old watchtower`,
+      sign: `rocks falling with no wind\nhuge footprints in fresh snow\ngoats fleeing down the mountain\na shadow passing over the sun`,
+      weak: `sunlight, which turns it to stone\nfire, which it fears\nloud horns, which bring down snow on it\nits own reflection, which drives it mad`,
+      look: `Its hide is as grey as granite|Frost clings to it like a second skin|It is far bigger than anything has a right to be up here`},
+    Undead: {lives: 'that rose from an old grave|that walks the barrow moors|that will not stay buried', kind: 'a knight who died in battle and refused to stay dead|a hound that guards a grave|a pale walker of the barrow moors|a ghoul that haunts the old plague pits',
+      habitat: `barrows and burial mounds\nold battlefields\nthe crypts beneath ruined abbeys\ngraveyards where no one has been buried in a hundred years`,
+      sign: `cold spots in a warm room\ncandles burning blue\nthe smell of fresh earth\ndogs howling at an empty road`,
+      weak: `silver\nholy water\ndaylight\nreturning what was stolen from its grave`,
+      look: `Its armour is rusted through, and something dark moves inside it|Its eyes are two cold points of light|It moves in jerks, like a puppet on strings`},
+    Eldritch: {lives: 'from beyond the edge of the world|that crawled out of a nightmare|that should not exist', kind: 'a thing from beyond the edge of the world|a shape that is hard to look at directly|a hunger that has learned to walk|a watcher with far too many eyes',
+      habitat: `the spaces between the stars\nthe bottom of very deep wells\nold libraries, in the books nobody reads\ndreams, mostly`,
+      sign: `clocks running backwards\nwhispering in a language you almost understand\nshadows pointing the wrong way\nnobody being able to remember what day it is`,
+      weak: `being ignored completely\nlaughter, which it does not understand\nforgetting its name\nsunrise on the first day of spring`,
+      look: `It has a different number of eyes each time you count|Its outline flickers, like a candle flame|It is mostly mouth, and the mouth is mostly smiling`},
+    Desert: {lives: 'that hunts the deep dunes|that waits beneath the sand|that preys on lost caravans', kind: 'a scorpion as big as a camel|a serpent that swims through sand like water|a ghoul that hunts lost caravans|a sphinx that eats anyone who answers wrong',
+      habitat: `the deep dunes of the empty quarter\nruined desert temples\nsalt flats where nothing grows\nthe edges of a mirage`,
+      sign: `sand moving against the wind\nvultures circling something you cannot see\nan oasis that was not there yesterday\nthe hiss of sand pouring into a hole`,
+      weak: `cold, which slows it down\nwater thrown on it\nmirrors, which reflect its gaze back\na riddle it cannot answer`,
+      look: `Its shell is the colour of the dunes|Heat shimmers off its back|Its eyes are like polished glass`},
+    Sky: {lives: 'that rides the storm winds|that nests in the thunderclouds|that hunts from high above the clouds', kind: 'a roc that blots out the sun|a serpent that swims through the clouds|a harpy of the storm winds|a vast, gentle sky whale',
+      habitat: `the tops of thunderclouds\nthe highest mountain peaks\nfloating islands\nthe winds above the open sea`,
+      sign: `a sudden cold wind from nowhere\nfeathers as long as a man falling from a clear sky\nlightning with no storm\nbirds flying in panicked flocks`,
+      weak: `being grounded, where it is slow and clumsy\nnets\nthe calm before a storm, when it must rest\nshining mirrors, which dazzle it`,
+      look: `Its wings stretch wider than a ship's sails|Its feathers crackle with static|It is so high up that it looks small, until it dives`}
+  };
+  FORGE.tales.monster = (ctx, key) => {
+    const M = MONSTERS[key] || MONSTERS.Forest;
+    // The creature is the last word of the name: a Cave Eel is an eel, a Mourning Bride is a bride.
+    const noun = (ctx.name.replace(/^the /i, '').split(' ').pop() || 'beast').toLowerCase();
+    const shapeless = /^(horror|thing|one|hunger|shape|choir|spawn|maw|mouth|ooze|guest|dreamer|watcher)$/.test(noun);
+    const person = /^(hag|witch|troll|ogre|knight|bride|piper|walker|wight|ghoul|revenant|lich|siren|harpy|golem|giant|yeti)$/.test(noun);
+    const size = shapeless ? 'nameless|shapeless|vast|silent' : person ? 'towering|gaunt|ancient|hulking' : 'giant|monstrous|huge|ancient';
+    const kinds = M.lives.split('|').map(where => `a {${size}} ${noun} ${where}`);
+    Object.assign(ctx, {kind: kinds, look: M.look.split('|'), place: nameFrom('Town', ['Rural', 'Medieval', 'Mountainous', 'Coastal']) || 'the old village',
+      hunter: () => nameFrom('Real Names', ['United Kingdom', 'Irish', 'Germany']) || nameFrom('Fantasy', 'Dhampir'),
+      deed: (key === 'Sea' ? 'dragged a whole fishing boat under\n' : key === 'Sky' ? 'snatched the weathervane off the church spire\n' : '') + `carried off a prize bull from the summer fair\nchased a troop of knights all the way back to the castle\nlet a lost child sleep beside it and led them home in the morning\nate the mayor's carriage, horses and all`,
+      ends: `Nobody has ever seen one up close and lived to describe it properly\nA bounty for it has stood for {years} years, and nobody has claimed it\nMost people think it is a story, which is exactly what it wants\nThe only known drawing of it was made by a child, and it is terrifying\nIt has not been seen in years, and that is not a comfort`});
+    ctx.notes = [
+      {title: 'Habitat', items: some(M.habitat, 2, ctx.used).map(text => ({text}))},
+      {title: 'Signs it is near', items: some(M.sign, 2, ctx.used).map(text => ({text}))},
+      {title: 'Weaknesses', items: some(M.weak, 2, ctx.used).map(text => ({text}))}
+    ];
+    return compose(ctx, [
+      `{lead} is {kind}
+{lead} is {kind}, feared by everyone in {place}
+Ask anyone in {place} about {mid}, and they will tell you it is {kind}`,
+      {p: .8, s: `{look}`},
+      {p: .6, s: `It is said to have {deed}
+The last time it was seen, it {deed}
+The story everyone in {place} tells is how it {deed}`},
+      {p: .4, s: `The monster hunter {hunter} has been tracking it for {years} years
+{hunter} claims to have wounded it once, and has the scar to prove it`},
+      `{ends}`
+    ], 2);
+  };
+})();

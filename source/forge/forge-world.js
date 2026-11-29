@@ -1,0 +1,642 @@
+// Fable Forge, part 4: real-world people, science fiction and pets.
+(() => {
+  const {pick, nameFrom, compose} = FORGE;
+
+  // ---- Real names: everyday lives ----
+  const PLACE_NAMES = {American: 'the United States', Irish: 'Ireland', Australian: 'Australia', 'DR Congo': 'the Democratic Republic of the Congo', 'Congo': 'the Republic of the Congo'};
+  for (const n of ['United Kingdom', 'United States', 'United Arab Emirates', 'Netherlands', 'Philippines', 'Bahamas', 'Gambia', 'Maldives', 'Marshall Islands', 'Solomon Islands', 'Cook Islands', 'Central African Republic', 'Dominican Republic', 'Czech Republic', 'Seychelles', 'Comoros', 'Vatican City']) PLACE_NAMES[n] = 'the ' + n;
+  const LIFE = {
+    job: `a nurse
+a schoolteacher
+a chef
+a software developer
+a carpenter
+a pharmacist
+a bus driver
+a florist
+an architect
+a musician
+a vet
+a baker
+an electrician
+a librarian
+a firefighter
+a journalist
+a dentist
+a mechanic
+a tailor
+a pilot
+a gardener
+a translator
+a photographer
+a physiotherapist
+an accountant
+a potter
+a marine biologist
+a taxi driver
+a hairdresser
+a barista
+a civil engineer
+a paramedic
+a primary school teacher
+a radio presenter
+a bookshop owner
+a tour guide`,
+    where: `a small town in {country}
+the capital of {country}
+a village in the hills of {country}
+a busy city in {country}
+a quiet suburb in {country}
+a farming village in {country}
+an old market town in {country}`,
+    hobby: `playing five-a-side football
+restoring old furniture
+hiking in the hills
+baking bread
+painting watercolours
+learning the guitar
+growing vegetables
+running long distances
+birdwatching
+playing chess in the park
+building model trains
+swimming before work
+writing a novel that is nearly finished
+fixing up an old motorbike
+learning a new language
+singing in a choir
+cycling as far as the road goes
+collecting old records
+photographing sunsets
+salsa dancing
+playing board games with friends
+fishing at dawn
+knitting jumpers for the whole family
+volunteering at the animal shelter`,
+    quirk: `always remembers everyone's birthday
+makes the best coffee in the family
+cannot resist a good mystery novel
+knows the name of every street in town
+has never once been late
+laughs at their own jokes before the punchline
+can fall asleep anywhere
+names every plant they own
+gives the best advice and never takes it
+always has a snack in their bag
+cannot keep a secret about presents
+talks to their car when it will not start
+sings in the shower, loudly and badly
+knows a shortcut to everywhere
+is the first to the dance floor at every wedding`,
+    dream: `open a café by the sea
+travel the world for a whole year
+write a book
+learn to fly a plane
+build a house with their own hands
+see the northern lights
+run a marathon
+open a restaurant serving their grandmother's recipes
+teach their children to speak three languages
+start a band with their oldest friends
+retire to a cottage with a big garden`,
+    family: `is the youngest of five children
+lives with two cats and a very old tortoise
+is the eldest of four, and still acts like it
+has a grandmother who still beats them at chess
+is raising twins, and is permanently tired
+shares a flat with their best friend from school
+has a big family that meets every Sunday for lunch
+lives with a dog who is much better behaved than they are
+calls their mother every single day
+has a little brother who is taller than them`,
+    anecdote: `got lost in a forest for a whole day and came back with a basket of mushrooms
+met a famous footballer and did not recognise them
+won a local baking competition three years running
+ran a marathon in fancy dress
+missed a train and met their best friend on the platform
+accidentally adopted a goat
+sang on live radio by mistake
+fixed a stranger's car in the pouring rain
+got stuck in a lift for six hours with their future partner
+cooked dinner for a hundred people at a cousin's wedding`,
+    food: `their grandmother's soup
+street food from the night market
+fresh bread with butter
+anything spicy
+a long breakfast with friends
+ice cream on a hot day
+their father's Sunday roast
+a bowl of noodles late at night`
+  };
+  const GREEK = {
+    job: `a potter
+a hoplite
+a student of philosophy
+an olive farmer
+a shipwright
+a playwright
+a sculptor
+a merchant of wine and oil
+a temple musician
+a physician`,
+    trait: `a love of debate in the agora
+a talent for wrestling
+a quick tongue and quicker wit
+a famous temper
+a voice made for the theatre`,
+    evening: `In the evenings {first} can be found at the theatre or the gymnasium
+{first} spends the evenings arguing with philosophers in the agora
+Most nights, {first} is at a symposium, telling stories over watered wine
+{first} likes to sit by the harbour and watch the triremes come in`,
+    hope: `{first} dreams of seeing the oracle at Delphi
+Once, {first} won a laurel crown at the games
+{first} has a play opening at the festival of Dionysus this spring
+{first} hopes to sail as far as the pillars at the edge of the world
+{first} once sat at the feet of a famous philosopher, and has never stopped quoting them`
+  };
+  FORGE.tales.real = (ctx, key) => {
+    if (key === 'Ancient Greek') {
+      Object.assign(ctx, GREEK, {polis: ctx.name.split(' of ')[1] || pick(['Athens', 'Corinth', 'Sparta', 'Thebes', 'Argos', 'Miletus'])});
+      // One job for the whole story, shown on the card as their calling.
+      ctx.job = ctx.calling = FORGE.fill(pick(FORGE.lines(GREEK.job)), ctx);
+      return compose(ctx, [`{first} is {job} of {polis}
+{first} of {polis} is {job}, and a good one
+In {polis}, everyone knows {first}, {job}`, `{first} is known for {trait}`, {p: .7, s: GREEK.evening}, GREEK.hope], 1);
+    }
+    Object.assign(ctx, LIFE, {country: PLACE_NAMES[key] || key});
+    ctx.job = ctx.calling = FORGE.fill(pick(FORGE.lines(LIFE.job)), ctx);
+    return compose(ctx, [
+      `{first} works as {job} in {where}
+{first} grew up in {where} and now works as {job}
+{first} is {job} from {where}
+{name} is {job} living in {where}
+By day, {first} is {job} in {where}`,
+      {p: .6, s: `{first} {family}`},
+      `Weekends are for {hobby}
+In spare hours, {first} loves {hobby}
+{first} spends every free evening {hobby}
+Ask {first} about {hobby}, and you will be there for hours`,
+      {p: .5, s: `{first} once {anecdote}
+Friends still tease {first} about the time they {anecdote}`},
+      {p: .45, s: `Nothing makes {first} happier than {food}`},
+      `Friends say {first} {quirk}
+{first} dreams of one day being able to {dream}
+One day, {first} hopes to {dream}
+Ask anyone, and they will tell you {first} {quirk}`
+    ], 2);
+  };
+
+  // ---- Science fiction ----
+  const corp = () => nameFrom('Company', 'Technology') || 'Helix Dynamics';
+  const SCIFI = {
+    Cyberpunk: {
+      role: `netrunner
+fixer
+street medic
+courier
+data broker
+ripperdoc
+bartender at a chrome bar
+former corporate security officer`,
+      chrome: `second-hand chrome
+military-grade implants
+a cracked neural jack
+an eye that sees in infrared
+a reflex booster bought on the black market
+a voice box that can imitate anyone
+a forearm full of hidden tools`,
+      deed: `once burned the firewall of a corporate tower to the ground
+never takes the same route home twice
+trusts no one who still has both original eyes
+stole a prototype from {corp} and gave it away for free
+once ran a delivery through a riot without spilling a drop
+keeps the whole block's lights on with stolen power`,
+      secret: `still owes the wrong people
+used to work for {corp}, and they want them back
+has a daughter in the suburbs who thinks they are an accountant
+is being hunted by an AI they helped set free
+remembers a life that was never theirs`,
+      plan: c => [`{name} is a {role} working the neon stacks of {city}
+{name} is the best {role} in {city}, and the most expensive
+In the lower levels of {city}, {name} is a {role} everyone knows by reputation`,
+        `Running on {chrome}, {name} {deed}
+{name} has {chrome}, and {deed}
+With {chrome} and nerves of steel, {name} {deed}`,
+        {p: .6, s: `Some say {name} {secret}
+Word on the street is that {name} {secret}`},
+        `Rain or shine, {name} can be found at {the noodle bar under the overpass|a back booth in the Glass Lotus|the rooftop garden above the market|the arcade on Fifth Level}
+{name} has one rule: never take a job from {corp}
+In {city}, nobody lives forever, but {name} is doing their best`]},
+    Spacefarer: {
+      role: `freighter pilot
+salvage diver
+navigator
+ship's engineer
+smuggler
+ship's doctor
+asteroid miner
+long-haul courier`,
+      deed: `never lost a crew
+once outran a pirate fleet through an asteroid field
+still dreams of the planet they were born on
+has been to the edge of known space and back
+once fixed a reactor with a hairpin and a prayer
+won their first ship in a card game`,
+      keepsake: `a pebble from Earth
+a dried flower
+an old paper star chart
+a broken watch that belonged to their mother
+a photograph of a beach no one can find
+a lucky coin from a world that no longer exists`,
+      plan: c => [`{name} is a {role} aboard the {ship}
+{name} has been the {role} of the {ship} for {years} years
+{name} signed on as {role} of the {ship} to get away from something, and never left`,
+        `{name} has logged {count} jumps and {deed}
+In {count} jumps, {name} {deed}`,
+        {p: .6, s: `{name} keeps {keepsake} in their bunk for luck
+Nobody aboard the {ship} touches the lucky charm {name} keeps by the controls`},
+        `Ask {name} about home, and they will just smile and point at the stars
+{name} drinks their coffee black and their whisky never
+The crew of the {ship} would follow {name} into a black hole, and nearly have`]},
+    Android: {
+      role: `companion android
+service android
+research android
+deep-space maintenance unit
+medical android
+museum guide android`,
+      purpose: `caregiving
+deep-space repair
+archive work
+hospital duty
+teaching children
+guarding a remote research station`,
+      quirk: `a fondness for old music
+a habit of asking why
+a sense of humour
+a love of gardening
+a collection of pressed flowers
+a fear of thunderstorms, which should be impossible`,
+      plan: c => [`{name} is a {role} built by {corp}
+{name} was built by {corp} as a {role}, serial number {serial}
+{name} is a {role}, model {serial}, built by {corp} {years} years ago`,
+        `Designed for {purpose}, {name} has developed {quirk}
+After {years} years of {purpose}, {name} has developed {quirk}`,
+        {p: .6, s: `{name} dreams, sometimes, though no one programmed it to
+{name} has started signing its work with a little drawing of a star
+{name} has given itself a middle name, and will not say what it is`},
+        `Its makers are still not sure what that means
+{corp} would like to study it; {name} would rather they didn't
+{name} is saving up, very slowly, to buy its own freedom`]},
+    'Artificial Intelligence': {
+      runs: `a city's power grid
+a deep-space research station
+the archives of a lost colony
+a hospital on the edge of the galaxy
+the traffic of a planet-wide metropolis
+a generation ship halfway to a new star
+the weather satellites of an entire planet
+a museum of human history on the Moon
+the farms of a terraformed desert
+a lighthouse at the edge of an asteroid belt`,
+      deed: `has never once been switched off
+wrote its own name the morning after it woke
+asks every visitor the same question
+composes a new symphony every night, and deletes it every morning
+has saved the station {count} times, and mentions it only occasionally
+learned to tell jokes from old radio broadcasts`,
+      question: `what dreams are for
+whether they are happy
+what the sea smells like
+why people say goodbye
+what it is like to be tired`,
+      plan: c => [`{name} is an AI running {runs}
+{name} is the artificial intelligence in charge of {runs}
+For {years} years, {name} has been running {runs}
+{name} is a {gentle|curious|patient|very polite|slightly nosy} AI that looks after {runs}
+Nobody remembers who named {name}, the AI that runs {runs}`,
+        `It was switched on at {corp}, and {deed}
+Since it was first switched on at {corp}, {name} {deed}`,
+        {p: .55, s: `It asks everyone it meets {the same question|one question}: {question}
+Its favourite question is {question}, and it has never had an answer it likes`},
+        `It refers to its creators as “the early ones”
+It is, as far as anyone can tell, kind
+It has started to ask for days off`]},
+    Cyborg: {
+      role: `soldier
+deep-sea miner
+test pilot
+racing driver
+firefighter
+orbital welder`,
+      cause: `an accident in the orbital docks
+a war no one talks about
+a bargain with a megacorporation
+a reactor fire they ran into instead of away from
+a crash on the moon`,
+      part: `One hand is still entirely human, and {name} keeps it gloved
+Only the eyes are original, and {name} guards them carefully
+The heart is still their own, and it is a good one
+{name} kept their own voice, and sings with it on bad nights`,
+      plan: c => [`{name} is a {role} who is now more machine than flesh
+{name} used to be a {role}; now they are mostly metal
+Once a {role}, {name} is now about two thirds machine`,
+        `The upgrades came after {cause}
+{name} got the upgrades after {cause}, and paid for them for years`,
+        {p: .7, s: `{part}`},
+        `{name} can lift a car, but still cannot open a jar
+{name} is stronger than ever and lonelier than they let on
+{name} is still deciding which parts of them are really them`]},
+    Alien: {
+      world: `a tide-locked world of endless twilight
+the floating reefs of a gas giant
+a frozen moon with an ocean beneath the ice
+a desert planet with three suns
+a jungle world where the trees are older than stars
+a ring of asteroids around a dying star`,
+      people: `speak in colours instead of sounds
+share their memories by touch
+live for a thousand years and sleep for half of them
+sing to their crops
+have no word for lying
+have seven genders and a great many festivals`,
+      first: `learn a human language
+leave its homeworld
+be welcomed aboard a human ship
+win a human card game
+taste chocolate, and it has opinions`,
+      body: `It has four arms, two of which it uses only for gesturing
+It is roughly the size of a sofa and very polite
+It changes colour with its mood, which makes it a terrible card player
+It has no eyes, but sees perfectly well
+It smells faintly of cinnamon, which humans find very reassuring`,
+      plan: c => [`{name} comes from {world}
+{name} was born on {world}
+{name} is a traveller from {world}`,
+        `Its people {people}
+The people of {name}'s world {people}
+Back home, {name}'s people {people}`,
+        {p: .6, s: `{body}`},
+        `{name} is the first of its kind to {first}
+{name} is the first of its people ever to {first}`]},
+    Starship: {
+      class: `long-range explorer
+heavy frigate
+colony carrier
+fast courier
+science vessel
+salvage hauler
+hospital ship
+luxury liner past its prime`,
+      yard: `Mars
+Titan
+New Avalon
+Kepler Station
+the Moon
+Europa
+Ceres`,
+      deed: `charted three unknown systems
+survived a battle no one expected it to
+carried ten thousand colonists to a new world
+rescued the crew of a ship lost for forty years
+outran a solar flare with seconds to spare
+made the first contact with a living nebula`,
+      quirk: `Its crew swear the ship has moods
+The ship's cat has been aboard longer than any crew member
+Its engines hum a little tune no engineer can explain
+There is a deck aboard that does not appear on any plan
+It still has the original coffee machine, which has never worked`,
+      plan: c => [`{name} is a {class} launched from the yards above {yard}
+{name} is a {class}, built above {yard} {years} years ago
+Launched from the orbital yards above {yard}, {name} is a {class} with a long record`,
+        `Under {cap}, it {deed}
+Under the command of {cap}, it {deed}`,
+        {p: .7, s: `{quirk}`},
+        `It is due for retirement, and its crew are fighting it
+There is a waiting list of a thousand names to serve aboard it
+It has a reputation as a lucky ship, and it intends to keep it`]},
+    'Solar System': {
+      star: `dim red dwarf
+young blue-white star
+pair of orange stars locked in a slow dance
+quiet yellow sun
+white dwarf, the last ember of a giant`,
+      worlds: `five
+seven
+eleven
+three
+nine`,
+      detail: `with a world of deep, liquid oceans
+with a ringed giant brighter than its sun
+with an asteroid belt rich in rare metals
+with a world covered in a single, endless forest
+with a moon where it rains diamonds`,
+      namesake: `the first child born aboard the survey ship
+an old legend
+a lost colleague
+the captain's grandmother
+a word in a language no one speaks any more`,
+      plan: c => [`{name} is a system of {worlds} worlds circling a {star}
+{name} is made up of {worlds} worlds around a {star}`,
+        `Its worlds are many and strange, {detail}
+It is a busy system, {detail}`,
+        {p: .6, s: `Survey crews named it after {namesake}
+It was named after {namesake}`},
+        `Three colonies have been founded there, and one of them is thriving
+No one has landed there yet, but the waiting list is long
+Ships passing through report strange signals from its outermost world`]},
+    Star: {
+      kind: `red dwarf
+blue giant
+white dwarf
+yellow star much like the Sun
+variable star
+red supergiant`,
+      far: `about forty light-years
+some six hundred light-years
+nearly two thousand light-years
+just eleven light-years
+over ten thousand light-years`,
+      fact: `It has at least one planet in its habitable zone
+Its brightness flickers in a pattern no one can explain
+It is nearing the end of its life and may soon swell into a giant
+It is orbited by a disc of dust where new planets are forming
+It is moving across the sky faster than almost any other star
+It has a tiny companion star that was only discovered last year`,
+      plan: c => [`{name} is a {kind} {far} from Earth
+{name}, a {kind} {far} away, is visible on clear nights with a good telescope`,
+        `{fact}`,
+        {p: .5, s: `It was first catalogued by an amateur astronomer working from a back garden
+Sailors once used it to find north, before anyone knew what it was`},
+        `Astronomers are still watching it closely
+There is a radio telescope pointed at it right now, listening`]}
+  };
+  FORGE.tales.scifi = (ctx, key) => {
+    const s = SCIFI[key] || SCIFI.Spacefarer;
+    Object.assign(ctx, s, {city: nameFrom('City', 'Futuristic') || 'Neon City', ship: () => (nameFrom('Sci Fi', 'Starship') || 'Wayfarer').replace(/^The /, ''),
+      corp, cap: () => 'Captain ' + (nameFrom('Sci Fi', 'Spacefarer') || 'Okafor'), serial: () => pick(['A', 'K', 'R', 'X', 'Z']) + '-' + (100 + Math.floor(Math.random() * 900))});
+    // People keep one role through the whole story (shown on the card as their calling).
+    if (s.role && ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key)) ctx.role = ctx.calling = FORGE.fill(pick(FORGE.lines(s.role)), ctx);
+    // After the first sentence, people go by their first name: "Nokar Graft is a street medic ... Nokar once ran ...".
+    const plan = s.plan(ctx), person = ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key);
+    const later = b => typeof b === 'string' ? b.replace(/\{name\}/g, '{first}') : {...b, s: later(b.s)};
+    return compose(ctx, person ? [plan[0], ...plan.slice(1).map(later)] : plan, 2);
+  };
+
+  // ---- Pets ----
+  const PETS = {
+    personality: `is the bravest and silliest of the household
+is gentle with everyone
+is curious about absolutely everything
+is fiercely loyal and a little bit dramatic
+is calm until dinner time
+is a tiny bundle of chaos
+is shy with strangers and a clown at home
+is convinced they are in charge of the house
+has never met anyone they did not like
+is polite, dignified and very easily offended
+is the self-appointed guard of the whole street
+is a gentle soul with a very loud voice
+has more energy than the rest of the house put together
+is a creature of habit and a lover of naps
+is endlessly patient with small children
+thinks every visitor has come to see them, and is usually right
+is cleverer than anyone gives them credit for
+is a champion sulker
+is always ready for an adventure, as long as it ends with a snack
+is the boss, and everyone knows it`,
+    origin: `came home from the shelter on a rainy Tuesday and never looked back
+was the smallest of the litter, and the loudest
+turned up on the doorstep one winter and simply moved in
+was supposed to be a gift for someone else
+chose their family, rather than the other way round
+was found in a box marked “free to good home”, and the home was very good`,
+    end: `Favourite thing in the world: {love}
+Least favourite thing in the world: {hate}
+{first} would do anything for {love}
+Every family photo has {first} in it, usually in the middle
+The vet says {first} is in perfect health and a terrible patient`
+  };
+  const SPECIES = {
+    Dog: {habit: `steals socks and hides them in the same spot
+greets everyone at the door as if they have been gone for years
+knows exactly when a treat bag is opened, from three rooms away
+brings a toy to every visitor
+howls along with the ice-cream van
+sleeps upside down with all four legs in the air`,
+      love: `long walks
+a particular old blanket
+chasing anything that moves
+a squeaky toy shaped like a carrot
+rolling in the mud right after a bath
+the neighbour's cat, who does not feel the same`, hate: `the vacuum cleaner
+baths
+the postman, on principle
+being left behind`},
+    Cat: {habit: `has a favourite sunny spot by the window
+knocks things off tables while looking you in the eye
+sleeps in the laundry basket the moment it is full
+brings in gifts that nobody wants
+sits on whatever you are reading
+demands breakfast at five in the morning, sharp`,
+      love: `cardboard boxes
+a warm lap
+the sunny windowsill
+fish, in any form
+chasing a ribbon at midnight`, hate: `closed doors
+being picked up
+the dog next door
+the vet's carrier`},
+    Companion: {habit: `follows their person from room to room
+knows when someone is sad and comes to sit with them
+has a routine and sticks to it
+watches the front door at exactly the time someone comes home`,
+      love: `quiet afternoons together
+a favourite cushion
+being talked to
+gentle brushing`, hate: `being alone too long
+loud noises
+change`},
+    Bird: {habit: `whistles the doorbell so well that everyone keeps answering it
+dances on their perch to the radio
+says hello to everyone who comes in, and goodbye to the fridge
+sings at sunrise, without fail
+copies the phone's ringtone perfectly`,
+      love: `millet sprays
+a little mirror
+sitting on someone's shoulder
+singing along to the kettle
+a shower in the sink`, hate: `the cat
+hats
+being covered at night
+anything new on the table`},
+    'Guinea Pig': {habit: `squeaks loudly whenever the fridge opens
+does little jumps of joy called popcorning
+talks in purrs and chirps all day
+hides in a tunnel and peeks out at visitors`,
+      love: `fresh cucumber
+a cosy hay pile
+a good chat
+a fleece blanket`, hate: `loud music
+being picked up too fast
+running out of hay`},
+    Rat: {habit: `learns new tricks faster than anyone in the house
+rides around on a shoulder like a pirate's parrot
+steals treats and hides them in a secret stash
+grooms everyone they love`,
+      love: `a hammock in the cage
+peas, one at a time
+hide and seek
+being tickled`, hate: `being left out
+strong smells
+baths`},
+    Mouse: {habit: `runs on their wheel all night long
+builds elaborate nests out of tissue paper
+washes their face very seriously after every snack
+peeks out of the nest box to see what is going on`,
+      love: `sunflower seeds
+a new cardboard tube
+a tiny house to sleep in
+millet`, hate: `loud noises
+the cat
+being disturbed during a nap`},
+    Bunny: {habit: `does sudden leaps of joy around the garden
+thumps a back foot when annoyed
+chews any cable left within reach
+flops onto their side to nap, which terrifies everyone the first time`,
+      love: `fresh dandelions
+a cardboard castle
+being stroked behind the ears
+a carrot top`, hate: `being picked up
+thunder
+the hoover`},
+    Lizard: {habit: `basks under the heat lamp like a tiny king
+watches everything with great seriousness
+licks the air to see what is for dinner
+climbs to the highest point of the tank every morning`,
+      love: `crickets
+a warm rock
+a long soak in a shallow dish
+being admired`, hate: `cold mornings
+sudden movements
+being handled after a meal`}
+  };
+  FORGE.tales.pet = (ctx, key) => {
+    const s = SPECIES[key] || SPECIES.Companion;
+    Object.assign(ctx, PETS, s, {species: {'Guinea Pig': 'guinea pig', Companion: 'companion'}[key] || key.toLowerCase(),
+      petAdj: `small\ncheerful\nsleepy\nbossy\nyoung\nelderly\nvery round\nscruffy\nsleek\nlittle\nnosy\nhandsome`});
+    return compose(ctx, [
+      `{first} {personality}
+{first} is a {petAdj} {species} who {personality}
+Everyone who meets {first} agrees: {first} {personality}
+At home, {first} {personality}
+{first}, a {petAdj} {species}, {personality}`,
+      {p: .55, s: `{first} {origin}`},
+      `{first} {habit}
+Every day, {first} {habit}
+Without fail, {first} {habit}`,
+      {p: .4, s: `{first} also {habit}`},
+      PETS.end
+    ], 1);
+  };
+})();

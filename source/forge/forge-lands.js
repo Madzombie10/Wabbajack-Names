@@ -1,0 +1,750 @@
+// Fable Forge, part 5: places, groups and plants.
+(() => {
+  const {pick, nameFrom, compose} = FORGE;
+
+  // ---- Places, cities and towns ----
+  // desc: what kind of place it is. sight: something to see there. custom: a local habit. dish: something to eat.
+  const PLACES = {
+    Continent: {kind: 'land', flavour: 'fantasy', history: `Its oldest kingdom was founded {ago} by {founder}, who {why}
+The first great road across it was built {ago} by {founder}, who {why}
+It was first mapped {ago} by {founder}, who {why}`, intro: `{lead} is a vast land of {land}
+Maps show {mid} as a great sprawl of {land}
+{lead} stretches from {edge} to {edge}, a land of {land}`,
+      land: `mountains, forests and endless plains
+deserts and great river valleys
+frozen tundra in the north and jungle in the south
+rolling hills and a hundred kingdoms
+salt flats, volcanoes and hidden green valleys
+ancient forests and wide, windy grasslands`,
+      sight: `a mountain range so tall it makes its own weather
+a river that takes a year to sail from source to sea
+the ruins of an empire that once ruled all of it
+a forest that covers a third of it
+an inland sea so salty that nothing sinks`,
+      custom: `Travellers greet each other by sharing a pinch of salt
+Every kingdom sends a gift to the others at midwinter, to keep the peace`},
+    Country: {kind: 'country', flavour: 'real', intro: `{lead} is {g} known for {t.aura}
+Ask anyone in {mid} and they will tell you it is {g}, famous for {t.aura}
+{lead} is {g}, proud of {t.aura}`,
+      g: `a small mountain kingdom
+a proud seafaring nation
+an old and quiet republic
+a sprawling empire
+a young island nation
+a land of farmers and poets`,
+      sight: `a royal palace with a thousand windows
+a cathedral that took four hundred years to build
+the great wall along its northern border
+a harbour that has never frozen
+a castle on a lake, perfectly reflected on still days`,
+      custom: `Everyone takes a long nap after lunch, including the king
+On the first day of spring, the whole country eats outdoors
+Every child plants a tree on their seventh birthday`},
+    World: {kind: 'world', flavour: 'scifi', history: `It was first settled {ago} by {founder}, who {why}
+The first landing was made {ago} by {founder}, who {why}
+Its first colony was founded {ago} by {founder}, who {why}`, intro: `{lead} is a world of {land}
+Seen from orbit, {mid} is all {land}
+{lead} is a far-off world of {land}`,
+      land: `twin suns and violet seas
+endless storms and floating islands
+deep forests that cover every continent
+red deserts and glass canyons
+shallow seas and drifting coral cities
+ice, geysers and auroras that never fade`,
+      sight: `a single mountain that reaches beyond the clouds
+an ocean that glows at night
+the wreck of a ship from another world
+a city built in the canopy of the great forest
+a canyon so deep it reaches warmer air`,
+      custom: `Its people measure their age in storms rather than years
+Every settlement keeps a beacon lit for travellers lost between the stars`},
+    Dimension: {kind: 'realm', flavour: 'fantasy', history: `It was first discovered {ago} by {founder}, who {why}
+The first person to come back from it was {founder}, who {why}
+{founder} found the way there {ago}, after they {why}`, intro: `{lead} is a realm beyond the edge of the world, where {land}
+Past the edge of every map lies {mid}, where {land}
+{lead} can be reached only through a door that is never in the same place twice; there, {land}`,
+      land: `time runs backwards
+the sky is an ocean
+every thought takes shape
+the dead walk and remember
+it is always the hour before dawn
+gravity is a matter of opinion`,
+      sight: `a staircase that goes up forever
+a library that holds every book never written
+a lake that reflects other worlds
+a palace that rebuilds itself each night
+a forest of glass trees that chime in the wind`,
+      custom: `Visitors are asked to leave their names at the door, and to collect them on the way out
+Nobody there ever says goodbye, only “until the next time”`},
+    Realm: {kind: 'realm', flavour: 'fantasy', history: `Its first ruler was {founder}, who {why}
+It was won {ago} by {founder}, who {why}
+The first crown of the realm was worn by {founder}, who {why}`, intro: `{lead} is an old realm ruled from {seat}
+For a thousand years, {mid} has been ruled from the halls of {seat}
+{lead} is a kingdom of {land}, ruled from {seat}`,
+      land: `green valleys and stone castles
+dark forests and high, windy moors
+lakes, mountains and old roads
+golden fields and walled towns`,
+      sight: `the great throne hall of {seat}
+the old border stones, carved with the names of forgotten kings
+a bridge said to have been built by giants
+the royal forest, where only the monarch may hunt
+a tower that is taller on the inside`,
+      custom: `Every new ruler must spend a night alone in the old forest before they are crowned
+The people elect a fool each spring, who may say anything to the crown without punishment`},
+    Coastal: {kind: 'port', flavour: 'real', desc: `a bustling port
+a fishing town of steep streets and bright houses
+a harbour city of fish markets and sea walls
+a little port at the foot of tall white cliffs
+a sailors' city of taverns, ropeworks and shipyards
+a port where three rivers meet the sea`,
+      sight: `the lighthouse at the end of the harbour wall
+the fish market at dawn
+the old smugglers' caves beneath the cliffs
+a long pier with a carousel at the end`,
+      custom: `Every boat is blessed before the season begins
+The whole town stops work to watch the boats come home on stormy days
+Fishermen paint an eye on their boats for luck`, dish: `smoked fish
+crab stew
+fried squid with lemon
+mussels in cider`},
+    Inland: {kind: 'city', flavour: 'real', desc: `a river city
+a market city of old bridges and wide squares
+a busy crossroads city at the heart of the country
+a city of canals, mills and red-brick warehouses
+a cathedral city on a bend in the river
+a university city of old stone colleges`,
+      sight: `the seven bridges over the river
+the old covered market
+a cathedral with a crooked spire
+the clock tower in the main square`,
+      custom: `Everyone walks the river path on Sunday afternoons
+The market bell rings at dawn, and the city wakes up all at once`, dish: `river trout
+the meat pies
+honey cakes from the market
+thick bean stew`},
+    Futuristic: {kind: 'city', flavour: 'scifi', desc: `a city of towers and sky-trains
+a glittering arcology under a glass dome
+a floating city anchored above the clouds
+a city of light that never sleeps`,
+      sight: `the tallest tower on the planet
+a park on the roof of the clouds
+the old launch pad, now a museum
+a waterfall that falls upwards`,
+      custom: `Every citizen gets one free hour of real sunlight a day
+The lights dim for a minute each midnight, so everyone can see the stars`, dish: `noodles from the vending stalls
+lab-grown steak that tastes almost right
+algae dumplings
+real strawberries, at a terrible price`},
+    Elven: {kind: 'city', flavour: 'fantasy', founder: () => nameFrom('Fantasy', ['Elf', 'High Elf']), desc: `an elven city of white stone and silver leaves
+a city built among the branches of giant trees
+an elven city of bridges and waterfalls
+a hidden city in a valley of eternal spring`,
+      sight: `the great hall built around a living tree
+a library of songs that are never written down
+the moonlit gardens
+the bridge of a thousand lanterns`,
+      custom: `Nothing in the city is ever built by cutting down a living tree
+Every child is given a song on the day they are born`, dish: `honeyed bread
+wild mushroom broth
+spiced wine
+star-shaped cakes`},
+    Dwarven: {kind: 'hold', flavour: 'fantasy', founder: () => nameFrom('Fantasy', 'Dwarven Names'), desc: `a dwarven hold carved into the mountain
+a dwarven city of deep halls and roaring forges
+a mountain fortress with a thousand doors
+a dwarven mining city lit by lava and lanterns`,
+      sight: `the great forge at the heart of the mountain
+the hall of kings, carved from a single stone
+the deep mines, which have no bottom
+the gate that has never been broken`,
+      custom: `Every dwarf of the hold carves their name somewhere in its walls before they die
+Guests must bring a stone from their own country as a gift`, dish: `dark ale
+mushroom pie
+roasted cave fish
+stone-baked bread`},
+    Orcish: {kind: 'warcamp', flavour: 'fantasy', founder: () => nameFrom('Fantasy', 'Orc'), desc: `an orcish warcamp of iron and bone
+an orc stronghold behind walls of black stone
+a sprawling orc fortress on a scorched plain
+a city of war-drums and hide tents`,
+      sight: `the fighting pits
+the great war-drum, as big as a house
+the wall of trophies
+the warchief's throne of iron`,
+      custom: `Disputes are settled with an arm-wrestling match in the square
+Every new warrior must run the walls at night without being caught`, dish: `roast boar
+fire-root stew
+blackened bread
+fire-ale`},
+    'Ancient Greek': {kind: 'city', flavour: 'greek', desc: `a city-state of marble temples
+a harbour city of traders and philosophers
+a walled city on a hill above the wine-dark sea
+a city of theatres and olive groves`,
+      sight: `the temple on the hill
+the great theatre cut into the hillside
+the agora, loud from dawn until dusk
+the harbour full of triremes`,
+      custom: `Citizens vote by dropping pebbles into a jar
+Every spring, the whole city goes to the theatre for three days`, dish: `olives and fresh bread
+grilled fish
+honey and figs
+watered wine`},
+    Western: {kind: 'town', flavour: 'western', desc: `a dusty frontier town
+a railroad town on the edge of the desert
+a cattle town where the saloon never closes
+a gold-rush town that kept going after the gold ran out
+a one-street town with a church, a saloon and not much else
+a stagecoach stop that grew into a town`,
+      sight: `the old saloon, with bullet holes in the bar
+the train station where the railroad ends
+the sheriff's office
+the gallows hill, now a picnic spot`,
+      custom: `Everyone tips their hat to the oldest resident
+The whole town turns out for the Saturday dance`, dish: `beans and cornbread
+chilli that could strip paint
+apple pie
+strong black coffee`},
+    Medieval: {kind: 'town', flavour: 'real', desc: `a walled market town
+a castle town of crooked lanes
+a market town on an old pilgrim road
+a cathedral town of half-timbered houses`,
+      sight: `the castle on the hill
+the cathedral with its famous stained glass
+the old town walls, still walkable
+the market cross in the main square`,
+      custom: `A town crier still reads the news every morning
+The whole town processes around the walls each midsummer`, dish: `pork pie
+spiced ale
+mutton stew
+fresh cheese from the market`},
+    Fantasy: {kind: 'town', flavour: 'fantasy', desc: `a crooked little town full of magic
+a town where the houses rearrange themselves at night
+a market town of wizards, witches and very nervous cats
+a town built on the back of a sleeping giant`,
+      sight: `the wishing well in the square
+the wizard's crooked tower
+the market of strange things
+the bridge where the troll still collects tolls`,
+      custom: `Everyone leaves a saucer of milk out for the fairies
+Nobody in town says the word “dragon” out loud`, dish: `toadstool pie
+glowing jam
+pumpkin bread
+fairy cakes, which are not for fairies`},
+    'Sci Fi': {kind: 'colony', flavour: 'scifi', desc: `a colony outpost on a distant world
+a mining town under a pressure dome
+a frontier settlement on the edge of explored space
+a research outpost that grew into a town`,
+      sight: `the landing pad where the first ship came down
+the great dome, glowing at night
+the hydroponic gardens
+the old ship, now the town hall`,
+      custom: `Everyone gathers to watch the supply ship land
+The first child born in the colony rings the bell every new year`, dish: `hydroponic salad
+recycled-water tea
+protein noodles
+the first real apple of the season`},
+    Rural: {kind: 'village', flavour: 'real', desc: `a sleepy farming village
+a village of thatched cottages and muddy lanes
+a little village among the wheat fields
+a village with more sheep than people`,
+      sight: `the village pond and its very bad-tempered swan
+the old church with the leaning tower
+the pub on the green
+the village hall, which has a new roof at last`,
+      custom: `The whole village helps bring in the harvest
+Every summer there is a giant vegetable competition, and it is taken very seriously`, dish: `fresh eggs
+ploughman's lunch
+blackberry crumble
+cider from the farm`},
+    Mountainous: {kind: 'village', flavour: 'real', desc: `a village high in the mountains
+a cliff-side village of wooden chalets
+a mountain town at the head of a valley
+a village above the clouds`,
+      sight: `the frozen waterfall
+the cable car to the summit
+the old monastery on the ridge
+a view of seven peaks from the church steps`,
+      custom: `Bells are hung on every door to scare away avalanches
+Everyone climbs to the summit on the first day of summer`, dish: `melted cheese on bread
+hot chocolate
+dried meat and pickles
+apple strudel`}
+  };
+  const FLAVOUR = {
+    real: {ago: `three centuries ago\nin the twelfth century\nwithin living memory\nfive hundred years ago\nlong before anyone thought to write it down`, founder: () => nameFrom('Real Names', ['American', 'Irish', 'United Kingdom', 'Australian', 'Italy', 'Germany']),
+      why: `followed a dream there
+fled a war elsewhere
+struck gold in the hills
+lost a bet
+built the first inn at the crossroads
+washed up there from a shipwreck and never left
+liked the view
+fell in love with a local
+got tired of walking`,
+      festival: `the summer fair
+the harvest festival
+the lantern parade
+a cheese-rolling race down the steepest hill
+the midwinter market
+the regatta`,
+      legend: `the river ran silver
+the bells rang on their own
+every dog in town howled at once
+the statue in the square turned its head
+it snowed in midsummer
+the mayor vanished and a goat was found in his chair`,
+      trouble: `Lately, the river has been rising a little higher every spring
+These days, the young people keep leaving for the city
+There is a long-running argument about where to put the new bridge
+The mayor and the baker have not spoken in a year, and everyone has taken sides
+A developer wants to build a car park on the green`,
+      taboo: `whistle on the bridge
+ask about the old mayor
+mention the rival town
+park in the baker's spot`},
+    fantasy: {ago: `in a forgotten age\na thousand years ago\nin the days of the first kings\nbefore the stars had names\nthree centuries ago`, founder: () => nameFrom('Fantasy', ['Wizard', 'Elf', 'Dwarven Names', 'High Elf']),
+      why: `followed a dream there
+took advice from a talking crow
+chased a white stag there and never found it
+won the land from a giant in a game of riddles
+saw the spot in a vision
+built the first wall to keep out the dragons
+wanted somewhere quiet to practise magic`,
+      festival: `the night of a thousand fires
+the dragon parade
+the feast of the first snow
+the festival of masks
+the midsummer revels`,
+      legend: `the river ran silver
+a stranger brought a dragon's egg to market
+the stars came down to dance in the square
+the old wizard turned the whole council into geese
+the dead marched through the streets and back into the sea
+the moon came so close you could hear it hum`,
+      trouble: `Lately, something has been taking sheep from the high fields
+There are rumours of a dragon in the hills, again
+The old wards around the walls are weakening
+The fairies have stopped answering, and no one knows why`,
+      taboo: `step inside a fairy ring
+whistle after dark
+thank a goblin
+take the shortcut through the woods`},
+    scifi: {ago: `a hundred years ago\nin the first wave of settlers\nforty years ago\njust after the great migration`, founder: () => nameFrom('Sci Fi', 'Spacefarer'),
+      why: `found water under the ice
+crash-landed and decided to stay
+picked the spot by throwing a dart at a star map
+needed somewhere to fix the ship
+followed a signal no one else could hear`,
+      festival: `the landing day parade
+the night the moons align
+the festival of first light
+the long-dark party`,
+      legend: `the sky turned green
+every screen in town showed the same face
+the dome lights went out and the stars came in
+a ship landed with nobody aboard`,
+      trouble: `The air recyclers are overdue for repair
+A mining company wants the land under the town
+The supply ships have been late three months running
+The old terraforming engines have started making strange noises`,
+      taboo: `open an airlock without asking
+mention the first colony
+drink the tap water
+touch the old ship's controls`},
+    western: {ago: `in the gold rush days\na hundred and fifty years ago\nwhen the railroad first came through\nin the year of the great drought`, founder: () => nameFrom('Real Names', 'American'),
+      why: `struck gold in the creek
+won the land in a poker game
+ran from the law and kept going until the road ran out
+built the first saloon
+followed the railroad and stopped where it stopped`,
+      festival: `the rodeo
+the Fourth of July picnic
+the chilli cook-off
+the founders' day horse race`,
+      legend: `the ghost train came through
+the bank was robbed by a man with no shadow
+it rained for forty days in the desert
+the sheriff and the outlaw shook hands`,
+      trouble: `The well is running low
+The railroad wants to move the station
+A stranger with a lot of money has been buying up land`,
+      taboo: `sit in the sheriff's chair
+ask about the gold
+play cards with the barber`},
+    greek: {ago: `in the age of heroes\nwhen the gods still walked among people\nseven hundred years ago\nafter the great flood`, founder: () => nameFrom('Real Names', 'Ancient Greek'),
+      why: `asked the oracle where to build it
+followed a white bull to the spot
+sailed from a war and never went home
+won the land from the gods with a great deed`,
+      festival: `the games in honour of the gods
+the festival of Dionysus
+the harvest of olives
+the night of torches`,
+      legend: `the goddess walked through the market
+the statue of the hero wept
+a dolphin carried a drowning boy into the harbour
+the oracle's smoke turned gold`,
+      trouble: `A rival city has been eyeing the harbour
+The philosophers are arguing again, loudly
+The silver mine is running dry`,
+      taboo: `insult the goddess of the city
+forget to pour a little wine for the gods
+argue with a philosopher before breakfast`}
+  };
+  FORGE.tales.place = (ctx, section, key) => {
+    const p = PLACES[key] || PLACES.Inland, f = FLAVOUR[p.flavour] || FLAVOUR.real;
+    const sights = FORGE.lines(p.sight);
+    Object.assign(ctx, p, f, {
+      founder: () => (p.founder || f.founder)() || 'a wandering founder', seat: nameFrom('City', ['Inland', 'Elven', 'Dwarven']) || 'the old capital',
+      edge: `the frozen north\nthe burning south\nthe Glass Sea\nthe Thousand Isles\nthe Wall of Storms\nthe Sunset Coast`,
+      ago: f.ago,
+      season: `spring\nsummer\nautumn\nwinter`, sight: sights});
+    const intro = p.intro || `{lead} is {desc}, known for {t.aura}
+{lead} is {desc}, famous for {t.aura}
+Known far and wide for {t.aura}, {mid} is {desc}
+Ask any traveller about {mid}, and they will tell you it is {desc}, known for {t.aura}
+{lead}, {desc}, is best known for {t.aura}
+Few places are as {loved|talked about|easy to fall for} as {mid}, {desc} known for {t.aura}`;
+    return compose(ctx, [
+      intro,
+      {p: .65, s: `At its heart you will find {sight}
+Its best-known sight is {sight}
+Every visitor goes to see {sight}
+Nobody leaves without seeing {sight}`},
+      p.history || `It was founded {ago} by {founder}, who {why}
+{founder} founded it {ago}, after they {why}
+The first settlers came {ago}, led by {founder}, who {why}`,
+      {p: .6, s: [`Travellers come for {t.aura}, and stay for {festival}`, `Every year, the whole {kind} turns out for {festival}`, `Locals are proud of {t.aura}, and prouder still of {festival}`,
+        ...(p.custom ? FORGE.lines(p.custom) : []), ...(p.dish ? [`Everyone raves about the local {dish}, and nobody will tell you the recipe`, `Nobody should leave without trying the {dish}`] : [])]},
+      {p: .4, s: f.trouble},
+      `Locals still tell of the night {legend}
+Ask a local about the night {legend}, and watch them change the subject
+If you visit, never {taboo}
+If you visit, go in {season}, and see {sight}
+Old people there still remember the night {legend}`
+    ], 2);
+  };
+
+  // ---- Groups: factions, faiths, companies, banks, bands ----
+  const GROUPS = {
+    Guild: {
+      start: `{lead} were founded by {who} to protect the secrets of their craft
+{lead} began {ago} as a handful of {members} meeting in the back room of a tavern in {city}
+{lead} have controlled their trade in {city} for {years} generations
+{lead} were granted a royal charter after {who} {saved the king's life|mended the king's crown|fed the city through the siege}`,
+      core: `Members swear an oath on {t.noun} and wear a {colour} ribbon
+Every apprentice must spend {years} years learning before they may join
+Their guildhall in {city} has a door that only opens for members
+They meet on the first night of every month, and nobody else may know where`,
+      mark: `Their badge is a {colour} {emblem}
+Their motto is “{motto}”
+Every member carries a {colour} token in the shape of a {emblem}`,
+      trouble: `They have been feuding with a rival guild for {count} years
+A scandal over forged goods nearly broke them {ago}
+There are whispers that the guildmaster, {who}, is not who they seem`,
+      end: `A member can always find a bed for the night in any city
+Their oldest member is ninety-seven, and still the best of them
+Their greatest secret is so well kept that even some members do not know it
+To this day, no one in {city} will buy from anyone else`},
+    Rebel: {
+      start: `{lead} rose up against {foe} after {spark}
+{lead} began in a cellar in {city}, with {count2} friends and one printing press
+{lead} were formed the night {spark}, and have been fighting ever since
+{lead} started as a protest song, and grew into an army`,
+      core: `Their symbol is painted on walls overnight across the city
+They move through the city's old sewers and forgotten tunnels
+They live by one rule: no one is left behind
+They pass messages hidden in bread loaves and nursery rhymes`,
+      mark: `Their sign is a {colour} {emblem}, painted in a single stroke
+Their rallying cry is “{motto}”
+Members recognise each other by a {colour} thread tied around the wrist`,
+      trouble: `{foe} would pay a fortune for the name of their leader
+A traitor in their ranks has cost them dearly
+They are split over whether to fight or to talk`,
+      end: `No one knows who truly leads them
+Every year, there are more of them
+Some say they have already won, and simply have not told anyone
+The children of {city} play at being them in the streets`},
+    Order: {
+      start: `{lead} are knights sworn to guard {relic}
+{lead} were founded {ago} by {who}, the last survivor of {event}
+{lead} have guarded the road to {city} for {years} generations
+{lead} began as a band of {count2} knights who refused to retreat`,
+      core: `Every member kneels for a night in silence before taking the vow
+Their knights swear to protect the weak, and to never tell a lie
+They train from childhood in a fortress high above {city}
+Their oath is spoken only once, and never written down`,
+      mark: `Their crest is a {colour} {emblem} on a field of white
+Their motto is “{motto}”
+Their armour is painted {colour}, so their enemies can see them coming`,
+      trouble: `Their grandmaster has not been seen in a year
+A dark rumour about their founding refuses to die
+They have grown rich, and some say they have forgotten their vow`,
+      end: `They have not lost a battle in {count} years
+Their halls are open to anyone in need, no questions asked
+Their oldest knight is said to remember the founding
+Every child in {city} dreams of joining them`},
+    Religion: {
+      start: `{lead} teaches that {belief}
+{lead} began {ago}, when a shepherd heard a voice in the hills above {city}
+{lead} is one of the oldest faiths in the land, and one of the quietest
+{lead} spread along the trade roads, carried by merchants and pilgrims`,
+      core: `Its followers gather at dawn and dusk to {rite}
+Its priests {rite} every morning before speaking a word
+Every follower must {rite} once a day, wherever they are
+Its holy book is short, and ends with a question`,
+      mark: `Its sign is a {colour} {emblem}
+Its blessing is “{motto}”
+Its followers wear a {colour} cord as a sign of their faith`,
+      trouble: `Two branches of the faith have argued over a single word for {count} years
+Its high temple is in need of repair, and the collection plates are thin`,
+      end: `Its oldest temple stands in {city}
+Its great festival lasts {count2} days and ends in silence
+Pilgrims walk barefoot to its holy mountain each spring
+It has no priests at the top, only a very old gardener`},
+    Faith: {
+      start: `Those who follow {mid} believe {belief}
+{lead} began with a single traveller who {spark2}
+{lead} is a small faith, but a very stubborn one
+{lead} was born in the deserts beyond {city}, {ago}`,
+      core: `They {rite} and keep no priests
+Followers {rite} at every full moon
+They {rite}, and give a tenth of everything they have to strangers
+They meet in each other's kitchens, never in temples`,
+      mark: `Their sign is a {colour} {emblem}
+Their greeting is “{motto}”
+They carry a {colour} stone as a reminder of their vows`,
+      trouble: `They have been driven out of {city} twice, and returned both times
+A new prophet claims to speak for them, and most of them disagree`,
+      end: `It began with a single traveller who {spark2}
+Their hymns are sung in no other language
+They are known for their kindness, and for their very good bread
+Nobody has ever seen one of their followers in a hurry`},
+    Monastic: {
+      start: c => /^(The )?(Abbey|Temple|Monastery|Priory|Cloister|Hermitage|Sanctuary|Shrine|House)\b/.test(c.name) ? `{lead} stands high on {mount}
+{lead} was built {ago} on a crag above {mount}, where only goats could reach it` : `{lead} keep a monastery high on {mount}
+{lead} were founded {ago} by {who}, who walked away from a crown to join them`,
+      core: `Its monks {rite} and speak only at sunset
+Its monks rise at three in the morning to {rite}
+Everyone who lives there takes a vow of silence, apart from the cook
+Its brothers and sisters spend their days copying books by hand`,
+      mark: `Their habit is plain {colour}, patched many times
+Their rule is a single line: “{motto}”`,
+      trouble: `The road to the monastery washed away last spring, and they have not noticed`,
+      end: `Its library holds books found nowhere else
+It brews a famous honey wine, and sells just enough to mend the roof
+Travellers lost in the mountains are always welcome there
+Its bells can be heard three valleys away`},
+    Industrial: {
+      start: `{name} began as a single {shop} in {city}
+{name} was founded {ago} by {who}, with a loan from their grandmother
+{name} started in a shed behind a pub in {city}, making {product} by hand
+{name} grew out of the great railway boom, and never stopped growing`,
+      core: `Today it makes {product} for half the continent
+Its factories run day and night, and the whistle can be heard for miles
+It still makes everything in {city}, and is proud of it`,
+      mark: `Its logo, a {colour} {emblem}, is stamped on every piece it makes
+Its old slogan was “{motto}”, and nobody has thought of a better one`,
+      trouble: `It is fighting a takeover by a rival from overseas
+A strike last winter shut it down for a month`,
+      end: `The founder's portrait still hangs in every factory
+Every worker gets the day off on the founder's birthday
+Three generations of the same families have worked there`},
+    Technology: {
+      start: `{name} was founded in a garage by two friends who {spark2b}
+{name} began as a student project in {city} that got out of hand
+{name} was started by {who}, who was fired from a much bigger company and wanted to prove a point
+{name} began with a single app, made over one sleepless weekend`,
+      core: `It is best known for {product2}
+Its biggest hit is {product2}
+Its engineers are famous for {product2}, and for very long lunches`,
+      mark: `Its logo is a {colour} {emblem}
+Its motto, painted on the office wall, is “{motto}”`,
+      trouble: `A rival is suing it over who invented what
+Its newest product launch went very badly, and the internet has not forgotten`,
+      end: `Its offices are famous for their rooftop gardens
+Everyone in the company, including the boss, takes a turn making the coffee
+It still keeps the original garage, with the original broken chair`},
+    Commercial: {
+      start: `{name} opened its first branch in {city} {ago}
+{name} was founded {ago} by {who}, a merchant who was tired of being cheated
+{name} began with a single strongbox in the back of a shop in {city}`,
+      core: `It is known for its marble halls and its patience with small savers
+It has lent money to kings, cities and at least one dragon
+Its clerks are famous for their tidy handwriting and their total discretion`,
+      mark: `Its emblem is a {colour} {emblem} over the door of every branch
+Its motto is carved above the vault: “{motto}”`,
+      trouble: `A run on the bank {ago} nearly ruined it
+A missing ledger has been the subject of rumours for years`,
+      end: `Its vault has never been broken into
+Its founder's first coin is still kept in a glass case in the main hall
+It still sends a birthday card to every customer`},
+    Cooperative: {
+      start: `{name} is owned by the people who bank with it
+{name} was founded by {who} so local farmers could borrow fairly
+{name} began when {count2} neighbours in {city} pooled their savings in a biscuit tin`,
+      core: `Every member has an equal vote, from the mayor to the milkman
+It lends to anyone with a good idea and an honest face
+Its profits go back to its members every winter`,
+      mark: `Its sign is a {colour} {emblem}, painted by a member's child
+Its motto is “{motto}”`,
+      trouble: `A big bank keeps trying to buy it, and the members keep voting no`,
+      end: `It has never lost a penny of its members' money
+The annual meeting is held in the village hall, with tea and cake
+The original biscuit tin is still on display`},
+    Rock: {
+      start: `{name} formed in a garage in {city} and played their first gig to eleven people
+{name} met at school in {city}, and have been playing loud music ever since
+{name} started as a covers band in the back of a pub in {city}`,
+      core: `Their sound is loud guitars and big choruses about {t.noun}
+Their songs are about {t.noun}, long drives and getting out of {city}
+They are famous for very long guitar solos`,
+      mark: `Their third album went gold
+Their biggest hit is a song about {t.noun} that everyone knows the chorus to
+Their fans always bring {colour} scarves to the shows`,
+      trouble: `The drummer and the singer have not spoken since the last tour
+They nearly broke up over a song about a cat`,
+      end: `They still finish every show with the first song they ever wrote
+They once played a gig so loud it set off car alarms three streets away
+They are planning a reunion tour, even though they never split up`},
+    Punk: {
+      start: `{name} play fast, loud and short songs about {t.noun} and everything wrong with the world
+{name} formed in the back room of a pub in {city}
+{name} started the week they were all fired from the same job`,
+      core: `Their longest song lasts ninety seconds
+They record everything in one take, mistakes and all
+Their songs are about {t.noun}, the rent, and the people in charge`,
+      mark: `Their first album cost forty pounds to make
+They print their own posters and give away their own records
+Their logo is a {colour} {emblem}, drawn in marker pen`,
+      trouble: `They were banned from three venues in {city} in a single month`,
+      end: `No gig ends without a stage invasion
+They still play for free in the town square every summer
+They are, against all odds, very polite in person`},
+    Pop: {
+      start: `{name} are known for glittering hooks and dance routines
+{name} were put together by a producer in {city}, and quickly became bigger than the producer
+{name} met at a talent show, where none of them won`,
+      core: `Their breakthrough single about {t.noun} topped the charts for nine weeks
+Their songs are about {t.noun}, first love and dancing until sunrise
+Every one of their videos has a costume change`,
+      mark: `Their fans call themselves the {fans}
+Their tour sold out in four minutes
+They wear {colour} on stage, and so does every fan`,
+      trouble: `A rumour about a solo career has their fans very worried`,
+      end: `Their dance routine is performed at every wedding in the country
+They still go back to {city} to play the school where it all began
+Their newest single is out next week, and the internet is ready`},
+    Alternative: {
+      start: `{name} make dreamy, layered songs recorded in a farmhouse outside {city}
+{name} began as a bedroom project and slowly took over the whole house
+{name} formed in a record shop in {city}, after an argument about an album`,
+      core: `Their lyrics are full of {t.noun} and half-remembered dreams
+Their songs are slow, strange and about {t.noun}
+They record on old tape machines in a converted church`,
+      mark: `Their cult album sold almost nothing, and now everyone says they own it
+Their album covers are always photos of empty rooms
+Their fans leave {colour} flowers at the stage door`,
+      trouble: `Their singer once disappeared for a year to live in a lighthouse`,
+      end: `They have never played the same setlist twice
+They only tour in winter
+Their next album is rumoured to be recorded entirely underwater`}
+  };
+  const GROUP_WORDS = {
+    who: () => nameFrom('Real Names', ['American', 'Irish', 'Australian', 'Italy', 'Germany', 'France', 'Spain']),
+    foe: `a tyrant king\nthe corporations\nthe old council\nthe iron governor\nan empire from over the sea`,
+    spark: `the grain riots\nthe closing of the mines\na single unjust verdict\nthe burning of the old library\nthe new tax on bread`,
+    belief: `every soul returns as a star\nthe world is a dream of a sleeping god\nkindness is the only true prayer\nthe sea remembers everything\nevery debt must be repaid, in this life or the next\nthe gods are listening, and they are mostly amused`,
+    rite: `light a single candle\nsing in a circle\nwalk in silence\nwash each other's feet\nring a small bell three times\nplant a seed`,
+    spark2: `saw a vision in the desert\ngave away everything they owned\nheard the stars singing\nwas saved from drowning by a stranger who vanished`,
+    mount: () => nameFrom('Town', 'Mountainous') || 'the high peak',
+    shop: `forge\nmill\nworkshop\nfoundry\nkiln`,
+    product: `iron, glass and steam engines\ntools and machinery\nsteel for the railways\nbicycles\nbricks and tiles\nclocks and pocket watches`,
+    spark2b: `wanted to fix their grandmother's radio\nwere tired of slow computers\nlost a bet about robots\nneeded a better way to find their keys`,
+    product2: `the phone that never needs charging\nits friendly home robots\nsoftware used on every continent\na pair of glasses that translates any language\na very clever kettle`,
+    fans: `Starlings\nGlitterati\nNight Owls\nSparklers\nMoonbeams`,
+    emblem: `hammer\nkey\nhand holding a flame\nbee\nwheel\nowl\nlantern\noak leaf\nbroken chain\nstar\nfox\nship`,
+    motto: `Nothing wasted, nothing rushed\nBy hand and by heart\nWe remember\nWork well or not at all\nEver onward\nQuietly, then all at once\nTogether, or not at all\nThe work speaks\nNo master but the truth\nSlow is smooth, smooth is fast`,
+    count2: `three\nfive\nseven\nnine\ntwelve`,
+    ago: `a hundred years ago\nin the days of the old kings\nthree generations ago\nfifty years ago\nbefore the war`,
+    relic: () => { const r = nameFrom('Artifact', 'Relic') || 'a holy relic'; return /^(the|a|an) /i.test(r) ? r.replace(/^The /, 'the ') : 'the ' + r; }
+  };
+  // Faiths named for their people ("Followers of the Seven Tide") speak of them as many.
+  GROUPS.FaithMany = {...GROUPS.Faith, start: `{lead} believe {belief}
+{lead} began with a single traveller who {spark2}
+{lead} are a small faith, but a very stubborn one
+{lead} first gathered in the deserts beyond {city}, {ago}`};
+  FORGE.tales.group = (ctx, key) => {
+    const many = key === 'Faith' && /^(The )?(Followers|Children|Disciples|Seekers|Keepers|Brothers|Sisters|Servants|Sons|Daughters|Friends|People|Pilgrims|Heirs|Wardens|Witnesses)\b/.test(ctx.name.replace(/^the /, 'The '));
+    const g = (many ? GROUPS.FaithMany : GROUPS[key]) || GROUPS.Guild;
+    const members = (ctx.name.replace(/^The /, '').split(' ').pop() || 'members').toLowerCase();
+    Object.assign(ctx, GROUP_WORDS, {members});
+    return compose(ctx, [
+      typeof g.start === 'function' ? g.start(ctx) : g.start,
+      g.core,
+      {p: .55, s: g.mark},
+      {p: .4, s: g.trouble},
+      g.end
+    ], 2);
+  };
+
+  // ---- Plants ----
+  const PLANTS = {
+    Herb: {where: `on windswept hillsides\nalong riverbanks in the deep woods\nin the ruins of old castles\non cliffs above the sea\nin the cracks of old stone walls\nonly in graveyards\nbeside mountain springs\nalong the edges of salt marshes`,
+      look: `It has small silver leaves and a smell like rain\nIts tiny white flowers open only at dusk\nIts leaves are soft and grey, like the ears of a mouse\nIt grows in low, sprawling mats of dark green`,
+      use: `eases fever and aches\nbrings vivid dreams\nsharpens the mind\nis prized by healers and poisoners alike\ncalms a troubled stomach\nhelps a broken heart, a little`,
+      frame: `Brewed as a tea, it {use}\nChewed fresh, it {use}\nRubbed on the skin, it {use}\nA single leaf in the soup {uses|} {use}`.replace('{uses|} ', ''),
+      lore: `Grandmothers hang it over the door to keep out bad luck\nIt is said to grow wherever someone has told the truth\nSoldiers carried it into battle for courage\nThe old herbalists called it the beggar's cure, because it grows everywhere for free`,
+      warn: `too much brings on visions\nnever pick it after dark\nit is easily mistaken for something deadly\nit spreads faster than you would think\nit makes goats behave very strangely`},
+    Flower: {where: `only on mountain meadows above the clouds\nin the shade of old oaks\nalong the edges of forgotten roads\non a single island in the middle of a lake\nin cottage gardens all over the country\nonly where the snow has just melted`,
+      look: `Its petals are a deep {colour}, and open at sunrise\nIt has a single bloom, as big as a hand\nIts flowers hang like tiny bells\nIts petals shine like silk in the rain`,
+      use: `make a sweet, golden honey\nare pressed into love letters\nare woven into crowns for the spring festival\nmake a dye that never fades\nare scattered at weddings for luck`,
+      frame: `Its petals {use}\nIn the spring, its flowers {use}`,
+      lore: `In the old language of flowers, it means {meaning}\nA bunch of them on the doorstep means {meaning}\nIt is given between friends to say {meaning}\nLovers give it to each other to mean {meaning}`,
+      warn: `it wilts the moment it is picked\nits scent can send a whole room to sleep\nbees guard it fiercely\nit only blooms once every seven years`},
+    Tree: {where: `on high ridges where little else will grow\nby rivers in the old forest\nin the middle of village greens\non the edges of cliffs, leaning over the sea\nin the oldest part of the wood`,
+      look: `It can live for a thousand years\nIts bark is silver and smooth, and peels in long curls\nIts leaves turn a fierce {colour} in autumn\nIts roots run so deep that no storm has ever toppled one`,
+      use: `is so hard it blunts axes\nwas used to build the great ships of old\nmakes the finest bows in the land\nburns slowly and smells of honey\nis carved into toys for every newborn`,
+      frame: `Its wood {use}`,
+      lore: `Woodcutters leave an offering before they cut one\nThe oldest one is said to have been planted by a god\nCouples carve their names in its bark for luck\nIt is said to whisper the names of those who sleep beneath it`,
+      warn: `its fruit is beautiful and bitter\nits sap stains for a month\nit is protected by law, and by something older than law\nsleeping under one brings very strange dreams`},
+    Fungus: {where: `in the roots of dead trees\nin damp caves\nin fairy rings in the deep forest\non the walls of old cellars\nin the dark under the floorboards\non battlefields, a year after the battle
+in the shadow of standing stones
+beneath beech trees in late autumn
+on old, rotting ship timbers`,
+      look: `Its caps glow a faint green at night\nIt grows in shelves like tiny staircases\nIts cap is {colour}, spotted with white\nIt is pale, soft and cold to the touch`,
+      use: `brings vivid dreams\nheals wounds faster than any salve\nmakes a delicious stew, if you know what you are doing\nis used to dye cloth a deep purple\nkeeps lanterns glowing without oil`,
+      frame: `Dried and powdered, it {use}\nCooked slowly, it {use}\nCrushed into a paste, it {use}`,
+      lore: `Foragers say it grows wherever a fairy has danced\nIt is said to be the oldest living thing in the forest\nOne patch of it covers a whole valley underground\nIt only appears after a thunderstorm`,
+      warn: `there is a poisonous twin that looks almost exactly the same\nit spreads faster than you would think\nnever eat it raw\nit makes everything taste of mushrooms for a week`},
+    Vine: {where: `the walls of old castles\nthe ruins of a lost city\nthe trees of the deep jungle\nthe trellis of every cottage in the village\nthe bars of an old prison`,
+      look: `Its leaves are heart-shaped and shine like wax\nIts flowers smell sweetest after midnight\nIt grows a foot every night in summer\nIts tendrils curl around anything that stands still`,
+      use: `is used to make a strong, dark wine\nheals burns and stings\nmakes rope that never rots\nis brewed into a drink that keeps you awake all night`,
+      frame: `Its sap {use}\nIts fruit {use}`,
+      lore: `It is said to have grown over a sleeping princess for a hundred years\nIt grows fastest on the houses of happy families\nA cutting from it is given to every newly married couple`,
+      warn: `it will cover the house if you let it\nits berries are not for eating\nit is very hard to get rid of\nit has been known to trip up burglars`}
+  };
+  FORGE.tales.plant = (ctx, key) => {
+    const p = PLANTS[key] || PLANTS.Herb;
+    const themed = ctx.t !== FORGE.THEMES.plain;
+    Object.assign(ctx, p, {meaning: `a promise kept\nfarewell\nsecret love\nhope after sorrow\nI am sorry\nwelcome home`,
+      plantKind: {Herb: 'herb\nwild herb\nlittle herb', Flower: 'flower\nwildflower', Fungus: 'mushroom\ntoadstool\nfungus', Vine: 'vine\ncreeper'}[key] || 'plant',
+      plantAdj: 'small\nrare\ncommon\nhardy\nstrange\npale\nlittle-known\nmuch-loved',
+      holder: {Flower: 'whoever wears it', Tree: 'whoever sleeps beneath it', Vine: 'whoever tastes its fruit'}[key] || 'whoever eats it',
+      lore: [...FORGE.lines(p.lore), ...(themed ? ['Old tales say it {t.power}', 'On certain nights, it is said to glow faintly with {t.noun}'] : [])]});
+    const climbs = key === 'Vine';
+    return compose(ctx, [
+      climbs ? `{name} climbs {where}\n{name} grows over {where}\n{name} is a {plantAdj} {plantKind} that scrambles over {where}` : key === 'Tree' ? `{name} grows {where}\nThe {name} is found {where}\nThe {name} is a {plantAdj} tree that grows {where}\nLook {where}, and you may find the {name}` : `{name} grows {where}
+{name} is found {where}
+{name} grows wild {where}
+{name} is a {plantAdj} {plantKind} that grows {where}
+Look {where}, and you may find {name}
+{name} is a {plantAdj} {plantKind}, found {where}`,
+      {p: .65, s: p.look},
+      p.frame,
+      {p: themed ? .7 : .55, s: ctx.lore},
+      `{Herbalists|Foragers|Gardeners|Old wives} warn: {warn}
+Be careful: {warn}
+A word of warning: {warn}`
+    ], 2);
+  };
+})();

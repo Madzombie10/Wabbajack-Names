@@ -1,0 +1,576 @@
+// Fable Forge, part 3: people and creatures of fantasy and myth.
+(() => {
+  const {pick, nameFrom, compose, lines} = FORGE;
+  const city = (...keys) => () => nameFrom('City', keys.length ? keys : ['Coastal', 'Inland', 'Elven', 'Dwarven']);
+  // role: who they are. home: where from ("of ...", "from ...", or a place, which becomes "who lives ...").
+  // look: how they appear, after "{first} is". creature: a beast or spirit rather than a person.
+  const FOLK = {
+    'Dwarven Names': {role: `a runesmith
+a tunnel-warden
+a brewer of famous ale
+a gem-cutter
+a stonemason of the old school
+a mining engineer with a short temper`, home: () => pick(['of ', 'from ']) + nameFrom('City', 'Dwarven'),
+      look: `broad as a door, with a beard braided in nine places
+short, solid and covered in old soot
+grey-bearded and sharp-eyed, with hands like shovels`},
+    'High Elf': {role: `a loremaster
+a court poet
+a spellblade of the old guard
+a keeper of the starlit library
+an ambassador to the human kingdoms
+a healer of the high house`, home: () => 'of ' + nameFrom('City', 'Elven'),
+      look: `tall and silver-haired, with eyes like winter starlight
+graceful and still, as if listening to music no one else can hear
+ageless and pale, with an air of great patience`},
+    Witch: {role: `a hedge witch
+a brewer of love charms
+a reader of tea leaves
+a keeper of forbidden recipes
+a village wise-woman
+a weather-witch who sells fair winds to sailors`, home: `in a crooked cottage at the edge of the marsh
+above the village apothecary
+deep in the bramble woods
+in a house with chicken feet, or so the children say`,
+      look: `sharp-nosed and quick-eyed, with herbs drying in their hair
+young-looking, but with very old eyes
+small and round, with pockets full of seeds and bones`},
+    Orc: {role: `a war-chanter
+a pit fighter
+a beast-tamer
+a shaman of the old blood
+a clan smith
+a scout who has never been caught`, home: () => 'of ' + nameFrom('City', 'Orcish'),
+      look: `huge and scarred, with tusks capped in iron
+lean and green-grey, with a warrior's braids
+broad-shouldered and gap-toothed, with a surprisingly gentle voice`},
+    Ent: {creature: true, role: `an ancient tree-shepherd
+a keeper of the old grove
+the oldest walking tree in the forest
+a slow, wise guardian of the deep wood`, home: `in the oldest part of the forest
+beside the forest's heart-spring
+among the giant oaks at the edge of the world`,
+      look: `tall as a tower, with bark like old armour
+mossy and grey, with eyes like knots of amber
+gnarled and slow, with birds nesting in its branches`},
+    Lizardmen: {role: `a swamp hunter
+a temple-keeper
+a reed-boat trader
+a scaled warrior of the old empire
+a poison-brewer`, home: `of the drowned temples
+from the steaming mangroves
+in a stilt village above the swamp`,
+      look: `green-scaled and golden-eyed, with a crest that flushes red in anger
+long and lean, with scales the colour of wet stone
+heavy-tailed and patient, like a crocodile on a riverbank`},
+    Werewolf: {role: `a woodcutter with a secret
+a village blacksmith
+a wandering hunter
+a schoolteacher who never works on full-moon nights
+a shepherd with a remarkably safe flock`, home: `in a cabin deep in the pines
+at the edge of a moorland village
+in a farmhouse with very strong doors`,
+      look: `rangy and restless, with eyes that catch the light
+broad, shaggy-haired and always hungry
+quiet and watchful, with a scar shaped like a bite`},
+    Vampire: {role: `an ancient noble
+a reclusive count
+a patron of the opera
+a collector of rare wines
+a night-shift doctor at the city hospital
+a dealer in antiques who remembers when they were new`, home: `in a crumbling castle above the pass
+in a townhouse whose shutters never open
+beneath the old cathedral
+in the oldest street of {city}`,
+      look: `pale and elegant, with eyes the colour of old wine
+beautiful in a cold, unsettling way
+dressed in the fashions of three centuries ago`},
+    Dhampir: {role: `a vampire hunter
+a wanderer between two worlds
+a bounty hunter who only works at night
+a scholar of the undead`, home: `who never stays long in one town
+raised in a mountain monastery
+from a village that still will not speak of them`,
+      look: `pale, with one grey eye and one red
+lean and tired, with a crossbow always within reach
+striking and solemn, with a scar across the throat`},
+    Goblin: {role: `a tinkerer
+a scrap-merchant
+a trap-maker
+a fireworks enthusiast
+a fixer of things that should not be fixed`, home: `in the warrens under the old mine
+in a junkyard at the edge of town
+under the bridge, where the rent is cheap`,
+      look: `small, green and grinning, with ears like sails
+knobbly and quick, with goggles pushed up on the forehead
+tiny, sharp-toothed and covered in soot`},
+    Angel: {role: `a guardian angel
+a herald of the high choir
+a fallen watcher
+a messenger who is always slightly late
+a keeper of the gates of morning`, home: `of the Silver Heaven
+of the seventh sphere
+who walks among mortals in disguise`,
+      look: `tall and golden, with wings like folded sunlight
+plain-looking, until the light catches them just right
+serene and terrible, with eyes like stars`},
+    Demon: {role: `a lesser fiend
+a duke of the burning pit
+a whisperer of bargains
+a demon of small, petty grudges
+a fiend who has grown rather fond of mortals`, home: `of the Ninth Pit
+from the Sulphur Depths
+bound to an old cellar in {city}`,
+      look: `horned and smoking, with a grin full of needles
+charming and well-dressed, with a faint smell of sulphur
+huge and red, with eyes like coals`},
+    Elf: {role: `a woodland scout
+a healer of beasts
+a bowyer
+a wandering minstrel
+a ranger of the border woods
+a beekeeper with strong opinions about honey`, home: () => 'from the woods around ' + nameFrom('City', 'Elven'),
+      look: `slim and quick, with hair the colour of autumn leaves
+sun-browned and freckled, always half-smiling
+light-footed and green-eyed, with a bow across the back`},
+    Dragon: {creature: true, role: `an ancient wyrm
+a young drake
+a hoard-keeper
+a dragon who collects books instead of gold
+a retired terror of the northern skies`, home: `in a cavern beneath a smoking mountain
+on an island no ship dares approach
+in the ruins of a fallen city
+above the clouds, on a peak no one has climbed`,
+      look: `vast and copper-scaled, with eyes like molten gold
+long and black, with smoke curling from every scale
+sleek and silver-blue, and much larger than it first appears`},
+    Wizard: {role: `an archmage
+a hedge wizard
+a scholar of forgotten spells
+an astrologer
+a wizard who mostly does weddings
+a retired battle-mage`, home: `in a crooked tower on the moor
+in rooms above the old library
+at the edge of the known world
+in a cottage full of cats and smoke`,
+      look: `long-bearded and absent-minded, with a hat full of pockets
+sharp-eyed and ink-stained, in robes covered in burn marks
+young, impatient and much cleverer than they let on`},
+    Fishfolk: {role: `a pearl-diver
+a reef-shaman
+a tide-singer
+a trader of sea-glass and stories
+a keeper of the deep lighthouse`, home: `of the coral villages
+from the sunken shallows
+in a kelp forest off the northern coast`,
+      look: `blue-green and shimmering, with fins along the arms
+round-eyed and gill-necked, always slightly damp
+silvery and graceful, with webbed hands and a wide smile`},
+    Gnoll: {role: `a pack hunter
+a bone-shaman
+a scavenger-king
+a tracker who can follow anything`, home: `of the dry savanna
+from the bone-strewn hills
+in a camp of hide tents by the dry river`,
+      look: `tall, spotted and laughing
+lean and hunched, with a mane of bristling fur
+huge-jawed and sharp-eared, always sniffing the air`},
+    Unicorn: {creature: true, role: `a unicorn
+the last white unicorn of the north
+a unicorn with a famously bad temper
+a guardian of the enchanted spring`, home: `of the enchanted glade
+who is seen only at dawn
+in a valley where no one grows old`,
+      look: `white as fresh snow, with a horn like spun pearl
+silver-grey and shy, with a horn of twisted gold
+proud and wild-eyed, with a mane like moonlight`},
+    Devil: {role: `a dealmaker of the infernal courts
+a collector of souls
+an advocate of the pit
+a devil who keeps very neat accounts
+a smooth-talking salesman of the inferno`, home: `who keeps an office at every crossroads
+of the Brass Gallows
+who visits {city} on the first night of every month`,
+      look: `impeccably dressed, with a smile that never reaches the eyes
+red-skinned and horned, with a gold pen behind one ear
+ordinary-looking, apart from the shadow, which has horns`},
+    Fae: {role: `a courtier of the twilight court
+a mischief-maker
+a keeper of a fairy ring
+a changeling who never quite fitted in
+a bargainer of the hollow hills`, home: `in the hedges between worlds
+beneath a hollow hill
+in a mushroom ring at the bottom of the garden`,
+      look: `small and bright-winged, with eyes like dewdrops
+tall, beautiful and slightly wrong, like a dream remembered
+quick and laughing, with flowers growing in their hair`},
+    Wraith: {role: `a restless spirit
+a hollow king of old
+a grey wanderer of the barrows
+a ghost who has forgotten why it stays`, home: `on the barrow moors
+in the ruins of its old castle
+in the fog over the marshes`,
+      look: `grey and half-seen, like smoke in the shape of a person
+tall and crowned, with nothing beneath the crown
+cold and pale, its edges blurring in the moonlight`},
+    'Incubus and Succubus': {role: `a dream-walker
+a charming stranger
+a whisperer of desires
+a creature of velvet and smoke
+a guest who always stays one night too long`, home: `who visits in dreams
+of the velvet court
+in a house in {city} where the lamps are always low`,
+      look: `impossibly beautiful, in a way no one can quite describe
+dark-eyed and soft-voiced, with a scent of roses
+different to everyone who sees them`},
+    Elemental: {creature: true, role: `a spirit of living {t.noun}
+an elemental
+a guardian spirit born in {t.origin}
+a wild and ancient force`, home: `bound to the place where it was born
+summoned long ago and never sent home
+deep in the earth where the old forces sleep`,
+      look: `a shifting shape of {t.noun}, roughly the size of a horse
+tall and flickering, made of nothing but {t.noun}
+small and bright, like a living lantern`},
+    Gargoyle: {creature: true, role: `a cathedral guardian
+a watcher of rooftops
+a stone sentinel who wakes at dusk
+a gargoyle with a weakness for pigeons`, home: `on the highest spire of the old cathedral
+on the roof of the town hall in {city}
+above the gates of {city}`,
+      look: `grey and winged, with a face only a mother could love
+squat and grinning, with lichen in its ears
+huge-winged and stony, always on the lookout`},
+    Giant: {role: `a mountain giant
+a shepherd of storm clouds
+a builder of ancient walls
+a gentle giant who keeps a vegetable garden
+a hill giant with a fondness for riddles`, home: `in the high passes
+beyond the northern peaks
+in a castle in the clouds`,
+      look: `tall as a pine, with a beard full of birds' nests
+craggy-faced and slow-speaking, with hands like boulders
+enormous and friendly, with a laugh like a landslide`}
+  };
+  const MYTH = {
+    God: {role: `a god of the harvest
+a god of storms and oaths
+a goddess of the hearth
+a god of forgotten roads
+a god of small luck and lost keys
+a goddess of the turning seasons`, home: `who dwells above the clouds
+whose temples line the old coast road
+who walks the earth in disguise each spring`,
+      look: `tall and shining, with a voice like distant bells
+different in every temple, and in every one of them kind
+crowned with {t.noun}, and terrible when angry`},
+    Demigod: {role: `a demigod hero
+a half-divine wanderer
+the child of a god and a fisherman
+a hero who would rather be a farmer`, home: `raised by mortals on a quiet island
+who never quite belonged to either world
+from a village that still does not know what they are`,
+      look: `strong and golden-skinned, with a godlike glow they cannot switch off
+ordinary-looking, except for eyes that shine in the dark
+tall and restless, with a family resemblance to the statues in the temple`},
+    Siren: {role: `a siren
+a sea-singer
+a singer of the rocks
+a siren who has given up on sailors`, home: `on a black rock in the strait
+in the mists beyond the harbour
+in a sea cave full of drowned treasure`,
+      look: `beautiful and sea-eyed, with hair full of shells
+half-hidden in sea mist, with a voice that seems to come from everywhere
+pale and wild, wrapped in kelp and pearls`},
+    Kitsune: {creature: true, role: `a nine-tailed fox spirit
+a trickster fox
+a fox spirit who keeps a tea house
+a guardian fox of the rice fields`, home: `who guards a mountain shrine
+who lives as a human in the city
+in a bamboo forest where the paths keep moving`,
+      look: `a red fox with {count} tails, and very knowing eyes
+human-looking, apart from the tails that show in their shadow
+small and white, with a single tail tipped in gold`},
+    Djinn: {role: `a djinn
+a spirit of smokeless fire
+a djinn who grants wishes very literally
+a djinn who would like a holiday`, home: `bound to a brass lamp
+of the deep desert
+in a palace of smoke beyond the dunes`,
+      look: `tall and blue, wreathed in smoke and gold
+a swirl of flame in the shape of a person
+handsome and laughing, with eyes like hot embers`},
+    Phoenix: {creature: true, role: `a phoenix
+a firebird
+a phoenix on its ninth life
+the guardian bird of a desert temple`, home: `who nests at the top of the world
+in a cedar tree in the heart of the desert
+who is reborn every five hundred years`,
+      look: `blazing red and gold, with a tail like a comet
+small and grey, between fires, waiting
+huge and shining, too bright to look at for long`},
+    Kraken: {creature: true, role: `a kraken
+a terror of the deep
+the oldest creature in the sea
+a kraken who mostly wants to be left alone`, home: `who sleeps beneath the shipping lanes
+in the deepest trench of the ocean
+beneath an island that is not an island`,
+      look: `vast and many-armed, with eyes like lighthouses
+dark red and enormous, with suckers the size of shields
+so large that sailors have mistaken it for land`},
+    Banshee: {role: `a banshee
+a keening spirit
+a grey lady of the old family
+a banshee with a soft spot for the youngest child`, home: `bound to an old family
+on the hill above the churchyard
+in the ruins of the family's first house`,
+      look: `grey-cloaked and long-haired, with eyes red from weeping
+pale and silver-voiced, barely there in daylight
+a small, sad figure combing her hair by the river`},
+    Dryad: {role: `a dryad
+an oak-spirit
+a guardian of the sacred grove
+a willow-spirit who loves gossip`, home: `bound to the great oak in the clearing
+of the singing birch wood
+in the last wild orchard in the valley`,
+      look: `green-skinned and leafy-haired, with bark-brown eyes
+slender and swaying, like a young tree in the wind
+crowned with blossom in spring and bare twigs in winter`},
+    'Greek-Inspired': {role: `a hero of the old wars
+a priestess of the oracle
+a sculptor
+a sailor home from far seas
+a wrestler of great fame
+a philosopher who argues with everyone`, home: `of the island city
+from the foothills of the holy mountain
+from a fishing village by the wine-dark sea`,
+      look: `sun-browned and curly-haired, in a sea-faded tunic
+tall and broad-shouldered, with an olive crown
+lean and sharp-eyed, always carrying a scroll`},
+    'Norse-Inspired': {role: `a skald
+a shipwright
+a raider turned farmer
+a shieldbearer
+a rune-reader
+a sailor who has seen the edge of the world`, home: `of the northern fjords
+from a longhouse by the frozen sea
+from an island where the winters never end`,
+      look: `tall and fair-bearded, with arms covered in rune tattoos
+weather-beaten and broad, with braids full of silver rings
+red-haired and loud, with a laugh that shakes the rafters`},
+    'Arthurian Legend': {role: `a knight of the round table
+a squire with great ambitions
+a court enchanter
+a lady of the lake
+a hermit who knows the way to the grail
+a knight errant in rusty armour`, home: `of the high court
+from the misty isle across the lake
+from a castle no map shows`,
+      look: `tall and noble, in armour polished like a mirror
+young and eager, in a cloak too big for them
+grey-haired and gentle, with a sword that has seen too much`},
+    Centaur: {role: `a centaur archer
+a star-reader of the herd
+a healer of the forest tribes
+a centaur scholar`, home: `of the wide plains
+from the forest edge
+of a herd that runs with the wind`,
+      look: `chestnut-coated and broad-chested, with a great bow on the back
+dappled grey and grave, with braided hair and beard
+swift and wild-maned, with hooves that never stumble`},
+    Minotaur: {role: `a minotaur
+a keeper of the labyrinth
+a minotaur who has never once been lost
+a gentle minotaur gardener`, home: `who prowls the endless halls beneath the palace
+in a stone maze on the island
+in a farmhouse at the centre of a hedge maze`,
+      look: `huge and bull-headed, with horns capped in bronze
+dark and shaggy, with gentle, tired eyes
+tall as a doorway and twice as wide`},
+    Cyclops: {role: `a cyclops smith
+a one-eyed shepherd
+a cyclops who builds walls for the gods
+a cyclops potter`, home: `of the volcanic isles
+in a cave above the sea
+at the great forge beneath the mountain`,
+      look: `enormous and one-eyed, with a smith's leather apron
+broad and woolly-bearded, with a single great grey eye
+huge and careful, with a single eye that misses nothing`},
+    Naga: {role: `a naga guardian
+a serpent sage
+a naga queen
+a keeper of sacred pools`, home: `of the sunken temple
+beneath the lotus lake
+in the jungle ruins by the river`,
+      look: `half-serpent and gold-scaled, with a jewelled hood
+graceful and coiling, with eyes like emeralds
+long and slow, with a voice like water over stones`},
+    'Eastern Dragon': {creature: true, role: `a celestial dragon
+a river dragon
+a pearl-keeper of the clouds
+a dragon of the summer rains`, home: `who brings the rain to the eastern valleys
+who sleeps beneath the jade mountain
+in a palace at the bottom of the river`,
+      look: `long and serpentine, with scales like jade and a beard of silver
+cloud-white and whiskered, with a pearl held in one claw
+deep blue and wingless, flowing through the sky like water`}
+  };
+
+  const P = {
+    deed: `outwitted a dragon in a riddle contest
+walked from one end of the land to the other without saying a word
+saved a village from a terrible {flood|fire|winter|sickness|beast}
+won a fortune at cards and lost it the same night
+talked an angry mob into going home
+carried a wounded stranger for three days through the snow
+broke into the treasury of {city}, only to leave a thank-you note
+beat the champion of {city} in a contest no one else would enter
+stopped a war with a single well-timed joke
+found the lost heir of {city}, and then lost them again
+spent a year as the guest of a giant
+sailed off the edge of the map and came back with a strange tan
+got themselves banished from {city} for reasons nobody will explain
+rescued a cat from a burning tower, and the cat turned out to be a prince
+taught a troll to read
+outran a pack of wolves on the winter road
+won a duel without drawing a blade
+built a bridge across the river in a single night
+broke a curse entirely by accident
+held a castle gate alone until help arrived`,
+    beastDeed: `sank a fleet that came looking for it
+guarded the same mountain pass for a thousand years
+fooled an entire army into thinking it was a hill
+saved a drowning child, and has never explained why
+let a lost traveller sleep beside it through a whole winter
+fought another of its kind for three days and three nights
+outlived every other of its kind in the south
+taught the first people how to {make fire|find water|read the stars}
+slept through an entire war
+granted a single wish to a shepherd boy
+broke out of a king's castle, which is now a ruin
+turned up at a royal wedding, uninvited, and left a gift`,
+    want: `find the one who wronged them
+see the sea just once
+be left alone, at last
+make amends for an old mistake
+find a home worth staying in
+learn the true names of the stars
+win back a lost family heirloom
+outlive an old rival, purely out of spite
+open a little shop and never have an adventure again
+be remembered in a song
+find out what lies beyond the edge of the map
+earn the forgiveness of an old friend
+pay off a very old debt
+break the curse on their family
+bring an old enemy to justice`,
+    secret: `keeps a letter they have never dared to open
+is afraid of the dark
+cannot swim a stroke
+once worked for the other side
+writes terrible poetry by candlelight
+has a twin no one has ever met
+still keeps the first coin they ever earned
+is far older than they look
+sends money every month to a family in {city}
+has never once lost at cards, and cheats anyway
+talks to the moon on lonely nights
+is the rightful heir to a throne they do not want`,
+    habit: `never sits with their back to a door
+hums an old lullaby when nervous
+collects buttons from everyone they meet
+always pays for the next round
+keeps a diary in a code only they can read
+sleeps with a knife under the pillow
+feeds every stray animal they meet
+cannot pass a bookshop without going in
+greets every sunrise, wherever they are
+keeps a lucky pebble in their left boot`,
+    companion: `a one-eyed raven that steals shiny things
+a loyal old hound
+a talking cat with a low opinion of everyone
+a much younger apprentice who asks too many questions
+an old friend who owes them their life
+a mule called Turnip
+a sword that occasionally offers advice
+a ghost who refuses to move on`,
+    rumour: `is older than the city walls
+cannot be killed by any blade
+once loved a queen
+is not entirely what they seem
+has been seen in two places at once
+knows where the old treasure lies
+will return when the land needs them most
+made a deal at a crossroads, and is still paying for it`,
+    beastRumour: `is the last of its kind
+understands every word spoken near it
+is only sleeping, and will wake when it is needed
+was once a person
+has a hoard no one has ever found
+can be called by anyone who knows the right song
+remembers the world before people
+is older than the mountains`,
+    taboo: `mention the dragon
+ask about the scar
+insult their mother
+sing off key
+mention the year of the flood
+whistle indoors
+ask where they were last winter
+call them by their old name`,
+    quest: `a door that is never in the same place twice
+the one who got away
+a decent cup of tea
+a fight worth having
+a way home
+a book that was never finished
+the answer to a riddle asked a hundred years ago
+someone worth trusting`
+  };
+
+  const homeFor = bank => () => {
+    const h = typeof bank.home === 'function' ? bank.home() : pick(lines(bank.home));
+    return /^(in|on|at|beneath|above|deep|beyond|under|among|beside)\b/.test(h) ? 'who lives ' + h : h;
+  };
+  FORGE.tales.person = (ctx, section, key) => {
+    const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country\nfrom the old lands`, look: `hard to describe, and harder to forget`};
+    const beast = !!bank.creature;
+    // "a wandering hunter who lives in a cabin", but "a changeling who never quite fitted in, and who lives beneath a hollow hill".
+    const role = FORGE.fill(pick(lines(bank.role)), ctx), home = homeFor(bank)(), clause = /^who /.test(home);
+    const long = role.split(' ').length > 3;
+    const roleHome = role + (/ who /.test(role) ? (clause ? ', and ' : ', ') : long && (clause || /^(of|from) /.test(home)) ? ', ' : ' ') + home;
+    Object.assign(ctx, P, {role, home, roleHome, look: bank.look, deed: beast ? P.beastDeed : P.deed, rumour: beast ? P.beastRumour : P.rumour});
+    ctx.calling = role;
+    return compose(ctx, [
+      `{name} is {roleHome}
+{name}, {roleHome}, is {known far and wide|better known than they would like|a name whispered in taverns}
+Born {t.when}, {name} is now {roleHome}
+Ask anyone {in the taverns|on the road|in the market}, and they will tell you {name} is {roleHome}
+Everyone has heard of {name}, {roleHome}`,
+      {p: .55, s: `{first} is {look}
+To look at, {first} is {look}
+Those who have met {first} describe them as {look}`},
+      `Known for {t.trait}, {first} once {deed}
+{first} has {t.trait}, and can {t.gift}
+{first} can {t.gift}, which comes in handy more often than you would think
+People remember {first} for {t.trait}
+{first} is famous for {t.trait}, and for the time they {deed}`,
+      {p: .55, s: beast ? `Long ago, {first} {deed}
+The story everyone tells is how {first} {deed}
+Once, they say, {first} {deed}` : `Long ago, {first} {deed}
+The story everyone tells is how {first} {deed}
+Few know that {first} {secret}
+More than anything, {first} wants to {want}
+{first} wants nothing more than to {want}`},
+      {p: beast ? .25 : .45, s: `{first} travels with {companion}
+{first} {habit}
+These days, {first} travels with {companion}, and {habit}`},
+      `Strange things happen, they say, whenever {first} is near
+{first} is most often {seen|found} {t.haunt}
+If you need {first}, look {t.haunt}
+Some say {first} {rumour}
+Whatever you do, never {taboo} in front of {first}
+{first} is still {looking for|searching for} {quest}`
+    ], 2);
+  };
+})();
