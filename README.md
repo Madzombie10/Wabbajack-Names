@@ -10,13 +10,13 @@ they are needed, so the app itself stays small. Everything here is plain data (J
   `real/index.json` lists every file and how many names it holds.
 - `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected).
 
-The app asks for a fixed version of this repository through jsDelivr, for example:
+The app asks for one fixed commit of this repository through jsDelivr, for example:
 
 ```
-https://cdn.jsdelivr.net/gh/Madzombie10/Wabbajack-Names@v1.0.0/real/japan.json
+https://cdn.jsdelivr.net/gh/Madzombie10/Wabbajack-Names@d27d52a192d7e3a38d7208d7a3868f844d01b065/real/japan.json
 ```
 
-so changes here only reach people when the app is updated to point at a new version tag.
+A commit never changes, so changes here only reach people when the app is updated to point at a newer commit.
 
 ## Where the names come from
 
@@ -31,5 +31,5 @@ These are lists of common names, not information about any particular person.
 ## Updating
 
 The files in `real/` are made by the app's build script (`tools/build-lazy.js` in the Wabbajack app's repository),
-which reads `source/`, applies the app's corrections and writes one JSON file per country. After a rebuild, commit,
-tag a new version (for example `v1.0.1`) and point the app at that tag.
+which reads `source/`, applies the app's corrections and writes one JSON file per country. After a rebuild, commit
+and push here, then point the app at the new commit.
