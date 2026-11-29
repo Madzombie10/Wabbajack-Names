@@ -1,0 +1,725 @@
+[
+ {
+  "version": "1.66",
+  "date": "29 Nov 2026",
+  "title": "Back buttons, fine-tuned",
+  "changes": [
+   "Back buttons are now 70% see-through: a touch more solid, while scenes still show through."
+  ]
+ },
+ {
+  "version": "1.65",
+  "date": "29 Nov 2026",
+  "title": "Clearer back buttons",
+  "changes": [
+   "Back buttons are now 65% see-through without the blur, so more of each scene shows through behind them."
+  ]
+ },
+ {
+  "version": "1.64",
+  "date": "29 Nov 2026",
+  "title": "Frosted back buttons",
+  "changes": [
+   "Back buttons are now frosted glass: the scene behind shows through softly blurred, and the label stays easy to read."
+  ]
+ },
+ {
+  "version": "1.63",
+  "date": "29 Nov 2026",
+  "title": "Dog-eared back buttons",
+  "changes": [
+   "Back buttons are now little dog-eared pages with a folded corner, a fine edge and a slightly see-through page colour, so the scenes still show through."
+  ]
+ },
+ {
+  "version": "1.62",
+  "date": "29 Nov 2026",
+  "title": "An easier A–Z strip",
+  "changes": [
+   "The A–Z strip has bigger, bolder letters with stronger contrast, and a wider touch zone so it is easy to catch with your thumb.",
+   "Each letter is read out with how many categories it holds, and jumping to a letter is announced for screen readers.",
+   "With a keyboard, the strip is a single Tab stop: use the arrow keys, Page Up, Page Down, Home and End to move along it.",
+   "A gentle tick (on phones that support it) as your finger passes each letter, and letters keep to your text size without overflowing."
+  ]
+ },
+ {
+  "version": "1.61",
+  "date": "29 Nov 2026",
+  "title": "A new A–Z strip",
+  "changes": [
+   "The A–Z strip now sits in a soft rounded rail, so it is easier to see and grab.",
+   "While your finger is on the strip, a big letter bubble pops out beside it to show where you will land. It disappears when you let go."
+  ]
+ },
+ {
+  "version": "1.60",
+  "date": "29 Nov 2026",
+  "title": "Real World gets its own card",
+  "changes": [
+   "Real World is now its own card in the main menu deck, with all 201 countries and peoples, grouped A to Z.",
+   "People and Creatures now holds fantasy folk, spell casters, myths, monsters, sci-fi and pets.",
+   "Places and Worlds now has a castle on its card, so the globe belongs to Real World."
+  ]
+ },
+ {
+  "version": "1.59",
+  "date": "29 Nov 2026",
+  "title": "A clearer clear button",
+  "changes": [
+   "The × that clears the search bar is now bigger, in a soft circle, so it is easier to see and tap."
+  ]
+ },
+ {
+  "version": "1.58",
+  "date": "29 Nov 2026",
+  "title": "Search by first letter",
+  "changes": [
+   "Typing one or two letters now only shows categories whose name starts with them, so A no longer brings up Kittitian and Nevisian or Elven Artifacts.",
+   "Real world names can still match on any main word, so A also finds South African and Saudi Arabian (but never on little words like and or of)."
+  ]
+ },
+ {
+  "version": "1.57",
+  "date": "29 Nov 2026",
+  "title": "Smarter search",
+  "changes": [
+   "Search now puts categories that start with what you type first. Typing a single letter like A lists categories beginning with A, instead of everything with an a in it.",
+   "Longer words still find matches inside names (mancer finds Cryomancer and Necromancer) and other names for a category (tav finds every tavern and inn)."
+  ]
+ },
+ {
+  "version": "1.56",
+  "date": "29 Nov 2026",
+  "title": "Remembering what you opened",
+  "changes": [
+   "Recently opened now keeps every category you open (up to six), instead of only the last one, and remembers them for your next visit."
+  ]
+ },
+ {
+  "version": "1.55",
+  "date": "29 Nov 2026",
+  "title": "Softer tabs",
+  "changes": [
+   "Section tabs you have not selected are now soft grey instead of green."
+  ]
+ },
+ {
+  "version": "1.54",
+  "date": "29 Nov 2026",
+  "title": "A–Z fixes",
+  "changes": [
+   "The A–Z strip now lights up the right letter all the way to Z, including the letters near the end of the list.",
+   "The strip now sits below the section tabs instead of over them, and stays readable on shorter screens."
+  ]
+ },
+ {
+  "version": "1.53",
+  "date": "29 Nov 2026",
+  "title": "A deck and a shelf",
+  "changes": [
+   "The main menu is now a hand of tarot cards: swipe to shuffle through the three collections and tap the front card to open it.",
+   "Search is always open at the top of every menu, with a dice button for a random category.",
+   "Recently opened categories appear under the deck, so you can jump straight back.",
+   "Category pages have section tabs you can swipe along, with each section’s categories as quick chips.",
+   "Real world is grouped by letter, with an A–Z strip down the side to jump straight to any letter."
+  ]
+ },
+ {
+  "version": "1.52",
+  "date": "29 Nov 2026",
+  "title": "A tip for names",
+  "changes": [
+   "A small tip now sits at the top of the names box: tap a name to copy it or forge its fable."
+  ]
+ },
+ {
+  "version": "1.51",
+  "date": "29 Nov 2026",
+  "title": "The rune cog",
+  "changes": [
+   "The settings button is now a carved Dwarven rune cog. It turns slowly on its own, and a tap sends it into a heavy spin while the rune glows like hot metal. It stays still when Reduce motion is on."
+  ]
+ },
+ {
+  "version": "1.50",
+  "date": "29 Nov 2026",
+  "title": "Fold the notes",
+  "changes": [
+   "Naming notes now fold away to their heading, so more of the background shows. Tap the heading to read them; the app remembers whether you like them open or closed."
+  ]
+ },
+ {
+  "version": "1.49",
+  "date": "29 Nov 2026",
+  "title": "Tap a name",
+  "changes": [
+   "Tap any name for a small menu: Copy name, or Forge a story, which opens that name's Fable Forge story right there in the list, with its lists, Forge again and Copy story.",
+   "The Options row is gone: the Fragment Engine and Last Names switches are back in the main box."
+  ]
+ },
+ {
+  "version": "1.48",
+  "date": "29 Nov 2026",
+  "title": "Cards in light mode",
+  "changes": [
+   "The card pick now has its own light mode look: a soft cream wash over the page, forest green card backs with gold trim, a green emblem and gentle shadows, instead of the dark colours."
+  ]
+ },
+ {
+  "version": "1.47",
+  "date": "29 Nov 2026",
+  "title": "Pick a card",
+  "changes": [
+   "Choose a random category now plays a card pick: a stack of cards shuffles and the top one turns over to show the category you got, with its emblem, its name and a couple of example names, before that category opens.",
+   "It works on both random buttons (the one in each collection and the dice in the main menu search). Tap anywhere to skip it, and with Reduce motion on it opens straight away."
+  ]
+ },
+ {
+  "version": "1.46",
+  "date": "29 Nov 2026",
+  "title": "Smoother cover",
+  "changes": [
+   "Going back to the cover no longer freezes for a moment: its falling names now come from a ready-made supply instead of being built on the spot, and the die starts rolling a frame later.",
+   "New names for the cover are prepared quietly in the background while you browse, never during a transition.",
+   "No more stutter at the start of the dive: the die and the falling names freeze the moment you tap, the dive starts straight away, and the menu is drawn underneath a moment later.",
+   "Going back to the cover while it is still diving away now rewinds the dive at once, instead of waiting for it to finish."
+  ]
+ },
+ {
+  "version": "1.45",
+  "date": "29 Nov 2026",
+  "title": "Spell casters",
+  "changes": [
+   "New Spell casters in People and Creatures: pyromancers, cryomancers, stormcallers, healers, shadowmancers, illusionists, seers, wardens, necromancers and druids.",
+   "The Fable Forge credits every spell to a caster of its own school, so necromancy spells are written by necromancers. Casters get stories of their own, with their signature spells from the Spells category and a familiar.",
+   "Smoother cover: the falling names now glide instead of making the page redraw every frame, and the dive into the menu does less work, so both should feel much lighter on phones."
+  ]
+ },
+ {
+  "version": "1.44",
+  "date": "29 Nov 2026",
+  "title": "Taverns, spells and monsters",
+  "changes": [
+   "New Taverns and inns in Places and Worlds: fantasy inns, village pubs, pirate taverns, dwarven alehouses, western saloons and spaceport bars.",
+   "New Spells in Bits n Bobs: fire, frost, storm, healing, shadow, illusion, divination, warding, necromancy and nature.",
+   "New Monsters in People and Creatures: swamp, cave, forest, sea, mountain, undead, eldritch, desert and sky.",
+   "The Fable Forge writes for all of them: a tavern's landlord, regulars and legends with what is on tap and the house rules; a spell's inventor and effect with how to cast it and what it costs; a monster's lair and legend with its habitat, warning signs and weaknesses."
+  ]
+ },
+ {
+  "version": "1.43",
+  "date": "29 Nov 2026",
+  "title": "Dive in",
+  "changes": [
+   "Exploring Wabbajack from the cover now dives into the cover and deals the three collections onto the menu like cards.",
+   "It only happens when you come from the cover, and with Reduce motion on the menu simply appears.",
+   "The cards now settle softly onto the table instead of snapping, each emblem spins in as its card lands, a glint runs across every card, and a warm glow blooms behind them.",
+   "No more bright flash when going from the cover to the menu, including the very first time: the cover now dives away on top of the real menu instead of using a snapshot."
+  ]
+ },
+ {
+  "version": "1.42",
+  "date": "29 Nov 2026",
+  "title": "Outbreak",
+  "changes": [
+   "Virus names now include zombie strains, such as the Lazarus Strain, Shamble Fever and Blackvein Syndrome.",
+   "Zombie strains get their own Fable Forge stories: lab accidents, walled-off towns, survivors and rumours.",
+   "For every sickness, the Fable Forge now lists symptoms (early and later) and how it spreads under their own headings, below the story. Zombie strains also show how fast people turn, and always list increased aggression, bites and blood.",
+   "Copy includes the lists. Leaving a category clears any name you typed into the Forge."
+  ]
+ },
+ {
+  "version": "1.41",
+  "date": "29 Nov 2026",
+  "title": "A bigger Forge",
+  "changes": [
+   "The Fable Forge has been rebuilt with nearly four times as many hand-written pieces, so Forge again almost never tells the same story twice.",
+   "Stories now have more parts to draw on: what an artifact looks like, the price of its power, who carried it and where it is now; how a sickness got its name and how people fought it; a hero's looks, secrets and companions; a town's sights, festivals and troubles.",
+   "Artifacts know what they are: a crown is worn, a tome is read, a horn is played, a key opens doors.",
+   "Names now suggest more themes, including sand, time, clockwork, sweets and dreams, and creatures and places lean towards their own when the name gives no clue.",
+   "Smoother wording throughout: \"the Archduchy of Silverfell\", \"Othara, Keeper of Embers, is...\", and the right \"a\" or \"an\" every time."
+  ]
+ },
+ {
+  "version": "1.40",
+  "date": "28 Nov 2026",
+  "title": "The Fable Forge",
+  "changes": [
+   "A new Options menu under the Roll button holds the Fragment Engine and Last Names switches, and shows a short note when one is off.",
+   "Inside Options is the Fable Forge: pick one of your six names, or type your own, and it writes a short story about it. You might learn who made an artifact and what became of it, where a plague began and how it spreads, a hero's home and deeds, how a town was founded or a band's first gig.",
+   "Stories take their colour from the name itself, so an \"Emberfang\" blade comes from the forge fires and a \"Frost\" plague brings a chill. Tap Forge again for a new telling, or Copy to keep it.",
+   "New Pathogens category in Bits n Bobs: plagues, viruses, fungal blights, magical curses and parasites."
+  ]
+ },
+ {
+  "version": "1.39",
+  "date": "28 Nov 2026",
+  "title": "In-app menus",
+  "changes": [
+   "The die on the Roll button lands on a different number every time you roll.",
+   "The Given names choice is now a menu inside the app instead of the phone's own picker, and any menu added in future will work the same way."
+  ]
+ },
+ {
+  "version": "1.38",
+  "date": "28 Nov 2026",
+  "title": "Roll the dice",
+  "changes": [
+   "The Draw button is now \"Roll six names\" with a die.",
+   "The info buttons sit to the left of each switch and open a small menu explaining it.",
+   "The page now only scrolls up and down, never sideways."
+  ]
+ },
+ {
+  "version": "1.37",
+  "date": "28 Nov 2026",
+  "title": "Scenes restored",
+  "changes": [
+   "Dog, Medieval Town, Coastal City and Devil are back to their earlier scenes."
+  ]
+ },
+ {
+  "version": "1.36",
+  "date": "28 Nov 2026",
+  "title": "Painted bark",
+  "changes": [
+   "The Elf and High Elf trees have painted bark: the trunk and every limb are built from small marks like the leaves, dark in the cracks and lit along the top."
+  ]
+ },
+ {
+  "version": "1.35",
+  "date": "28 Nov 2026",
+  "title": "Painted scenes",
+  "changes": [
+   "The Fragment Engine and Last Names switches now sit in the box with the given-names choice, leaving more room for the scene.",
+   "A new painted style, like the elf trees: scenes built from thousands of small marks: leaves, blades of grass, stones, roof tiles, ripples and fur.",
+   "Dog, Medieval Town and Coastal City are repainted in the new style.",
+   "Devil has three new painted scenes (a contract signing itself, a midnight crossroads, a throne in the inferno), one picked each time you open it."
+  ]
+ },
+ {
+  "version": "1.34",
+  "date": "28 Nov 2026",
+  "title": "A world behind every name",
+  "changes": [
+   "Every category now has its own scene.",
+   "Guild: a street of craft halls with iron signs swinging over striped awnings, bunting overhead and a smith striking sparks.",
+   "Rebel Movement: a barricade at night under sweeping searchlights, a banner flying, a fire drum throwing embers and stencils appearing on the wall.",
+   "Knightly Order: a great hall of heraldic banners and shields, moonlight through tall windows and candles along the long table.",
+   "Religion: a sanctum where a rose window turns in coloured light above an eternal flame and banks of candles.",
+   "Faith: a quiet chapel where stained-glass light drifts across the floor by the lectern and lilies.",
+   "Monastic Order: an abbey on its hill at dawn, the bell pealing as monks with lanterns climb the path.",
+   "Banks: a vault where gold coins rain onto the stacks, and a community garden where coins grow on green stems.",
+   "Relic: a crypt where the relic glows in a shaft of light as runes light up around it.",
+   "Bands: a rock stage with sweeping spotlights and a crowd with lighters, a punk alley with paint splats, a pop dance floor under a mirror ball and an alternative bedroom with a spinning record.",
+   "Plants: an apothecary of drying herbs, a meadow of nodding flowers and bees, a tree that turns through the seasons, glowing toadstools and briars climbing a stone wall."
+  ]
+ },
+ {
+  "version": "1.33",
+  "date": "28 Nov 2026",
+  "title": "Lands, cities and towns",
+  "changes": [
+   "Every real-world country: a globe turns in space with city lights on its night side, the country marked with a pin and flights leaving it for cities around the world.",
+   "Continent: an explorer's chart where coastlines draw themselves in ink, a ship sails the dotted route, a sea serpent loops through the waves and a brass compass swings on the desk.",
+   "Country: patchwork fields over rolling hills, a flag flying from the hilltop, grazing sheep and a hot-air balloon drifting by.",
+   "Dimension: a rift torn in the sky, rings of light spinning round its dark core, shards pulled in and floating islands below.",
+   "Realm: castles near and far with banners flying, a road winding between them and a carriage rattling along it.",
+   "Coastal City: a harbour at dusk where the lighthouse beam turns and flashes, towers light up and a ferry crosses.",
+   "Inland City: domes and spires along a river, an old stone bridge, a barge, chimney smoke and a turning windmill.",
+   "Ancient Greek City: white houses climbing to a golden temple at sunset, cypresses swaying and a trireme rowing past.",
+   "Towns: a Western main street with tumbleweeds, a torch-lit medieval wall with a guard, a fantasy town of floating lanterns, a colony where a shuttle launches, a farm with rippling wheat, a fishing village with bobbing boats and an alpine village with a cable car."
+  ]
+ },
+ {
+  "version": "1.32",
+  "date": "28 Nov 2026",
+  "title": "Pets at home",
+  "changes": [
+   "Dog: a sunny park where a ball comes bouncing across the grass with a dog bounding after it.",
+   "Cat: a cat on a moonlit windowsill over the rooftops, tail swishing, beside a plant and a ball of yarn.",
+   "Companion: a pet asleep in its basket by a crackling hearth, breathing slowly, with hearts and paw prints rising.",
+   "Bird: a robin hops along a branch by its nest and sings, while flocks pass overhead.",
+   "Guinea Pig: a hutch full of hay where the guinea pig popcorns for joy beside its little house.",
+   "Rat: a candlelit cellar of barrels and a cheese wheel, where a mischief of rats scurries past.",
+   "Mouse: a mouse peeps out of its hole in the skirting board, darts out for a crumb of cheese and runs home.",
+   "Bunny: a bunny hops out of its burrow across a clover meadow, past the carrot patch, as dandelion seeds drift.",
+   "Lizard: a lizard does push-ups on a sunbaked rock under a huge desert sun.",
+   "Creatures that cross the screen from the right now face the way they are going."
+  ]
+ },
+ {
+  "version": "1.31",
+  "date": "28 Nov 2026",
+  "title": "Myths come alive",
+  "changes": [
+   "Greek-Inspired and Ancient Greek names: a marble temple with braziers, olive trees and Athena's owl blinking on the roof.",
+   "Demigod: Olympus in a storm, golden light breaking through and lightning striking, with a hero on the crag.",
+   "Centaur: a centaur looses arrows that streak up into the starry sky while the Archer's stars join up.",
+   "Minotaur: red eyes blink in the dark gateway of the labyrinth, breath steaming, Ariadne's thread leading in.",
+   "Cyclops: the hammer strikes a thunderbolt on the anvil in a shower of sparks, while a great eye opens overhead.",
+   "Phoenix: the pyre roars and the phoenix rises out of it in a trail of fire, then the flames sink back.",
+   "Kitsune: a moonlit shrine of torii gates and lanterns, blue foxfire, falling maple leaves and a nine-tailed fox.",
+   "Djinn: an oasis under the stars where the lamp's smoke takes the shape of a djinn.",
+   "Naga: a temple pool with a golden naga, bobbing lotuses and a coil gliding through the water.",
+   "Eastern Dragon: a long dragon undulates across the sky chasing a flaming pearl, over pagoda-topped peaks.",
+   "Banshee: on a misty moor by a ruined tower, the banshee keens, rings of sound spreading out from her.",
+   "Kraken: a ship rocks in a thunderstorm as great tentacles rise from the sea around it."
+  ]
+ },
+ {
+  "version": "1.30",
+  "date": "28 Nov 2026",
+  "title": "Every fantasy folk gets a world",
+  "changes": [
+   "Lizardmen: a steaming swamp with a sunken temple, mangroves, cattails, fireflies, and eyes that rise out of the water.",
+   "Gnoll: a war camp at sunset, with hide tents round a crackling fire, a bone totem, circling vultures and blowing dust.",
+   "Unicorn: an enchanted glade under a soft rainbow, the unicorn's mane and tail stirring among the flowers.",
+   "Devil: a contract that signs itself, its edges smouldering and its seal glowing, with burning scraps rising.",
+   "Fairy and Fae: a glowing fairy ring with lights dancing round it and a little lit door in a tree stump.",
+   "Wraith: a haunted moor of mist, standing stones and will-o'-the-wisps, where a hooded wraith drifts past.",
+   "Incubus and Succubus: a candlelit boudoir with velvet drapes and falling rose petals.",
+   "Elemental: an altar of the four elements, with fire, a fountain, floating stones and spinning wind.",
+   "Gargoyle: a cathedral roof in a thunderstorm, the gargoyle on its corner spouting rainwater.",
+   "Giant: a giant striding behind the mountains, shaking the ground with every step."
+  ]
+ },
+ {
+  "version": "1.29",
+  "date": "28 Nov 2026",
+  "title": "Four new worlds",
+  "changes": [
+   "Fishfolk Names now sit on a living reef: light falls in shafts from the rippling surface, kelp sways, jellyfish pulse upwards and fish swim by, and along the bottom shell huts glow and gurgle bubbles among the corals while a clam opens on a pearl.",
+   "Siren Names have a moonlit sea: layered waves, moonlight glittering on the water, a ship drifting nearer, spray breaking on her rock, and the siren singing notes out over the water.",
+   "Arthurian Legend Names show the sword in the stone at dawn, lit from above with a glint running up the blade, Camelot on the far hills, drifting mist and doves, and now and then the Lady of the Lake raising Excalibur.",
+   "Dryad Names grow a living frame: vines climb both edges and along the top as the page opens, leaves unfurl, buds open into flowers and petals drift down, with sunlight dappling through behind."
+  ]
+ },
+ {
+  "version": "1.28",
+  "date": "28 Nov 2026",
+  "title": "Towns",
+  "changes": [
+   "New Towns section under Places and Worlds: Western (Rattlesnake Gulch, Fort Callahan, Last Chance), Medieval (Stanbury, Bishops Stoke, Villeneuve), Fantasy (Ravenwatch, The Sleeping Hamlet), Sci-Fi (New Lagos, Dome Theta, Craterport), Rural (Clovercombe, Much Wallop, Miller’s Corners), Coastal (Cocklecove, Porthleven) and Mountain (Eaglecrest, Hochalp).",
+   "Towns fold away with a little village on the heading. Village illustration by Caro Asercion from game-icons.net (CC BY 3.0)."
+  ]
+ },
+ {
+  "version": "1.27",
+  "date": "28 Nov 2026",
+  "title": "Further into space",
+  "changes": [
+   "New Sci-fi names: Artificial Intelligence (ARIA-7, Archivist Prime, Axiom v3.1), Cyborg, Alien (Zyx'thar, Vash-Ta, Oomanari), Starship (ISV Indomitable, Wandering Sparrow, Probably Fine) and Solar System (Vessar Reach, Helios Binary).",
+   "New Star names, designated the way astronomers really do it: Tau Ceti, 61 Cygni, HD 189733, Kepler-452, 2MASS J0523−1403. Some are real stars, most are not.",
+   "Starships, solar systems and aliens pass planets as they go, stars sit under the turning sky, AI names rain code and cyborgs get the neon skyline."
+  ]
+ },
+ {
+  "version": "1.26",
+  "date": "28 Nov 2026",
+  "title": "Small pets and feathered ones",
+  "changes": [
+   "New pet names for birds, guinea pigs, rats, mice, bunnies and lizards, from Polly and Popcorn to Cheddar, Thimble, Flopsy and Komodo.",
+   "Pets now fold away like the other long lists."
+  ]
+ },
+ {
+  "version": "1.25",
+  "date": "28 Nov 2026",
+  "title": "True eastern dragons",
+  "changes": [
+   "Eastern Dragon names now come from Chinese, Japanese, Korean and Southeast Asian mythology, each with its meaning: Qinglong, the Azure Dragon of the East; Hakuryū, the White Dragon; Cheongnyong, the Blue Dragon of the East; Thăng Long, the Ascending Dragon; Bakunawa, Who Swallows the Moon.",
+   "The Backgrounds switch has been taken out of Settings again."
+  ]
+ },
+ {
+  "version": "1.23",
+  "date": "28 Nov 2026",
+  "title": "Worlds drifting by",
+  "changes": [
+   "Spacefarer Names now passes worlds as it travels: gas giants, ringed planets, ice, lava, ocean, desert, rocky and alien worlds drift into view, turning slowly, then fade away. Very rarely, a black hole.",
+   "Vampire blood now falls as single droplets: a bead gathers at the edge, swells and lets go, instead of long running lines.",
+   "The dragon comes out of its dive more gently, rising a little as it flies off to the left instead of climbing straight up."
+  ]
+ },
+ {
+  "version": "1.22",
+  "date": "28 Nov 2026",
+  "title": "A whole bestiary",
+  "changes": [
+   "New fantasy folk: Fishfolk, Gnoll, Unicorn, Devil, Fairy and Fae, Wraith, Incubus and Succubus, Elemental, Gargoyle and Giant.",
+   "New creatures of myth: Demigod, Centaur, Minotaur, Cyclops, Siren, Phoenix, Kitsune, Djinn, Naga, Eastern Dragon, Banshee, Kraken and Dryad. Sirens, banshees and dryads are women only.",
+   "Ancient Greek names, such as Sappho of Lesbos and Thales of Miletos, and a new Ancient Greek City category, from Akragas to Kallipolis.",
+   "New Bands section with Rock, Punk, Pop and Alternative band names, and a Fantasy plants section with herbs, flowers, trees, fungi and vines.",
+   "Names taken from real languages and old myth are kept whole by the Fragment Engine; only their family names are mixed.",
+   "High Elf Names now sit under a great golden tree, and Elf Names under a green one: dark limbs through a canopy of small leaves, swaying in the wind.",
+   "The dragon no longer waits in the corner: it swoops in from off the right, burns the village, then pulls up and climbs away off the top of the screen."
+  ]
+ },
+ {
+  "version": "1.21",
+  "date": "28 Nov 2026",
+  "title": "Realms, dimensions and a dwarven door",
+  "changes": [
+   "New Dimension Names under Lands: over a thousand planes and other dimensions, from the Plane of Endless Flame and the Brass Labyrinth to Nullspace Rift, Simulation Omega and the Giggling Tea Party.",
+   "New Realm Names under Lands: over a thousand kingdoms and domains, from elven Ithilalon and dwarven Zirakzahar to the Sanguine Court, the Centauri Commonwealth and Pawsylvania.",
+   "Both have a style for nearly every other kind of name in Wabbajack, and the Fragment Engine only mixes pieces within the same style.",
+   "Dwarven names, holds and artifacts now sit inside a great dwarven door carved into the rock. Runes along its frame light up in a wave from the floor to the keystone, gems glint in the pillars and light shows at the seam."
+  ]
+ },
+ {
+  "version": "1.20",
+  "date": "28 Nov 2026",
+  "title": "Here be dragons",
+  "changes": [
+   "Dragon Names now has a village along the bottom of the screen. Every so often a dragon swoops in, sets the roofs alight with its breath and flies off. The fires burn out, and the village is rebuilt before it comes back.",
+   "The page leaves room at the bottom, so every name can be scrolled clear of the village."
+  ]
+ },
+ {
+  "version": "1.19",
+  "date": "28 Nov 2026",
+  "title": "Livelier scenes",
+  "changes": [
+   "Vampire blood now runs: each line forms along the top, slides down the screen and forms again somewhere else.",
+   "Demons get hell itself: flames licking up from below, a smouldering summoning circle, eyes that open and blink in the dark, ash, and edges that throb like a heartbeat.",
+   "Angels get shafts of sunlight that wander across the screen, with feathers swaying down through them.",
+   "Dragons cast a shadow that sweeps over the whole page now and then. Wyvern by Lorc from game-icons.net (CC BY 3.0).",
+   "Orc warcamps have rising smoke, sparks flung up from the fires and a glow that pounds like a war drum.",
+   "Witches get a bubbling cauldron: bubbles rise, wobble and pop among green fumes.",
+   "Leaves flutter and flip as they fall, high elves have wandering wisps, and gods have a turning sunburst.",
+   "Norse names fall under the northern lights, the World sky turns about the pole star, Spacefarers jump to light speed, Cyberpunk has a neon skyline in the rain and Android code rewrites itself as it falls."
+  ]
+ },
+ {
+  "version": "1.18.1",
+  "date": "28 Nov 2026",
+  "title": "The moon by the cog",
+  "changes": [
+   "The werewolf moon now rises right beside the Settings cog, clear of the title."
+  ]
+ },
+ {
+  "version": "1.18",
+  "date": "28 Nov 2026",
+  "title": "Scenes for every kind of name",
+  "changes": [
+   "Blood seeps from the top of the screen and drips behind Vampire and Dhampir names.",
+   "Dwarvish runes glow and ore glints in the rock behind Dwarven names, holds and artifacts.",
+   "Embers rise behind dragons and orcs, hellfire behind demons, and cauldron sparks behind witches.",
+   "Leaves fall for elves and ents, light drifts up for high elves and gods, and feathers float down for angels.",
+   "Sigils turn for wizards and enchanted items, gears grind for goblins and industry, snow falls on Norse names, stars fill space, neon rain falls on cyberpunk streets and data rains down for androids.",
+   "In light mode the werewolf moon has a golden rim and glow, under the same dark clouds as in dark mode.",
+   "Every folding heading now has a faint illustration, Cities included, and any heading that folds in future will too.",
+   "With Reduce motion the scenes stand still; switch off Additional animations to hide them altogether."
+  ]
+ },
+ {
+  "version": "1.17",
+  "date": "28 Nov 2026",
+  "title": "Tap to copy",
+  "changes": [
+   "Tap any drawn name to copy it; a short note confirms it.",
+   "Text elsewhere can no longer be selected by accident, apart from the search boxes.",
+   "New Additional animations switch in Settings turns category scenes, such as the werewolf moon, on or off.",
+   "The folding Real world and Fantasy headings are now cards with a faint globe and dragon. Illustrations by Delapouite from game-icons.net (CC BY 3.0)."
+  ]
+ },
+ {
+  "version": "1.16",
+  "date": "28 Nov 2026",
+  "title": "Roll again",
+  "changes": [
+   "Tap the die on the cover to roll it again."
+  ]
+ },
+ {
+  "version": "1.15",
+  "date": "28 Nov 2026",
+  "title": "A moon for the wolves",
+  "changes": [
+   "Werewolf Names now opens under a full moon: the clouds part, leaving one drifting across its lower edge.",
+   "The main menu no longer scrolls when everything already fits on the screen."
+  ]
+ },
+ {
+  "version": "1.14",
+  "date": "28 Nov 2026",
+  "title": "No repeats in a draw",
+  "changes": [
+   "A draw never repeats part of a name: no two 'Crown of Spring Rain' or '… Lair' in the same six.",
+   "Surnames never repeat in a draw either, and two that start or end alike (Moonbrook and Moonwick) are rare."
+  ]
+ },
+ {
+  "version": "1.13",
+  "date": "28 Nov 2026",
+  "title": "Places and treasures in the old tongues",
+  "changes": [
+   "More Elven City names in Elvish and Dwarven Hold names in Dwarvish, and a new Orc Stronghold category named in Orcish.",
+   "New Elven, Dwarven and Orcish Artifact categories, such as Ithilglas, the Moon Lantern and Kibilzâr, the Silver Anvil.",
+   "Relics and enchanted items borrow from the three tongues too.",
+   "The cover's double-line frame now runs along the edges of the screen."
+  ]
+ },
+ {
+  "version": "1.12",
+  "date": "27 Nov 2026",
+  "title": "Tidier notes, easier sheets",
+  "changes": [
+   "Pinned notes on the still covers never overlap.",
+   "The bar on Settings and What's new responds to a shorter pull, and the title row can be dragged too.",
+   "Invented names never borrow famous characters or places from well-known fantasy books and games."
+  ]
+ },
+ {
+  "version": "1.11",
+  "date": "27 Nov 2026",
+  "title": "Names in Elvish, Dwarvish and Orcish",
+  "changes": [
+   "Elves and high elves gained names in Elvish, such as Erynion, Lômiel and Isilindë.",
+   "Dwarves gained names in Dwarvish, such as Azbaraz, Kibilnâr and Zigilda.",
+   "Orcs gained names in Orcish, such as Ghâshbur, Durbagh and Skaiga."
+  ]
+ },
+ {
+  "version": "1.10",
+  "date": "27 Nov 2026",
+  "title": "Six names and still covers",
+  "changes": [
+   "Draws now give six names. Male & female is the new default: three men's names on top, three women's below.",
+   "With Reduce motion on, the cover gets its own still backgrounds: a star chart, a name ledger, pinned notes, scattered dice and a rune circle."
+  ]
+ },
+ {
+  "version": "1.9",
+  "date": "27 Nov 2026",
+  "title": "Thousands more names",
+  "changes": [
+   "About 36,000 more real-world names from Wikidata, taken from people born in each country, so the smallest countries have far fuller lists.",
+   "Dwarves now include the dwarves of the Old Norse Dvergatal, plus clans such as Stoutarm and Ironbelly.",
+   "Elves and high elves gained many new names, such as Ael'thandor and Shalara.",
+   "New Elven City and Dwarven Hold categories, from Tirindor to Zirakgund Hold.",
+   "Vampires from classic Gothic fiction (Carmilla, Ruthven, Varney), werewolves named for the word wolf in many languages, Norse dragons such as Fafnir, angels of tradition and the 72 demons of the Ars Goetia.",
+   "More gods, heroes and goddesses for Greek, Norse and Arthurian legend, more sci-fi, wizard and witch names, and popular pet names.",
+   "Every category now says what it names, such as Inland City Names and Commercial Bank Names.",
+   "Choose a random category now sits beside search, in each collection and in the main menu.",
+   "The bar at the top of Settings and the changelog can be dragged down or tapped to close.",
+   "In dark mode the die has red edges to match the colour scheme."
+  ]
+ },
+ {
+  "version": "1.8",
+  "date": "27 Nov 2026",
+  "title": "Wizards, religions and tidier lists",
+  "changes": [
+   "Witch names are now women only, so the gender choice is gone there.",
+   "New Wizard category, with names such as Bartholomew Starweaver and Prospero Runecaster.",
+   "New Religion category, with names such as Aurelism and the Thessaric Church. The Faiths heading is now Religions.",
+   "Rebel is now Rebel Movement.",
+   "Video game and genre names have been removed.",
+   "Real world and Fantasy fold away until you open them.",
+   "Coming back from a category returns you to the same spot in the list, and an arrow takes you back to the top."
+  ]
+ },
+ {
+  "version": "1.7.1",
+  "date": "27 Nov 2026",
+  "title": "Witchier witches",
+  "changes": [
+   "Witch names no longer borrow plain American names such as Roosevelt Johnson.",
+   "Thirty new witch names each for men and women, from Bartholomew and Jethro to Morwenna and Hepzibah, and surnames such as Nightshade and Wormwood."
+  ]
+ },
+ {
+  "version": "1.7",
+  "date": "27 Nov 2026",
+  "title": "Name clean-up",
+  "changes": [
+   "Every category checked by hand and by machine.",
+   "The Fragment Engine can no longer stitch together rude words, and drops clumsy names such as Nulllink or Hollowhollow.",
+   "About a dozen real names that were filed under the wrong gender moved to the right list.",
+   "Typos fixed (Ildikó, da Luz, Xanthippe) and hidden Russian letters swapped out of names such as Alex.",
+   "Trademarked names (Nokia, Cylon, Aerith) replaced with original ones."
+  ]
+ },
+ {
+  "version": "1.6.1",
+  "date": "27 Nov 2026",
+  "title": "Tidier corners",
+  "changes": [
+   "Away from the cover, the Settings cog now sits in the top-right corner.",
+   "The changelog scroll only appears on the cover."
+  ]
+ },
+ {
+  "version": "1.6",
+  "date": "27 Nov 2026",
+  "title": "Settings and dark mode",
+  "changes": [
+   "A cog in the bottom-right opens Settings.",
+   "Dark mode in Daedric black and red is now the default. Switch it off for the original cream look.",
+   "Reduce motion stops the falling names, spinning and rolling.",
+   "Your settings are remembered between visits.",
+   "This changelog, behind the scroll on the cover."
+  ]
+ },
+ {
+  "version": "1.5",
+  "date": "27 Nov 2026",
+  "title": "The die",
+  "changes": [
+   "A die now rolls onto the cover and lands on a random face each time you open it.",
+   "Roll a 6 and it glows. Roll a 1 and it sulks."
+  ]
+ },
+ {
+  "version": "1.4",
+  "date": "27 Nov 2026",
+  "title": "A cover with a mind of its own",
+  "changes": [
+   "The cover fills the whole screen.",
+   "Names from People and Creatures fall down behind it, changing as they go.",
+   "Now and then, spinning question marks or missing name.png pictures turn up instead.",
+   "The background is picked again every time you return to the cover."
+  ]
+ },
+ {
+  "version": "1.3",
+  "date": "27 Nov 2026",
+  "title": "A new main menu",
+  "changes": [
+   "Three collections: Places and Worlds, People and Creatures, and Bits n Bobs.",
+   "Search every name from the main menu with the search button.",
+   "The cover button now says Explore Wabbajack."
+  ]
+ },
+ {
+  "version": "1.2",
+  "date": "27 Nov 2026",
+  "title": "Name Atlas becomes Wabbajack",
+  "changes": [
+   "A new name, after the staff that turns everything upside down.",
+   "All categories gathered into one searchable list."
+  ]
+ },
+ {
+  "version": "1.1",
+  "date": "27 Nov 2026",
+  "title": "More names, more control",
+  "changes": [
+   "Woodland elf and dragon names.",
+   "Naming notes explaining where each style comes from.",
+   "Last Names and Fragment Engine switches for each generator.",
+   "Bigger name pools, fewer repeated first letters, and country adjectives such as French and Kenyan."
+  ]
+ },
+ {
+  "version": "1.0",
+  "date": "27 Nov 2026",
+  "title": "Name Atlas",
+  "changes": [
+   "The first version: names for characters, countries, worlds, cities, factions, faiths, businesses, artifacts and pets."
+  ]
+ }
+]

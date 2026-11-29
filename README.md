@@ -6,8 +6,14 @@ they are needed, so the app itself stays small. Everything here is plain data (J
 ## What is here
 
 - `real/` — one file per country or people, with lists of given names and family names:
-  `male`, `female`, `last`, `maleLast`, `femaleLast` (whichever apply).
-  `real/index.json` lists every file and how many names it holds.
+  `male`, `female`, `last`, `maleLast`, `femaleLast` (whichever apply), and `note`, a short note on how names
+  work there. `real/index.json` lists every file and how many names it holds.
+- `maps/world.json` — the world map behind the Real World pages: the coastline (`land`, an SVG path in a
+  720 × 360 box, from [Natural Earth](https://www.naturalearthdata.com/), public domain), major `cities` and each
+  country's capital (`capitals`), as `[latitude, longitude]`.
+- `maps/regions.json` — the small map shapes on the Real World region tabs (SVG paths in a 512 × 512 box, also
+  drawn from Natural Earth).
+- `changelog/older.json` — older entries of the app's "What's new" list, shown when someone asks to see them.
 - `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected).
 
 The app asks for one fixed commit of this repository through jsDelivr, for example:
