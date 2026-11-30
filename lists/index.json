@@ -385,6 +385,10 @@
   "Order": {
    "file": "lists/faction/order.json",
    "names": 437
+  },
+  "Goblin Clan": {
+   "file": "lists/faction/goblin-clan.json",
+   "names": 260
   }
  },
  "Religion": {

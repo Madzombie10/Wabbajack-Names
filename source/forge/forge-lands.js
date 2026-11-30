@@ -479,6 +479,25 @@ There are whispers that the guildmaster, {who}, is not who they seem`,
 Their oldest member is ninety-seven, and still the best of them
 Their greatest secret is so well kept that even some members do not know it
 To this day, no one in {city} will buy from anyone else`},
+    'Goblin Clan': {
+      start: `{lead} crept out of the deep tunnels {ago}, following the smell of {city}'s bakeries
+{lead} were founded when a goblin called {who} stole a crown and refused to give it back
+{lead} have lived in the same hole for {years} generations, and are very proud of it
+{lead} began as three goblins and a stolen goat, and have grown, a little`,
+      core: `They elect a new chief every spring by seeing who can shout the loudest
+Everything shiny they find goes on the great pile, and nobody may touch it but the chief
+They trade mushrooms and gossip with anyone brave enough to visit
+They sleep all day and steal all night, but always leave a thank-you note`,
+      mark: `Their banner is a {colour} sock on a stick
+Their war cry is “{motto}”
+Every member wears a {colour} button, stolen of course`,
+      trouble: `They have been feuding with the clan next door over a cooking pot for {count} years
+The farmers of {city} have finally had enough of them
+Their chief, {who}, has started to believe their own legend`,
+      end: `Nobody has ever counted them correctly, including them
+Every child in {city} is told to lock the larder because of them
+They have a treasure hidden somewhere, though most of it is spoons
+They are smaller than their stories, and much louder`},
     Rebel: {
       start: `{lead} rose up against {foe} after {spark}
 {lead} began in a cellar in {city}, with {count2} friends and one printing press

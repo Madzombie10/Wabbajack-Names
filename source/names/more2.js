@@ -63,6 +63,14 @@ for (const [key, aliases, scene] of [['Ocean', 'ocean oceans sea seas deep blue 
 // Oceans are written about like the other wild places (forests, seas, mountains).
 if (window.LANDFORMS) window.LANDFORMS.push('Ocean');
 
+// ---------- Goblin clans ----------
+catalog.Faction['Goblin Clan'] = themedTitles({
+  clan: ['Rotfang|Mudtooth|Skullbiter|Grimgut|Moldear|Snaggletusk|Bonegnaw|Rustnail|Toadlick|Ratbite|Gutspill|Mossjaw|Stinkfoot|Cracktooth|Greasepot|Nettlenose|Sootcheek|Mangefur|Bogbelly|Fleabag|Wartnose|Gristlechew|Slimefinger|Pothook', 'Clan|Tribe|Mob|Gang|Warband|Rabble|Lot|Crew'],
+  of: ['Clan of the|Tribe of the|Children of the|Gang of the', 'Broken Spoon|Rusty Pot|Last Candle|Muddy Boot|Seven Rats|Burnt Toast|Crooked Moon|Stolen Bell|Dripping Cave|Leaky Bucket|Gnawed Bone|Shiny Button|Bent Fork|Cracked Kettle'],
+  the: ['The', 'Ditchkings|Mudlarks|Bog Boys|Lantern Thieves|Cellar Crew|Soot Sisters|Tunnel Rats|Grub Lords|Button Hoarders|Hill Biters|Night Nibblers|Cave Kings']
+}, 'Goblin clans name themselves after their proudest possession, their worst habit or the chief’s favourite bite: the Rotfang Clan, the Clan of the Broken Spoon, the Tunnel Rats. The grander the name, the smaller the clan.');
+Object.assign(catalog.Faction['Goblin Clan'], {aliases: 'goblin goblins clan clans tribe warband gang mob horde', scene: 'burrow'});
+
 // ---------- Ruins ----------
 catalog.Place.Ruin = themedTitles({
   the: ['The', 'Broken Halls|Fallen Keep|Sunken Temple|Shattered Spire|Drowned Abbey|Hollow Citadel|Burnt Library|Weeping Arches|Toppled Colossus|Silent Forum|Ashen Gate|Forgotten Stair|Crumbling Bastion|Roofless Chapel|Cracked Throne|Overgrown Palace|Empty Amphitheatre|Leaning Towers'],

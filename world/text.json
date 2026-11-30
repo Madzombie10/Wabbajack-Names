@@ -1221,6 +1221,41 @@
     "hamlet": {
       "b": "M5 22v-6h6v6zM13 22v-5h6v5z",
       "r": "M4 16l4-4 4 4zM12 17l4-4 4 4z"
+    },
+    "cave": {
+      "bc": "#8d857a",
+      "b": "M1 22c2-8 6-14 11-14s9 6 11 14z",
+      "k": "M7.5 22c0-4.5 2-7.5 4.5-7.5s4.5 3 4.5 7.5z"
     }
+  },
+  "caves": {
+    "about": [
+      "A cave that breathes out cold air on the hottest days.",
+      "Its tunnels go further than anyone has followed them.",
+      "Echoes come back from it a little too late.",
+      "Glowing worms light its ceiling like stars.",
+      "Shepherds shelter there in storms, but never at night.",
+      "Something has scratched marks around the entrance."
+    ]
+  },
+  "dwellers": {
+    "goblins": [
+      "A goblin clan has moved in: {clan}, about {n} of them, led by Chief {chief}.",
+      "{clan} live here now, about {n} goblins under Chief {chief}, and they do not like visitors.",
+      "Smoke rises from {clan}’s cooking fires; Chief {chief} rules about {n} goblins here."
+    ],
+    "monster": [
+      "Something lives inside: {monster}.",
+      "Locals keep well away; {monster} has made its lair here.",
+      "{monster} sleeps here, mostly."
+    ],
+    "outlaws": [
+      "Outlaws hide out here: {band}.",
+      "{band} use it as a hideout and a stash for stolen goods."
+    ],
+    "hermit": [
+      "A hermit lives here: {person}, who would rather be left alone.",
+      "{person} has lived here alone for years, and talks to the walls."
+    ]
   }
 }
