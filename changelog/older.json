@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.68",
+  "date": "29 Nov 2026",
+  "title": "See-through notes",
+  "changes": [
+   "When folded, the Naming notes heading is as see-through as the back buttons, so more of the scene shows. Opened, it stays almost solid so the notes are easy to read."
+  ]
+ },
+ {
   "version": "1.67",
   "date": "29 Nov 2026",
   "title": "People first",
