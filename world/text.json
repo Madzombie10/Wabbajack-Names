@@ -642,5 +642,317 @@
       "Its pale light makes silver shine and lies show.",
       "Calendars across the world count the year by it."
     ]
+  },
+  "modern": {
+    "note": "Used instead of the pieces above when a world is modern.",
+    "governments": [
+      "Republic",
+      "Republic",
+      "Republic",
+      "Federation",
+      "Federation",
+      "Oligarchy",
+      "Dictatorship",
+      "Collective",
+      "Monarchy"
+    ],
+    "humans": [
+      "Humans",
+      "Coastal humans"
+    ],
+    "oldFolk": 0.12,
+    "towns": [
+      "Rural",
+      "Coastal",
+      "Western"
+    ],
+    "rulers": {
+      "Monarchy": [
+        "King|Queen",
+        "Prince|Princess"
+      ],
+      "Republic": [
+        "President",
+        "Prime Minister",
+        "First Minister"
+      ],
+      "Federation": [
+        "Chancellor",
+        "Federal President",
+        "Premier"
+      ],
+      "Dictatorship": [
+        "General Secretary",
+        "Supreme Leader",
+        "Marshal"
+      ],
+      "Oligarchy": [
+        "Chief Executive",
+        "Chair of the Board",
+        "Director-General"
+      ],
+      "Collective": [
+        "First Secretary",
+        "Chair of the People’s Council",
+        "Speaker"
+      ],
+      "Theocracy": [
+        "Supreme Cleric",
+        "High Patriarch|High Matriarch"
+      ],
+      "Magical": [
+        "Chief Thaumaturge"
+      ],
+      "Strange": [
+        "Acting Regent"
+      ]
+    },
+    "known": [
+      "its high-speed trains, always on time",
+      "the biggest football stadium in the world",
+      "a tech industry that never sleeps",
+      "its film studios and their scandals",
+      "cheap flights and expensive coffee",
+      "a central bank everyone else copies",
+      "its universities, and its students’ protests",
+      "a space programme that keeps almost working",
+      "car factories that run day and night",
+      "beaches crowded every summer",
+      "a national anthem nobody can sing",
+      "the longest bridge on the continent",
+      "its cheese, its wine and its strikes",
+      "a stock market that rises and falls with the weather",
+      "its fast food, exported everywhere",
+      "a famous broadcaster that everyone argues about",
+      "green energy, wind farms on every hill",
+      "a border wall that nobody can agree on",
+      "its pop stars, adored across the world",
+      "a capital that never stops building skyscrapers"
+    ],
+    "reasons": {
+      "war": [
+        "over the oil fields in the border hills",
+        "over a disputed island and its fishing waters",
+        "since a cyber attack shut down the capital",
+        "over a dam that starves the other of water",
+        "after a border incident that both sides tell differently",
+        "over the rights to the shipping straits"
+      ],
+      "ally": [
+        "through a defence treaty signed decades ago",
+        "as founding members of the same trade bloc",
+        "since they rebuilt each other after the last war",
+        "by a shared currency and very close banks"
+      ],
+      "trade": [
+        "in microchips and grain",
+        "in oil and cars",
+        "in medicine and machinery",
+        "in steel and software",
+        "in gas and electricity",
+        "in films, music and tourists"
+      ],
+      "rival": [
+        "in the space race",
+        "over who hosts the next world games",
+        "in everything, from banks to football",
+        "for the biggest economy in the region"
+      ]
+    },
+    "ruler": {
+      "rise": [
+        "Won a landslide election after a scandal finished the last government.",
+        "Took over after a long illness kept the last leader out of sight.",
+        "Rose through the party, one careful step at a time.",
+        "Seized power in a quiet coup that the news called a reshuffle.",
+        "Was a famous athlete before going into politics.",
+        "Inherited the office from a parent, as the constitution, oddly, allows.",
+        "Came to power promising change, and has delivered some of it."
+      ],
+      "style": [
+        "Governs by press conference, and is very good at them.",
+        "Trusts a small circle of advisers and nobody else.",
+        "Is popular online and unpopular in parliament.",
+        "Signs everything personally, and reads very little of it.",
+        "Travels constantly and is rarely at home.",
+        "Is careful, dull and very hard to remove.",
+        "Loves a big project: bridges, towers, stadiums."
+      ],
+      "fear": [
+        "Worries about the next election.",
+        "Fears a leak from inside the cabinet.",
+        "Lies awake over the national debt.",
+        "Is afraid of the generals.",
+        "Dreads a scandal from long ago.",
+        "Worries the economy is about to crash.",
+        "Fears being remembered for one bad decision."
+      ]
+    },
+    "places": {
+      "capital": [
+        "A city of glass towers and crowded trams.",
+        "The seat of government, and of the traffic jams.",
+        "Busy, loud and never quite finished.",
+        "Old palaces downtown, office towers everywhere else."
+      ],
+      "town": [
+        "A commuter town on the line to {capital}.",
+        "A quiet place with one high street and a big supermarket.",
+        "A factory town that is trying something new.",
+        "A seaside town that fills up every summer."
+      ]
+    },
+    "landmarks": [
+      {
+        "icon": "stadium",
+        "names": [
+          "The National Stadium",
+          "The Bowl",
+          "The Arena of Champions",
+          "Riverside Stadium"
+        ],
+        "about": [
+          "It holds a hundred thousand people, and the noise carries for miles.",
+          "Built for the world games, used every weekend since.",
+          "Its roof opens and closes, usually."
+        ]
+      },
+      {
+        "icon": "airport",
+        "names": [
+          "International Airport",
+          "The Old Airfield",
+          "Skyport",
+          "Northfield Airport"
+        ],
+        "about": [
+          "Planes land every two minutes, day and night.",
+          "It has more shops than gates.",
+          "Its control tower is the tallest building for miles."
+        ]
+      },
+      {
+        "icon": "dam",
+        "names": [
+          "The Great Dam",
+          "Riverwall Dam",
+          "The Hydro Dam",
+          "The Thousand Gates"
+        ],
+        "about": [
+          "It lights half the country.",
+          "It drowned three villages, whose churches show in dry summers.",
+          "Engineers come from everywhere to see it."
+        ]
+      },
+      {
+        "icon": "mast",
+        "names": [
+          "The Radio Mast",
+          "The Broadcast Tower",
+          "Signal Hill",
+          "The Old Transmitter"
+        ],
+        "about": [
+          "Every station in the country is sent from here.",
+          "On clear nights it picks up voices nobody can explain.",
+          "Its red light is the first thing pilots look for."
+        ]
+      },
+      {
+        "icon": "power",
+        "names": [
+          "The Power Station",
+          "The Cooling Towers",
+          "Eastport Power",
+          "The Old Plant"
+        ],
+        "about": [
+          "Its towers steam all year round.",
+          "It is due to close, and has been for years.",
+          "It keeps the capital’s lights on."
+        ]
+      },
+      {
+        "icon": "skyscraper",
+        "names": [
+          "The Needle",
+          "The Glass Tower",
+          "Sky Tower",
+          "The Spire"
+        ],
+        "about": [
+          "The tallest building in the realm, by a narrow margin.",
+          "It sways a little in the wind, by design.",
+          "The view from the top costs a week’s wages."
+        ]
+      },
+      {
+        "icon": "observatory",
+        "names": [
+          "The Observatory",
+          "Star Hill Observatory",
+          "The Great Telescope",
+          "Mount Clear Observatory"
+        ],
+        "about": [
+          "Astronomers here found two new moons.",
+          "It is open to the public on one night a year.",
+          "The night is darker here than anywhere else in the country."
+        ]
+      },
+      {
+        "icon": "rocket",
+        "names": [
+          "The Space Centre",
+          "Launch Site One",
+          "The Rocket Range",
+          "Cape Horizon"
+        ],
+        "about": [
+          "A launch is planned every month; some of them go.",
+          "The first person to orbit the world left from here.",
+          "Tourists camp out for days to watch a launch."
+        ]
+      },
+      {
+        "icon": "bridge",
+        "names": [
+          "The Long Bridge",
+          "The Suspension Bridge",
+          "The Harbour Bridge"
+        ],
+        "about": [
+          "It took ten years to build and five to pay off.",
+          "It hums in strong winds.",
+          "Joggers cross it every morning in their thousands."
+        ]
+      },
+      {
+        "icon": "statue",
+        "names": [
+          "The Liberty Monument",
+          "The Statue of the Founders",
+          "The Unknown Soldier",
+          "The Giant"
+        ],
+        "about": [
+          "It was a gift from a neighbouring country, and a hint.",
+          "Every protest in the country ends here.",
+          "Tourists queue for hours to climb inside it."
+        ]
+      },
+      {
+        "icon": "ruin",
+        "names": [
+          "The Old Ruins"
+        ],
+        "about": [
+          "A ruin older than the country, fenced off and full of tourists.",
+          "Archaeologists have been digging here for a century.",
+          "The only thing left from before the cities."
+        ]
+      }
+    ]
   }
 }

@@ -63,6 +63,17 @@ for (const [key, aliases, scene] of [['Ocean', 'ocean oceans sea seas deep blue 
 // Oceans are written about like the other wild places (forests, seas, mountains).
 if (window.LANDFORMS) window.LANDFORMS.push('Ocean');
 
+// ---------- Ruins ----------
+catalog.Place.Ruin = themedTitles({
+  the: ['The', 'Broken Halls|Fallen Keep|Sunken Temple|Shattered Spire|Drowned Abbey|Hollow Citadel|Burnt Library|Weeping Arches|Toppled Colossus|Silent Forum|Ashen Gate|Forgotten Stair|Crumbling Bastion|Roofless Chapel|Cracked Throne|Overgrown Palace|Empty Amphitheatre|Leaning Towers'],
+  of: ['Ruins of|Remains of|Bones of|Shell of|Stones of', 'Ur-Kesh|Old Tavrow|Vel Amar|Kethara|Ombrin|Kesmarra|Ilmoor|Dun Varra|Ashkarath|Mereth|Thul Gorrin|Ostravel|Halvarra|Iskaran|Tor Belleth'],
+  old: ['Old|Fallen|Lost|Drowned|Burnt|Broken|Sunken', 'Hallowmere|Castlegate|Stonehold|Kingsreach|Dunmarrow|Abbeyford|Highspire|Thornwall|Ravenhall|Saltkeep'],
+  place: ['Grim|Ash|Bone|Wraith|Moss|Ivy|Dust|Rune|Gloam|Hollow|Thorn|Cinder', 'stones|walls|stair|vault|arch|barrow|hall|keep|crypt|gate', '']
+}, 'Ruins keep the name of what they were, with a word for what happened to them (the Drowned Abbey, Fallen Hallowmere), or are named by the people who found them, for what is left (Mosswalls, the Forgotten Stair).');
+Object.assign(catalog.Place.Ruin, {aliases: 'ruin ruins ruined castle abbey temple crumbling lost ancient remains', scene: 'moor'});
+// Ruins are written about like the other wild places: what you see, what lives there, a legend and a warning.
+if (window.LANDFORMS) window.LANDFORMS.push('Ruin');
+
 // ---------- Inns, bars and restaurants ----------
 Object.assign(catalog.Tavern, {
   Bar: themedTitles({

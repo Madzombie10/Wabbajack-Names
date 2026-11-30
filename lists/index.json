@@ -337,6 +337,10 @@
   "Ancient Civilisation": {
    "file": "lists/place/ancient-civilisation.json",
    "names": 148
+  },
+  "Ruin": {
+   "file": "lists/place/ruin.json",
+   "names": 283
   }
  },
  "City": {
