@@ -953,7 +953,117 @@
           "The only thing left from before the cities."
         ]
       }
-    ]
+    ],
+    "nations": {
+      "Republic": {
+        "names": [
+          "Republic of {c}",
+          "{c}",
+          "{c} Republic",
+          "Democratic Republic of {c}",
+          "Republic of {c}"
+        ],
+        "types": [
+          "Presidential republic",
+          "Parliamentary republic",
+          "Democratic republic"
+        ]
+      },
+      "Federation": {
+        "names": [
+          "Federation of {c}",
+          "Federal Republic of {c}",
+          "United Provinces of {c}",
+          "{c} Federation"
+        ],
+        "types": [
+          "Federal republic",
+          "Federation",
+          "Confederation"
+        ]
+      },
+      "Monarchy": {
+        "names": [
+          "Kingdom of {c}",
+          "{c}",
+          "Principality of {c}",
+          "Grand Duchy of {c}"
+        ],
+        "types": [
+          "Constitutional monarchy",
+          "Parliamentary monarchy"
+        ]
+      },
+      "Dictatorship": {
+        "names": [
+          "People’s State of {c}",
+          "{c} Union",
+          "State of {c}",
+          "National Republic of {c}"
+        ],
+        "types": [
+          "One-party state",
+          "Military government",
+          "Authoritarian republic"
+        ]
+      },
+      "Oligarchy": {
+        "names": [
+          "{c} Free Trade Zone",
+          "Corporate State of {c}",
+          "{c} Commonwealth",
+          "Free State of {c}"
+        ],
+        "types": [
+          "Corporate state",
+          "Plutocracy",
+          "Merchant republic"
+        ]
+      },
+      "Collective": {
+        "names": [
+          "People’s Republic of {c}",
+          "Socialist Republic of {c}",
+          "{c} Workers’ Commonwealth",
+          "Union of {c}"
+        ],
+        "types": [
+          "Socialist republic",
+          "People’s republic",
+          "Council republic"
+        ]
+      },
+      "Theocracy": {
+        "names": [
+          "Holy Republic of {c}",
+          "Sacred State of {c}",
+          "{c}"
+        ],
+        "types": [
+          "Theocratic republic",
+          "Clerical state"
+        ]
+      },
+      "Magical": {
+        "names": [
+          "Arcane Republic of {c}",
+          "{c}"
+        ],
+        "types": [
+          "Technocracy of mages"
+        ]
+      },
+      "Strange": {
+        "names": [
+          "Most Serene Republic of {c}",
+          "{c}"
+        ],
+        "types": [
+          "Experimental republic",
+          "Lottocracy"
+        ]
+      }
+    }
   },
   "icons": {
     "castle": {
