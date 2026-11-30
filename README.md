@@ -65,3 +65,5 @@ edited in `source/forge/` and split out by `tools/build-forge-text.js`. After a 
 point the app at the new commit.
 - `world/text.json`: the words around the names in the app's World maker (peoples, ruler titles, what realms are known for, reasons for wars, alliances, trade and rivalries).
 - `blueprint/text.json` also holds `sparks`: the boxes of the Fable Forge's sheet for each kind of name (artifacts, towns, lands, nations, ships, plagues, spells and more).
+- `lists/aliases.json`: the other names search uses for each category (country codes, other spellings); fetched the first time something is typed.
+- `maps/sections.json`: the faint illustrations behind most section headings (the main menu's own are built into the app). `world/text.json` also holds `icons`, the path data for the little buildings on World.
