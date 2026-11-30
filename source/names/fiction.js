@@ -273,7 +273,7 @@ expandTitles('Artifact', 'Enchanted', 'Ithil|Galath|Nim|Kibil|Zigil|Baraz|Ghâsh
 function themedTitles(themes, note) {
   const sets = {};
   for (const [theme, [left, right, joiner = ' ']] of Object.entries(themes)) sets[theme] = {left: words(left), right: words(right), joiner};
-  const titles = [...new Set(Object.values(sets).flatMap(({left, right, joiner}) => left.flatMap(a => right.map(b => a + joiner + b))))];
+  const titles = [...new Set(Object.values(sets).flatMap(({left, right, joiner}) => left.flatMap(a => right.filter(b => !repeats(a, b)).map(b => a + joiner + b))))];
   return {titles, themes: sets, note};
 }
 catalog.Place.Dimension = themedTitles({

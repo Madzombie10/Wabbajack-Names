@@ -12,8 +12,15 @@ function rename(collection, oldKey, newKey) {
 rename(catalog.Fantasy, 'High Elves', 'High Elf');
 rename(catalog.Fantasy, 'Witch Covens', 'Witch');
 const words = text => text.split('|');
+// Two halves that repeat each other make no name: "The Hollow" + "Hollow", "Berg" + "berg", "Sky Lens" + "of the Sky People".
+const STOP_WORDS = new Set(['the', 'and', 'of', 'a', 'an']);
+function repeats(a, b) {
+  const wa = (a.toLowerCase().match(/\p{L}{3,}/gu) || []).filter(w => !STOP_WORDS.has(w)), wb = b.toLowerCase().match(/\p{L}{3,}/gu) || [];
+  const al = a.toLowerCase(), bl = b.toLowerCase().trim();
+  return wa.some(w => wb.includes(w)) || (al.length >= 3 && bl.length >= 3 && (bl.startsWith(al) || al.endsWith(bl)));
+}
 function combine(left, right, joiner) {
-  return [...new Set(words(left).flatMap(a => words(right).map(b => a + joiner + b)))];
+  return [...new Set(words(left).flatMap(a => words(right).filter(b => !repeats(a, b)).map(b => a + joiner + b)))];
 }
 function character(male, female, roots, endings, note) {
   return {male:words(male), female:words(female), last:combine(roots,endings,''), note};

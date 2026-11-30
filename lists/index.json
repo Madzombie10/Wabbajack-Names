@@ -128,7 +128,7 @@
   },
   "Alien": {
    "file": "lists/sci-fi/alien.json",
-   "names": 372
+   "names": 371
   },
   "Starship": {
    "file": "lists/sci-fi/starship.json",
@@ -248,15 +248,15 @@
   },
   "Country": {
    "file": "lists/place/country.json",
-   "names": 538
+   "names": 537
   },
   "World": {
    "file": "lists/place/world.json",
-   "names": 510
+   "names": 509
   },
   "Dimension": {
    "file": "lists/place/dimension.json",
-   "names": 1068
+   "names": 1067
   },
   "Realm": {
    "file": "lists/place/realm.json",
@@ -304,7 +304,7 @@
   },
   "Swamp": {
    "file": "lists/place/swamp.json",
-   "names": 140
+   "names": 138
   },
   "Desert": {
    "file": "lists/place/desert.json",
@@ -324,7 +324,7 @@
   },
   "Cave": {
    "file": "lists/place/cave.json",
-   "names": 98
+   "names": 97
   },
   "Ocean": {
    "file": "lists/place/ocean.json",
@@ -354,15 +354,15 @@
   },
   "Futuristic": {
    "file": "lists/city/futuristic.json",
-   "names": 468
+   "names": 467
   },
   "Elven": {
    "file": "lists/city/elven.json",
-   "names": 459
+   "names": 457
   },
   "Dwarven": {
    "file": "lists/city/dwarven.json",
-   "names": 300
+   "names": 296
   },
   "Orcish": {
    "file": "lists/city/orcish.json",
@@ -456,7 +456,7 @@
   },
   "Ancient Artifact": {
    "file": "lists/artifact/ancient-artifact.json",
-   "names": 152
+   "names": 151
   }
  },
  "Pet": {
@@ -552,7 +552,7 @@
   },
   "Medieval": {
    "file": "lists/town/medieval.json",
-   "names": 563
+   "names": 562
   },
   "Fantasy": {
    "file": "lists/town/fantasy.json",
@@ -568,7 +568,7 @@
   },
   "Coastal": {
    "file": "lists/town/coastal.json",
-   "names": 360
+   "names": 359
   },
   "Mountainous": {
    "file": "lists/town/mountainous.json",
@@ -708,7 +708,7 @@
   },
   "Eldritch": {
    "file": "lists/monster/eldritch.json",
-   "names": 144
+   "names": 143
   },
   "Desert": {
    "file": "lists/monster/desert.json",

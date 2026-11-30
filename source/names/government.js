@@ -8,7 +8,8 @@
   // Invented places for the names: "Varrow", "Lowmere", "Keswick"...
   const STEMS = W('Var|Low|Kes|Thal|Bren|Ald|Sel|Cor|Mar|Esk|Dur|Yl|Tav|Hal|Gor|Quel|Ash|Vel|Orm|Wyn|Cael|Drav|Mor|Fen|Lis|Rhen|Tor|Ves');
   const ENDS = W('row|mere|thal|vane|moor|reach|march|holm|gard|ia|ova|esh|ath|en|wick|fell|ara|is|ond|oria');
-  const place = () => pick(STEMS) + pick(ENDS);
+  // A made-up place: a stem and an ending, never the same sound twice (no Thalthal).
+  const place = () => { for (;;) { const a = pick(STEMS), b = pick(ENDS); if (a.toLowerCase() !== b.toLowerCase()) return a + b; } };
   const KINDS = {
     Monarchy: {title: 'Kingdom & Empire', T: 'Kingdom|Empire|Realm|Crown|Grand Duchy|Principality|Archduchy|Sovereignty|Dominion|High Kingdom|Duchy|Throne',
       A: 'Golden|Silver|Ashen|Iron|Northern|Southern|Eternal|United|Old|Crimson|Twin|High|Sunlit|Winter',

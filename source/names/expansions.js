@@ -30,7 +30,7 @@ function expandTitles(group, style, left, right) {
   const data = catalog[group][style];
   data.parts.left.push(...words(left));
   data.parts.right.push(...words(right));
-  data.titles = [...new Set(data.parts.left.flatMap(a => data.parts.right.map(b => a + data.parts.joiner + b)))];
+  data.titles = [...new Set(data.parts.left.flatMap(a => data.parts.right.filter(b => !repeats(a, b)).map(b => a + data.parts.joiner + b)))];
 }
 expandTitles('Fantasy','Ent','Hollyknoll|Beechstride|Sprucewhisper|Chestnutshade|Aspenveil|Yewhollow','of the Fallen Bridge|who Counts the Winters|the Sparrow Host|of the Deer Path|Keeper of Acorns|the Last Sapling');
 expandTitles('Fantasy','Angel','Teloria|Imravel|Anithea|Solemir|Lethriel|Cavarim','of the Seventh Chime|Watcher of Crossroads|the Unseen Guest|Singer at Daybreak|of the White River|Keeper of Lost Letters');
