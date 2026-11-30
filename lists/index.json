@@ -1,0 +1,718 @@
+{
+ "Fantasy": {
+  "Dwarven Names": {
+   "file": "lists/fantasy/dwarven-names.json",
+   "names": 734
+  },
+  "High Elf": {
+   "file": "lists/fantasy/high-elf.json",
+   "names": 523
+  },
+  "Witch": {
+   "file": "lists/fantasy/witch.json",
+   "names": 270
+  },
+  "Orc": {
+   "file": "lists/fantasy/orc.json",
+   "names": 466
+  },
+  "Ent": {
+   "file": "lists/fantasy/ent.json",
+   "names": 504
+  },
+  "Lizardmen": {
+   "file": "lists/fantasy/lizardmen.json",
+   "names": 371
+  },
+  "Werewolf": {
+   "file": "lists/fantasy/werewolf.json",
+   "names": 406
+  },
+  "Vampire": {
+   "file": "lists/fantasy/vampire.json",
+   "names": 400
+  },
+  "Dhampir": {
+   "file": "lists/fantasy/dhampir.json",
+   "names": 354
+  },
+  "Goblin": {
+   "file": "lists/fantasy/goblin.json",
+   "names": 398
+  },
+  "Angel": {
+   "file": "lists/fantasy/angel.json",
+   "names": 792
+  },
+  "Demon": {
+   "file": "lists/fantasy/demon.json",
+   "names": 1694
+  },
+  "Elf": {
+   "file": "lists/fantasy/elf.json",
+   "names": 234
+  },
+  "Dragon": {
+   "file": "lists/fantasy/dragon.json",
+   "names": 162
+  },
+  "Wizard": {
+   "file": "lists/fantasy/wizard.json",
+   "names": 264
+  },
+  "Fishfolk": {
+   "file": "lists/fantasy/fishfolk.json",
+   "names": 131
+  },
+  "Gnoll": {
+   "file": "lists/fantasy/gnoll.json",
+   "names": 130
+  },
+  "Unicorn": {
+   "file": "lists/fantasy/unicorn.json",
+   "names": 160
+  },
+  "Devil": {
+   "file": "lists/fantasy/devil.json",
+   "names": 204
+  },
+  "Fae": {
+   "file": "lists/fantasy/fae.json",
+   "names": 133
+  },
+  "Wraith": {
+   "file": "lists/fantasy/wraith.json",
+   "names": 192
+  },
+  "Incubus and Succubus": {
+   "file": "lists/fantasy/incubus-and-succubus.json",
+   "names": 129
+  },
+  "Elemental": {
+   "file": "lists/fantasy/elemental.json",
+   "names": 420
+  },
+  "Gargoyle": {
+   "file": "lists/fantasy/gargoyle.json",
+   "names": 160
+  },
+  "Giant": {
+   "file": "lists/fantasy/giant.json",
+   "names": 112
+  }
+ },
+ "Sci Fi": {
+  "Cyberpunk": {
+   "file": "lists/sci-fi/cyberpunk.json",
+   "names": 414
+  },
+  "Spacefarer": {
+   "file": "lists/sci-fi/spacefarer.json",
+   "names": 513
+  },
+  "Android": {
+   "file": "lists/sci-fi/android.json",
+   "names": 556
+  },
+  "Artificial Intelligence": {
+   "file": "lists/sci-fi/artificial-intelligence.json",
+   "names": 306
+  },
+  "Cyborg": {
+   "file": "lists/sci-fi/cyborg.json",
+   "names": 132
+  },
+  "Alien": {
+   "file": "lists/sci-fi/alien.json",
+   "names": 372
+  },
+  "Starship": {
+   "file": "lists/sci-fi/starship.json",
+   "names": 352
+  },
+  "Solar System": {
+   "file": "lists/sci-fi/solar-system.json",
+   "names": 180
+  },
+  "Star": {
+   "file": "lists/sci-fi/star.json",
+   "names": 866
+  }
+ },
+ "Mythology": {
+  "Greek-Inspired": {
+   "file": "lists/mythology/greek-inspired.json",
+   "names": 310
+  },
+  "Norse-Inspired": {
+   "file": "lists/mythology/norse-inspired.json",
+   "names": 327
+  },
+  "Arthurian Legend": {
+   "file": "lists/mythology/arthurian-legend.json",
+   "names": 302
+  },
+  "God": {
+   "file": "lists/mythology/god.json",
+   "names": 680
+  },
+  "Demigod": {
+   "file": "lists/mythology/demigod.json",
+   "names": 71
+  },
+  "Centaur": {
+   "file": "lists/mythology/centaur.json",
+   "names": 112
+  },
+  "Minotaur": {
+   "file": "lists/mythology/minotaur.json",
+   "names": 92
+  },
+  "Cyclops": {
+   "file": "lists/mythology/cyclops.json",
+   "names": 93
+  },
+  "Siren": {
+   "file": "lists/mythology/siren.json",
+   "names": 38
+  },
+  "Phoenix": {
+   "file": "lists/mythology/phoenix.json",
+   "names": 216
+  },
+  "Kitsune": {
+   "file": "lists/mythology/kitsune.json",
+   "names": 106
+  },
+  "Djinn": {
+   "file": "lists/mythology/djinn.json",
+   "names": 42
+  },
+  "Naga": {
+   "file": "lists/mythology/naga.json",
+   "names": 84
+  },
+  "Banshee": {
+   "file": "lists/mythology/banshee.json",
+   "names": 38
+  },
+  "Kraken": {
+   "file": "lists/mythology/kraken.json",
+   "names": 180
+  },
+  "Dryad": {
+   "file": "lists/mythology/dryad.json",
+   "names": 39
+  },
+  "Eastern Dragon": {
+   "file": "lists/mythology/eastern-dragon.json",
+   "names": 99
+  }
+ },
+ "Place": {
+  "Continent": {
+   "file": "lists/place/continent.json",
+   "names": 540
+  },
+  "Country": {
+   "file": "lists/place/country.json",
+   "names": 538
+  },
+  "World": {
+   "file": "lists/place/world.json",
+   "names": 510
+  },
+  "Dimension": {
+   "file": "lists/place/dimension.json",
+   "names": 1068
+  },
+  "Realm": {
+   "file": "lists/place/realm.json",
+   "names": 1176
+  },
+  "Forest": {
+   "file": "lists/place/forest.json",
+   "names": 218
+  },
+  "Mountain": {
+   "file": "lists/place/mountain.json",
+   "names": 218
+  },
+  "Hills": {
+   "file": "lists/place/hills.json",
+   "names": 140
+  },
+  "Valley": {
+   "file": "lists/place/valley.json",
+   "names": 120
+  },
+  "Canyon": {
+   "file": "lists/place/canyon.json",
+   "names": 98
+  },
+  "River": {
+   "file": "lists/place/river.json",
+   "names": 144
+  },
+  "Lake": {
+   "file": "lists/place/lake.json",
+   "names": 88
+  },
+  "Sea": {
+   "file": "lists/place/sea.json",
+   "names": 112
+  },
+  "Coast": {
+   "file": "lists/place/coast.json",
+   "names": 142
+  },
+  "Island": {
+   "file": "lists/place/island.json",
+   "names": 94
+  },
+  "Swamp": {
+   "file": "lists/place/swamp.json",
+   "names": 140
+  },
+  "Desert": {
+   "file": "lists/place/desert.json",
+   "names": 104
+  },
+  "Plains": {
+   "file": "lists/place/plains.json",
+   "names": 93
+  },
+  "Glacier": {
+   "file": "lists/place/glacier.json",
+   "names": 75
+  },
+  "Volcano": {
+   "file": "lists/place/volcano.json",
+   "names": 121
+  },
+  "Cave": {
+   "file": "lists/place/cave.json",
+   "names": 98
+  }
+ },
+ "City": {
+  "Coastal": {
+   "file": "lists/city/coastal.json",
+   "names": 415
+  },
+  "Inland": {
+   "file": "lists/city/inland.json",
+   "names": 467
+  },
+  "Futuristic": {
+   "file": "lists/city/futuristic.json",
+   "names": 468
+  },
+  "Elven": {
+   "file": "lists/city/elven.json",
+   "names": 459
+  },
+  "Dwarven": {
+   "file": "lists/city/dwarven.json",
+   "names": 300
+  },
+  "Orcish": {
+   "file": "lists/city/orcish.json",
+   "names": 180
+  },
+  "Ancient Greek": {
+   "file": "lists/city/ancient-greek.json",
+   "names": 200
+  }
+ },
+ "Faction": {
+  "Guild": {
+   "file": "lists/faction/guild.json",
+   "names": 400
+  },
+  "Rebel": {
+   "file": "lists/faction/rebel.json",
+   "names": 414
+  },
+  "Order": {
+   "file": "lists/faction/order.json",
+   "names": 437
+  }
+ },
+ "Religion": {
+  "Religion": {
+   "file": "lists/religion/religion.json",
+   "names": 136
+  },
+  "Faith": {
+   "file": "lists/religion/faith.json",
+   "names": 280
+  },
+  "Monastic": {
+   "file": "lists/religion/monastic.json",
+   "names": 280
+  }
+ },
+ "Company": {
+  "Industrial": {
+   "file": "lists/company/industrial.json",
+   "names": 396
+  },
+  "Technology": {
+   "file": "lists/company/technology.json",
+   "names": 396
+  }
+ },
+ "Bank": {
+  "Commercial": {
+   "file": "lists/bank/commercial.json",
+   "names": 330
+  },
+  "Cooperative": {
+   "file": "lists/bank/cooperative.json",
+   "names": 228
+  }
+ },
+ "Artifact": {
+  "Relic": {
+   "file": "lists/artifact/relic.json",
+   "names": 572
+  },
+  "Enchanted": {
+   "file": "lists/artifact/enchanted.json",
+   "names": 608
+  },
+  "Elven": {
+   "file": "lists/artifact/elven.json",
+   "names": 180
+  },
+  "Dwarven": {
+   "file": "lists/artifact/dwarven.json",
+   "names": 168
+  },
+  "Orcish": {
+   "file": "lists/artifact/orcish.json",
+   "names": 144
+  }
+ },
+ "Pet": {
+  "Dog": {
+   "file": "lists/pet/dog.json",
+   "names": 90
+  },
+  "Cat": {
+   "file": "lists/pet/cat.json",
+   "names": 86
+  },
+  "Companion": {
+   "file": "lists/pet/companion.json",
+   "names": 74
+  },
+  "Bird": {
+   "file": "lists/pet/bird.json",
+   "names": 74
+  },
+  "Guinea Pig": {
+   "file": "lists/pet/guinea-pig.json",
+   "names": 64
+  },
+  "Rat": {
+   "file": "lists/pet/rat.json",
+   "names": 70
+  },
+  "Mouse": {
+   "file": "lists/pet/mouse.json",
+   "names": 66
+  },
+  "Bunny": {
+   "file": "lists/pet/bunny.json",
+   "names": 67
+  },
+  "Lizard": {
+   "file": "lists/pet/lizard.json",
+   "names": 72
+  }
+ },
+ "Band": {
+  "Rock": {
+   "file": "lists/band/rock.json",
+   "names": 224
+  },
+  "Punk": {
+   "file": "lists/band/punk.json",
+   "names": 224
+  },
+  "Pop": {
+   "file": "lists/band/pop.json",
+   "names": 224
+  },
+  "Alternative": {
+   "file": "lists/band/alternative.json",
+   "names": 224
+  }
+ },
+ "Plant": {
+  "Herb": {
+   "file": "lists/plant/herb.json",
+   "names": 160
+  },
+  "Flower": {
+   "file": "lists/plant/flower.json",
+   "names": 192
+  },
+  "Tree": {
+   "file": "lists/plant/tree.json",
+   "names": 192
+  },
+  "Fungus": {
+   "file": "lists/plant/fungus.json",
+   "names": 160
+  },
+  "Vine": {
+   "file": "lists/plant/vine.json",
+   "names": 128
+  }
+ },
+ "Town": {
+  "Western": {
+   "file": "lists/town/western.json",
+   "names": 348
+  },
+  "Medieval": {
+   "file": "lists/town/medieval.json",
+   "names": 563
+  },
+  "Fantasy": {
+   "file": "lists/town/fantasy.json",
+   "names": 399
+  },
+  "Sci Fi": {
+   "file": "lists/town/sci-fi.json",
+   "names": 219
+  },
+  "Rural": {
+   "file": "lists/town/rural.json",
+   "names": 439
+  },
+  "Coastal": {
+   "file": "lists/town/coastal.json",
+   "names": 360
+  },
+  "Mountainous": {
+   "file": "lists/town/mountainous.json",
+   "names": 286
+  }
+ },
+ "Pathogen": {
+  "Plague": {
+   "file": "lists/pathogen/plague.json",
+   "names": 260
+  },
+  "Virus": {
+   "file": "lists/pathogen/virus.json",
+   "names": 212
+  },
+  "Blight": {
+   "file": "lists/pathogen/blight.json",
+   "names": 112
+  },
+  "Curse": {
+   "file": "lists/pathogen/curse.json",
+   "names": 164
+  },
+  "Parasite": {
+   "file": "lists/pathogen/parasite.json",
+   "names": 128
+  }
+ },
+ "Tavern": {
+  "Fantasy Inn": {
+   "file": "lists/tavern/fantasy-inn.json",
+   "names": 556
+  },
+  "Village Pub": {
+   "file": "lists/tavern/village-pub.json",
+   "names": 141
+  },
+  "Pirate Tavern": {
+   "file": "lists/tavern/pirate-tavern.json",
+   "names": 228
+  },
+  "Dwarven Alehouse": {
+   "file": "lists/tavern/dwarven-alehouse.json",
+   "names": 192
+  },
+  "Western Saloon": {
+   "file": "lists/tavern/western-saloon.json",
+   "names": 70
+  },
+  "Spaceport Bar": {
+   "file": "lists/tavern/spaceport-bar.json",
+   "names": 94
+  }
+ },
+ "Spell": {
+  "Fire": {
+   "file": "lists/spell/fire.json",
+   "names": 174
+  },
+  "Frost": {
+   "file": "lists/spell/frost.json",
+   "names": 174
+  },
+  "Storm": {
+   "file": "lists/spell/storm.json",
+   "names": 145
+  },
+  "Healing": {
+   "file": "lists/spell/healing.json",
+   "names": 174
+  },
+  "Shadow": {
+   "file": "lists/spell/shadow.json",
+   "names": 169
+  },
+  "Illusion": {
+   "file": "lists/spell/illusion.json",
+   "names": 169
+  },
+  "Divination": {
+   "file": "lists/spell/divination.json",
+   "names": 174
+  },
+  "Warding": {
+   "file": "lists/spell/warding.json",
+   "names": 169
+  },
+  "Necromancy": {
+   "file": "lists/spell/necromancy.json",
+   "names": 169
+  },
+  "Nature": {
+   "file": "lists/spell/nature.json",
+   "names": 169
+  }
+ },
+ "Monster": {
+  "Swamp": {
+   "file": "lists/monster/swamp.json",
+   "names": 144
+  },
+  "Cave": {
+   "file": "lists/monster/cave.json",
+   "names": 144
+  },
+  "Forest": {
+   "file": "lists/monster/forest.json",
+   "names": 144
+  },
+  "Sea": {
+   "file": "lists/monster/sea.json",
+   "names": 144
+  },
+  "Mountain": {
+   "file": "lists/monster/mountain.json",
+   "names": 144
+  },
+  "Undead": {
+   "file": "lists/monster/undead.json",
+   "names": 144
+  },
+  "Eldritch": {
+   "file": "lists/monster/eldritch.json",
+   "names": 144
+  },
+  "Desert": {
+   "file": "lists/monster/desert.json",
+   "names": 144
+  },
+  "Sky": {
+   "file": "lists/monster/sky.json",
+   "names": 144
+  }
+ },
+ "Caster": {
+  "Pyromancer": {
+   "file": "lists/caster/pyromancer.json",
+   "names": 124
+  },
+  "Cryomancer": {
+   "file": "lists/caster/cryomancer.json",
+   "names": 124
+  },
+  "Stormcaller": {
+   "file": "lists/caster/stormcaller.json",
+   "names": 124
+  },
+  "Healer": {
+   "file": "lists/caster/healer.json",
+   "names": 124
+  },
+  "Shadowmancer": {
+   "file": "lists/caster/shadowmancer.json",
+   "names": 124
+  },
+  "Illusionist": {
+   "file": "lists/caster/illusionist.json",
+   "names": 124
+  },
+  "Seer": {
+   "file": "lists/caster/seer.json",
+   "names": 124
+  },
+  "Warden": {
+   "file": "lists/caster/warden.json",
+   "names": 124
+  },
+  "Necromancer": {
+   "file": "lists/caster/necromancer.json",
+   "names": 124
+  },
+  "Druid": {
+   "file": "lists/caster/druid.json",
+   "names": 124
+  }
+ },
+ "Government": {
+  "Monarchy": {
+   "file": "lists/government/monarchy.json",
+   "names": 700
+  },
+  "Republic": {
+   "file": "lists/government/republic.json",
+   "names": 700
+  },
+  "Dictatorship": {
+   "file": "lists/government/dictatorship.json",
+   "names": 700
+  },
+  "Theocracy": {
+   "file": "lists/government/theocracy.json",
+   "names": 700
+  },
+  "Oligarchy": {
+   "file": "lists/government/oligarchy.json",
+   "names": 700
+  },
+  "Collective": {
+   "file": "lists/government/collective.json",
+   "names": 700
+  },
+  "Federation": {
+   "file": "lists/government/federation.json",
+   "names": 700
+  },
+  "Magical": {
+   "file": "lists/government/magical.json",
+   "names": 700
+  },
+  "Star": {
+   "file": "lists/government/star.json",
+   "names": 700
+  },
+  "Strange": {
+   "file": "lists/government/strange.json",
+   "names": 700
+  }
+ }
+}

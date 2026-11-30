@@ -5,6 +5,12 @@ they are needed, so the app itself stays small. Everything here is plain data (J
 
 ## What is here
 
+- `lists/` — every other category's names, one file each: `lists/<section>/<category>.json` (for example
+  `lists/fantasy/elf.json`). A file holds the category's lists (`male`, `female`, `last`, `titles` and so on), the
+  word sets some names are built from (`parts`, `themes`: `{left, right, joiner}`), its naming `note`, and for some
+  the Fragment Engine's syllables (`profile`). `lists/index.json` lists every file and how many names it holds;
+  `lists/cover.json` is a handful of ready-made names for the app's cover, and `lists/government-words.json` the
+  words the government stories invent places and coined types of government from.
 - `real/` — one file per country or people, with lists of given names and family names:
   `male`, `female`, `last`, `maleLast`, `femaleLast` (whichever apply), and `note`, a short note on how names
   work there. `real/index.json` lists every file and how many names it holds.
@@ -22,6 +28,8 @@ they are needed, so the app itself stays small. Everything here is plain data (J
   things appear, change and go away; `still` is the version shown with Reduce motion. The app plays them back and
   refuses anything that is not plain drawing (no scripts, event handlers or outside addresses; pictures only as
   embedded webp or png). `scenes/scenes.css` holds the style rules only the scenes use.
+- `source/names/` — the hand-edited name files every category in `lists/` is built from (the file to edit when adding
+  or changing a category).
 - `source/` — the raw lists the files in `real/` are built from (before they are merged and corrected), in
   `source/forge/` the hand-written Fable Forge story files that `forge/text.json` is taken from, and in
   `source/scenes/` the scenes' original drawing code, which the recordings were made from (the app never loads it).
@@ -46,7 +54,8 @@ These are lists of common names, not information about any particular person.
 
 ## Updating
 
-The files in `real/` are made by the app's build script (`tools/build-lazy.js` in the Wabbajack app's repository),
-which reads `source/`, applies the app's corrections and writes one JSON file per country. The Forge's phrase lists are
+The files in `lists/` and `real/` are made by the build script (`tools/build-lazy.js` on the Wabbajack app repository's
+`test-scripts` branch), which reads `source/`, builds every list the way the app used to when it opened, applies the
+app's corrections and writes one JSON file per category. The Forge's phrase lists are
 edited in `source/forge/` and split out by `tools/build-forge-text.js`. After a rebuild, commit and push here, then
 point the app at the new commit.
