@@ -479,6 +479,44 @@ There are whispers that the guildmaster, {who}, is not who they seem`,
 Their oldest member is ninety-seven, and still the best of them
 Their greatest secret is so well kept that even some members do not know it
 To this day, no one in {city} will buy from anyone else`},
+    Technology: {
+      start: `{lead} began {ago} in a garage, with two friends, one laptop and a lot of instant noodles
+{lead} were founded by {who}, who dropped out of university to build the first prototype
+{lead} started as a small lab spun out of a research project nobody else believed in
+{lead} grew from a single app into a company that runs half the city's screens`,
+      core: `Their offices have slides, free snacks and very long working hours
+They release a new device every autumn, and the queues start the night before
+Their software quietly runs inside millions of homes, cars and fridges
+They hire the brightest graduates and lose them to rivals within two years`,
+      mark: `Their logo is a {colour} {emblem}, recognised everywhere
+Their slogan is “{motto}”
+Every product ships in a {colour} box that people keep long after the device is gone`,
+      trouble: `A data leak {ago} still haunts them in every interview
+Regulators in {city} are asking awkward questions about their algorithms
+Their founder, {who}, has started posting things the board would rather they didn't`,
+      end: `Their next product is a secret, and everyone has a theory about it
+Some say their AI already knows what you will buy next
+Their old headquarters is now a museum, and the queue is longer than for the art
+They are worth more than some countries, and act like it`},
+    Industrial: {
+      start: `{lead} began {ago} as a single forge on the edge of {city}
+{lead} were founded by {who}, who borrowed every penny and bet it on steel
+{lead} built the railways, the bridges and the cranes of {city}, one rivet at a time
+{lead} grew from a family workshop into a works that never sleeps`,
+      core: `Their furnaces have not gone cold in {years} generations
+Whole towns grew up around their factories, with their name on the school and the clock
+They make the parts that hold other people's machines together
+The night shift and the day shift wave to each other at the gates`,
+      mark: `Their trademark is a {colour} {emblem} stamped into every beam
+Their motto is “{motto}”
+Their trucks are painted {colour}, and you see them on every motorway`,
+      trouble: `A strike {ago} nearly broke them, and the scars still show
+The river below their works has turned a colour nobody likes to talk about
+Cheaper rivals are undercutting them, and {who} refuses to change`,
+      end: `Their oldest machine still runs, and nobody dares switch it off
+The city would look very different without them
+Every apprentice gets a pair of boots and a lifetime of stories
+They plan to last another hundred years, whatever happens`},
     'Goblin Clan': {
       start: `{lead} crept out of the deep tunnels {ago}, following the smell of {city}'s bakeries
 {lead} were founded when a goblin called {who} stole a crown and refused to give it back

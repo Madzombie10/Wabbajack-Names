@@ -933,6 +933,16 @@
         "The birds have started flying in perfect circles.",
         "Everyone has the same dream, every night, and nobody mentions it.",
         "Clocks run a little fast, and nobody can say why."
+      ],
+      "tense": [
+        "Everyone is waiting for something to break.",
+        "Every knock at the door makes people jump.",
+        "Promises are being made that nobody intends to keep."
+      ],
+      "cosy": [
+        "Neighbours still share bread and gossip over the fence.",
+        "Fires are lit early, and everyone has somewhere warm to be.",
+        "Small kindnesses keep the place going."
       ]
     },
     "worlds": {
@@ -1043,7 +1053,8 @@
           "The radio tower on the hill is sending a signal, every night at nine.",
           "One of the old bunkers is still sealed, and still full."
         ],
-        "scene": "pyre"
+        "scene": "pyre",
+        "keywords": "apocalypse zombie zombies wasteland nuclear plague collapse ruins survivors fallout"
       },
       "fantasy": {
         "label": "Fantasy kingdom",
@@ -1163,7 +1174,8 @@
           "The queen's advisor is not human.",
           "There is a door in the castle cellars that was not there last year."
         ],
-        "scene": "kingdoms"
+        "scene": "kingdoms",
+        "keywords": "fantasy kingdom magic dragon dragons castle knight elf elves wizard medieval"
       },
       "cyberpunk": {
         "label": "Cyberpunk city",
@@ -1275,7 +1287,8 @@
           "The company's founder never died; they uploaded.",
           "The old subway still runs, at night, with no driver."
         ],
-        "scene": "neon"
+        "scene": "neon",
+        "keywords": "cyberpunk neon hacker corporate corporation robot robots android future dystopia"
       },
       "space": {
         "label": "Space colony",
@@ -1383,7 +1396,8 @@
           "The colony director has a ship hidden in reserve.",
           "The planet had visitors before, long ago."
         ],
-        "scene": "warp"
+        "scene": "warp",
+        "keywords": "space planet colony ship starship alien aliens star stars moon orbit"
       },
       "town": {
         "label": "Small town",
@@ -1495,7 +1509,8 @@
           "The old mill is not as empty as it looks.",
           "Someone has been leaving flowers on a grave with no name."
         ],
-        "scene": "rivertown"
+        "scene": "rivertown",
+        "keywords": "town village small modern suburb city ordinary seaside"
       },
       "haunted": {
         "label": "Haunted",
@@ -1611,7 +1626,8 @@
           "There is a room in the inn that is never rented out.",
           "The ghost is trying to warn the village about something."
         ],
-        "scene": "moor"
+        "scene": "moor",
+        "keywords": "haunted ghost ghosts horror manor curse spooky witch gothic"
       }
     },
     "clock": [
@@ -1621,7 +1637,57 @@
       "It gets worse every night.",
       "There is a year, perhaps less.",
       "It could happen any day now."
-    ]
+    ],
+    "focus": {
+      "survival": [
+        "Supplies run out, and the nearest help is three days away.",
+        "A storm traps everyone in one building for a week.",
+        "Someone is stealing from the shared stores.",
+        "The only safe route is through enemy ground.",
+        "A sickness spreads, and the cure is in the wrong hands.",
+        "Winter comes early, and nobody is ready."
+      ],
+      "mystery": [
+        "A body is found in a locked room, and the key is still inside.",
+        "Someone has been leaving the same symbol on every door.",
+        "A trusted friend vanishes, leaving a coded letter behind.",
+        "An old photograph shows a face that has not aged.",
+        "Every clock in town stops at the same minute.",
+        "The only witness lies, and nobody can work out why."
+      ],
+      "politics": [
+        "An election is coming, and both candidates have something to hide.",
+        "A treaty will be signed at dawn, unless someone stops it.",
+        "The leader is ill, and three people want to replace them.",
+        "A rumour of betrayal splits the council in two.",
+        "A powerful family offers support, at a price.",
+        "Someone is buying votes with something stranger than money."
+      ],
+      "adventure": [
+        "A map turns up showing somewhere that should not exist.",
+        "A reward is offered for a journey nobody has survived.",
+        "A stranger hires a guide, and will not say where to.",
+        "A ship is leaving tonight, with one empty place on board.",
+        "The way home is closed, and the long road is the only choice.",
+        "An old legend turns out to be directions."
+      ],
+      "romance": [
+        "Two rivals are forced to work together, and stop hating it.",
+        "A letter is delivered twenty years late.",
+        "An arranged match goes wrong in the best possible way.",
+        "Someone returns after years away, and nothing is quite the same.",
+        "A secret admirer leaves gifts that are a little too knowing.",
+        "A festival night changes everything between two old friends."
+      ],
+      "horror": [
+        "Something is moving under the floorboards.",
+        "The new neighbours never seem to sleep.",
+        "A voice on the radio calls people by name.",
+        "The children have started drawing the same tall figure.",
+        "A door appears in a wall that was solid yesterday.",
+        "Everyone who reads the old diary dreams of the same house."
+      ]
+    }
   },
   "sparks": {
     "creature": {
@@ -3998,6 +4064,129 @@
               "A sealed bunker opens, and the people inside think it is still before.",
               "Strangers arrive with clean water and no explanation.",
               "The anniversary is coming, and something is planned."
+            ]
+          ]
+        }
+      ]
+    },
+    "company": {
+      "noun": "Company",
+      "emblem": "banner",
+      "roman": [
+        "I",
+        "X",
+        "XX",
+        "L",
+        "C"
+      ],
+      "quotes": [
+        "Move fast, apologise later.",
+        "Their products are everywhere, and so are their lawyers.",
+        "The coffee is free; the hours are not.",
+        "Every quarter is the most important quarter ever.",
+        "They promise to change the world, one update at a time.",
+        "Built to last, and priced like it."
+      ],
+      "rows": [
+        [
+          "Founded",
+          [
+            "{num:2-120} years ago",
+            "in a garage, obviously",
+            "after a split from a bigger company",
+            "by accident, as a side project"
+          ]
+        ],
+        [
+          "Staff",
+          [
+            "about {num:12-900}",
+            "about {num:2-90} thousand worldwide",
+            "a few dozen, and a very busy founder",
+            "more contractors than employees"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "makes",
+          "label": "What they make",
+          "parts": [
+            [
+              "Phones, laptops and a smart speaker that is always listening.",
+              "Software that runs banks, hospitals and traffic lights.",
+              "Steel, cables and the girders of half the city.",
+              "Electric cars that are always nearly ready.",
+              "Satellites, and the rockets to launch them.",
+              "The chips inside everyone else’s devices.",
+              "Robots for warehouses, farms and, soon, homes."
+            ]
+          ]
+        },
+        {
+          "key": "leads",
+          "label": "Who runs it",
+          "parts": [
+            [
+              "{person}, a founder who still wears the same hoodie every day.",
+              "{person}, a chief executive brought in to clean up a mess.",
+              "{person}, who inherited the company and is learning on the job.",
+              "A board of investors who rarely agree, and {person}, who gets the blame.",
+              "{person}, famous for long emails sent at three in the morning."
+            ]
+          ]
+        },
+        {
+          "key": "culture",
+          "label": "Inside",
+          "parts": [
+            [
+              "Open-plan offices, endless meetings and a slide nobody uses.",
+              "A strict dress code, strict hours and an excellent pension.",
+              "Everyone is on first-name terms, including the security robots.",
+              "Loyal staff, old machines and a canteen famous for its pies.",
+              "Remote work, time zones and a chat channel that never sleeps."
+            ]
+          ]
+        },
+        {
+          "key": "rival",
+          "label": "Rivals",
+          "parts": [
+            [
+              "A bigger company that copies everything they do, a year later.",
+              "A start-up run by their own former engineers.",
+              "An old competitor they have been suing for a decade.",
+              "A foreign giant that sells the same thing for half the price."
+            ]
+          ]
+        },
+        {
+          "key": "scandal",
+          "label": "The scandal",
+          "secret": true,
+          "parts": [
+            [
+              "Their bestselling product records more than anyone was told.",
+              "The founder’s first invention was stolen from a friend.",
+              "The accounts do not add up, and one accountant has noticed.",
+              "A factory overseas is not what the brochures say.",
+              "Their AI made a decision nobody can explain, and covered it up."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A whistleblower contacts a journalist with one encrypted file.",
+              "Their new product launch goes horribly, publicly wrong.",
+              "A hostile takeover bid arrives on a Friday afternoon.",
+              "The founder disappears the day before the shareholders’ meeting.",
+              "An old prototype turns up at a car boot sale, and it still works.",
+              "Their servers go down, and half the city stops."
             ]
           ]
         }
