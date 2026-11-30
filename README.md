@@ -63,3 +63,4 @@ The files in `lists/` and `real/` are made by the build script (`tools/build-laz
 app's corrections and writes one JSON file per category. The Forge's phrase lists are
 edited in `source/forge/` and split out by `tools/build-forge-text.js`. After a rebuild, commit and push here, then
 point the app at the new commit.
+- `world/text.json`: the words around the names in the app's World maker (peoples, ruler titles, what realms are known for, reasons for wars, alliances, trade and rivalries).
