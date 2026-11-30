@@ -21,7 +21,9 @@ const FORGE = (() => {
     const genders = ['male', 'female'].filter(g => e[g]?.length);
     if (!genders.length) return null;
     const g = pick(genders), given = pick(e[g]), last = e[g + 'Last'] || e.last;
-    return last?.length && !e.keepGiven ? `${given} ${pick(last)}` : given;
+    // Never "Salem Salem": a family name that is the same as the given name is drawn again.
+    let fam = last?.length ? pick(last) : ''; for (let i = 0; i < 6 && fam === given; i++) fam = pick(last);
+    return last?.length && !e.keepGiven ? `${given} ${fam}` : given;
   };
   // How a story refers back to someone: "Valander", but "the Dragon" for The Dragon of the North, and the first real word of "🐉 Sparky".
   const firstName = n => { const the = /^the /i.test(n), words = n.replace(/^(The|A) /i, '').split(/[ ,]+/).filter(w => /\p{L}/u.test(w)); return (the ? 'the ' : '') + (words[0] || n); };

@@ -80,3 +80,12 @@ origin(real,'United Kingdom','Across Britain and Northern Ireland, surnames grew
 origin(real,'Vatican City','Vatican residents bring family names from their countries of origin. Popes follow a separate tradition of choosing a regnal name, often in honour of a predecessor or saint.');
 origin(real,'Vietnam','Vietnamese custom places the family name first. Centuries of Chinese literary influence left Sino-Vietnamese elements in names, alongside words drawn from Vietnamese itself.');
 }
+// Names filed under the wrong gender in the source lists (a man's name among women's, or the reverse), taken out.
+// Only clear cases: names used for one gender almost everywhere else. Names that really are used for both here stay.
+{
+  const real = catalog['Real Names'], WRONG = {
+    Nigeria: {female: ['Joshua']}, Cameroon: {female: ['Joseph']}, Ghana: {male: ['Emma']}, Denmark: {female: ['Max']},
+    Irish: {female: ['Tommy']}, Uganda: {male: ['Vicky', 'Grace'], female: ['Oliver']}, 'South Africa': {female: ['Marcel', 'René']},
+    Cuba: {male: ['Lourdes']}, 'New Zealand': {female: ['Shane']}, Lebanon: {female: ['Ray']}, Israel: {female: ['Adel']}};
+  for (const [key, by] of Object.entries(WRONG)) for (const [g, names] of Object.entries(by)) if (real[key]?.[g]) real[key][g] = real[key][g].filter(n => !names.includes(n));
+}
