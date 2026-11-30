@@ -413,7 +413,35 @@ who sleeps beneath the jade mountain
 in a palace at the bottom of the river`,
       look: `long and serpentine, with scales like jade and a beard of silver
 cloud-white and whiskered, with a pearl held in one claw
-deep blue and wingless, flowing through the sky like water`}
+deep blue and wingless, flowing through the sky like water`},
+    Viking: {role: `a sea-raider turned trader
+a shipwright who builds the fastest longships in the north
+a farmer who goes raiding every summer
+a skald who sings of other people's battles
+a jarl's steersman
+a trader who has sailed as far as the silver markets of the east
+a blacksmith famous for pattern-welded swords
+a lawspeaker who knows every law by heart`, home: `from a longhouse at the head of a fjord
+of a farmstead where the mountains meet the sea
+from an island of fishermen and storms
+from the market town by the river mouth`,
+      look: `broad and weathered, with a braided beard and silver arm-rings
+tall and lean, in a cloak pinned with a bronze brooch
+red-cheeked and loud, with salt in their hair
+grey-eyed and quiet, with a tattooed forearm and a sea-chest full of stories`},
+    Shieldmaiden: {role: `a shieldmaiden who has stood in a dozen shield walls
+a shieldmaiden turned jarl's champion
+a shieldmaiden who leads her own crew
+a shieldmaiden sworn to guard the king's hall
+a shieldmaiden famous for her spear
+a shieldmaiden who sailed west and came back with a ship of her own`, home: `from a farmstead high above the fjord
+of a hall where the women train with the men
+from a coastal village that has never been raided twice
+from the snowy uplands, where even the children can sail`,
+      look: `tall and fierce, with braided hair and a painted linden shield
+broad-shouldered and scarred, with a grin that makes raiders think twice
+calm and sharp-eyed, with a spear that never leaves her side
+weather-worn, with silver rings braided into her hair`}
   };
 
   const P = {

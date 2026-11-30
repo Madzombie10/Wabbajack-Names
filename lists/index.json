@@ -207,6 +207,14 @@
   "Eastern Dragon": {
    "file": "lists/mythology/eastern-dragon.json",
    "names": 99
+  },
+  "Viking": {
+   "file": "lists/mythology/viking.json",
+   "names": 144
+  },
+  "Shieldmaiden": {
+   "file": "lists/mythology/shieldmaiden.json",
+   "names": 64
   }
  },
  "Place": {
@@ -448,6 +456,14 @@
   },
   "Alternative": {
    "file": "lists/band/alternative.json",
+   "names": 224
+  },
+  "Synthwave": {
+   "file": "lists/band/synthwave.json",
+   "names": 400
+  },
+  "Metal": {
+   "file": "lists/band/metal.json",
    "names": 224
   }
  },
@@ -713,6 +729,32 @@
   "Strange": {
    "file": "lists/government/strange.json",
    "names": 700
+  }
+ },
+ "Sport": {
+  "Soccer": {
+   "file": "lists/sport/soccer.json",
+   "names": 600
+  },
+  "American Football": {
+   "file": "lists/sport/american-football.json",
+   "names": 432
+  },
+  "Basketball": {
+   "file": "lists/sport/basketball.json",
+   "names": 432
+  },
+  "Baseball": {
+   "file": "lists/sport/baseball.json",
+   "names": 384
+  },
+  "Ice Hockey": {
+   "file": "lists/sport/ice-hockey.json",
+   "names": 384
+  },
+  "Rugby": {
+   "file": "lists/sport/rugby.json",
+   "names": 296
   }
  }
 }

@@ -647,7 +647,119 @@ Their fans leave {colour} flowers at the stage door`,
       trouble: `Their singer once disappeared for a year to live in a lighthouse`,
       end: `They have never played the same setlist twice
 They only tour in winter
-Their next album is rumoured to be recorded entirely underwater`}
+Their next album is rumoured to be recorded entirely underwater`},
+    Synthwave: {
+      start: `{name} began as one person, a second-hand synthesizer and a bedroom full of old video tapes
+{name} make music for driving through a city at night that only exists in the 1980s
+{name} started by scoring imaginary films about {t.noun}`,
+      core: `Every song sounds like a sunset seen through a car windscreen
+Their tracks are long, slow-building and full of glittering synthesizers
+Their songs are about {t.noun}, neon signs and the last train home`,
+      mark: `They only release their music on cassette, then everywhere else a week later
+Their album covers are always a {colour} sunset over a grid
+They play live in sunglasses, whatever the time of day`,
+      trouble: `Their best synthesizer is older than the whole band and breaks down at every gig`,
+      end: `Fans say their music sounds better after midnight
+Their concerts end with every light in the room turned {colour}
+Their next album is about a road trip that never ends`},
+    Metal: {
+      start: `{name} formed in a freezing rehearsal room with walls lined with egg boxes
+{name} play heavy, crushing songs about {t.noun} and the end of the world
+{name} began as a school band and simply never turned the volume down`,
+      core: `Their guitars are tuned so low the windows rattle
+Their songs are long, thunderous and about {t.noun}
+Their drummer is said to have worn out eleven bass drum pedals`,
+      mark: `Their logo is so spiky that nobody can read it
+Their stage show has more fire than some volcanoes
+Their fans travel to every show in battered {colour} jackets covered in patches`,
+      trouble: `Their singer lost their voice for a whole tour and they played it all as instrumentals`,
+      end: `Off stage they are known for being extremely gentle and fond of gardening
+They once played a show in a thunderstorm and the crowd swore the band made it
+Their next album is a double, about {t.noun}, and three years late`},
+    Soccer: {
+      start: `{name} were founded by the workers of the town's mill, who wanted something to do on Saturdays
+{name} began in a pub back room, with a borrowed ball and a set of {colour} shirts
+{name} were formed when two rival clubs merged, and their fans still argue about it`,
+      core: `They have played in {colour} shirts since their very first match
+Their ground is small, loud and tucked behind the railway station
+They are famous for scrappy, never-give-up football and late goals`,
+      mark: `Their crest is a {colour} {emblem}
+Their supporters sing the same song, word for word, every match for a hundred years
+They once knocked a much bigger club out of the cup, and the town still talks about it`,
+      trouble: `They have been promoted and relegated so often their fans have stopped counting`,
+      end: `Their oldest supporter has not missed a home match in sixty years
+Every season starts with the whole town sure this is their year
+The club cat has a season ticket`},
+    'American Football': {
+      start: `{name} were founded by a group of factory workers who played on Sunday afternoons
+{name} began as a college team that never wanted to stop playing
+{name} rose from a small-town team to the biggest show in the region`,
+      core: `They are known for a fierce defence and a quarterback who never panics
+Their stadium is packed every game, whatever the weather
+They play hard-running, old-fashioned football and are proud of it`,
+      mark: `Their helmets carry a {colour} {emblem}
+Their marching band is almost as famous as the team
+Their fans tailgate for hours before every home game`,
+      trouble: `They lost a championship game on the last play, and the town has never quite forgiven the referee`,
+      end: `Every home game ends with the whole stadium singing the team song
+Their oldest rivalry is with the team from the next town over
+Their mascot once ran the wrong way with the ball, and the crowd loved it`},
+    Basketball: {
+      start: `{name} began on an outdoor court with no nets and a lot of ambition
+{name} were founded by a coach who wanted a team that never stopped running
+{name} grew from a youth programme into the pride of the town`,
+      core: `They play fast, with quick passes and lots of three-pointers
+Their arena is small and so loud the floor shakes
+They are famous for comebacks in the final minute`,
+      mark: `Their jerseys are {colour} with a bold {emblem} on the front
+Their halftime show is a fan favourite of its own
+Their best shooter practises five hundred shots a day`,
+      trouble: `They once lost a game when the scoreboard broke and nobody could agree on the score`,
+      end: `Kids from all over the town wear their jerseys to school
+Their oldest rivalry has gone on so long nobody remembers how it started
+Every season ends with a free game for the fans on the old outdoor court`},
+    Baseball: {
+      start: `{name} began as a team of farmhands playing on a field behind the grain store
+{name} are a small-town club with a big, loud following
+{name} were founded by a local brewer who wanted a team to cheer for`,
+      core: `Their ballpark has a wooden grandstand and the best hot dogs in the league
+They play long, lazy summer games that everyone in town comes to watch
+Their fans keep score by hand, in pencil, in their own notebooks`,
+      mark: `Their caps carry a {colour} {emblem}
+Their mascot is a giant, slightly alarming version of their team animal
+They have a night when fans can bring their dogs to the game`,
+      trouble: `A home run once broke the window of the mayor's car, and the club is still paying for it`,
+      end: `Every game ends with fireworks, win or lose
+The seventh-inning song has been the same for seventy years
+Their oldest bat is kept in a glass case at the ticket office`},
+    'Ice Hockey': {
+      start: `{name} began on a frozen lake, with goals made of old crates
+{name} were founded by a group of miners who played after their shifts
+{name} are the pride of a town where winter lasts half the year`,
+      core: `They play fast, hard-hitting hockey and never stop skating
+Their rink is freezing, loud and always full
+They are famous for a goaltender who seems to stop everything`,
+      mark: `Their jerseys are {colour}, with a bold {emblem} on the chest
+Their fans throw soft toys onto the ice for charity every winter
+Their organist knows a tune for every moment of the game`,
+      trouble: `The rink's old ice machine broke down in the middle of a playoff game`,
+      end: `Every home win ends with the players saluting the fans with their sticks
+Their oldest rivalry is with the team from across the lake
+Kids learn to skate on the pond behind the arena, dreaming of the big rink`},
+    Rugby: {
+      start: `{name} were founded by a group of teachers and farmers, who played every Saturday in all weathers
+{name} began as an old school club and grew into the strongest team in the county
+{name} have played on the same muddy field for more than a hundred years`,
+      core: `They are known for a powerful scrum and a never-say-die spirit
+Their clubhouse is famous for its warm fire and its terrible singing
+They play hard on the field and are friends with everyone afterwards`,
+      mark: `Their shirts are hooped in {colour}, as they have been since the first season
+Their emblem is a {colour} {emblem}
+Their supporters bring flasks of soup to every winter match`,
+      trouble: `They once played a whole match in fog so thick the crowd could not see the ball`,
+      end: `After every match, both teams share a meal in the clubhouse
+The club's oldest member still helps paint the lines on the pitch
+Their end-of-season dinner is the loudest night of the year`}
   };
   const GROUP_WORDS = {
     who: () => nameFrom('Real Names', ['American', 'Irish', 'Australian', 'Italy', 'Germany', 'France', 'Spain']),
