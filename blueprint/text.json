@@ -1,0 +1,128 @@
+{
+  "character": {
+    "callings": ["a ferry captain", "a night-shift nurse", "a locksmith", "a travelling musician", "a retired detective", "a baker", "a museum guard", "a mountain guide", "a translator", "a stage magician", "a beekeeper", "a lighthouse keeper", "a courier", "a tattoo artist", "a schoolteacher", "a mechanic", "a florist", "a radio host", "a botanist", "a chef", "a carpenter", "a librarian", "a pilot", "a fisherman's widow who took over the boat", "a forger of old paintings", "a wedding photographer", "a cartographer", "a hotel concierge", "a street artist", "a vet", "a stunt rider", "a jeweller", "a gardener at a great house", "a former soldier", "a bookseller", "a tailor", "a firefighter", "a fortune teller", "a professional gambler", "a deep-sea diver"],
+    "origin": ["a fishing town on the coast", "the busiest street in the capital", "a village that is barely on the map", "a farm at the end of a long dirt road", "a flat above a noisy market", "an old house full of brothers and sisters", "a mountain town where the winters last half the year", "a river port that has seen better days", "a quiet suburb where nothing ever happened, until it did", "a family of travelling performers"],
+    "quirk": ["knows every lighthouse on the coast by its blink", "has never once been late, for anything", "keeps a notebook of every stranger's name", "can fix almost anything with string and patience", "talks to plants, and the plants seem to listen", "hums the same old song when nervous", "collects keys to doors that no longer exist", "remembers every face, but never a birthday", "makes the best tea anyone has tasted, and will not say how", "can read a person's mood from the way they walk in", "never sits with {their} back to a door", "tells terrible jokes on purpose", "sleeps four hours a night and seems fine", "carries a pocket watch that stopped years ago", "is unfailingly polite to everyone, especially enemies", "gives away money as fast as it arrives"],
+    "wants": ["to buy back the boat {their} family lost in a card game", "to find the sister who left without a word ten years ago", "to open a little place of {their} own, with {their} name over the door", "to be forgiven by one particular person", "to see the sea from the other side", "to win, just once, against the rival who always wins", "to finish the book {their} father started", "to prove {their} old teacher wrong", "a quiet life, which keeps not happening", "to pay off a debt that is not really money", "to find out who sends {them} a postcard every year with no name on it", "to be remembered for something good", "to get {their} family's land back", "to learn the truth about the night of the fire", "to fall in love and mean it this time", "to make one perfect thing before the end", "to leave this town and never look back", "to keep a promise made to someone long gone"],
+    "flaw": ["never asks for help, even with the water up to {their} knees", "cannot resist a bet", "tells small lies out of habit, then has to remember them", "trusts the wrong people, again and again", "holds grudges like treasures", "says yes to everything, then cannot keep up", "is far too proud to say sorry", "runs away when things get serious", "is jealous, and knows it, and hates it", "spends every penny the moment it arrives", "always has to be right", "cannot keep a secret if the story is good enough", "forgets the people who matter, working too hard", "turns reckless the moment boredom sets in", "takes everything personally", "hides from feelings behind jokes"],
+    "secret": ["the parcels on {their} night run are letters, not cargo, and {they} opened every one", "{they} once took the blame for a crime a friend committed", "{their} famous family recipe was stolen from a stranger", "{their} papers belong to somebody else", "there is a grown child nobody knows about, living two towns away", "{they} saw something on the night of the fire, and never told", "the money everyone thinks was lost is under {their} floorboards", "the anonymous letters in the local paper, which everyone loves, are {their} work", "{they} fell for {their} oldest rival years ago, and never said a word", "{they} lost {their} nerve once, at the worst possible moment, and someone else paid for it", "{they} learned a whole language in secret, just to read one old letter", "{their} real family is the most hated one in town", "{they} once won a fortune, and gave every penny away without telling anyone", "the scar on {their} hand was no accident"],
+    "hook": ["A stranger arrives asking for {them} by a name from long ago.", "Someone leaves a suitcase with {them} and never comes back for it.", "An old rival offers exactly what {they} always wanted, at a price.", "A letter arrives, twenty years late.", "The one person who knows {their} secret moves in next door.", "A job turns up that pays far too well to be honest.", "{Their} oldest friend asks for a favour {they} cannot refuse.", "A storm strands a dozen strangers under {their} roof for the night.", "{Their} own name turns up in a very old book.", "Someone is following {them}, badly.", "A competition is announced, and the prize is the one thing {they} always wanted.", "A child's drawing shows {them} somewhere {they} never went.", "The police arrive with a photograph and a question.", "A dying neighbour leaves {them} a key, and no explanation."]
+  },
+  "scenario": {
+    "when": {"begins": "The Day of", "month": "A Month After", "years": "Five Years After", "generation": "A Generation After"},
+    "mood": {
+      "hopeful": ["Against the odds, people are planting gardens again.", "Strangers help each other more than anyone expected.", "There is music in the evenings again."],
+      "grim": ["Trust is the rarest thing left.", "Every winter takes more than the last.", "Nobody talks about the people who did not make it."],
+      "strange": ["The birds have started flying in perfect circles.", "Everyone has the same dream, every night, and nobody mentions it.", "Clocks run a little fast, and nobody can say why."]
+    },
+    "worlds": {
+      "apocalypse": {
+        "label": "After the apocalypse",
+        "now": {
+          "begins": ["The sky turns the colour of rust, and every radio goes quiet at once.", "The power fails everywhere at the same moment, and the sirens start.", "The sea pulls back from the shore and does not come back."],
+          "month": ["The shops are empty, the roads are blocked, and the first camps are forming on the hills.", "Survivors are learning which neighbours they can trust.", "The rain has not stopped for thirty days."],
+          "years": ["The sky has cleared, the first real harvest is in, and the towns along the old canal are trading again.", "The cities are empty, but the villages are full, and every one has its own rules.", "Roads are being cleared, one mile at a time."],
+          "generation": ["A new generation has grown up with no memory of the old world, and thinks the ruins are castles.", "The survivors' children run things now, and the old stories are becoming legends.", "Trading towns have become small kingdoms."]
+        },
+        "power": ["{faction} keep the lights on, and want a say in everything because of it.", "{faction} control the only clean water for a hundred miles.", "{faction} run the markets, and take a cut of every trade.", "{faction} promise safety to anyone who joins them."],
+        "factions": [["Religion", "Cult"], ["Faction", "Rebel"], ["Faction", "Guild"]],
+        "place": ["{town}, a market town built inside a stranded cruise ship.", "{town}, a walled village made of shipping containers.", "{town}, a farming settlement in the grounds of an old stadium.", "{town}, a trading post on the last working bridge over the river."],
+        "towns": [["Town", "Western"], ["Town", "Rural"], ["Town", "Coastal"]],
+        "danger": ["The old reservoir is cracking, and nobody alive knows how to fix a dam.", "Raiders have started using the old motorway.", "A sickness is spreading through the livestock.", "The winter stores will not last until spring.", "Something lives in the old underground, and it is getting bolder."],
+        "meet": ["a radio operator who swears to have heard a voice from across the sea", "a former teacher who runs the only school for fifty miles", "a scavenger who knows every ruin by name", "a doctor who learned everything from one old book", "a trader with a cart full of things nobody has seen in years"],
+        "people": [["Real Names", null]],
+        "hooks": ["A caravan arrives with seeds nobody has seen before.", "The power comes back on in one building, for one night.", "Someone finds a map of a place that is supposed to be gone.", "A stranger knows the old password.", "The rationing gets stricter, and nobody will say why."]
+      },
+      "fantasy": {
+        "label": "Fantasy kingdom",
+        "event": ["the Dragon's Return", "the Old King's Death", "the Sundered Crown", "the Night of Falling Stars", "the Great Thaw"],
+        "now": {
+          "begins": ["The bells of the capital ring all night, and nobody will say why.", "A dragon is seen over the mountains for the first time in a hundred years.", "The heir disappears on the morning of the coronation."],
+          "month": ["Two lords both claim the throne, and the roads are full of soldiers.", "The harvest festival has been cancelled for the first time in living memory.", "Refugees from the border villages crowd the city gates."],
+          "years": ["A fragile peace holds, and the old enemies trade at the border fairs.", "The new queen is popular in the towns and hated by the old nobles.", "The magic that faded is slowly coming back, and not everyone is pleased."],
+          "generation": ["The war is a story told in taverns, and the heroes are old and grumpy.", "The kingdom is richer than ever, and the old families are restless.", "A new order of knights has grown powerful enough to frighten the crown."]
+        },
+        "power": ["{faction} have the ear of the crown, and use it.", "{faction} guard the mountain passes and charge every traveller.", "{faction} own half the land and all of the grain.", "{faction} keep the old magic, and decide who may learn it."],
+        "factions": [["Faction", "Order"], ["Faction", "Guild"], ["Religion", "Religion"]],
+        "place": ["{town}, a market town where three rivers meet.", "{town}, a hill fort that has never been taken.", "{town}, a village famous for its witches, all of them helpful.", "{town}, a harbour town where every second house is an inn."],
+        "towns": [["Town", "Medieval"], ["Town", "Fantasy"]],
+        "danger": ["The forest is creeping closer to the villages every year.", "A cursed sword has been stolen from the cathedral vault.", "The giants in the north have started moving south.", "Someone at court is poisoning the king, slowly.", "The bridges are washing away, one by one."],
+        "meet": ["a hedge witch who sells cures and asks no questions", "a knight who has lost every tournament and keeps entering", "a royal cartographer who has drawn a country that does not exist", "a dragon-scholar who has never seen a dragon", "a retired assassin running a bakery"],
+        "people": [["Fantasy", "Elf"], ["Fantasy", "Dwarven Names"], ["Hero", "Medieval Knight"]],
+        "hooks": ["A message arrives sealed with a crest everyone thought was extinct.", "The court wizard asks for help, very quietly.", "A tournament is announced, with an impossible prize.", "A map in the royal library has changed overnight.", "A stranger pays for a room with coins from a kingdom that fell five hundred years ago."]
+      },
+      "cyberpunk": {
+        "label": "Cyberpunk city",
+        "event": ["the Blackout", "the Great Merger", "the Data Crash", "the Riots", "the Flood"],
+        "now": {
+          "begins": ["Every screen in the city goes dark, then shows the same message.", "The biggest company in the city buys the police force.", "The sea wall fails, and the lower city floods overnight."],
+          "month": ["Curfews, checkpoints and drones on every corner.", "The black markets are booming, and the corporations are pretending not to notice.", "Half the city's implants have stopped working, and nobody knows why."],
+          "years": ["The company owns the water, the power and the news, and most people have stopped arguing.", "The lower city runs itself, out of sight of the towers.", "Everyone has an implant, and everyone is a little afraid of them."],
+          "generation": ["A generation raised by machines is starting to ask what they are for.", "The towers are old now, and the street gangs have become respectable.", "Real food is a luxury, and real sunlight is a rumour."]
+        },
+        "power": ["{faction} own the towers, the air and most of the people.", "{faction} sell protection to anyone who can pay.", "{faction} control the network, and so they control everything.", "{faction} fight the towers from the tunnels."],
+        "factions": [["Company", "Technology"], ["Faction", "Rebel"], ["Bank", "Commercial"]],
+        "place": ["{town}, a market district built on old flood barriers.", "{town}, a neighbourhood that only exists on paper.", "{town}, a rooftop village above the smog.", "{town}, a block of noodle bars and repair shops that never sleeps."],
+        "towns": [["City", "Futuristic"], ["Town", "Sci Fi"]],
+        "danger": ["A virus is jumping from implant to implant.", "The water filters are failing in the lower city.", "Someone is buying up the memories of the dead.", "The company is testing something on the night shift.", "The drones have started making their own decisions."],
+        "meet": ["a street doctor with a bag of spare parts", "a fixer who knows everyone and trusts no one", "a corporate executive pretending to be ordinary", "an old hacker who refuses to get an implant", "a noodle-bar owner who hears everything"],
+        "people": [["Sci Fi", "Cyberpunk"]],
+        "hooks": ["A stolen memory chip turns up with a familiar face on it.", "The company offers the whole street a deal too good to be true.", "A drone delivers a package to the wrong address, on purpose.", "Every clock in the district stops at the same minute.", "A famous hacker, thought dead, sends a message."]
+      },
+      "space": {
+        "label": "Space colony",
+        "event": ["Landing", "the Signal", "the Last Supply Ship", "the Long Eclipse", "First Contact"],
+        "now": {
+          "begins": ["The colony ship lands, hard, a long way from where it was meant to.", "A signal arrives from somewhere it should not be possible to send one.", "The supply ships stop coming, and nobody back home answers."],
+          "month": ["The first crops are failing, and the domes are crowded.", "The colonists have split into two camps over whether to stay.", "Strange lights move across the plains every night."],
+          "years": ["The colony is self-sufficient, proud and arguing about everything.", "A second settlement has been founded on the far side of the mountains, against all advice.", "Children born here call it home, and Earth a story."],
+          "generation": ["The colony has its own language now, its own songs and its own grudges.", "The first ship in forty years is on its way, and not everyone wants it to land.", "The planet is changing the people, slowly."]
+        },
+        "power": ["{faction} control the air supply, and everyone knows it.", "{faction} run the only working shuttle.", "{faction} speak for the colony back home, and lie about how well it is doing.", "{faction} believe the planet is alive, and listen to it."],
+        "factions": [["Company", "Industrial"], ["Religion", "Faith"], ["Faction", "Order"]],
+        "place": ["{town}, a dome settlement built around a crashed ship.", "{town}, a mining outpost on the edge of the great canyon.", "{town}, a farming station under a purple sky.", "{town}, a trading port carved into an asteroid."],
+        "towns": [["Town", "Sci Fi"]],
+        "danger": ["The dome is leaking, very slowly.", "Something is eating the crops at night.", "The ship's computer has started giving orders.", "A storm season is coming, and nobody has seen one before.", "The local wildlife is learning."],
+        "meet": ["a botanist who talks to the alien plants", "a pilot who has crashed three times and walked away", "an engineer who keeps the air on with tape and prayer", "a colonist born here, now grown, who has never seen Earth and does not want to", "a quiet stranger who arrived on a ship nobody remembers"],
+        "people": [["Sci Fi", "Spacefarer"]],
+        "hooks": ["A second signal arrives, closer this time.", "A survey team comes back one person short, and one person long.", "Someone finds footprints that are not human.", "The supply ship's cargo list does not match its cargo.", "The oldest colonist dies and leaves a sealed message for the whole colony."]
+      },
+      "town": {
+        "label": "Small town",
+        "event": ["the Mill Closed", "the Flood", "the Big Storm", "the Factory Fire", "the Election"],
+        "now": {
+          "begins": ["The mill closes, and half the town loses its job in a single afternoon.", "The river bursts its banks, and the high street becomes a canal.", "A famous stranger buys the old manor house."],
+          "month": ["Everyone is helping everyone, and everyone is gossiping about it.", "The town is split down the middle over what to do next.", "The newspaper has never sold so many copies."],
+          "years": ["The town has reinvented itself, and the tourists have arrived.", "Half the young people have left, and the other half are running things.", "Things are back to normal, mostly, except for the things nobody mentions."],
+          "generation": ["The town's story has become a legend, and everyone tells it differently.", "The children of that year are running for mayor against each other.", "A new mill has opened, owned by someone with a surprising surname."]
+        },
+        "power": ["{faction} run the town council, and the town council runs everything.", "{faction} own the land, the pub and the newspaper.", "{faction} have been here longest, and never let anyone forget it.", "{faction} want to knock it all down and build something new."],
+        "factions": [["Company", "Industrial"], ["Bank", "Cooperative"], ["Faction", "Guild"]],
+        "place": ["{town}, where the high street has one of everything.", "{town}, across the river, which everyone pretends is a different town.", "{town}, an old mill village famous for its bakery.", "{town}, a seaside town with a pier and a secret."],
+        "towns": [["Town", "Rural"], ["Town", "Coastal"]],
+        "danger": ["A developer wants to buy the whole high street.", "The bridge is closed, and the town is cut in two.", "Someone is stealing from the church roof.", "A secret from the night of the fire is about to come out.", "The pub is closing, and nobody can imagine the town without it."],
+        "meet": ["a pub owner who knows every secret in town and keeps most of them", "a vicar who used to be a jazz drummer", "a retired head teacher who still terrifies the mayor", "a newcomer who seems to know the town far too well", "a postman who reads every postcard"],
+        "people": [["Real Names", null]],
+        "hooks": ["A time capsule is opened, and something is missing.", "The town wins a contest nobody remembers entering.", "An old photograph shows someone who never lived here.", "A hiking trail leads somewhere it should not.", "The annual fair is cancelled, and nobody will say why."]
+      },
+      "haunted": {
+        "label": "Haunted",
+        "event": ["the First Sighting", "the Séance", "the Drowning", "the Fire at the Manor", "the Night the Bells Rang"],
+        "now": {
+          "begins": ["A face appears in the window of a house that has been empty for fifty years.", "Every clock in the village stops at a quarter past three.", "A séance goes right, which is much worse than going wrong."],
+          "month": ["The village has stopped going out after dark.", "Ghost hunters have arrived, and the locals hate them.", "The dead have started leaving notes."],
+          "years": ["The haunting has become part of village life, like the weather.", "The ghost has a name now, and a favourite chair.", "Tourists come for the ghost, and the village is doing very nicely out of it."],
+          "generation": ["Children grow up knowing which rooms not to enter.", "The ghost has outlived three priests and two exorcisms.", "Nobody remembers who the ghost was, only that it is still waiting."]
+        },
+        "power": ["{faction} claim they can keep the dead quiet, for a price.", "{faction} own the manor, and never stay there after dark.", "{faction} meet in secret, and the haunting seems to like them.", "{faction} want the ghost gone, whatever it takes."],
+        "factions": [["Religion", "Cult"], ["Religion", "Faith"], ["Faction", "Order"]],
+        "place": ["{town}, a village built around a drowned church.", "{town}, a moorland hamlet where the fog never lifts.", "{town}, a lighthouse village where the light comes on by itself.", "{town}, an old mining town with a sealed shaft."],
+        "towns": [["Town", "Rural"], ["Town", "Mountainous"], ["Town", "Medieval"]],
+        "danger": ["The ghost is getting stronger.", "Someone in the village is helping it.", "The dead are leaving the graveyard, one at a time.", "The haunting has spread to a second house.", "Nobody who sleeps in the manor wakes up quite the same."],
+        "meet": ["a medium who is a terrible fraud with one real gift", "a gravedigger who chats to the residents", "a historian writing a book about the haunting", "an old housekeeper who still sets a place for the ghost", "a sceptic who has started to wonder"],
+        "people": [["Real Names", null]],
+        "hooks": ["The ghost writes a name in the frost on a window.", "A sealed room is found in the manor, with a fire still burning.", "A photograph from a hundred years ago shows someone in the village today.", "The bells ring at midnight, though the church has no bells.", "Someone receives a letter from a person who died before they were born."]
+      }
+    }
+  }
+}

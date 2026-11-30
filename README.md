@@ -22,6 +22,10 @@ they are needed, so the app itself stays small. Everything here is plain data (J
 - `forge/text.json` — the phrase lists the Fable Forge writes its short stories from, as plain text grouped by part
   (`{"kit": [...], "tales": [...], …}`). Phrases contain slots such as `{maker}` or `{once|long ago}`, which the app
   fills in; the app shows the result as plain text.
+- `blueprint/text.json` — the hand-written pieces the Concept Blueprint deals characters and scenarios from:
+  callings, wants, flaws, secrets and story hooks, and for each kind of world what it is like at each moment, who
+  holds power, places, dangers and people to meet. `[section, category]` pairs name the app's lists to borrow names
+  from. Pieces contain slots such as `{their}` or `{faction}`, which the app fills in. Edited by hand.
 - `changelog/older.json` — older entries of the app's "What's new" list, shown when someone asks to see them.
 - `scenes/` — the animated background scenes, as recordings: `<scene>-dark.json` and `<scene>-light.json`, each
   `{v, w, h, takes, still}`. A take lists the SVG and HTML markup to place, the animation keyframes to play and when
