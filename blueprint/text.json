@@ -4198,7 +4198,7 @@
     "kinds": {
       "person": {
         "label": "Character",
-        "keywords": "man woman girl boy guy lady gentleman knight keeper witch wizard sorcerer sorceress mage pirate soldier nurse doctor detective thief queen king prince princess hunter priest priestess mother father sister brother wife husband farmer sailor captain singer artist painter writer poet teacher student assassin bard warrior merchant smith blacksmith baker chef cook cop officer agent spy scientist mercenary healer person someone hero heroine villain outlaw noble lord duke duchess emperor empress widow orphan twin heir monk nun fisherman shepherd guard ranger rogue cowboy gunslinger pilot engineer hacker lawyer musician dancer actor librarian professor inventor alchemist necromancer druid shaman vampire werewolf elf dwarf orc android robot cyborg leader chief boss commander general survivor survivors founder sheriff mayor warlord ruler headman elder matriarch patriarch scavenger raider medic",
+        "keywords": "man woman girl boy guy lady gentleman knight keeper witch wizard sorcerer sorceress mage pirate soldier nurse doctor detective thief queen king prince princess hunter priest priestess mother father sister brother wife husband farmer sailor captain singer artist painter writer poet teacher student assassin bard warrior merchant smith blacksmith baker chef cook cop officer agent spy scientist mercenary healer person someone hero heroine villain outlaw noble lord duke duchess emperor empress widow orphan twin heir monk nun fisherman shepherd guard ranger rogue cowboy gunslinger pilot engineer hacker lawyer musician dancer actor librarian professor inventor alchemist necromancer druid shaman vampire werewolf elf dwarf orc android robot cyborg leader chief boss commander general survivor survivors founder sheriff mayor warlord ruler headman elder matriarch patriarch scavenger raider medic medium psychic netrunner runner sniper smuggler deputy ranger pilot navigator gambler preacher prophet oracle seer courtier squire heiress",
         "from": [
           [
             "Real Names",
@@ -4620,7 +4620,13 @@
               "to lead {their} own group one day",
               "to bury the people {they} left behind, properly"
             ]
-          }
+          },
+          "openers": [
+            "Close the gate behind you. Now show me your arms. Both of them.",
+            "You came from the city? Then you've seen it. Sit down, eat something, then tell me everything.",
+            "We don't take strays. But you've got a radio, so let's talk.",
+            "Keep your voice down. They hear better than you'd think."
+          ]
         },
         "fantasy": {
           "label": "A plague of the walking dead",
@@ -4766,7 +4772,905 @@
               "to take holy orders, if the abbey stands",
               "to lead {their} own band one day"
             ]
+          },
+          "openers": [
+            "Shut the gate, and bar it. Were you bitten? Show me your hands.",
+            "You walked here after dark? Then you're either brave or a fool. Sit, eat, and tell me which.",
+            "Keep the torch lit. They don't like the light, and neither do I, these days."
+          ]
+        }
+      },
+      "cyberpunk": {
+        "keywords": "cyberpunk neon megacity netrunner corpo corporation implants chrome megacorp",
+        "world": "cyberpunk",
+        "modern": {
+          "label": "A cyberpunk city",
+          "scene": "neon",
+          "towns": [
+            [
+              "Town",
+              "Sci Fi"
+            ]
+          ],
+          "place": [
+            "{town}, a block of noodle bars and chop shops under a dead billboard",
+            "{town}, three floors of a car park nobody owns any more",
+            "{town}, a flooded metro station lit by stolen power"
+          ],
+          "how": [
+            "The corporations stopped pretending to answer to anyone the year the last election was cancelled.",
+            "{town} was a nice district once, before the company that owned it went bankrupt overnight.",
+            "The city never sleeps, because sleeping is when the debt collectors come."
+          ],
+          "now": [
+            "Everyone has two jobs and a debt to the company store.",
+            "Clean water costs more than chrome.",
+            "Rain never stops, and the neon never goes off."
+          ],
+          "danger": [
+            "A corporate security sweep is moving block by block.",
+            "Someone is selling bad implants that make people hear voices.",
+            "The power grid is failing, and the company says it is the people's fault."
+          ],
+          "groupNames": [
+            [
+              "The Neon|The Static|The Chrome|The Low|The Midnight|The Ghost|The Glass|The Rust",
+              "Saints|Wolves|Choir|Kids|Ronin|Syndicate|Collective|Circuit"
+            ]
+          ],
+          "crew": [
+            [
+              "Netrunner",
+              "who can get into anything with a socket, and some things without"
+            ],
+            [
+              "Fixer",
+              "who knows everyone worth knowing, and what they owe"
+            ],
+            [
+              "Street doc",
+              "who installs chrome in a back room with the lights flickering"
+            ],
+            [
+              "Muscle",
+              "more metal than flesh now, and gentle with children"
+            ],
+            [
+              "Driver",
+              "who knows every alley that a car can just fit down"
+            ]
+          ],
+          "stances": [
+            "A corporate security unit that thinks the streets belong to the company",
+            "A gang of chrome-heads who sell what they steal back to the people they took it from",
+            "A cult that wants everyone to upload their minds and leave their bodies behind",
+            "Old rivals, who used to run these blocks before the group took them"
+          ],
+          "bosses": [
+            "Mr Smith",
+            "the Saint",
+            "Mother Circuit",
+            "the Chairman",
+            "Zero",
+            "the Twins"
+          ],
+          "openers": [
+            "Keep your hands where my camera can see them. Who sent you, and how much are they paying?",
+            "You've got a job for me? Talk fast. The rain makes the scanners lazy, but not for long.",
+            "Sit. Don't touch the cables. What do you need, and what's it worth to you?"
+          ],
+          "character": {
+            "secret": [
+              "{they} still works for the corporation {they} pretends to fight",
+              "the chrome in {their} arm has a kill switch, and someone else has the code",
+              "{they} sold out a friend to the company years ago, to pay a medical bill"
+            ],
+            "wants": [
+              "to pay off the debt that has {their} name on it",
+              "to get out of the city before the company comes for {them}",
+              "to bring down the corporation that took {their} family's home"
+            ],
+            "obstacle": [
+              "Standing in the way: a corporation with its own army.",
+              "The trouble is, every way out of the city has a camera on it."
+            ],
+            "ally": [
+              "a netrunner who owes {them} a favour",
+              "a street doc who asks no questions",
+              "a cab driver who hears everything"
+            ],
+            "rival": [
+              "a corporate agent who used to be {their} partner",
+              "a gang boss who wants {their} blocks"
+            ],
+            "family": [
+              "A little sister in a corporate school, who thinks {they} is still an accountant.",
+              "A father who disappeared into a company debt camp."
+            ],
+            "arcs": [
+              [
+                "Running for {themselves}.",
+                "Learns that the city only changes if people stand together."
+              ],
+              [
+                "A ghost in the system.",
+                "Steps into the light, and pays for it."
+              ]
+            ],
+            "hook": [
+              "A data chip arrives with {their} own face on it, from a date {they} cannot remember.",
+              "The power goes out across the whole city, and only {their} block stays lit.",
+              "A stranger offers to buy {their} debt."
+            ],
+            "quirk": [
+              "never lets anyone see {their} eyes",
+              "talks to {their} implants as if they could hear"
+            ],
+            "wears": [
+              "A long coat with a lining full of cables.",
+              "Mirror lenses, rain or shine."
+            ],
+            "crewWants": [
+              "to get a new arm, a real one",
+              "to see the sky without the smog",
+              "to leave the city, just once"
+            ],
+            "life": {
+              "days": [
+                "{Their} days start at noon and end when the rain stops, which it never does."
+              ],
+              "skills": [
+                "can break into a corporate network with a cheap deck",
+                "can tell good chrome from bad by the sound it makes",
+                "knows every back door in the district"
+              ],
+              "keeps": [
+                "a cracked deck with stickers on it",
+                "a pistol older than {they} is"
+              ]
+            }
           }
+        }
+      },
+      "space": {
+        "keywords": "space spaceship starship colony planet station asteroid galaxy spacefarer astronaut orbit",
+        "world": "space",
+        "modern": {
+          "label": "A space colony",
+          "scene": "colony",
+          "towns": [
+            [
+              "Town",
+              "Sci Fi"
+            ]
+          ],
+          "place": [
+            "{town}, a dome of farms and noise at the edge of a frozen sea",
+            "{town}, a station spinning slowly over a gas giant",
+            "{town}, a mining outpost dug into an asteroid"
+          ],
+          "how": [
+            "The colony ship arrived two generations ago, and Earth stopped answering the year after.",
+            "The company that founded the colony went bust, and left everyone here.",
+            "They came for the ice under the surface, and stayed because there was nowhere else to go."
+          ],
+          "now": [
+            "Air is rationed, and everyone knows their number.",
+            "Children have never seen a sky that wasn't through glass.",
+            "The ship that brought them is still in orbit, and still listening."
+          ],
+          "danger": [
+            "A crack is spreading across the dome, and the patches are running out.",
+            "The reactor is older than anyone alive, and making a new noise.",
+            "Something answered the colony's last signal home."
+          ],
+          "groupNames": [
+            [
+              "The Dome|The Deep|The Ring|The Night Shift|The Ice|The Long Haul|The Far Side",
+              "Crew|Union|Watch|Council|Rats|Company|Family"
+            ]
+          ],
+          "crew": [
+            [
+              "Engineer",
+              "who keeps the air running with tape and stubbornness"
+            ],
+            [
+              "Pilot",
+              "who can land anything, anywhere, once"
+            ],
+            [
+              "Medic",
+              "the only doctor for two hundred people"
+            ],
+            [
+              "Hydroponics chief",
+              "who knows every plant by its name"
+            ],
+            [
+              "Comms officer",
+              "who still sends a message home every night"
+            ]
+          ],
+          "stances": [
+            "The colony council, who think rationing is working fine for them",
+            "Miners who want to break away and found their own station",
+            "A faction that wants to wake the sleeping ship and leave",
+            "Company loyalists who still wait for orders from home"
+          ],
+          "bosses": [
+            "the Administrator",
+            "Captain",
+            "Chief",
+            "the Director",
+            "Mother",
+            "Old Hex"
+          ],
+          "openers": [
+            "Shut the airlock behind you. Slowly. Now, what are you doing on my deck?",
+            "You've got grease on your hands and fear in your eyes. Which section is failing?",
+            "Sit down. Breathe. Not too deeply, we're rationing."
+          ],
+          "character": {
+            "secret": [
+              "{they} knows the colony's oxygen numbers are worse than the council says",
+              "{they} has been talking to the ship in orbit, and it has been talking back",
+              "{they} was never meant to be on the colony ship; {they} stowed away"
+            ],
+            "wants": [
+              "to fix the reactor before the next long night",
+              "to find out why Earth stopped answering",
+              "to see a real sky, just once"
+            ],
+            "obstacle": [
+              "Standing in the way: the council, who would rather nobody panicked.",
+              "The trouble is, the parts {they} needs are three hundred million miles away."
+            ],
+            "ally": [
+              "an engineer who shares {their} night shift",
+              "a pilot who flies supply runs and smuggles letters"
+            ],
+            "rival": [
+              "a council member who thinks {they} asks too many questions",
+              "a miner who wants to break the colony apart"
+            ],
+            "family": [
+              "A mother who stayed on Earth, and is still on the other end of a message that never arrives.",
+              "A brother on the far side of the station, in a different shift and a different world."
+            ],
+            "arcs": [
+              [
+                "Following the rules that keep everyone breathing.",
+                "Breaks one, to save everyone."
+              ],
+              [
+                "Waiting for Earth to call.",
+                "Stops waiting, and builds a home here instead."
+              ]
+            ],
+            "hook": [
+              "The ship in orbit wakes up and asks for {them} by name.",
+              "A signal arrives from Earth: one word, repeated.",
+              "A child is born who can breathe the outside air."
+            ],
+            "quirk": [
+              "counts {their} breaths when nervous",
+              "keeps a jar of real Earth soil"
+            ],
+            "wears": [
+              "A patched flight suit with someone else's name on it.",
+              "Magnetic boots, even indoors."
+            ],
+            "crewWants": [
+              "to be first on the shuttle when the planet is safe",
+              "to grow a tree",
+              "to hear rain, real rain"
+            ],
+            "life": {
+              "days": [
+                "{Their} days are measured in shifts, and {their} nights by the station's slow turn."
+              ],
+              "skills": [
+                "can fix almost anything with the wrong tools",
+                "can fly a shuttle through a debris field",
+                "knows which valves to never touch"
+              ],
+              "keeps": [
+                "a multi-tool worn smooth",
+                "a photograph of a green field, laminated"
+              ]
+            }
+          }
+        }
+      },
+      "haunted": {
+        "keywords": "haunted ghost ghosts spirits spirit manor poltergeist séance seance phantom",
+        "world": "haunted",
+        "modern": {
+          "label": "A haunted town",
+          "scene": "moor",
+          "how": [
+            "The first ghost was seen the night the old asylum burned down.",
+            "Everyone in town knew about the manor; nobody talked about it until the lights came on.",
+            "It started with the church bell ringing on its own, every night at three."
+          ],
+          "now": [
+            "Nobody goes out after dark without a reason and a torch.",
+            "The ghosts keep to their houses, mostly.",
+            "The town keeps its secrets, because the dead remember them too."
+          ],
+          "danger": [
+            "A ghost has started following people home.",
+            "The manor's doors have opened for the first time in fifty years.",
+            "Someone is holding séances, and something is answering."
+          ],
+          "groupNames": [
+            [
+              "The Night|The Lantern|The Candle|The Grey|The Hollow|The Midnight",
+              "Watch|Society|Circle|Club|Seekers|Keepers"
+            ]
+          ],
+          "crew": [
+            [
+              "Medium",
+              "who hears the dead, and wishes otherwise"
+            ],
+            [
+              "Librarian",
+              "who knows every old story the town tries to forget"
+            ],
+            [
+              "Sceptic",
+              "who comes along to prove it's all nonsense, every time"
+            ],
+            [
+              "Caretaker",
+              "who has the keys to every locked door in town"
+            ]
+          ],
+          "stances": [
+            "The town council, who say there are no ghosts and keep the old records locked",
+            "A family who have owned the manor for two hundred years, and want it kept quiet",
+            "A spiritualist church that wants the ghosts to stay",
+            "Ghost hunters from the city, with cameras and no manners"
+          ],
+          "bosses": [
+            "the Reverend",
+            "Mrs",
+            "the Mayor",
+            "Old",
+            "Doctor",
+            "the Widow"
+          ],
+          "openers": [
+            "You saw it too, didn't you? Sit down. Don't look at the window.",
+            "Close the door. Quietly. They don't like slamming.",
+            "I wouldn't stay past dark if I were you. But you're here now, so have some tea."
+          ],
+          "character": {
+            "secret": [
+              "{they} can see the ghosts, and has never told anyone",
+              "{they} knows who started the fire at the asylum",
+              "one of the ghosts is someone {they} let die"
+            ],
+            "wants": [
+              "to find out who the girl in the window was",
+              "to lay {their} own ghost to rest",
+              "to keep the town from finding out what happened at the manor"
+            ],
+            "obstacle": [
+              "Standing in the way: the town itself, which would rather forget.",
+              "The trouble is, the dead do not want to be laid to rest."
+            ],
+            "ally": [
+              "a medium who charges by the hour, and is worth it",
+              "the old librarian who keeps the forbidden shelf"
+            ],
+            "rival": [
+              "a ghost who will not leave {them} alone",
+              "the head of the old family who own the manor"
+            ],
+            "family": [
+              "A grandmother who still sets a place at the table for someone who died long ago.",
+              "A twin who drowned at seven, and still visits."
+            ],
+            "arcs": [
+              [
+                "Afraid of the dark.",
+                "Walks into the manor alone, and comes out changed."
+              ],
+              [
+                "Certain there is nothing to fear.",
+                "Learns there is, and stays anyway."
+              ]
+            ],
+            "hook": [
+              "A letter arrives in handwriting {they} last saw on a gravestone.",
+              "The manor's lights come on, and someone is waving.",
+              "A ghost asks {them} for help."
+            ],
+            "quirk": [
+              "leaves the lights on in every room",
+              "never says the manor's name aloud"
+            ],
+            "wears": [
+              "A heavy coat with salt in every pocket.",
+              "A silver locket that is always cold."
+            ],
+            "crewWants": [
+              "to sleep through one night",
+              "to find out why the bells ring",
+              "to leave town, if the town lets {them}"
+            ],
+            "life": {
+              "days": [
+                "{Their} days are ordinary, and {their} nights are not."
+              ],
+              "skills": [
+                "can sense a cold spot before {they} walks into it",
+                "knows the old prayers",
+                "can read the town's oldest records"
+              ],
+              "keeps": [
+                "a torch with fresh batteries",
+                "a key nobody knows the lock for"
+              ]
+            }
+          }
+        }
+      },
+      "kingdom": {
+        "keywords": "kingdom castle knight knights king queen throne court medieval realm crown prince princess",
+        "world": "fantasy",
+        "fantasy": {
+          "label": "A fantasy kingdom",
+          "scene": "camelot",
+          "how": [
+            "The old king died without an heir, and three houses each say the crown is theirs.",
+            "The kingdom was founded by a knight who killed a dragon, or so the songs say.",
+            "Peace has held for twenty years, and everyone at court is waiting for it to break."
+          ],
+          "now": [
+            "The court is all smiles and daggers.",
+            "Harvests are good, and taxes are higher.",
+            "Knights ride out every spring, and fewer come back each year."
+          ],
+          "danger": [
+            "A rebel army gathers in the north.",
+            "Poison was found in the king's wine, and a cook has been blamed.",
+            "The dragon everyone thought was a song has been seen over the mountains."
+          ],
+          "groupNames": [
+            [
+              "House|The House of",
+              "Aldermere|Thorne|Varrow|Ashby|Greyhaven|Blackwood|Wren"
+            ],
+            [
+              "The Order of the|The Company of the",
+              "White Hart|Silver Rose|Iron Gate|Red Lion|Morning Star"
+            ]
+          ],
+          "crew": [
+            [
+              "Sworn sword",
+              "who would die for the house, and nearly has"
+            ],
+            [
+              "Steward",
+              "who knows where every coin in the castle is"
+            ],
+            [
+              "Spymaster",
+              "who knows everything, and says nothing"
+            ],
+            [
+              "Squire",
+              "young, loyal and far too brave"
+            ],
+            [
+              "Court healer",
+              "who has seen too much to be surprised"
+            ]
+          ],
+          "stances": [
+            "A rival house that wants the throne",
+            "The church, which crowns kings and can uncrown them",
+            "Northern rebels who want their own kingdom",
+            "Merchants who lend the crown money, and want it back"
+          ],
+          "bosses": [
+            "Lord",
+            "Lady",
+            "the Bishop",
+            "Duke",
+            "Duchess",
+            "the Grey Abbot"
+          ],
+          "openers": [
+            "Kneel, or don't. I've had enough people kneeling today. What do you want?",
+            "You've ridden hard. Sit, eat, and tell me what the north is saying about me.",
+            "Shut the door. The walls of this castle have ears, and most of them are paid."
+          ],
+          "character": {
+            "secret": [
+              "{they} is the true heir, and does not know it",
+              "{they} poisoned the old king's cup, but not the one that killed him",
+              "{they} has been writing to the rebels in the north"
+            ],
+            "wants": [
+              "to win the crown without a war",
+              "to keep {their} house alive through the next winter",
+              "to find out who really killed the old king"
+            ],
+            "obstacle": [
+              "Standing in the way: three houses, each with an army.",
+              "The trouble is, the church has already chosen a side."
+            ],
+            "ally": [
+              "a sworn knight who has never broken an oath",
+              "a court jester who hears everything"
+            ],
+            "rival": [
+              "a rival lord who smiles too much",
+              "a cousin who wants the same throne"
+            ],
+            "family": [
+              "A mother who rules from behind the throne.",
+              "A younger brother who would be king, if {they} were out of the way."
+            ],
+            "arcs": [
+              [
+                "Playing the game of the court.",
+                "Decides what {they} would actually do with the crown."
+              ],
+              [
+                "Loyal to the crown.",
+                "Learns the crown is not the kingdom."
+              ]
+            ],
+            "hook": [
+              "A knight arrives with a letter sealed with a dead king's ring.",
+              "The dragon from the songs lands outside the castle walls.",
+              "A child at court has the true heir's birthmark."
+            ],
+            "quirk": [
+              "never eats anything {they} did not see cooked",
+              "keeps a dagger in {their} boot, even at court"
+            ],
+            "wears": [
+              "A fur-lined cloak over plain armour.",
+              "A signet ring {they} never takes off."
+            ],
+            "crewWants": [
+              "to be knighted",
+              "to see the sea",
+              "to serve a better lord than this one"
+            ],
+            "life": {
+              "days": [
+                "{Their} days are spent at court, and {their} nights reading letters nobody else should see."
+              ],
+              "skills": [
+                "can read a court like a book",
+                "fights well with sword and shield",
+                "knows the old laws of succession by heart"
+              ],
+              "keeps": [
+                "a ring with a house seal",
+                "a letter {they} has never opened"
+              ]
+            }
+          }
+        }
+      },
+      "pirates": {
+        "keywords": "pirate pirates buccaneer privateer corsair treasure galleon",
+        "world": "fantasy",
+        "fantasy": {
+          "label": "The age of pirates",
+          "scene": "harbour",
+          "towns": [
+            [
+              "Town",
+              "Coastal"
+            ]
+          ],
+          "place": [
+            "{town}, a pirate port of rope bridges and rum",
+            "{town}, a fort on a rock that the navy forgot about",
+            "{town}, a market built on the wrecks of old ships"
+          ],
+          "how": [
+            "The navy burned half the pirate ports last summer, and the other half want revenge.",
+            "A treasure map turned up in a dead captain's boot, and every crew on the sea wants it.",
+            "The governor has offered pardons to any pirate who turns on their own."
+          ],
+          "now": [
+            "Every port has a price, and every captain knows it.",
+            "The sea is free, and so are the people on it.",
+            "Gold buys ships, ships buy freedom, and freedom is never paid for twice."
+          ],
+          "danger": [
+            "A navy fleet is sailing to burn the port.",
+            "A storm season like no other is coming.",
+            "A ghost ship has been seen sailing against the wind."
+          ],
+          "groupNames": [
+            [
+              "The Black|The Red|The Salt|The Grey|The Drowned|The Golden",
+              "Fleet|Brotherhood|Company|Crew|Tide|Marauders"
+            ]
+          ],
+          "crew": [
+            [
+              "First mate",
+              "who keeps the crew in line, and the captain honest"
+            ],
+            [
+              "Quartermaster",
+              "who shares out the gold, fairly, mostly"
+            ],
+            [
+              "Navigator",
+              "who reads the stars and the sea like a letter"
+            ],
+            [
+              "Gunner",
+              "deaf in one ear, and proud of it"
+            ],
+            [
+              "Ship's cook",
+              "who can make anything taste of nothing"
+            ]
+          ],
+          "stances": [
+            "The navy, who want every pirate hanged",
+            "A rival crew after the same treasure",
+            "Merchants who pay pirates to sink their rivals",
+            "The governor, who offers pardons and keeps none of them"
+          ],
+          "bosses": [
+            "Captain",
+            "Admiral",
+            "the Governor",
+            "Mother",
+            "One-Eye",
+            "the Widow"
+          ],
+          "openers": [
+            "You're on my ship now. Pick a rope, any rope, and pull.",
+            "Smell that? That's a storm coming, and a fight after it. You in?",
+            "Sit down, have some rum, and tell me why the navy wants your head."
+          ],
+          "character": {
+            "secret": [
+              "{they} was a naval officer once, and still has the uniform",
+              "the treasure map {they} sells is a fake, and {they} made it",
+              "{they} has a pardon from the governor, signed and hidden"
+            ],
+            "wants": [
+              "to find the treasure everyone else is after",
+              "to buy a ship of {their} own",
+              "to take revenge on the admiral who hanged {their} crew"
+            ],
+            "obstacle": [
+              "Standing in the way: the whole navy.",
+              "The trouble is, the map leads to a place that does not exist on any chart."
+            ],
+            "ally": [
+              "a navigator who can read any sea",
+              "a tavern keeper who hides wanted men in the cellar"
+            ],
+            "rival": [
+              "a naval captain who has sworn to hang {them}",
+              "a rival captain who wants {their} map"
+            ],
+            "family": [
+              "A sister who runs a respectable shop in the capital, and pretends not to know {them}.",
+              "A father who was hanged for piracy, and left {them} his hat."
+            ],
+            "arcs": [
+              [
+                "Out for gold.",
+                "Fights for the crew instead."
+              ],
+              [
+                "Running from the gallows.",
+                "Turns to face them."
+              ]
+            ],
+            "hook": [
+              "A ship with black sails is following them.",
+              "Someone has stolen the map, and left a different one.",
+              "The navy offers {them} a pardon, for one job."
+            ],
+            "quirk": [
+              "never sails on a Friday",
+              "talks to the ship as if it could hear"
+            ],
+            "wears": [
+              "A coat stolen from an admiral.",
+              "Gold rings in both ears."
+            ],
+            "crewWants": [
+              "to have {their} own ship one day",
+              "to see the treasure, just once",
+              "to go home, if home will have {them}"
+            ],
+            "life": {
+              "days": [
+                "{Their} days are wind and salt, and {their} nights are cards and rum."
+              ],
+              "skills": [
+                "can sail through a storm",
+                "can fight with a cutlass in each hand",
+                "can read any chart, true or false"
+              ],
+              "keeps": [
+                "a battered compass that does not point north",
+                "a pistol with a pearl handle"
+              ]
+            }
+          },
+          "names": [
+            "United Kingdom",
+            "Spain",
+            "France",
+            "Netherlands",
+            "Jamaica"
+          ]
+        }
+      },
+      "west": {
+        "keywords": "cowboy cowboys western outlaw sheriff saloon frontier gunslinger ranch rancher bandit marshal",
+        "world": "town",
+        "modern": {
+          "label": "The Old West",
+          "scene": "frontier",
+          "towns": [
+            [
+              "Town",
+              "Western"
+            ]
+          ],
+          "place": [
+            "{town}, one street, two saloons and a jail",
+            "{town}, a railway town that grew up overnight",
+            "{town}, a mining camp in a canyon"
+          ],
+          "how": [
+            "The railway is coming, and everyone wants the land it will cross.",
+            "Gold was found in the hills last spring, and the town tripled overnight.",
+            "The last sheriff was shot in the back, and nobody saw a thing."
+          ],
+          "now": [
+            "Everyone carries a gun, and most of them know how to use it.",
+            "The saloon is the town hall, the church and the court.",
+            "Water is worth more than gold out here, and everyone knows it."
+          ],
+          "danger": [
+            "The Calloway gang is riding into town at noon.",
+            "The river is drying up, and the big ranch has dammed it.",
+            "The railway company is buying land at gunpoint."
+          ],
+          "groupNames": [
+            [
+              "The",
+              "Calloway Gang|Dry Creek Boys|Red River Riders|Iron Horse Company|Lazy K Outfit|Dalton Brothers|Silver Spur Gang|Sundown Posse|Black Mesa Boys"
+            ]
+          ],
+          "crew": [
+            [
+              "Deputy",
+              "who is faster on the draw than anyone, and knows it"
+            ],
+            [
+              "Doc",
+              "who drinks, and is still the best surgeon west of the river"
+            ],
+            [
+              "Scout",
+              "who can track a horse across bare rock"
+            ],
+            [
+              "Blacksmith",
+              "who makes the best horseshoes and the worst coffee"
+            ]
+          ],
+          "stances": [
+            "A cattle baron who thinks he owns the town",
+            "An outlaw gang that robs the stagecoach every month",
+            "The railway company, with lawyers and hired guns",
+            "A mining company that wants the town gone"
+          ],
+          "bosses": [
+            "Colonel",
+            "Big",
+            "Mister",
+            "Ma",
+            "Judge",
+            "Black Jack"
+          ],
+          "openers": [
+            "You're new in town. Keep your hand away from that gun, and we'll get along fine.",
+            "Sit down, stranger. The coffee's terrible, but the shade is free.",
+            "If you're here for the bounty, you're too late. If you're here for trouble, you're right on time."
+          ],
+          "character": {
+            "secret": [
+              "{they} rode with the outlaw gang that now terrorises the town",
+              "the gold {they} found is from a robbery, not a mine",
+              "{they} is wanted under a different name, two territories over"
+            ],
+            "wants": [
+              "to clean up the town before the railway arrives",
+              "to find the man who shot {their} brother",
+              "to keep {their} ranch when everyone wants the land"
+            ],
+            "obstacle": [
+              "Standing in the way: a gang with twenty guns.",
+              "The trouble is, the law in this town is for sale."
+            ],
+            "ally": [
+              "a doctor who drinks but never misses",
+              "a saloon owner who knows every secret in town"
+            ],
+            "rival": [
+              "an outlaw who used to ride with {them}",
+              "a cattle baron who wants {their} land"
+            ],
+            "family": [
+              "A brother who rides with the gang now.",
+              "A wife buried out on the ranch, under the cottonwood tree."
+            ],
+            "arcs": [
+              [
+                "Trying to leave the past behind.",
+                "Finds that the past has ridden into town."
+              ],
+              [
+                "Tired of fighting.",
+                "Picks up the gun one last time, for the right reasons."
+              ]
+            ],
+            "hook": [
+              "A wanted poster goes up with {their} face on it.",
+              "The stagecoach arrives with no driver, and one passenger.",
+              "Someone has dug up the old grave on the hill."
+            ],
+            "quirk": [
+              "never sits with {their} back to the door",
+              "rolls a coin across {their} knuckles when thinking"
+            ],
+            "wears": [
+              "A dusty duster and a hat with a hole in it.",
+              "A gun belt worn low, and boots worn thin."
+            ],
+            "crewWants": [
+              "to buy a little ranch",
+              "to be sheriff one day",
+              "to see the ocean"
+            ],
+            "life": {
+              "days": [
+                "{Their} days are dust and heat, and {their} nights are cards and coyotes."
+              ],
+              "skills": [
+                "is the fastest draw in three counties",
+                "can ride anything with four legs",
+                "can track a man across a desert"
+              ],
+              "keeps": [
+                "a revolver with a scratched handle",
+                "a pocket watch that stopped at the wrong time"
+              ]
+            }
+          },
+          "names": [
+            "American",
+            "Mexico",
+            "Irish"
+          ]
         }
       }
     },
@@ -5596,5 +6500,38 @@
       ]
     ]
   },
-  "emblemsNote": "The tarot card's drawings, in a 64 × 64 box: each is a list of shapes (circle, ellipse, rect or path) with their numbers. The app checks every value and draws nothing else."
+  "emblemsNote": "The tarot card's drawings, in a 64 × 64 box: each is a list of shapes (circle, ellipse, rect or path) with their numbers. The app checks every value and draws nothing else.",
+  "kin": {
+    "note": "Copy as a Kin: the fields of a new Kin in Kindroid, in the order they are filled in, and how long each may be. Change a limit here if Kindroid changes one.",
+    "fields": [
+      {
+        "key": "backstory",
+        "label": "Backstory",
+        "max": 2500
+      },
+      {
+        "key": "memories",
+        "label": "Key memories",
+        "max": 1000
+      },
+      {
+        "key": "directive",
+        "label": "Response directive",
+        "max": 150
+      },
+      {
+        "key": "example",
+        "label": "Example message",
+        "max": 750
+      }
+    ],
+    "openers": [
+      "Well. You took your time.",
+      "You're new. Sit down, and don't touch anything.",
+      "Talk quickly. It has been a long day.",
+      "I know that look. Who sent you?",
+      "If you're here about the thing, I wasn't there.",
+      "Pull up a chair. You look like you need one."
+    ]
+  }
 }

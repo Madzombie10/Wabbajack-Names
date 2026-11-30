@@ -1164,7 +1164,56 @@
       "paraded through {capital} once a year",
       "the subject of a very long legal fight",
       "kept in the parliament building, behind bulletproof glass"
-    ]
+    ],
+    "chronicle": {
+      "founded": [
+        "{realm} declared independence after a bloodless revolution.",
+        "{realm} was formed when two old kingdoms merged.",
+        "{realm} became a republic after its last king fled by night.",
+        "{realm} was founded by railway workers and their families."
+      ],
+      "faith": [
+        "The {faith} was founded by a radio preacher.",
+        "The {faith} split over whether to allow television, and never quite healed."
+      ],
+      "alliance": [
+        "{alliance} was founded at a summit nobody expected to succeed.",
+        "{alliance} was signed after a long night of talks in a neutral capital."
+      ],
+      "pastWar": [
+        "{realm} and {other} fought a short border war; the ceasefire line is still disputed.",
+        "{other} occupied part of {realm} for eleven years.",
+        "{realm} and {other} fought a war over the {feature} that ended in a stalemate."
+      ],
+      "relic": [
+        "{relic} was dug up by builders in {realm}, and moved to a museum.",
+        "{relic} was bought at auction by the state of {realm}."
+      ],
+      "stolen": [
+        "{relic} was taken from {realm} by {other} soldiers, and never returned."
+      ],
+      "disaster": [
+        "A financial crash wiped out half the savings in {realm}.",
+        "An earthquake levelled the old town of {realm}'s capital.",
+        "A pandemic closed the borders of {realm} for two years.",
+        "A nuclear plant in {realm} came very close to disaster, and everyone still argues about how close."
+      ],
+      "warBegan": [
+        "{war} began: {agg} against {def}."
+      ],
+      "battle": [
+        "the shelling of {town}, which went on for months",
+        "the fight for the bridges at {town}",
+        "a drone war over the {feature}",
+        "the siege of {town}, broken by a convoy in the night"
+      ],
+      "ending": [
+        "Talks in a neutral capital may end it, if both sides can stop shooting long enough.",
+        "It will end when the money runs out, and it is running out.",
+        "It will end the day {ally} stops sending weapons.",
+        "Nobody expects it to end soon."
+      ]
+    }
   },
   "icons": {
     "castle": {
@@ -1466,5 +1515,56 @@
     "shown to the people once a year, on the longest day",
     "said to be a fake; the real one is hidden",
     "hidden by the royal family, and nobody outside it has seen it in years"
-  ]
+  ],
+  "chronicle": {
+    "note": "A world's history, oldest first. Slots: {realm} {other} {faith} {alliance} {relic} {war} {feature} {town} {ruler}. A line is used only when its slots can be filled.",
+    "founded": [
+      "{realm} was founded by settlers who crossed the sea in nine ships.",
+      "{realm} was founded around a single fortified well.",
+      "A warlord united the hill clans and called the land {realm}.",
+      "{realm} began as a market where three roads met."
+    ],
+    "faith": [
+      "The {faith} was founded by a wandering preacher.",
+      "The {faith} split in two over the colour of a holy flame, and healed the rift a century later.",
+      "Pilgrims built the first temple of the {faith}."
+    ],
+    "alliance": [
+      "{alliance} was sealed by a marriage and a hostage on each side.",
+      "{alliance} was signed in a tent between two armies."
+    ],
+    "pastWar": [
+      "{realm} and {other} fought the Hundred Days War; {realm} won, and has never let anyone forget it.",
+      "{other} invaded {realm}, and was driven back at the river.",
+      "{realm} and {other} fought over the {feature} for a generation, and called it a draw."
+    ],
+    "relic": [
+      "{relic} was found in a farmer's field in {realm}.",
+      "{relic} was forged for the first ruler of {realm}."
+    ],
+    "stolen": [
+      "{relic} was stolen from {realm} and carried off to {other}."
+    ],
+    "disaster": [
+      "A great plague swept through {realm}; one in three died.",
+      "The {feature} erupted in fire and ash, and the harvests failed for three years.",
+      "A flood drowned the low towns of {realm}.",
+      "A comet hung over {realm} for a month, and nobody slept."
+    ],
+    "warBegan": [
+      "{war} began: {agg} against {def}."
+    ],
+    "battle": [
+      "the Battle of {town}, fought in a single bloody afternoon",
+      "a siege of {town} that lasted all winter",
+      "a night battle in the {feature} that both sides claim to have won",
+      "a cavalry charge across the {feature} that is already in songs"
+    ],
+    "ending": [
+      "It will end when one side runs out of soldiers, or of money.",
+      "A royal marriage could end it, if anyone dared suggest it.",
+      "It will end the day {ally} stops sending help.",
+      "Nobody alive expects to see it end."
+    ]
+  }
 }
