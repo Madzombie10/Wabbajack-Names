@@ -1170,7 +1170,12 @@
         "{realm} declared independence after a bloodless revolution.",
         "{realm} was formed when two old kingdoms merged.",
         "{realm} became a republic after its last king fled by night.",
-        "{realm} was founded by railway workers and their families."
+        "{realm} was founded by railway workers and their families.",
+        "{realm} was carved out of an old empire after the great war.",
+        "{realm} won its independence in a referendum decided by a few hundred votes.",
+        "{realm} was founded by miners who struck oil and never left.",
+        "{realm} broke away from its neighbour after years of protests.",
+        "{realm} was united by a popular general, who then refused to step down."
       ],
       "faith": [
         "The {faith} was founded by a radio preacher.",
@@ -1522,7 +1527,13 @@
       "{realm} was founded by settlers who crossed the sea in nine ships.",
       "{realm} was founded around a single fortified well.",
       "A warlord united the hill clans and called the land {realm}.",
-      "{realm} began as a market where three roads met."
+      "{realm} began as a market where three roads met.",
+      "{realm} was carved out of an old empire by its last loyal general.",
+      "Two feuding families married their heirs and founded {realm}.",
+      "{realm} grew up around a monastery famous for its bells.",
+      "Exiles from across the sea founded {realm} on a cold, rocky coast.",
+      "{realm} was won from the forest by woodcutters and their axes.",
+      "A dragon's death left a valley free, and {realm} was built in it."
     ],
     "faith": [
       "The {faith} was founded by a wandering preacher.",
