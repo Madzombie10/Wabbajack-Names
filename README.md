@@ -5,7 +5,7 @@ they are needed, so the app itself stays small. Everything here is plain data (J
 
 ## What is here
 
-- `lists/` — every other category's names, one file each: `lists/<section>/<category>.json` (for example
+- `lists/` — the names of every category except Real World (which are in `real/`), one file each: `lists/<section>/<category>.json` (for example
   `lists/fantasy/elf.json`). A file holds the category's lists (`male`, `female`, `last`, `titles` and so on), the
   word sets some names are built from (`parts`, `themes`: `{left, right, joiner}`), its naming `note`, and for some
   the Fragment Engine's syllables (`profile`). `lists/index.json` lists every file and how many names it holds;
