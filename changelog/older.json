@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.67",
+  "date": "29 Nov 2026",
+  "title": "People first",
+  "changes": [
+   "People and Creatures is now card I in the main menu deck, with Places and Worlds as card II."
+  ]
+ },
+ {
   "version": "1.66",
   "date": "29 Nov 2026",
   "title": "Back buttons, fine-tuned",
