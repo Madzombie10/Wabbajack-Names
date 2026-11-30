@@ -4198,7 +4198,7 @@
     "kinds": {
       "person": {
         "label": "Character",
-        "keywords": "man woman girl boy guy lady gentleman knight keeper witch wizard sorcerer sorceress mage pirate soldier nurse doctor detective thief queen king prince princess hunter priest priestess mother father sister brother wife husband farmer sailor captain singer artist painter writer poet teacher student assassin bard warrior merchant smith blacksmith baker chef cook cop officer agent spy scientist mercenary healer person someone hero heroine villain outlaw noble lord duke duchess emperor empress widow orphan twin heir monk nun fisherman shepherd guard ranger rogue cowboy gunslinger pilot engineer hacker lawyer musician dancer actor librarian professor inventor alchemist necromancer druid shaman vampire werewolf elf dwarf orc android robot cyborg",
+        "keywords": "man woman girl boy guy lady gentleman knight keeper witch wizard sorcerer sorceress mage pirate soldier nurse doctor detective thief queen king prince princess hunter priest priestess mother father sister brother wife husband farmer sailor captain singer artist painter writer poet teacher student assassin bard warrior merchant smith blacksmith baker chef cook cop officer agent spy scientist mercenary healer person someone hero heroine villain outlaw noble lord duke duchess emperor empress widow orphan twin heir monk nun fisherman shepherd guard ranger rogue cowboy gunslinger pilot engineer hacker lawyer musician dancer actor librarian professor inventor alchemist necromancer druid shaman vampire werewolf elf dwarf orc android robot cyborg leader chief boss commander general survivor survivors founder sheriff mayor warlord ruler headman elder matriarch patriarch scavenger raider medic",
         "from": [
           [
             "Real Names",
@@ -4444,6 +4444,251 @@
         ],
         "name": "title"
       }
+    },
+    "note2": "settings: what an idea's world is (matched by keywords; world is the scenario world it borrows towns, factions and dangers from). group and factions: words that ask for the person's own group and its rivals. crew: the people below them; stances: how another faction behaves; bosses: what those leaders are called.",
+    "groupWords": "group survivors faction camp crew band clan gang tribe settlement community colony leader squad followers people refugees",
+    "factionWords": "factions rival rivals other groups multiple areas territories gangs clans tribes warlords enemies",
+    "fantasyWords": "medieval kingdom knight knights sword magic curse cursed necromancer fantasy elf elves dwarf castle wizard witch sorcery dragon",
+    "modernWords": "modern city car cars gun guns military army phone radio tv school hospital mall highway motorway helicopter",
+    "settings": {
+      "zombie": {
+        "keywords": "zombie zombies undead walkers infected ghouls",
+        "world": "apocalypse",
+        "fantasyWorld": "fantasy",
+        "modern": {
+          "label": "A zombie apocalypse",
+          "how": [
+            "It started as a strange flu on the news, and three weeks later the cities were gone.",
+            "A lab outside {town} lost something it should never have made, and the dead started walking.",
+            "Nobody agrees how it began; everyone remembers the night the hospitals went quiet.",
+            "A fungus came up out of the ground after the wettest summer anyone remembered, and it moves the bodies it grows in."
+          ],
+          "now": [
+            "The dead are slower in the cold, so winter is the season for scavenging.",
+            "Every camp has a rule about bites, and nobody likes to talk about it.",
+            "Ammunition is worth more than gold, and fuel more than both.",
+            "The radio still picks up voices, now and then, from places that should be empty."
+          ],
+          "danger": [
+            "A herd of thousands is drifting south, and the camp is in its way.",
+            "The medicine has almost run out, and the nearest pharmacy is in the dead city.",
+            "Someone inside the walls has been hiding a bite.",
+            "The living raiders are worse than the dead, and they have found the camp's tracks."
+          ]
+        },
+        "fantasy": {
+          "label": "A plague of the walking dead",
+          "plague": [
+            [
+              "Pathogen",
+              "Curse"
+            ],
+            [
+              "Pathogen",
+              "Plague"
+            ]
+          ],
+          "how": [
+            "It began with {plague}, a curse let out of an old king's tomb; the bitten do not stay dead.",
+            "A necromancer was burned in {town}, and with her last breath she cursed every grave in the land.",
+            "{plague} came on the trade ships, a sickness that ends in a slow grey hunger.",
+            "The bells of the cathedral cracked on the coldest night of the year, and the churchyards emptied."
+          ],
+          "now": [
+            "Salt and silver keep the dead back, for a while.",
+            "Every village burns its dead, and the priests no longer argue.",
+            "The roads belong to the dead after dark; nobody travels without a torch.",
+            "The old king hides behind his walls and sends no help."
+          ],
+          "danger": [
+            "The curse is spreading faster, and the healers do not know why.",
+            "A walking army of the dead has crossed the river, led by something that still thinks.",
+            "The last holy well has gone dry, and with it the only cure anyone trusted.",
+            "A knight with a bite under his armour has been riding with the group for days."
+          ]
+        }
+      }
+    },
+    "crew": {
+      "modern": [
+        [
+          "Second in command",
+          "who would take over tomorrow if asked, and might not wait to be asked"
+        ],
+        [
+          "Medic",
+          "a former vet who has never lost a patient they liked"
+        ],
+        [
+          "Scout",
+          "the fastest runner in the group, and the worst liar"
+        ],
+        [
+          "Quartermaster",
+          "who counts every tin twice and trusts nobody with the keys"
+        ],
+        [
+          "Mechanic",
+          "who can make anything run on almost nothing"
+        ],
+        [
+          "Newcomer",
+          "who arrived last month, and nobody is sure of yet"
+        ],
+        [
+          "Lookout",
+          "who sleeps all day and sees everything at night"
+        ],
+        [
+          "Cook",
+          "who feeds forty people on what would feed ten"
+        ]
+      ],
+      "fantasy": [
+        [
+          "Second in command",
+          "a hard old soldier who served the king, once"
+        ],
+        [
+          "Healer",
+          "a hedge-witch who knows which herbs slow the rot"
+        ],
+        [
+          "Scout",
+          "a poacher who knows every path through the forest"
+        ],
+        [
+          "Quartermaster",
+          "a miller who keeps the grain, and the grudges"
+        ],
+        [
+          "Smith",
+          "who melts down church silver into blades that bite the dead"
+        ],
+        [
+          "Newcomer",
+          "a young noble who will not say what they ran from"
+        ],
+        [
+          "Priest",
+          "who still prays, out of habit as much as faith"
+        ],
+        [
+          "Lookout",
+          "who sees in the dark better than anyone should"
+        ]
+      ],
+      "any": [
+        [
+          "Second in command",
+          "who would take over tomorrow if asked, and might not wait to be asked"
+        ],
+        [
+          "Fixer",
+          "who knows someone who knows someone, for a price"
+        ],
+        [
+          "Muscle",
+          "who says little and never needs to"
+        ],
+        [
+          "Brains",
+          "who planned everything that ever went right"
+        ],
+        [
+          "Newcomer",
+          "who arrived last month, and nobody is sure of yet"
+        ],
+        [
+          "Medic",
+          "who patches everyone up and asks no questions"
+        ],
+        [
+          "Lookout",
+          "who sees trouble coming an hour before anyone else"
+        ],
+        [
+          "Old hand",
+          "who remembers how things were, and says so too often"
+        ]
+      ]
+    },
+    "stances": {
+      "modern": [
+        "They trade fuel for medicine, when they trust you",
+        "Raiders, who take what they want and burn the rest",
+        "A cult that believes the dead are the world being cleansed",
+        "Former soldiers, who still follow orders nobody gives any more",
+        "A farming commune that wants to be left alone, and is armed to make sure of it",
+        "They are friendly, which is exactly why nobody trusts them"
+      ],
+      "fantasy": [
+        "What is left of the king's army, still flying his banner",
+        "A holy order who burn every body they find, living or dead",
+        "Bandits who sell safe passage, and sometimes provide it",
+        "A necromancer's court who believe the dead can be ruled",
+        "A walled abbey that takes in children, and nobody else",
+        "Mercenaries who fight the dead for whoever pays the most"
+      ],
+      "any": [
+        "Old rivals, who want what the group has",
+        "Allies of convenience, for now",
+        "They keep to themselves and their own streets",
+        "Newcomers, growing fast and hungry",
+        "They used to be friends, until something went wrong",
+        "Bigger, richer and very polite, which worries everyone"
+      ]
+    },
+    "bosses": {
+      "modern": [
+        "the Colonel",
+        "Mother",
+        "the Mayor",
+        "Captain",
+        "the Preacher",
+        "Doc",
+        "the Judge"
+      ],
+      "fantasy": [
+        "Lord",
+        "Lady",
+        "the Abbess",
+        "Captain",
+        "the Grey Warden",
+        "Sir",
+        "the Hedge-Queen"
+      ],
+      "any": [
+        "the Boss",
+        "Mother",
+        "the Captain",
+        "the Saint",
+        "Old Man",
+        "the Twins"
+      ]
+    },
+    "groupNames": {
+      "modern": [
+        [
+          "The Last|The Free|The Lantern|The Ridge|The Northside|The Harbour|The Rooftop|The Long Road|The Iron|The Quiet|The Hollow|The Saint Jude's|The Mile End|The Red Barn|The Overpass",
+          "Survivors|Crew|Collective|Militia|Family|Remnant|Watch|Folk|Company|Camp|Kin"
+        ],
+        [
+          "Saint Jude's|Fort Hope|Little Haven|Safe Harbour|Northgate|The Mall|Highwater|Station Nine|The Silo|Camp Mercy|The Stadium",
+          "",
+          ""
+        ]
+      ],
+      "fantasy": [
+        [
+          "The Ashen|The Last Candle|The Grey|The King's|The Salt|The Lantern|The Hollow|The Ember|The Iron Bell|The Broken Shield|The Free",
+          "Company|Remnant|Fellowship|Wardens|Watch|Brotherhood|Sisterhood|Band|Host"
+        ],
+        [
+          "Order of the|Keepers of the|Children of the",
+          "Last Candle|Burning Shroud|Silver Bell|Salt Line|Unquiet Grave|Morning Star|Holy Flame"
+        ]
+      ]
     }
   }
 }
