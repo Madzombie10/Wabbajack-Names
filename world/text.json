@@ -589,5 +589,58 @@
         "Every year it is a little more worn, and a little more beloved."
       ]
     }
-  ]
+  ],
+  "moons": {
+    "kinds": [
+      {
+        "look": "grey and pitted with old craters",
+        "base": "#b9b4aa",
+        "dark": "#7d776e"
+      },
+      {
+        "look": "rust-red and dusty",
+        "base": "#c07a55",
+        "dark": "#7d4630"
+      },
+      {
+        "look": "pale blue, a ball of ice",
+        "base": "#bcd6e4",
+        "dark": "#7f9fb2"
+      },
+      {
+        "look": "honey-gold, glowing faintly",
+        "base": "#e0c27a",
+        "dark": "#9a7a3a"
+      },
+      {
+        "look": "bone-white and smooth",
+        "base": "#ece6da",
+        "dark": "#a9a193"
+      },
+      {
+        "look": "green-tinged, nobody knows why",
+        "base": "#a9c29a",
+        "dark": "#6a8360"
+      },
+      {
+        "look": "violet, with silver streaks",
+        "base": "#b4a2c8",
+        "dark": "#76668c"
+      }
+    ],
+    "about": [
+      "Its full moon brings the highest tides of the year.",
+      "Sailors steer by it, and farmers plant by it.",
+      "Wolves howl at it, and so do some poets.",
+      "It eclipses the sun once every seven years, and the whole world stops to watch.",
+      "Priests say a goddess lives there, and leaves the light on.",
+      "It moves a little faster every century, and the astronomers are worried.",
+      "Children are told it is made of cheese, and some adults still hope so.",
+      "On clear nights you can see lights on its dark side.",
+      "It is said to be the ghost of a moon that crashed long ago.",
+      "Lovers meet under it, and duellists avoid it.",
+      "Its pale light makes silver shine and lies show.",
+      "Calendars across the world count the year by it."
+    ]
+  }
 }
