@@ -469,7 +469,97 @@ It has a tiny companion star that was only discovered last year`,
         {p: .5, s: `It was first catalogued by an amateur astronomer working from a back garden
 Sailors once used it to find north, before anyone knew what it was`},
         `Astronomers are still watching it closely
-There is a radio telescope pointed at it right now, listening`]}
+There is a radio telescope pointed at it right now, listening`]},
+    Moon: {
+      kind: `rocky moon
+icy moon
+volcanic moon
+moon with a thin, hazy atmosphere
+small, potato-shaped moon
+moon covered in a frozen ocean`,
+      round: `a gas giant
+a ringed giant planet
+a small rocky world
+a frozen planet at the edge of its system
+a planet with two other moons`,
+      fact: `Geysers of ice shoot hundreds of miles into space from its south pole
+It always shows the same face to its planet
+It has an ocean under its ice that may be warmer than anyone expected
+Its surface is covered in craters older than life on Earth
+It is slowly drifting away from its planet, a few inches every year
+It has a crater so large that the impact nearly broke it in two`,
+      plan: c => [`{name} is a {kind} circling {round}
+{name}, a {kind}, orbits {round}`,
+        `{fact}`,
+        {p: .5, s: `It was discovered by a space probe on its way somewhere else
+Its first good photographs were taken only a few years ago`},
+        `A lander is planned for it in the next twenty years
+Scientists think it may be one of the best places to look for life`]},
+    Asteroid: {
+      kind: `rocky asteroid
+metal-rich asteroid
+carbon-dark asteroid
+tumbling, peanut-shaped asteroid
+asteroid with a tiny moon of its own`,
+      where: `in the main belt between Mars and Jupiter
+on an orbit that crosses Earth's
+in a swarm that travels ahead of Jupiter
+far out beyond Neptune`,
+      fact: `It is worth more in metal than every economy on Earth, if anyone could bring it home
+It spins once every few hours, so fast that it is almost flying apart
+A probe once landed on it and brought back a handful of dust
+It will pass closer to Earth than the Moon in a few decades, and miss
+It is darker than coal and reflects almost no light`,
+      plan: c => [`{name} is a {kind} {where}
+{name}, a {kind}, travels {where}`,
+        `{fact}`,
+        {p: .5, s: `It was found by a telescope that scans the sky every night for anything that moves
+It was spotted by a student checking old photographs`},
+        `Astronomers keep a close eye on its orbit
+It is on the list of possible targets for future mining missions`]},
+    Comet: {
+      tail: `a tail that stretches halfway across the sky
+a green glowing head and two long tails
+a faint, ghostly tail that only shows from dark places
+a bright tail that can be seen in daylight`,
+      period: `once every seventy-six years
+once every few thousand years
+once, and never again
+every six years, regular as a clock`,
+      fact: `It is a dirty snowball of ice and dust left over from the birth of the Sun
+Each time it passes the Sun, it loses a little of itself
+A spacecraft once flew through its tail and survived
+Its last visit was recorded by ancient astronomers as an omen
+It may have brought water to the early Earth`,
+      plan: c => [`{name} is a comet with {tail}
+{name} returns {period}, with {tail}`,
+        `{fact}`,
+        {p: .5, s: `It returns {period}
+It was first seen by two astronomers on the same night, on opposite sides of the world`},
+        `Astronomers are already planning how to watch its next visit
+Old records describe it as a sword in the sky`]},
+    'Black Hole': {
+      kind: `supermassive black hole
+black hole a few times the mass of the Sun
+black hole that is swallowing a companion star
+black hole that spins at nearly the speed of light
+quiet, sleeping black hole`,
+      where: `at the heart of a distant galaxy
+in our own galaxy, closer than anyone would like
+in a binary system with a blue giant star
+at the centre of an old cluster of stars`,
+      fact: `Its pull is so strong that not even light can escape it
+It fires jets of matter out into space, millions of light-years long
+Time runs more slowly near it than anywhere else we know
+Its shadow has been photographed by a telescope the size of the Earth
+It is growing, very slowly, with every star that strays too close`,
+      plan: c => [`{name} is a {kind} {where}
+{name}, a {kind}, lies {where}`,
+        `{fact}`,
+        {p: .5, s: `It was found by the X-rays pouring from the gas falling into it
+It was found because a nearby star was orbiting nothing visible`},
+        `Astronomers are still watching it closely
+Nothing that falls into it has ever come back`]}
   };
   FORGE.tales.scifi = (ctx, key) => {
     const s = SCIFI[key] || SCIFI.Spacefarer;

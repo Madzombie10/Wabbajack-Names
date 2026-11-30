@@ -250,7 +250,19 @@ beyond the northern peaks
 in a castle in the clouds`,
       look: `tall as a pine, with a beard full of birds' nests
 craggy-faced and slow-speaking, with hands like boulders
-enormous and friendly, with a laugh like a landslide`}
+enormous and friendly, with a laugh like a landslide`},
+    Wyvern: {creature: true, role: `a wild wyvern of the high cliffs
+a wyvern that raids the shepherds' flocks
+a wyvern tamed, more or less, by a mountain clan
+the matriarch of a wyvern roost
+a lone wyvern that follows the storms`, home: `on a sea cliff white with old bones
+in a crag above the mountain pass
+among the ruins of a fallen watchtower
+on a spire of rock above the clouds`,
+      look: `lean and grey, with a barbed tail that drips venom
+leathery-winged and bronze-green, with eyes like a hawk's
+smaller than a dragon and twice as bad-tempered
+scarred and storm-dark, with a crest of ragged spines`}
   };
   const MYTH = {
     God: {role: `a god of the harvest
@@ -441,7 +453,64 @@ from the snowy uplands, where even the children can sail`,
       look: `tall and fierce, with braided hair and a painted linden shield
 broad-shouldered and scarred, with a grin that makes raiders think twice
 calm and sharp-eyed, with a spear that never leaves her side
-weather-worn, with silver rings braided into her hair`}
+weather-worn, with silver rings braided into her hair`},
+    Superhero: {role: `a hero who patrols the city rooftops every night
+a hero who can fly faster than sound
+a former firefighter who can no longer be burned
+a scientist who gained the power to bend light
+a hero who can talk to machines
+a hero who can stop time for three seconds
+a retired hero called back for one last job
+a hero who works a day job at the library`, home: `from the harbour district
+of the old city
+from a quiet suburb nobody would suspect
+who lives in a lighthouse turned secret base`,
+      look: `tall and caped, in midnight blue with a silver emblem
+masked and quick, in a suit that shifts colour as they move
+broad-shouldered and smiling, with a glowing emblem on the chest
+small and unassuming, until the goggles go on`},
+    Villain: {role: `a mastermind who wants to buy the moon
+a villain who controls the weather and hates picnics
+a disgraced scientist with a grudge against the city
+a thief who steals only famous clocks
+a villain who can turn shadows solid
+a former hero who switched sides
+a crime boss with a fondness for opera
+a schemer whose plans always need just one more piece`, home: `from a fortress beneath the harbour
+of a skyscraper with no windows
+who lives in an abandoned observatory
+from an island that is not on any map`,
+      look: `tall and elegant, in a long coat and a porcelain mask
+gaunt and grinning, with static crackling at their fingertips
+immaculately dressed, with one mechanical eye
+cloaked in grey smoke that never quite clears`},
+    'Medieval Knight': {role: `a knight sworn to the king
+a knight errant who wanders from tourney to tourney
+a knight who guards the mountain pass
+a knight of the queen's household
+a knight famous for never losing a joust
+a knight who gave up their lands to guard a hospital for pilgrims
+a landless knight in search of a lord to serve`, home: `from a small castle above the river
+of an old family with more honour than money
+from the border marches
+from a manor famous for its apple orchards`,
+      look: `tall and grave, in battered mail and a faded surcoat
+broad and cheerful, with a lance-scarred shield
+lean and watchful, with a sword older than they are
+silver-haired and straight-backed, still the first into the lists`},
+    'Eldritch Being': {creature: true, role: `a thing that dreams beneath the sea
+an elder being from beyond the stars
+a god that was old when the stars were young
+a hunger that wears a borrowed shape
+a presence that lives between the seconds
+a sleeper whose dreams leak into the waking world`, home: `beneath a drowned city
+beyond the last star
+in the spaces between dreams
+at the bottom of a well that has no bottom`,
+      look: `vast and shifting, with too many eyes and too few shadows
+a shape that is hard to look at directly
+like a cathedral made of tentacles and starlight
+coiled, patient and impossibly old`}
   };
 
   const P = {

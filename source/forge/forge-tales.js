@@ -269,7 +269,33 @@ Sick children are carried for days to sleep one night beside it
 The church and the crown of {home} have argued over it for a century
 It is said that if it ever leaves {home}, the kingdom will fall
 Its keepers take a vow of silence, and keep it
-Miracles are reported near it every year, and some of them are even true`}
+Miracles are reported near it every year, and some of them are even true`},
+    'Ancient Artifact': {maker: () => pick(['the priest-kings of ', 'the sun-priests of ', 'the star-watchers of ', 'the first queen of ', 'the river-lords of ']) + pick(['Ur-Ashan', 'Tal Varesh', 'Kesh', 'Ombra', 'Nhamun', 'Zerath', 'Ilmarra', 'Sethara']),
+      home: () => pick(['the buried city of Ur-Ashan', 'the jungle ruins of Tal Varesh', 'the desert tombs of Kesh', 'the drowned temples of Ombra', 'the mountain shrine of Ilmarra']),
+      owner: () => pick(['the archaeologist Ada Marsh', 'the tomb-robber Silas Crane', 'the museum curator Imogen Rook', 'the collector Tomas Velde', 'the explorer Kofi Mensah', 'the scholar Leonora Vance']),
+      made: `{name} was dug out of {home}, where it had lain since the days of {maker}
+{name} was made by {maker}, and buried with them when their city fell
+Nobody knows how {maker} made {name}; modern smiths cannot copy it
+{name} turned up in a farmer's field, and was traced back to {maker}
+{name} was found sealed in a chamber in {home}, untouched for three thousand years
+The inscriptions on {name} say it was a gift from {maker} to the gods`,
+      material: `green-black bronze, still sharp at the edges
+gold so pure it is soft to the touch
+polished obsidian that reflects the stars
+carved basalt, heavy and cold
+fired clay covered in tiny, perfect writing
+a blue stone that is found nowhere else on earth`,
+      decor: `covered in a script no one has fully read
+carved with a procession of animal-headed figures
+inlaid with turquoise and shell
+marked with the positions of the stars on a single night
+worn smooth in one place, as if held for centuries`,
+      fate: `It sits in a museum, and the night guards will not walk past it alone
+Three expeditions have argued over who found it first
+Its inscription has been translated four times, and says something different each time
+It is said to bring bad luck to anyone who takes it out of {home}
+Scholars are still arguing about what it was for
+A copy of it was made once, and the copy cracked in two the same night`}
   };
 
   const OWNER_FATE = `never lost a battle while it was in their hands

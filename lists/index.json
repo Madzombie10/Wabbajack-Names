@@ -99,6 +99,10 @@
   "Giant": {
    "file": "lists/fantasy/giant.json",
    "names": 112
+  },
+  "Wyvern": {
+   "file": "lists/fantasy/wyvern.json",
+   "names": 224
   }
  },
  "Sci Fi": {
@@ -137,6 +141,22 @@
   "Star": {
    "file": "lists/sci-fi/star.json",
    "names": 866
+  },
+  "Moon": {
+   "file": "lists/sci-fi/moon.json",
+   "names": 240
+  },
+  "Asteroid": {
+   "file": "lists/sci-fi/asteroid.json",
+   "names": 144
+  },
+  "Comet": {
+   "file": "lists/sci-fi/comet.json",
+   "names": 78
+  },
+  "Black Hole": {
+   "file": "lists/sci-fi/black-hole.json",
+   "names": 94
   }
  },
  "Mythology": {
@@ -215,6 +235,10 @@
   "Shieldmaiden": {
    "file": "lists/mythology/shieldmaiden.json",
    "names": 64
+  },
+  "Eldritch Being": {
+   "file": "lists/mythology/eldritch-being.json",
+   "names": 224
   }
  },
  "Place": {
@@ -301,6 +325,18 @@
   "Cave": {
    "file": "lists/place/cave.json",
    "names": 98
+  },
+  "Ocean": {
+   "file": "lists/place/ocean.json",
+   "names": 109
+  },
+  "Medieval Kingdom": {
+   "file": "lists/place/medieval-kingdom.json",
+   "names": 210
+  },
+  "Ancient Civilisation": {
+   "file": "lists/place/ancient-civilisation.json",
+   "names": 148
   }
  },
  "City": {
@@ -359,6 +395,14 @@
   "Monastic": {
    "file": "lists/religion/monastic.json",
    "names": 280
+  },
+  "Ancient Religion": {
+   "file": "lists/religion/ancient-religion.json",
+   "names": 132
+  },
+  "Cult": {
+   "file": "lists/religion/cult.json",
+   "names": 108
   }
  },
  "Company": {
@@ -401,6 +445,10 @@
   "Orcish": {
    "file": "lists/artifact/orcish.json",
    "names": 144
+  },
+  "Ancient Artifact": {
+   "file": "lists/artifact/ancient-artifact.json",
+   "names": 152
   }
  },
  "Pet": {
@@ -565,6 +613,22 @@
   "Spaceport Bar": {
    "file": "lists/tavern/spaceport-bar.json",
    "names": 94
+  },
+  "Bar": {
+   "file": "lists/tavern/bar.json",
+   "names": 180
+  },
+  "Cyberpunk Bar": {
+   "file": "lists/tavern/cyberpunk-bar.json",
+   "names": 276
+  },
+  "Restaurant": {
+   "file": "lists/tavern/restaurant.json",
+   "names": 166
+  },
+  "Cyberpunk Restaurant": {
+   "file": "lists/tavern/cyberpunk-restaurant.json",
+   "names": 194
   }
  },
  "Spell": {
@@ -755,6 +819,36 @@
   "Rugby": {
    "file": "lists/sport/rugby.json",
    "names": 296
+  }
+ },
+ "Hero": {
+  "Superhero": {
+   "file": "lists/hero/superhero.json",
+   "names": 338
+  },
+  "Villain": {
+   "file": "lists/hero/villain.json",
+   "names": 125
+  },
+  "Medieval Knight": {
+   "file": "lists/hero/medieval-knight.json",
+   "names": 63
+  }
+ },
+ "Drink": {
+  "Drink": {
+   "file": "lists/drink/drink.json",
+   "names": 270
+  },
+  "Cyberpunk Drink": {
+   "file": "lists/drink/cyberpunk-drink.json",
+   "names": 158
+  }
+ },
+ "Apocalypse": {
+  "Apocalypse": {
+   "file": "lists/apocalypse/apocalypse.json",
+   "names": 141
   }
  }
 }

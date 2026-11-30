@@ -267,7 +267,41 @@ a view of seven peaks from the church steps`,
 Everyone climbs to the summit on the first day of summer`, dish: `melted cheese on bread
 hot chocolate
 dried meat and pickles
-apple strudel`}
+apple strudel`},
+    'Medieval Kingdom': {kind: 'kingdom', flavour: 'fantasy', history: `Its first king was {founder}, who {why}
+It was carved out {ago} by {founder}, who {why}
+The crown was first worn {ago} by {founder}, who {why}`, intro: `{lead} is an old kingdom ruled from {seat}
+For three hundred years, {mid} has been ruled from the castle of {seat}
+{lead} is a kingdom of {land}, ruled from {seat}`,
+      land: `walled towns and wide, ploughed fields
+forests, abbeys and old stone bridges
+rivers, castles and market towns
+green hills and windswept moors`,
+      sight: `the great hall of {seat}, where the king hears petitions every spring
+an abbey whose bells can be heard in three valleys
+a tournament field where knights come from every kingdom to joust
+the old stone bridge where a famous treaty was signed
+a royal forest where only the monarch may hunt`,
+      custom: `Every harvest, the king eats one meal at a farmer's table
+Each new knight must keep a night's vigil in the old chapel before they are dubbed
+Market day is a holiday, and nobody may be arrested on it`},
+    'Ancient Civilisation': {kind: 'civilisation', flavour: 'fantasy', history: `It rose {ago} under {founder}, who {why}
+Its first great city was founded {ago} by {founder}, who {why}
+Its oldest records name {founder} as its first ruler, who {why}`, intro: `{lead} was a great civilisation of {land}
+Long ago, {mid} ruled a land of {land}
+{lead} built its cities among {land}`,
+      land: `river valleys and floodplains
+jungle-covered hills
+desert oases and salt lakes
+islands and warm, shallow seas`,
+      sight: `the ruins of a stepped pyramid swallowed by the jungle
+a road of fitted stones that runs straight for a hundred miles
+an observatory built to catch the midsummer sunrise
+great stone heads half-buried in the sand
+a library of clay tablets nobody can yet read`,
+      custom: `Its priests counted time in great cycles, and the last one ended the year it vanished
+Its rulers were buried with their favourite boats
+Its writing has never been fully read, though scholars are getting close`}
   };
   const FLAVOUR = {
     real: {ago: `three centuries ago\nin the twelfth century\nwithin living memory\nfive hundred years ago\nlong before anyone thought to write it down`, founder: () => nameFrom('Real Names', ['American', 'Irish', 'United Kingdom', 'Australian', 'Italy', 'Germany']),
@@ -759,7 +793,73 @@ Their supporters bring flasks of soup to every winter match`,
       trouble: `They once played a whole match in fog so thick the crowd could not see the ball`,
       end: `After every match, both teams share a meal in the clubhouse
 The club's oldest member still helps paint the lines on the pitch
-Their end-of-season dinner is the loudest night of the year`}
+Their end-of-season dinner is the loudest night of the year`},
+    'Ancient Religion': {
+      start: `{name} was the faith of a people who built their temples where the sun first touched the hills
+{name} is known only from temple walls, broken statues and a few lines of old poetry
+{name} was once the greatest faith of the river kingdoms`,
+      core: `Its priests watched the stars and kept the calendar for the whole kingdom
+Its followers believed that {belief}
+Its great festival lasted nine days and ended with fire on every hilltop`,
+      mark: `Its sacred animal was the {emblem}, painted on every temple door
+Its priests wore {colour} and shaved their heads at every new moon`,
+      trouble: `Its temples were closed when a new faith came, but people kept the old feast days anyway`,
+      end: `A few villages still leave offerings at its ruined shrines
+Its last temple is now a museum, and some visitors still whisper prayers in it
+Scholars still argue about what its greatest ritual was for`},
+    Cult: {
+      start: `{name} began when a charming stranger arrived in town with a book nobody else could read
+{name} gather in an old house at the edge of the woods, and do not like visitors
+{name} were founded by someone who claimed to have seen the end of the world in a dream`,
+      core: `Members give up their old names and wear {colour} robes
+They believe that {belief}, and that only they know it
+Their meetings are held at midnight, and nobody talks about what happens`,
+      mark: `Their sign is a {colour} {emblem}, chalked on doors where they are welcome
+They greet each other with a phrase nobody outside understands`,
+      trouble: `Their leader has predicted the end of the world three times, and simply set a new date each time`,
+      end: `Every few years, someone leaves and writes a book about it
+Locals say lights can be seen in their windows at strange hours
+Nobody quite knows how many members they have`},
+    Drink: {
+      start: `{name} was first mixed by a bartender in {city}, on a night nobody there will forget
+{name} is an old recipe, handed down from innkeeper to innkeeper
+{name} was invented by accident, when two bottles were knocked over into the same glass`,
+      core: `It tastes of {t.noun}, honey and something nobody can quite name
+It is served in a heavy glass with a twist of peel
+It is sweet at first, then very strong`,
+      mark: `It glows faintly {colour} in candlelight
+It is traditionally drunk on the longest night of the year
+Every tavern claims to make it best, and every tavern makes it differently`,
+      trouble: `It was banned for a while, which only made it more popular`,
+      end: `Regulars say one is perfect and two is a mistake
+It is said to cure a cold, a broken heart and nothing else
+Order it in the right tavern and the whole room will cheer`},
+    'Cyberpunk Drink': {
+      start: `{name} was first mixed in a basement bar under the old data centre
+{name} came out of a vending machine in {city}, and the bars copied it
+{name} was invented by a bartender who used to be a chemist, and still is a bit`,
+      core: `It is bright {colour} and fizzes for a full minute after it is poured
+It tastes like {t.noun}, electricity and synthetic citrus
+It comes in a glass that lights up when it is empty`,
+      mark: `Half the city's night-shift workers start their day with one
+Every bar in the lower city serves it, and every one says theirs is the original`,
+      trouble: `Its makers have been sued by three soda companies, and lost to none of them`,
+      end: `Regulars say it tastes better when it is raining
+The first one is cheap; after that, the price goes up every round
+Nobody has ever finished three and remembered the night`},
+    Apocalypse: {
+      start: `{name} began on an ordinary Tuesday, with a strange light low in the sky
+{name} came slowly, then all at once
+{name} began when the bells in every tower rang by themselves`,
+      core: `The sky turned the colour of rust, and stayed that way
+The seasons stopped turning, and winter simply stayed
+The rivers ran backwards, and then they stopped running at all`,
+      mark: `The survivors still tell of {t.noun}, and of the long nights that followed
+Its only warning was a {colour} star that appeared one autumn and never set`,
+      trouble: `Some say it was foretold, and that the warnings were ignored`,
+      end: `The few who lived through it rebuilt, slowly, in the ruins of the old world
+Nobody agrees on how it ended, only that one morning the sun came up as it should
+Children are still told stories about it, so that the world remembers`}
   };
   const GROUP_WORDS = {
     who: () => nameFrom('Real Names', ['American', 'Irish', 'Australian', 'Italy', 'Germany', 'France', 'Spain']),

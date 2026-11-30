@@ -1,0 +1,164 @@
+// Still more categories: heroes, villains and knights (a section of their own), wyverns, eldritch beings, oceans, medieval
+// kingdoms, ancient civilisations, artifacts and religions, cults, bars and restaurants, drinks (a section of their own),
+// apocalypses (a section of their own), and moons, asteroids, comets and black holes. Loaded after more.js.
+// Every name is invented. Words that would land on a famous comic, game, film or book name were left out.
+// Their Fable Forge stories are in source/forge.
+
+// ---------- Heroes and villains ----------
+catalog.Hero = {
+  Superhero: themedTitles({
+    pair: ['Silver|Solar|Quantum|Golden|Neon|Atomic|Midnight|Cobalt|Ember|Arctic|Iron|Star|Storm|Crystal|Prism|Radiant',
+      'Paladin|Vanguard|Kestrel|Lynx|Warden|Ranger|Spark|Aegis|Tempest|Comet|Meteor|Halo|Lancer|Wayfinder|Lodestar|Seraph'],
+    title: ['Agent|Lady|Captain|Professor|Major', 'Cobalt|Tempest|Aurora|Quasar|Kinetic|Starling|Paragon|Spectra|Ember|Vector|Mercury|Solstice|Equinox|Lumen'],
+    the: ['The', 'Night Warden|Living Comet|Masked Kestrel|Quiet Storm|Unbreakable|Ember Knight|Starling|Paragon|Lodestar|Wayfinder|Copper Comet|Blue Lynx']
+  }, 'Superhero names promise what the hero can do and how they look doing it: a colour or an element, then a guardian, a bird or a star. A rank in front (Captain, Agent, Lady) makes it sound official.'),
+  Villain: themedTitles({
+    title: ['Baron|Count|Madame|Mister|Lady|Duke', 'Malice|Vortex|Gloom|Cinder|Hex|Rust|Ruin|Mayhem|Dread|Entropy|Blight|Shiver|Sorrow|Paradox|Nocturne|Gallows'],
+    the: ['The', 'Clockwork Tyrant|Grinning Shade|Velvet Tyrant|Ash Queen|Hollow King|Rust Emperor|Quiet Plague|Glass Duchess|Midnight Regent|Ninth Hour|Smiling Saint|Paper Prince|Porcelain Count'],
+    coined: ['Necrolith|Malevora|Vexorian|Cryonis|Toxira|Umbrax|Nihilex|Pyreon|Morbane|Scorix|Dismora|Malkira|Noxar|Grimora|Venthra|Obscuron', '', '']
+  }, 'Villains like a grand title (Baron, Madame, Count) before something unpleasant, a nickname with "the" in front, or a coined name that sounds like a disease or a dark star.'),
+  'Medieval Knight': {
+    male: words('Sir Aldric|Sir Bertram|Sir Cedric|Sir Edmund|Sir Godfrey|Sir Hugh|Sir Osric|Sir Reginald|Sir Walter|Sir Baldwin|Sir Geoffrey|Sir Humphrey|Sir Raymond|Sir Lionel|Sir Amaury|Sir Thibault|Sir Everard|Sir Fulke|Sir Guy|Sir Ralph'),
+    female: words('Dame Elinor|Dame Matilda|Dame Isabeau|Dame Joan|Dame Alys|Dame Beatrix|Dame Cecily|Dame Agnes|Dame Margery|Dame Rohesia|Dame Juliana|Dame Emmeline|Dame Avice|Dame Philippa|Dame Sybil|Dame Edith|Dame Constance|Dame Odelina'),
+    last: words('of Ravenmoor|of Ashbourne|of Wolfsdale|of Highcliff|of Stonebridge|of Oakhollow|of Brackenford|of Hollowmere|of Dunmere|of Fairleigh|of Kingsmere|of Ellesford|of Westmoor|of Larkhill|of Thornbury|the Bold|the Steadfast|the Just|the Valiant|the Unbowed|the Grey|Truesword|Swiftlance|the Faithful|the Lion-Hearted'),
+    fixed: true,
+    note: 'Medieval knights were Sir (or, for the few women honoured by an order of knighthood, Dame) and their name, then where their lands lay: of Wolfsdale, of Stonebridge. Those without lands were known by a byname: the Bold, the Just.'
+  }
+};
+Object.assign(catalog.Hero.Superhero, {aliases: 'superhero superheroes hero heroes super powers caped comic', scene: 'harbour'});
+Object.assign(catalog.Hero.Villain, {aliases: 'villain villains supervillain supervillains evil bad guy nemesis comic', scene: 'neon', fixed: true});
+Object.assign(catalog.Hero['Medieval Knight'], {aliases: 'knight knights medieval sir dame chivalry jousting crusader', scene: 'camelot'});
+if (typeof sectionMarks !== 'undefined') sectionMarks.Hero = ['M256.0 38.0L310.1 187.6L469.0 192.8L343.5 290.4L387.7 443.2L256.0 354.0L124.3 443.2L168.5 290.4L43.0 192.8L201.9 187.6z'];
+
+// ---------- Fantasy and myth ----------
+catalog.Fantasy.Wyvern = epithets('Skarrith|Vexis|Draxa|Kyrrak|Zyreth|Thessk|Varrow|Ixirra|Korvash|Ryzek|Sythra|Gharr|Velkra|Zorrik|Shyrra|Taloth',
+  'Terror of the Cliffs|the Grey Stinger|of the Salt Crags|Venom-Tail|Scourge of Shepherds|the Storm-Winged|Lord of the High Nests|the Barbed|Rider of the North Wind|the Bone-Picker|Queen of the Crags|the Hook-Winged|Shadow of the Pass|the Red Gale',
+  'Wyverns are the dragon’s smaller, meaner cousins: two legs, a barbed tail and a temper. Their names are short and sharp, with a byname from the cliffs they nest on or the shepherds they plague.');
+Object.assign(catalog.Fantasy.Wyvern, {aliases: 'wyvern wyverns drake dragon dragons wyrm flying', scene: 'giantpass'});
+catalog.Mythology['Eldritch Being'] = epithets('Xal’gorath|Ny’thrak|Ul-Zhaoth|Ygrathmor|Qeth-Azul|Vhoor|Ixxanoth|Zh’kaal|Ommaroth|Thyl-Qa|Saa’leth|Gnohr|Ozzhar|Aghuun|Iqqoral|Vel’Sumar',
+  'the Dreamer Beneath|Who Waits Between Stars|the Thousand-Eyed Hunger|Keeper of the Last Door|the Drowned Choir|the Whisper in the Wells|the Unfolding Silence|Mother of Static|the Hollow Crown|Eater of Calendars|the Many-Angled|That Which Counts the Dead|the Saltless Deep|the Patient Tide',
+  'Eldritch beings have names that the human mouth was never made for, all apostrophes and hard breaths, and a title that hints at what they are without quite saying it.');
+Object.assign(catalog.Mythology['Eldritch Being'], {aliases: 'eldritch cosmic horror elder god old one outer god tentacles lovecraftian being', scene: 'rift'});
+
+// ---------- Lands ----------
+Object.assign(catalog.Place, {
+  Ocean: themedTitles({
+    the: ['The', 'Sapphire Ocean|Shattered Deep|Sunless Expanse|Silver Ocean|Whispering Main|Boundless Blue|Western Ocean|Eastern Ocean|Iron Ocean|Glass Ocean|Moonlit Deep|Drowned Ocean|Wandering Main|Great Blue|Grey Expanse|Northern Deep'],
+    of: ['Ocean of|Great Ocean of|Deep of', 'Stars|Whales|Ten Thousand Isles|Lost Ships|Mists|Songs|the Setting Sun|Kings|Echoes|Lanterns|Tides'],
+    named: ['Tal|Mer|Ael|Ser|Ul|Cor|Ves|Nor|Thal|Ost', 'assa|an Ocean|ara Ocean|ine Ocean|eon|orrow Ocean', '']
+  }, 'Oceans are the biggest names on a map: a colour, a direction or something vast and lonely, or an old sea-god’s name worn smooth by sailors.'),
+  'Medieval Kingdom': themedTitles({
+    of: ['Kingdom of|Realm of|Crown of|High Kingdom of|Grand Duchy of', 'Aldermarch|Ravensworth|Carrowmere|Estmere|Valdren|Highmoor|Brannoch|Lothmere|Westbourne|Halloway|Rothgard|Caerwyn|Ashwold|Morrowfield|Kestrelmark|Glenarvon'],
+    the: ['The', 'Three Crowns|Lion Kingdom|Kingdom of the Vale|Twin Thrones|Northern March|Silver Kingdom|Oaken Crown|Crown of the Isles|Kingdom of the Seven Rivers|Stag Kingdom'],
+    plain: ['Alder|Raven|Carrow|Est|Val|High|Bran|Loth|West|Hal|Roth|Caer|Ash|Wolf|Stag', 'mark|mere|gard|wold|moor|land|reach|holm', '']
+  }, 'Medieval kingdoms were named for the people who lived there, a river, a hill or a founding king, with mark (a border land), wold (high woodland) or mere (a lake) on the end.'),
+  'Ancient Civilisation': themedTitles({
+    people: ['The', 'Kethari|Tavrani|Varesh|Ombrani|Qadirun|Seluthi|Zerathi|Mennari|Oskari|Thalassi|Ixtari|Doranu|Kaluri|Amaruk|Sethani|Uruvai'],
+    empire: ['Empire of|Kingdom of|Dominion of|Dynasty of|League of|Sun-Kingdom of', 'Ur-Ashan|Tal Varesh|Kesh|Ombra|Nhamun|Zerath|Ilmarra|Sethara|Arn-Tavu|Xochal|Meruun|Ishkar'],
+    lost: ['First|Drowned|Sunken|Golden|Lost|Sky|River|Desert|Bronze|Feathered', 'Kingdom|Empire|Dynasty|Civilisation|City-States|Confederacy']
+  }, 'Ancient civilisations are known by the names their neighbours or their ruins gave them: a people (the Kethari), an empire and its city, or simply what is left (the Drowned Kingdom).')
+});
+for (const [key, aliases, scene] of [['Ocean', 'ocean oceans sea seas deep blue water', 'shipwreck'], ['Medieval Kingdom', 'medieval kingdom kingdoms realm crown king queen feudal', 'kingdoms'],
+  ['Ancient Civilisation', 'ancient civilisation civilization empire lost civilisation ruins history antiquity', 'temple']]) Object.assign(catalog.Place[key], {aliases, scene});
+// Oceans are written about like the other wild places (forests, seas, mountains).
+if (window.LANDFORMS) window.LANDFORMS.push('Ocean');
+
+// ---------- Inns, bars and restaurants ----------
+Object.assign(catalog.Tavern, {
+  Bar: themedTitles({
+    the: ['The', 'Velvet Room|Copper Owl|Gilded Fox|Blue Hour|Rusty Nail|Night Owl|Brass Monkey|Last Word|Smoking Gun|Lucky Penny|Paper Moon|Broken Clock|Silver Spoon|Rabbit Hole|Lantern Room|Hideaway'],
+    and: ['Copper|Oak|Salt|Smoke|Velvet|Iron|Gin|Ivy|Honey|Ember', '& Rye|& Thistle|& Bitters|& Barrel|& Vine|& Pine|& Lime|& Ash'],
+    plain: ['Lucky|Golden|Velvet|Midnight|Moonlight|Bluebird|Sidecar|Juniper|Starlight|Tipsy|Electric|Copper', 'Lounge|Bar|Room|Club|Taproom|Social|Cellar']
+  }, 'Bars go for a little mystery or a little swagger: an animal or a lucky charm with "The" in front, two good things joined by an ampersand, or a lounge named for the hour things get interesting.'),
+  'Cyberpunk Bar': themedTitles({
+    pair: ['Neon|Chrome|Static|Glitch|Byte|Pixel|Circuit|Ghost|Null|Voltage|Synth|Laser|Signal|Hex|Kilo|Overclock', 'Den|Lounge|Bar|Dive|Hub|Club|Nexus|Socket|Shack|Basement|Bunker|Terminal|Joint|Cellar'],
+    the: ['The', 'Broken Firewall|Rusty Modem|Blue Screen|Dead Pixel|Last Byte|Copper Wire|Midnight Server|Leaky Cache|Lag Spike|Burnt Chip|Ghost Signal|Cracked Screen'],
+    numbered: ['Bar|Club|Lounge|Sector|Level', '404|101|8-Bit|Zero|99|303|7G|1337']
+  }, 'Cyberpunk bars sound like hardware and bad news: a glitch, a socket or a dead pixel, a club with an error code on the door.'),
+  Restaurant: themedTitles({
+    the: ['The', 'Copper Pot|Olive Branch|Hungry Fox|Golden Spoon|Wild Thyme|Rustic Table|Garden Table|Silver Fork|Blue Plate|Honey Pot|Oak Room|Lemon Tree|Saffron House|Little Kitchen|Fig & Feather|Long Table'],
+    chez: ['Casa|Chez|Bistro|Trattoria|Café|Maison|Osteria', 'Marcel|Rosa|Luca|Amélie|Bruno|Sofia|Margaux|Paolo|Lucien|Giulia'],
+    word: ['Saffron|Ember|Juniper|Basil|Rosemary|Fig|Clementine|Harvest|Copper|Sage', '& Salt|Kitchen|Table|Bistro|House|Grill|Eatery|Brasserie']
+  }, 'Restaurants name themselves after a herb, a kitchen tool or the cook: the Copper Pot, Chez Marcel, Saffron & Salt. The French and Italian words (chez, trattoria, osteria) promise home cooking.'),
+  'Cyberpunk Restaurant': themedTitles({
+    food: ['Neon|Chrome|Synth|Byte|Pixel|Orbit|Vapor|Circuit|Glitch|Holo|Mono|Grid', 'Noodle|Ramen|Burger|Dumpling|Sushi|Taco|Diner|Grill|Kitchen|Wok'],
+    stack: ['Noodle|Ramen|Dumpling|Burger|Protein|Soy|Algae|Kelp', 'Stack|Hub|Box|Bay|Corner|Station|Port|Lab'],
+    the: ['The', 'Ramen Terminal|Synthetic Steakhouse|Lab-Grown Grill|Third Shift Diner|Rooftop Noodle Bar|Soy Palace|Chrome Chopsticks|Twenty-Four Seven|Smog & Spice|Vending Wall']
+  }, 'Cyberpunk restaurants are noodle stalls and all-night diners under the rain and the neon: a tech word and a cheap food (Byte Burger, Neon Noodle), or a joke about what is really in the protein.')
+});
+for (const [key, aliases, scene] of [['Bar', 'bar bars cocktail lounge pub drinks nightlife', 'alley'], ['Cyberpunk Bar', 'cyberpunk bar bars neon dive club', 'neon'],
+  ['Restaurant', 'restaurant restaurants bistro cafe diner eatery food', 'lanterntown'], ['Cyberpunk Restaurant', 'cyberpunk restaurant restaurants noodle bar diner street food neon', 'neon']]) Object.assign(catalog.Tavern[key], {aliases, scene});
+
+// ---------- Artifacts and religions ----------
+catalog.Artifact['Ancient Artifact'] = themedTitles({
+  of: ['Sunstone|Obsidian Mask|Bronze Disc|Star Map|Jade Seal|Golden Idol|Clay Tablet|Sky Lens|Serpent Crown|Basalt Head|Lunar Calendar|Ivory Sceptre|Feathered Crown|Bone Flute',
+    'of Kesh|of the First Kings|of Ur-Ashan|of the Drowned City|of the Sun-Priests|of Tal Varesh|of the Nine Dynasties|of the Lost Empire|of the Sky People|of Ilmarra'],
+  the: ['The', 'Weeping Idol|Bronze Oracle|Singing Stone|Last Codex|Star Disc|Silent Tablet|Shattered Sun|Ninefold Seal|Serpent Diadem|Moon Calendar|Sleeping Mask|Burnt Scroll']
+}, 'Ancient artifacts are named by whoever dug them up: what they are made of and what they show, then the city or people who made them.');
+Object.assign(catalog.Artifact['Ancient Artifact'], {aliases: 'ancient artifact artefact relic ruins archaeology treasure lost', scene: 'acropolis', fixed: true});
+Object.assign(catalog.Religion, {
+  'Ancient Religion': themedTitles({
+    of: ['Mysteries of|Cult of|Temple of|Rites of|Way of|Children of', 'the Sun-Bull|the Horned Mother|the Nine Gods|the Sky Serpent|the Moon-Eyed Queen|the Ever-Burning Hearth|the Twin Kings|the Grain Mother|the Deep Waters|the Feathered Sun|the Silent Ox|the Star Shepherd'],
+    named: ['Ka|Ul|Tam|Sel|Mer|Osh|Ith|Zar|Neb|Hal', 'arism|uun Faith|eth Rite|ari Mysteries|ite Creed|ar Way', '']
+  }, 'The religions of the ancient world were named for their gods and their rites (the Mysteries of the Horned Mother), or by later scholars, who added -ism to a forgotten name.'),
+  Cult: themedTitles({
+    of: ['Children of|Order of|Brotherhood of|Sisterhood of|Disciples of|Keepers of|Congregation of|Circle of', 'the Pale Star|the Hollow Moon|the Thirteenth Door|the Last Dawn|the Crimson Veil|the Silent Bell|the Sleeping One|the Drowned Bell|the Eternal Smile|the Unblinking Eye|the Second Sun|the Moth Queen'],
+    the: ['The', 'Lantern Bearers|Gilded Hand|Smiling Ones|Quiet Choir|Red Thread|Ash Wake|Glass Shepherds|Moth Congregation|Sleepers|Velvet Path|Bright Few|Inheritors']
+  }, 'Cults choose names that sound like a family or a secret: children, keepers or a circle of something that only the members understand.')
+});
+Object.assign(catalog.Religion['Ancient Religion'], {aliases: 'ancient religion religions faith pagan gods temple mystery cult old gods', scene: 'temple'});
+Object.assign(catalog.Religion.Cult, {aliases: 'cult cults sect secret society order doomsday', scene: 'moor'});
+
+// ---------- Drinks ----------
+catalog.Drink = {
+  Drink: themedTitles({
+    pair: ['Dragon’s|Witch’s|Moonlit|Golden|Midnight|Velvet|Smoky|Spiced|Frosted|Burning|Honeyed|Wild|Sailor’s|Hermit’s|Thunder|Ember',
+      'Ale|Mead|Cider|Fizz|Punch|Sour|Toddy|Gin|Brew|Stout|Tonic|Spritz|Nectar|Grog|Elixir|Cordial'],
+    the: ['The', 'Last Laugh|Night Watch|Velvet Glove|Broken Compass|Copper Kettle|Sleepy Owl|Rusty Anchor|Golden Hour|Paper Lantern|Painted Lady|Fox’s Tail|Lazy Sunday|Second Chance|Wandering Bard']
+  }, 'Drinks take their names from how they taste, who drinks them or where they were first poured: a smoky stout, a sailor’s grog, a cocktail named after the night it was invented.'),
+  'Cyberpunk Drink': themedTitles({
+    pair: ['Neon|Chrome|Glitch|Static|Plasma|Synth|Volt|Binary|Laser|Nano|Coolant|Overclock', 'Fizz|Shot|Sour|Tonic|Spritz|Sake|Slush|Jolt|Brew|Mule|Rush|Highball'],
+    error: ['Blue Screen|Kernel Panic|Zero Day|Firewall|Root Access|Memory Leak|Hard Reset|Black Ice|Syntax Error|Overclocked|Pulled Plug|Night Shift|Static Shock|Packet Loss', '', '']
+  }, 'Cyberpunk drinks glow and fizz: a tech word and a mixer (Neon Mule, Plasma Sour), or an error message, the way people order a Kernel Panic after a long shift.')
+};
+Object.assign(catalog.Drink.Drink, {aliases: 'drink drinks cocktail cocktails ale beer potion brew tavern', scene: 'hearth'});
+Object.assign(catalog.Drink['Cyberpunk Drink'], {aliases: 'cyberpunk drink drinks cocktail neon synth', scene: 'neon'});
+if (typeof sectionMarks !== 'undefined') sectionMarks.Drink = ['M136 56h240c0 104-40 168-100 184v152h76v48H160v-48h76V240C176 224 136 160 136 56zm40 32c6 56 32 104 80 112 48-8 74-56 80-112z'];
+
+// ---------- Apocalypses ----------
+catalog.Apocalypse = {
+  Apocalypse: themedTitles({
+    the: ['The', 'Night Without Dawn|Ash Years|Great Drowning|Last Winter|Red Sky|Unmaking|Hungering Dark|Final Eclipse|Grey Rot|Burning Years|Starfall|Quiet End|Great Thaw|Endless Storm|Long Hush|Shattering'],
+    day: ['Day of|Hour of|Year of|Age of|Night of', 'Ruin|Falling Stars|Broken Moons|Endless Rain|Cinders|the Last Bell|Silent Skies|Glass|Thorns|Embers|the Tide'],
+    coined: ['Doom|Grave|Ruin|Frost|Blood|Star|Storm|Void|Cinder|Bone', 'fall|tide|wake|reckoning|end|break|wrath', '']
+  }, 'The end of the world, in story, is named for what the survivors remember most: the sky turning red, the rain that never stopped, the day the stars fell.')
+};
+Object.assign(catalog.Apocalypse.Apocalypse, {aliases: 'apocalypse apocalypses end of the world doomsday armageddon catastrophe disaster cataclysm', scene: 'pyre'});
+if (typeof sectionMarks !== 'undefined') sectionMarks.Apocalypse = ['M256 24c40 84 140 128 140 252 0 104-64 188-140 188S116 380 116 276c0-66 34-104 62-128 0 60 26 96 62 104-28-72 0-162 16-228z'];
+
+// ---------- Space ----------
+Object.assign(catalog['Sci Fi'], {
+  Moon: themedTitles({
+    named: ['Ael|Cor|Thal|Nyx|Ser|Vel|Ior|Kal|Oph|Lys|Mir|Teth|Hes|Pyr|Dem|Am', 'ara|ion|ene|ia|os|ys|ope|ite|anthe|one|ea', ''],
+    exo: ['Kepler-22 b|Gliese 581 c|HD 40307 g|Tau Ceti e|Wolf 1061 c|Kepler-186 f|Ross 128 b|Kepler-452 b', ' I| II| III| IV| V', ''],
+    of: ['Moon of|Pale Moon of|Little Moon of', 'Sorrows|Tides|Harvest|Wolves|Silver|Whispers|Lanterns|Hunters']
+  }, 'Moons are named after figures from old myths (most of the real ones are Greek), with a Roman numeral when they circle a planet that has only a catalogue number.'),
+  Asteroid: themedTitles({
+    named: ['(1472) |(3318) |(5107) |(8744) |(10293) |(2561) |(7120) |(16034) ', 'Halvoren|Marisol|Ondrejka|Kestrel|Bellamira|Ostrova|Varga|Liesl|Tamsin|Wendeline|Aurelie|Brannagh', ''],
+    provisional: ['2027 |2029 |2031 |2033 |2036 ', 'QK7|BX12|LM3|VT41|CR9|WP2|HN18|AJ5', ''],
+    poetic: ['The', 'Wanderer|Grey Pebble|Iron Shard|Lonely Rock|Stray|Tumbler|Dark Seed|Cinder Stone']
+  }, 'Asteroids get a number when their orbit is known, then a name chosen by whoever found them, often a person or a place: (5107) Halvoren. New ones carry a year and a code until then.'),
+  Comet: themedTitles({
+    named: ['Comet', 'Halvering|Ostrow|Marrin|Okafor|Lindqvist|Moreau|Sato|Brennan|Vasquez|Novak|Adeyemi|Petrova'],
+    pair: ['Comet Halvering|Comet Ostrow|Comet Marrin|Comet Lindqvist|Comet Moreau|Comet Brennan', '-Sato|-Novak|-Okafor|-Vasquez|-Tanaka|-Kowalski', ''],
+    catalog: ['C/2031 |C/2034 |P/2029 |C/2040 ', 'K4|Q2|A1|R7|F3|B9', ''],
+    poetic: ['The', 'Silver Wanderer|Blue Messenger|Long-Tailed Stranger|Bearded Star|Hundred-Year Visitor|Harvest Comet']
+  }, 'Comets are named after whoever spotted them first (two names if two people did), with a catalogue code: C for a comet that comes once, P for one that returns.'),
+  'Black Hole': themedTitles({
+    xray: ['Cygnus|Sagittarius|Perseus|Carina|Lyra|Draco|Orion|Vela|Centaurus|Aquila', ' X-3| X-7| X-12| X-19| X-22| B-4', ''],
+    the: ['The', 'Maw|Silent Eye|Hungry Dark|Black Well|Starless Throat|Night Sink|Pale Door|Deep Crown|Last Light|Quiet Drain'],
+    of: ['Well of|Eye of|Gate of|Throat of', 'Night|Silence|Forever|the Lost|Ten Thousand Stars|No Return']
+  }, 'Black holes are catalogued by the constellation they lie in and the kind of signal that gave them away (X for X-rays), but sailors of the stars give them darker names.')
+});
+for (const [key, aliases, scene] of [['Moon', 'moon moons satellite space planet', 'moon'], ['Asteroid', 'asteroid asteroids space rock belt', 'stars'],
+  ['Comet', 'comet comets space tail', 'stars'], ['Black Hole', 'black hole black holes space singularity void', 'warp']]) Object.assign(catalog['Sci Fi'][key], {aliases, scene, fixed: true});

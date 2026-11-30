@@ -226,7 +226,135 @@ Fights are taken outside, and outside is space`,
       legend: `the night a famous captain lost their ship in a card game here
 the bar stool nobody will sit on
 the alien who has been asleep in the corner booth for three years
-the drink so strong it has been banned on six planets`}
+the drink so strong it has been banned on six planets`},
+    Bar: {
+      known: `its cocktails\nits jazz nights\nits huge collection of old whiskies\nits hidden door behind a bookcase`,
+      desc: `a dimly lit cocktail bar behind an unmarked door
+a cosy bar of dark wood and brass
+a lively bar with music every night
+a rooftop bar with a view over the whole city
+a tiny bar with only eight seats`,
+      keeper: () => nameFrom('Real Names', ['American', 'Irish', 'Australian']),
+      keeperIs: `a bartender who remembers every regular's order
+who used to play in a band and still plays on quiet nights
+a former chemist who treats every cocktail like an experiment
+who can tell your mood from the way you walk in`,
+      drink: `an old fashioned, stirred slowly
+the house gin and tonic, with rosemary
+a smoked cocktail served under a glass dome
+a local beer nobody else stocks`,
+      food: `salted almonds
+a cheese board
+tiny, perfect toasted sandwiches
+olives from a jar older than the bar`,
+      regular: `a writer who has been finishing the same novel for ten years
+a couple who met here and come back every anniversary
+a jazz pianist who plays for free drinks
+a retired detective who knows everyone's secrets`,
+      rule: `No phones at the bar
+Ask the bartender for something new, and trust them
+Keep the noise down after midnight
+The corner booth is reserved for regulars`,
+      legend: `the night a famous singer turned up and played until dawn
+the hidden room behind the bookcase
+the bottle on the top shelf nobody is allowed to open
+the cocktail invented here that is now served all over the world`},
+    'Cyberpunk Bar': {
+      known: `its neon sign, which has been flickering for twenty years\nits drinks that change colour\nits private booths with signal jammers\nits rain-streaked windows over the street market`,
+      desc: `a neon-lit dive bar under the elevated train
+a bar in a shipping container wedged between two towers
+a smoky lounge where everyone has at least one implant
+a basement bar with a hacker's den in the back room
+a rooftop bar above the rain and the traffic`,
+      keeper: () => nameFrom('Sci Fi', ['Cyberpunk']),
+      keeperIs: `a bartender with a chrome arm and a long memory
+who fixes cybernetics on the side
+an ex-corporate security guard who saw too much
+who knows which fixer to call for any job`,
+      drink: `a synth whisky that tastes almost like the real thing
+a neon cocktail that fizzes in the dark
+cheap beer in a can with a broken label
+a drink called the Kernel Panic, not for beginners`,
+      food: `noodles from the stall next door
+synthetic dumplings
+spiced fries in a paper cone
+something fried, and best not asked about`,
+      regular: `a fixer who always has a job going
+a netrunner who sits in the corner with their eyes closed
+a street doctor with a bag full of spare parts
+a corporate executive pretending to be ordinary`,
+      rule: `No corporate badges on show
+Weapons stay at the door
+No hacking the jukebox
+Pay up front, in cash`,
+      legend: `the night the whole district's power went out and the bar kept going on a generator
+the booth where a famous heist was planned
+the bartender's arm, which is said to have belonged to someone else
+the regular who vanished mid-drink and left the glass still fizzing`},
+    Restaurant: {
+      known: `its fresh pasta\nits candlelit tables\nits wood-fired oven\nits long lunches that turn into dinner`,
+      desc: `a family restaurant on a cobbled side street
+a bright little bistro with tables spilling onto the pavement
+a restaurant in an old mill by the river
+a candlelit dining room above a bakery
+a busy kitchen where you can watch the cooks at work`,
+      keeper: () => nameFrom('Real Names', ['Italy', 'France', 'Spain']),
+      keeperIs: `a chef who has cooked the same famous dish every night for thirty years
+who grows half the vegetables in the garden out back
+who learned to cook from their grandmother and never changed a recipe
+who comes out of the kitchen to ask how everything was`,
+      drink: `the house red, in a carafe
+fresh lemonade
+a dessert wine from a tiny vineyard
+strong coffee, served with a biscuit`,
+      food: `slow-cooked stew with fresh bread
+handmade pasta with butter and sage
+a cake that sells out by nine
+the dish of the day, written on a chalkboard`,
+      regular: `a family who have had Sunday lunch here for three generations
+a food critic who pretends not to be one
+an old couple who always order the same thing
+the chef from the expensive place across the street, on their night off`,
+      rule: `Booking recommended on weekends
+Children welcome, dogs on the terrace only
+Nobody leaves hungry
+The chef does not change the recipe, so please do not ask`,
+      legend: `the night a famous guest arrived without a booking and waited an hour like everyone else
+the recipe that has never been written down
+the old oven, which is older than the building
+the dessert that once won a prize nobody remembers entering`},
+    'Cyberpunk Restaurant': {
+      known: `its noodles, served in under ninety seconds\nits steaming windows\nits robot waiters\nits never closing, not even once`,
+      desc: `a noodle bar squeezed under a flyover
+an all-night diner lit by flickering holograms
+a rooftop food stall above the rain
+a vending-wall restaurant where the chef is a machine
+a tiny ramen counter with six stools and a long queue`,
+      keeper: () => nameFrom('Sci Fi', ['Cyberpunk']),
+      keeperIs: `a cook with four mechanical arms and very fast hands
+who used to cook for a corporation and quit to cook for real people
+who knows every regular's order and every regular's secrets
+who never closes, and nobody has ever seen sleep`,
+      drink: `synthetic green tea
+a neon soda that glows in the dark
+real coffee, at an unreal price
+a protein shake flavoured like strawberries, apparently`,
+      food: `lab-grown noodles in spicy broth
+dumplings with a mystery filling
+a soy burger dripping with sauce
+fried rice made by a robot that never gets it wrong`,
+      regular: `a courier who eats standing up between deliveries
+a netrunner who never takes off their visor
+a night-shift nurse who always gets the last bowl
+a street artist who pays in drawings on the walls`,
+      rule: `Pay at the counter or the door stays locked
+No weapons at the counter
+Ten minutes per stool when there is a queue
+Do not ask what is in the dumplings`,
+      legend: `the night the noodles were free because the payment system crashed
+the secret menu, which changes every week
+the robot waiter who once refused to serve a corporate CEO
+the bowl of noodles so spicy it set off the smoke alarms`}
   };
   FORGE.tales.tavern = (ctx, key) => {
     const T = TAVERNS[key] || TAVERNS['Fantasy Inn'];
