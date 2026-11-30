@@ -1,5 +1,56 @@
 [
  {
+  "version": "1.74",
+  "date": "29 Nov 2026",
+  "title": "A living map",
+  "changes": [
+   "Real World name pages now have a map of the Earth behind them, drifting slowly from left to right with soft clouds passing over. Day and night fall where they really are right now (from your phone’s clock), with city lights glowing on the night side and a pin on the country’s capital.",
+   "Afghan and Pakistani names now sit under the Middle East."
+  ]
+ },
+ {
+  "version": "1.73",
+  "date": "29 Nov 2026",
+  "title": "Little maps",
+  "changes": [
+   "Each Real World region tab now shows a little map of that region: Africa, the Americas, Asia, Europe, the Middle East and Oceania. The maps also appear beside region headings in search results."
+  ]
+ },
+ {
+  "version": "1.72",
+  "date": "29 Nov 2026",
+  "title": "Regions of the world",
+  "changes": [
+   "Real World is now split into regions: Africa, Americas, Asia, Europe, Middle East and Oceania, each as its own tab. The bigger regions keep the A–Z strip, and searching groups results by region.",
+   "Going back from a name page now steps back: the name page slides away to the right as the list slides back in, at the same spot you left it."
+  ]
+ },
+ {
+  "version": "1.71",
+  "date": "29 Nov 2026",
+  "title": "Step forward",
+  "changes": [
+   "Tapping a category now lights it up and steps forward: the list slides gently away to the left as its name page slides in, and the background scene fades in behind. With Reduce motion on, it opens straight away.",
+   "Going back still returns you to the same spot in the list."
+  ]
+ },
+ {
+  "version": "1.70",
+  "date": "29 Nov 2026",
+  "title": "A gentle way in",
+  "changes": [
+   "Tapping a card in the main menu now fades the menu away, and the categories appear one after another in a quick ripple. With Reduce motion on, it opens straight away."
+  ]
+ },
+ {
+  "version": "1.69",
+  "date": "29 Nov 2026",
+  "title": "Smoother shuffling",
+  "changes": [
+   "Swiping through the main menu deck is now a slower, gentle glide with no bounce, and the card tilts slightly as you drag it."
+  ]
+ },
+ {
   "version": "1.68",
   "date": "29 Nov 2026",
   "title": "See-through notes",
