@@ -1,31 +1,299 @@
 {
   "note": "Pieces for the app's World maker. Names come from the app's own lists; these are the words around them. Everything here is plain text, checked by the app before use.",
   "peoples": [
-    {"label": "Humans", "names": ["Real Names", "*"], "city": ["City", "Inland"], "town": ["Town", "Medieval"], "weight": 5},
-    {"label": "Coastal humans", "names": ["Real Names", "*"], "city": ["City", "Coastal"], "town": ["Town", "Coastal"], "weight": 2, "coast": true},
-    {"label": "Elves", "names": ["Fantasy", "Elf"], "city": ["City", "Elven"], "town": ["Town", "Fantasy"], "weight": 2},
-    {"label": "High elves", "names": ["Fantasy", "High Elf"], "city": ["City", "Elven"], "town": ["Town", "Fantasy"], "weight": 1},
-    {"label": "Dwarves", "names": ["Fantasy", "Dwarven Names"], "city": ["City", "Dwarven"], "town": ["Town", "Mountainous"], "weight": 2, "high": true},
-    {"label": "Orcs", "names": ["Fantasy", "Orc"], "city": ["City", "Orcish"], "town": ["Town", "Fantasy"], "weight": 2},
-    {"label": "Goblins", "names": ["Fantasy", "Goblin"], "city": ["City", "Orcish"], "town": ["Town", "Fantasy"], "weight": 1},
-    {"label": "Giants", "names": ["Fantasy", "Giant"], "city": ["City", "Dwarven"], "town": ["Town", "Mountainous"], "weight": 1, "high": true},
-    {"label": "Lizardfolk", "names": ["Fantasy", "Lizardmen"], "city": ["City", "Coastal"], "town": ["Town", "Fantasy"], "weight": 1},
-    {"label": "Merfolk", "names": ["Fantasy", "Fishfolk"], "city": ["City", "Coastal"], "town": ["Town", "Coastal"], "weight": 1, "coast": true},
-    {"label": "Fae", "names": ["Fantasy", "Fae"], "city": ["City", "Elven"], "town": ["Town", "Fantasy"], "weight": 1},
-    {"label": "Vampires and their thralls", "names": ["Fantasy", "Vampire"], "city": ["City", "Inland"], "town": ["Town", "Medieval"], "weight": 1},
-    {"label": "Werewolf clans", "names": ["Fantasy", "Werewolf"], "city": ["City", "Inland"], "town": ["Town", "Rural"], "weight": 1}
+    {
+      "label": "Humans",
+      "names": [
+        "Real Names",
+        "*"
+      ],
+      "city": [
+        "City",
+        "Inland"
+      ],
+      "town": [
+        "Town",
+        "Medieval"
+      ],
+      "weight": 5,
+      "icon": "castle"
+    },
+    {
+      "label": "Coastal humans",
+      "names": [
+        "Real Names",
+        "*"
+      ],
+      "city": [
+        "City",
+        "Coastal"
+      ],
+      "town": [
+        "Town",
+        "Coastal"
+      ],
+      "weight": 2,
+      "coast": true,
+      "icon": "harbour"
+    },
+    {
+      "label": "Elves",
+      "names": [
+        "Fantasy",
+        "Elf"
+      ],
+      "city": [
+        "City",
+        "Elven"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 2,
+      "icon": "spire"
+    },
+    {
+      "label": "High elves",
+      "names": [
+        "Fantasy",
+        "High Elf"
+      ],
+      "city": [
+        "City",
+        "Elven"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "spire"
+    },
+    {
+      "label": "Dwarves",
+      "names": [
+        "Fantasy",
+        "Dwarven Names"
+      ],
+      "city": [
+        "City",
+        "Dwarven"
+      ],
+      "town": [
+        "Town",
+        "Mountainous"
+      ],
+      "weight": 2,
+      "high": true,
+      "icon": "hall"
+    },
+    {
+      "label": "Orcs",
+      "names": [
+        "Fantasy",
+        "Orc"
+      ],
+      "city": [
+        "City",
+        "Orcish"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 2,
+      "icon": "fort"
+    },
+    {
+      "label": "Goblins",
+      "names": [
+        "Fantasy",
+        "Goblin"
+      ],
+      "city": [
+        "City",
+        "Orcish"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "shacks"
+    },
+    {
+      "label": "Giants",
+      "names": [
+        "Fantasy",
+        "Giant"
+      ],
+      "city": [
+        "City",
+        "Dwarven"
+      ],
+      "town": [
+        "Town",
+        "Mountainous"
+      ],
+      "weight": 1,
+      "high": true,
+      "icon": "hall"
+    },
+    {
+      "label": "Lizardfolk",
+      "names": [
+        "Fantasy",
+        "Lizardmen"
+      ],
+      "city": [
+        "City",
+        "Coastal"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "ziggurat"
+    },
+    {
+      "label": "Merfolk",
+      "names": [
+        "Fantasy",
+        "Fishfolk"
+      ],
+      "city": [
+        "City",
+        "Coastal"
+      ],
+      "town": [
+        "Town",
+        "Coastal"
+      ],
+      "weight": 1,
+      "coast": true,
+      "icon": "coral"
+    },
+    {
+      "label": "Fae",
+      "names": [
+        "Fantasy",
+        "Fae"
+      ],
+      "city": [
+        "City",
+        "Elven"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "mushroom"
+    },
+    {
+      "label": "Vampires and their thralls",
+      "names": [
+        "Fantasy",
+        "Vampire"
+      ],
+      "city": [
+        "City",
+        "Inland"
+      ],
+      "town": [
+        "Town",
+        "Medieval"
+      ],
+      "weight": 1,
+      "icon": "gothic"
+    },
+    {
+      "label": "Werewolf clans",
+      "names": [
+        "Fantasy",
+        "Werewolf"
+      ],
+      "city": [
+        "City",
+        "Inland"
+      ],
+      "town": [
+        "Town",
+        "Rural"
+      ],
+      "weight": 1,
+      "icon": "lodge"
+    }
   ],
-  "governments": ["Monarchy", "Monarchy", "Monarchy", "Republic", "Republic", "Dictatorship", "Theocracy", "Theocracy", "Oligarchy", "Collective", "Federation", "Magical", "Strange"],
+  "governments": [
+    "Monarchy",
+    "Monarchy",
+    "Monarchy",
+    "Republic",
+    "Republic",
+    "Dictatorship",
+    "Theocracy",
+    "Theocracy",
+    "Oligarchy",
+    "Collective",
+    "Federation",
+    "Magical",
+    "Strange"
+  ],
   "rulers": {
-    "Monarchy": ["King|Queen", "Grand Duke|Grand Duchess", "Prince|Princess", "High King|High Queen"],
-    "Republic": ["First Consul", "President", "Doge", "Lord Mayor|Lady Mayor"],
-    "Dictatorship": ["Lord Protector|Lady Protector", "Marshal", "Supreme Leader", "the General"],
-    "Theocracy": ["High Priest|High Priestess", "Hierophant", "Prophet|Prophetess", "Abbot|Abbess"],
-    "Oligarchy": ["Chair of the Council", "First Magnate", "Master of the Exchange|Mistress of the Exchange"],
-    "Collective": ["Speaker", "First Among Equals", "Elected Steward"],
-    "Federation": ["Chancellor", "High Commissioner", "First Delegate"],
-    "Magical": ["Archmage", "Sorcerer-King|Sorceress-Queen", "Keeper of the Tower", "Lich-Lord|Lich-Lady"],
-    "Strange": ["Regent", "Keeper of the Seal", "Voice of the Council", "Interpreter"]
+    "Monarchy": [
+      "King|Queen",
+      "Grand Duke|Grand Duchess",
+      "Prince|Princess",
+      "High King|High Queen"
+    ],
+    "Republic": [
+      "First Consul",
+      "President",
+      "Doge",
+      "Lord Mayor|Lady Mayor"
+    ],
+    "Dictatorship": [
+      "Lord Protector|Lady Protector",
+      "Marshal",
+      "Supreme Leader",
+      "the General"
+    ],
+    "Theocracy": [
+      "High Priest|High Priestess",
+      "Hierophant",
+      "Prophet|Prophetess",
+      "Abbot|Abbess"
+    ],
+    "Oligarchy": [
+      "Chair of the Council",
+      "First Magnate",
+      "Master of the Exchange|Mistress of the Exchange"
+    ],
+    "Collective": [
+      "Speaker",
+      "First Among Equals",
+      "Elected Steward"
+    ],
+    "Federation": [
+      "Chancellor",
+      "High Commissioner",
+      "First Delegate"
+    ],
+    "Magical": [
+      "Archmage",
+      "Sorcerer-King|Sorceress-Queen",
+      "Keeper of the Tower",
+      "Lich-Lord|Lich-Lady"
+    ],
+    "Strange": [
+      "Regent",
+      "Keeper of the Seal",
+      "Voice of the Council",
+      "Interpreter"
+    ]
   },
   "known": [
     "its horses, and its horse thieves",
@@ -66,9 +334,260 @@
     "an old curse that everyone politely ignores"
   ],
   "reasons": {
-    "war": ["over a disputed border", "over the river both call theirs", "since a royal wedding went badly wrong", "over a stolen crown", "for reasons both sides have forgotten", "over the iron in the hills between them", "since an envoy was insulted at dinner", "over who owns the holy mountain"],
-    "ally": ["bound by an old marriage", "against a common enemy", "since they fought side by side", "by a treaty signed on a battlefield", "because their rulers are cousins", "by an oath neither dares break"],
-    "trade": ["in grain and iron", "in timber and wine", "in salt and silk", "in horses and wool", "in spices and gossip", "in fish and fine glass", "in books and lamp oil", "in stone and honey"],
-    "rival": ["over the sea lanes", "over the same holy city", "in everything, from wool to war-horses", "over an old insult", "for the title of oldest realm", "over who builds the taller towers"]
-  }
+    "war": [
+      "over a disputed border",
+      "over the river both call theirs",
+      "since a royal wedding went badly wrong",
+      "over a stolen crown",
+      "for reasons both sides have forgotten",
+      "over the iron in the hills between them",
+      "since an envoy was insulted at dinner",
+      "over who owns the holy mountain"
+    ],
+    "ally": [
+      "bound by an old marriage",
+      "against a common enemy",
+      "since they fought side by side",
+      "by a treaty signed on a battlefield",
+      "because their rulers are cousins",
+      "by an oath neither dares break"
+    ],
+    "trade": [
+      "in grain and iron",
+      "in timber and wine",
+      "in salt and silk",
+      "in horses and wool",
+      "in spices and gossip",
+      "in fish and fine glass",
+      "in books and lamp oil",
+      "in stone and honey"
+    ],
+    "rival": [
+      "over the sea lanes",
+      "over the same holy city",
+      "in everything, from wool to war-horses",
+      "over an old insult",
+      "for the title of oldest realm",
+      "over who builds the taller towers"
+    ]
+  },
+  "ruler": {
+    "rise": [
+      "Came to power young, after a sudden death nobody was allowed to investigate.",
+      "Won an election {they} had been expected to lose.",
+      "Was chosen by the council as a compromise, and surprised everyone.",
+      "Took power in a single night, with a hundred loyal guards.",
+      "Inherited the seat from a parent {they} barely knew.",
+      "Was the third in line, until a hunting accident and a bad winter.",
+      "Was crowned after winning a war nobody wanted.",
+      "Rose from the ranks of the army, and never quite left them."
+    ],
+    "style": [
+      "Rules by charm, and by remembering every favour.",
+      "Listens to everyone, then does exactly what {they} planned.",
+      "Governs from the saddle, always travelling, never in one place for long.",
+      "Keeps a small court and a very long memory.",
+      "Is generous in public and ruthless in private.",
+      "Trusts nobody but an old nurse and a younger sibling.",
+      "Makes every decision at night, alone, by candlelight.",
+      "Is loved in the countryside and laughed at in the capital."
+    ],
+    "fear": [
+      "Lies awake worrying about the succession.",
+      "Fears the neighbours, and the neighbours know it.",
+      "Is haunted by a promise made to the dying ruler before.",
+      "Worries that the treasury will not last the winter.",
+      "Suspects one of the council of plotting, and is right.",
+      "Dreads the old prophecy about the realm, and pretends not to.",
+      "Is afraid of being forgotten.",
+      "Has a secret heir nobody knows about, and fears for them."
+    ]
+  },
+  "places": {
+    "capital": [
+      "The seat of power, and it never lets anyone forget it.",
+      "Grown fat on trade, taxes and gossip.",
+      "A walled city that has never been taken, though many have tried.",
+      "Half palace, half market, all noise.",
+      "Built on the ruins of an older capital, which still has opinions."
+    ],
+    "town": [
+      "A market town on the road to {capital}.",
+      "A quiet place that sends its best to {capital}, and its worst too.",
+      "Famous in the realm for one thing, which locals will tell you about at length.",
+      "A crossroads town where news arrives a day early.",
+      "A small town with a long memory and a short temper."
+    ]
+  },
+  "landmarks": [
+    {
+      "icon": "tower",
+      "names": [
+        "The Leaning Tower",
+        "The Old Watchtower",
+        "The Tower of Silence",
+        "The Wizard’s Folly"
+      ],
+      "about": [
+        "Nobody remembers who built it.",
+        "A light burns at the top every night, and nobody lives there.",
+        "It is said to be taller on the inside."
+      ]
+    },
+    {
+      "icon": "stones",
+      "names": [
+        "The Standing Stones",
+        "The Nine Maidens",
+        "The Whispering Circle",
+        "The Giant’s Teeth"
+      ],
+      "about": [
+        "The stones are never the same number twice.",
+        "People come at midsummer to listen to them hum.",
+        "Farmers will not plough within a mile of them."
+      ]
+    },
+    {
+      "icon": "ruin",
+      "names": [
+        "The Ruined Abbey",
+        "The Broken Keep",
+        "The Fallen Hall",
+        "The Roofless Chapel"
+      ],
+      "about": [
+        "The bells still ring on stormy nights.",
+        "Treasure hunters go in; fewer come out.",
+        "The last abbot hid something in the crypt."
+      ]
+    },
+    {
+      "icon": "lighthouse",
+      "coast": true,
+      "names": [
+        "The Grey Lighthouse",
+        "Saltlight",
+        "The Lamp of the Lost",
+        "The Widow’s Light"
+      ],
+      "about": [
+        "It has kept ships off the rocks for three hundred years.",
+        "The keeper has not been seen in a decade, but the lamp still turns.",
+        "A ghost is said to trim the wick."
+      ]
+    },
+    {
+      "icon": "windmill",
+      "names": [
+        "The Old Mill",
+        "The Seven Sails",
+        "Miller’s Hill",
+        "The Singing Mill"
+      ],
+      "about": [
+        "It grinds the flour for half the realm.",
+        "It turns even when there is no wind.",
+        "The miller is the richest person for fifty miles."
+      ]
+    },
+    {
+      "icon": "library",
+      "names": [
+        "The Great Library",
+        "The House of Scrolls",
+        "The Silent Archive",
+        "The Lantern Library"
+      ],
+      "about": [
+        "Every book ever banned is kept here.",
+        "Its librarians are sworn never to speak.",
+        "There is a room no reader has ever found."
+      ]
+    },
+    {
+      "icon": "bridge",
+      "names": [
+        "The Long Bridge",
+        "The Bridge of Sighs",
+        "The Giant’s Step",
+        "The Toll Bridge"
+      ],
+      "about": [
+        "It took three generations to build.",
+        "A troll collects the toll, and is very polite about it.",
+        "Two armies once met in the middle and shook hands."
+      ]
+    },
+    {
+      "icon": "skull",
+      "names": [
+        "The Dragon’s Skull",
+        "The Bone Hill",
+        "The Wyrm’s Rest",
+        "The Old Bones"
+      ],
+      "about": [
+        "The bones of a dragon, big enough to shelter a village.",
+        "Pilgrims leave coins in its eye sockets.",
+        "Some say it is not quite dead."
+      ]
+    },
+    {
+      "icon": "obelisk",
+      "names": [
+        "The Black Obelisk",
+        "The Needle",
+        "The Star Pillar",
+        "The Pillar of Oaths"
+      ],
+      "about": [
+        "It is carved in a language nobody can read.",
+        "It casts no shadow at noon.",
+        "Oaths sworn here are said to be unbreakable."
+      ]
+    },
+    {
+      "icon": "springs",
+      "names": [
+        "The Hot Springs",
+        "The Steaming Pools",
+        "The Healing Waters",
+        "The Bathhouse of Kings"
+      ],
+      "about": [
+        "Treaties are signed here, in the warm water.",
+        "The water cures everything except bad luck.",
+        "Wolves and shepherds bathe here, at different times."
+      ]
+    },
+    {
+      "icon": "temple",
+      "names": [
+        "The Sun Temple",
+        "The High Shrine",
+        "The Temple of Bells",
+        "The Cliff Monastery"
+      ],
+      "about": [
+        "Its monks have kept a fire burning for a thousand years.",
+        "Pilgrims climb a thousand steps to reach it.",
+        "The oracle here answers one question a year."
+      ]
+    },
+    {
+      "icon": "statue",
+      "names": [
+        "The Colossus",
+        "The Sleeping Giant",
+        "The Founder’s Statue",
+        "The Weeping Queen"
+      ],
+      "about": [
+        "It was carved from a single hill.",
+        "Its eyes follow travellers along the road.",
+        "Every year it is a little more worn, and a little more beloved."
+      ]
+    }
+  ]
 }
