@@ -40,6 +40,54 @@ const sceneCandle = (x, base, h, w = 4, wax = '#f0e6d2') => `<circle class="u-pu
 const CANDLE_GLOW = '<radialGradient id="candleGlow"><stop offset="0" stop-color="#ffc45a" stop-opacity=".55"/><stop offset="1" stop-color="#ffc45a" stop-opacity="0"/></radialGradient>';
 
 Object.assign(categoryScenes, {
+  // Dead city: the end of the world, a few years on. Broken skyscrapers stand against a smoky dusk, a crane leans over a tower
+  // that fell against its neighbour, smoke rises from the ruins and ash drifts down. A few windows still flicker where someone
+  // has a lamp. Crows cross the sky, and now and then a slow, stooped figure shuffles along the road past the abandoned cars.
+  deadcity(box) {
+    const W = sceneWidth(), H = innerHeight;
+    sceneSky(box, tone('#141614', '#cfc8b8'), tone('#3a2a1e88', '#e6d4b888'), 80);
+    sceneEl(box, 'u-fill', '', `background:radial-gradient(ellipse 70% 30% at 70% 62%,${tone('#7a3a1a55', '#e8a07055')},transparent 70%)`);
+    const F = Math.min(H * .19, 160), k = F / 160, base = H - F + 18 * k, steel = tone('#1d1f22', '#8a867c'), steel2 = tone('#26292c', '#9c968a'), lamp = '#ffc861';
+    // The skyline: towers with broken tops, some windows still lit.
+    const tower = (x, w, h, broken, c, tilt = 0) => {
+      let top = `M${x} ${base}V${base - h}`;
+      if (broken) { const n = 5; for (let i = 1; i <= n; i++) top += `L${x + w * i / n} ${base - h + sceneRand(0, h * .14) * (i % 2 ? 1 : .3)}`; }
+      else top += `H${x + w}`;
+      let win = '';
+      for (let y = base - h + 18 * k; y < base - 10 * k; y += 11 * k) for (let wx = x + 5 * k; wx < x + w - 6 * k; wx += 9 * k) {
+        const r = Math.random();
+        if (r < .025) win += `<rect class="u-pulse" style="--d:${sceneRand(1.5, 4).toFixed(1)}s;--lo:.25" x="${wx}" y="${y}" width="${4 * k}" height="${6 * k}" fill="${lamp}"/>`;
+        else if (r < .55) win += `<rect x="${wx}" y="${y}" width="${4 * k}" height="${6 * k}" fill="${tone('#0b0c0d', '#6e6a60')}" opacity=".8"/>`;
+      }
+      return `<g transform="rotate(${tilt} ${x + w / 2} ${base})"><path d="${top}V${base}Z" fill="${c}"/>${win}</g>`;
+    };
+    let sky = '';
+    const plan = [[.02, .13, .52, 1], [.13, .1, .34, 0], [.22, .14, .62, 1], [.37, .09, .4, 1], [.47, .16, .7, 1], [.64, .11, .45, 0], [.76, .13, .58, 1], [.9, .12, .38, 1]];
+    for (const [px, pw, ph, b] of plan) sky += tower(W * px, W * pw, (H * .5) * ph, b, Math.random() < .5 ? steel : steel2);
+    // A tower fallen against its neighbour, and a crane leaning over the gap.
+    sky += tower(W * .31, W * .08, H * .5 * .5, 1, steel2, 14);
+    const cx = W * .58, cy = base - H * .5 * .72;
+    sky += `<path d="M${cx} ${base - H * .5 * .55}L${cx + 4 * k} ${cy}" stroke="${steel2}" stroke-width="${4 * k}"/><path d="M${cx - 40 * k} ${cy + 10 * k}L${cx + 70 * k} ${cy - 6 * k}" stroke="${steel2}" stroke-width="${3 * k}"/><path d="M${cx + 60 * k} ${cy - 5 * k}V${cy + 30 * k}" stroke="${steel2}" stroke-width="1"/>`;
+    sceneEl(box, 'u-abs deadcity-sky', `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" width="${W}" height="${H}">${sky}</svg>`, `left:0;top:0;width:${W}px;height:${H}px;opacity:${tone(.9, .55)}`);
+    // Smoke from the ruins, and ash on the wind.
+    for (const [x, h] of [[W * .25, .38], [W * .72, .3]]) for (let i = 0; i < 3; i++) sceneEl(box, 'u-smoke big', '', `left:${x}px;bottom:${H * h}px;--c:${tone('#3a3632', '#8a8276')};--d:${sceneRand(9, 13).toFixed(1)}s;--dl:${-i * 4}s`);
+    scenePieces(box, 22, 'fall', p => { p.classList.add('u-glitter'); p.style.color = tone('#8a847a', '#6a645a'); }, [14, 24]);
+    // The street: cracked road, abandoned cars, a toppled sign.
+    const {over} = sceneFoot(box, 'f-deadcity', (W, F, k) => {
+      const road = tone('#1a1b1c', '#7a766c'), car = (x, c, flip) => `<g transform="translate(${x} ${F * .9}) scale(${flip ? -k : k} ${k})"><path d="M-34 0V-12L-24 -14L-14 -24H12L22 -14L34 -12V0Z" fill="${c}"/><path d="M-12 -21H-2V-14H-19ZM1 -21H10L18 -14H1Z" fill="${tone('#0b0c0d', '#4a4a46')}"/><circle cx="-20" cy="0" r="6" fill="${tone('#0b0b0b', '#2a2a28')}"/><circle cx="20" cy="0" r="6" fill="${tone('#0b0b0b', '#2a2a28')}"/></g>`;
+      const cracks = Array.from({length: 6}, () => { const x = sceneRand(0, W); return `<path d="M${x} ${F * .74}l${sceneRand(-14, 14)} ${8 * k}l${sceneRand(-10, 10)} ${9 * k}l${sceneRand(-8, 8)} ${10 * k}" stroke="${tone('#0a0a0a', '#5a564c')}" stroke-width="1" fill="none"/>`; }).join('');
+      const sign = `<g transform="rotate(-62 ${W * .55} ${F * .92})"><path d="M${W * .55} ${F * .92}V${F * .4}" stroke="${tone('#3a3e42', '#5a5e62')}" stroke-width="${2.4 * k}"/><rect x="${W * .55 - 14 * k}" y="${F * .4 - 10 * k}" width="${28 * k}" height="${12 * k}" fill="${tone('#2a5a3a', '#3a7a4a')}"/></g>`;
+      const tyres = [0, 1, 2].map(i => `<ellipse cx="${W * .86}" cy="${F * .93 - i * 7 * k}" rx="${13 * k}" ry="${4.5 * k}" fill="none" stroke="${tone('#0d0d0d', '#2a2a28')}" stroke-width="${4 * k}"/>`).join('');
+      return `<rect x="0" y="${F * .7}" width="${W}" height="${F * .3}" fill="${road}"/><path d="M0 ${F * .84}H${W}" stroke="${tone('#6a6040', '#b8a870')}" stroke-width="${2 * k}" stroke-dasharray="${14 * k} ${16 * k}" opacity=".5"/>${cracks}` +
+        car(W * .2, tone('#3a2422', '#8a5a4a'), false) + car(W * .66, tone('#22303a', '#5a6a7a'), true) + sign + tyres;
+    }, tone('#1a1b1c', '#7a766c'));
+    // Crows overhead, and now and then someone (or something) shuffling past.
+    const crow = '<svg viewBox="0 0 24 12" aria-hidden="true"><path d="M0 6Q6 0 12 6Q18 0 24 6Q18 3 12 8Q6 3 0 6Z" fill="currentColor"/></svg>';
+    sceneEvery(box, [3000, 7000], () => sceneCross(box, crow, {y: sceneRand(H * .08, H * .3), w: sceneRand(14, 22), dur: sceneRand(9000, 14000), cls: 'deadcity-crow'}));
+    const walker = `<svg viewBox="0 0 20 40" aria-hidden="true"><g fill="${tone('#0a0a0b', '#3a3632')}"><circle cx="11" cy="5" r="3.4"/><path d="M8 9Q13 8 13 12L14 23L12 24L12 33L14 39H11L9 32L7 39H4L6 31L6 22Q5 15 8 9Z"/><path d="M12 12L19 15L18 17L11 15Z"/></g></svg>`;
+    sceneEvery(box, [8000, 16000], () => sceneCross(over, walker, {y: F * .62, w: 16 * k, dur: sceneRand(38000, 52000), cls: 'deadcity-walker', dy: 0}));
+  },
+
   // Guild: a street of craft halls on market day. Bunting sways overhead, each hall hangs out its iron sign (a key, a boot, a book,
   // a lantern, a map) creaking in the breeze over striped awnings, and in the open smithy the hammer rings on the anvil in sparks.
   guildstreet(box) {

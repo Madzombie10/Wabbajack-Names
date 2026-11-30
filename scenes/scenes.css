@@ -646,3 +646,5 @@ html:not([data-theme="light"]) .scene-footer.f-seasons{--g-spring:#3a5a26;--g-su
 @keyframes seasonGround{0%,18%{fill:var(--g-spring);stroke:var(--g-spring)}28%,44%{fill:var(--g-summer);stroke:var(--g-summer)}56%,66%{fill:var(--g-autumn);stroke:var(--g-autumn)}76%,92%{fill:var(--g-winter);stroke:var(--g-winter)}100%{fill:var(--g-spring);stroke:var(--g-spring)}}
 @keyframes uBriar{0%{stroke-dashoffset:1;opacity:1}40%,90%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
 @keyframes uBits{0%,30%{opacity:0}42%,90%{opacity:1}100%{opacity:0}}
+.category-scene .deadcity-crow{color:#0c0c0d;opacity:.75}
+html[data-theme="light"] .category-scene .deadcity-crow{color:#3a3632}

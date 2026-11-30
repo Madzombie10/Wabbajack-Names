@@ -4474,7 +4474,153 @@
             "The medicine has almost run out, and the nearest pharmacy is in the dead city.",
             "Someone inside the walls has been hiding a bite.",
             "The living raiders are worse than the dead, and they have found the camp's tracks."
-          ]
+          ],
+          "scene": "deadcity",
+          "character": {
+            "secret": [
+              "{they} was bitten once, months ago, and it never turned; nobody knows why, least of all {them}",
+              "{they} left a whole group behind to die on the first night, and tells the story differently",
+              "the radio message that brought everyone here was a lie {they} made up to keep them moving",
+              "{they} knows where the military's last supply cache is, and has told no one",
+              "{they} still meets someone from a rival faction in secret, every new moon",
+              "{they} buried someone who was not quite dead yet",
+              "the medicine in the locked case ran out weeks ago; the bottles are full of sugar water"
+            ],
+            "knows": [
+              "Nobody knows.",
+              "Only {their} second in command suspects.",
+              "One of the children saw, and has said nothing yet.",
+              "A rival leader knows, and is waiting for the right moment."
+            ],
+            "ifout": [
+              "If it came out, the group would split in two by morning.",
+              "If it came out, {they} would be turned out past the walls.",
+              "If it came out, a rival faction would have the excuse it wants.",
+              "If it came out, nobody would follow {them} through the gate again."
+            ],
+            "wants": [
+              "to get everyone through one more winter",
+              "to find out whether the rumoured safe zone on the coast is real",
+              "to reach the hospital in the dead city before the medicine runs out",
+              "to keep the children from ever seeing what is outside the wall",
+              "to find {their} sister, who was on the other side of the city when it started",
+              "to make a peace with the other factions before the herd comes south",
+              "to grow enough food that nobody has to go scavenging again"
+            ],
+            "why": [
+              "because {they} promised the people who did not make it",
+              "because nobody else will",
+              "because the alternative is the raiders' way",
+              "because the dead do not wait",
+              "because {they} wants the world after this to be worth having"
+            ],
+            "obstacle": [
+              "Standing in the way: a rival faction that wants the same ground.",
+              "The trouble is, the only road there runs through the dead city.",
+              "Standing in the way: half the group thinks {they} has gone soft.",
+              "The trouble is, there is not enough fuel to get there and back.",
+              "Standing in the way: winter, and the herd moving with it."
+            ],
+            "shows": [
+              "It shows most when someone is bitten.",
+              "It shows when the food runs low.",
+              "It shows every time strangers come to the gate.",
+              "It shows at night, on watch."
+            ],
+            "worst": [
+              "At {their} worst, {they} would leave someone outside the gate to save the rest.",
+              "At {their} worst, {they} trusts nobody, not even the people who would die for {them}.",
+              "At {their} worst, {they} becomes the kind of leader {they} swore to fight."
+            ],
+            "ally": [
+              "a former nurse who patches everyone up and never complains",
+              "the old farmer whose land the camp stands on",
+              "a teenage scout who would follow {them} anywhere",
+              "a trader from another faction who keeps {their} secrets for the price of batteries"
+            ],
+            "rival": [
+              "the leader of the raiders, who used to be {their} friend",
+              "a member of the group who thinks {they} should lead instead",
+              "a soldier who still thinks the army is in charge",
+              "a preacher who says the dead are a judgement, and has followers"
+            ],
+            "family": [
+              "A little brother {they} found alive in the second week, and has kept close ever since.",
+              "A partner lost on the first night; {they} still keeps their jacket.",
+              "A daughter who has grown up knowing nothing but the wall.",
+              "No family left, so the group has become one."
+            ],
+            "arcs": [
+              [
+                "Holding everyone together by sheer will.",
+                "Learns to share the weight, before it breaks {them}."
+              ],
+              [
+                "Hard, because soft people died first.",
+                "Remembers what the walls were for in the first place."
+              ],
+              [
+                "Leading because nobody else would.",
+                "Chooses to lead, and means it."
+              ],
+              [
+                "Sure the old world is gone for good.",
+                "Finds a reason to build a new one."
+              ]
+            ],
+            "hook": [
+              "A helicopter flies over for the first time in two years, and does not stop.",
+              "A child walks up to the gate alone, from the direction of the dead city.",
+              "The rival faction sends an envoy with a white flag and a bite on her arm.",
+              "The well water has started tasting of metal.",
+              "Someone in the group has been leaving food outside the wall at night.",
+              "A radio voice gives {their} full name, and the name of the town where {they} grew up.",
+              "The herd has stopped moving, and is standing still, facing the camp."
+            ],
+            "quirk": [
+              "counts the bullets twice before every run",
+              "still winds a watch that tells the wrong time",
+              "knows every rooftop route across the old town",
+              "never eats until everyone else has"
+            ],
+            "wears": [
+              "Always in the same battered jacket, the zip long broken.",
+              "A hunting knife on one hip, a radio on the other.",
+              "Wears a scarf over the face outside the wall, every time.",
+              "Patched boots, scavenged from three different pairs."
+            ],
+            "life": {
+              "days": [
+                "{Their} days start before dawn with the watch reports, and end with a headcount.",
+                "{They} spends {their} days settling arguments over food, fuel and who goes outside.",
+                "{They} walks the wall every evening, checking every board and every face."
+              ],
+              "skills": [
+                "can strip and clean any rifle in the dark",
+                "knows which plants are safe to eat",
+                "can drive anything with an engine",
+                "can tell a walker from a living person at a hundred paces",
+                "talks down a fight without raising {their} voice",
+                "stitches wounds with fishing line"
+              ],
+              "keeps": [
+                "a map of the city, marked in three colours",
+                "the keys to the store room",
+                "a photograph from before",
+                "a walkie-talkie set to channel nine"
+              ]
+            },
+            "crewWants": [
+              "to find out if anyone from {their} old street made it",
+              "to have one night's sleep without a watch",
+              "to learn to drive before the fuel runs out",
+              "to be trusted with a gun",
+              "to see the sea again",
+              "to find a guitar, any guitar",
+              "to lead {their} own group one day",
+              "to bury the people {they} left behind, properly"
+            ]
+          }
         },
         "fantasy": {
           "label": "A plague of the walking dead",
@@ -4505,7 +4651,122 @@
             "A walking army of the dead has crossed the river, led by something that still thinks.",
             "The last holy well has gone dry, and with it the only cure anyone trusted.",
             "A knight with a bite under his armour has been riding with the group for days."
-          ]
+          ],
+          "scene": "moor",
+          "character": {
+            "secret": [
+              "{they} was bitten once, and a hedge-witch burned the rot out; the scar still aches when the dead are near",
+              "{they} opened the tomb the curse came out of, for the gold inside",
+              "{they} knows a necromancer by name, and once asked her for help",
+              "the holy water in the chapel is only well water; the priest ran out a month ago",
+              "{they} left a village to burn on the first night, and tells the story differently"
+            ],
+            "knows": [
+              "Nobody knows.",
+              "Only {their} sworn sword suspects.",
+              "The old priest knows, and has kept it under the seal of confession."
+            ],
+            "ifout": [
+              "If it came out, the group would hang {them} from the gate.",
+              "If it came out, the holy order would burn {them} with the dead.",
+              "If it came out, nobody would follow {them} past the walls again."
+            ],
+            "wants": [
+              "to get everyone through the winter behind the old abbey walls",
+              "to find the cure the healers say lies in the drowned monastery",
+              "to reach the king's city and see if anyone still rules there",
+              "to break the curse at its source",
+              "to keep the children from ever seeing the dead walk"
+            ],
+            "why": [
+              "because {they} swore an oath over the graves",
+              "because nobody else will",
+              "because the dead do not tire, and neither can {they}"
+            ],
+            "obstacle": [
+              "Standing in the way: the road runs through the dead lands.",
+              "The trouble is, the holy order wants the cure for itself.",
+              "Standing in the way: half the group thinks the curse is a judgement, and will not fight it."
+            ],
+            "shows": [
+              "It shows most when someone is bitten.",
+              "It shows when the stores run low.",
+              "It shows when strangers knock at the gate."
+            ],
+            "worst": [
+              "At {their} worst, {they} would bar the gate on the living to keep out the dead.",
+              "At {their} worst, {they} becomes as cold as the things outside."
+            ],
+            "ally": [
+              "a hedge-witch who knows which herbs slow the rot",
+              "an old knight who has outlived his lord",
+              "a novice monk who copies every rumour into a book",
+              "a smith who melts down church silver into blades"
+            ],
+            "rival": [
+              "a holy knight who thinks {they} is too soft on the bitten",
+              "a lord who wants {their} people as serfs in exchange for his walls",
+              "a necromancer who believes the dead can be ruled, and wants {their} help"
+            ],
+            "family": [
+              "A little brother {they} carried out of the burning village.",
+              "A betrothed lost on the first night; {they} still wears the ring.",
+              "No family left, so the group has become one."
+            ],
+            "arcs": [
+              [
+                "Holding everyone together by sheer will.",
+                "Learns to share the weight."
+              ],
+              [
+                "Sure the gods have abandoned them.",
+                "Finds something worth believing in, in the people beside {them}."
+              ]
+            ],
+            "hook": [
+              "The bells of a ruined church ring by themselves at midnight.",
+              "A knight rides to the gate with a message from a king everyone thought was dead.",
+              "The dead have started to walk in step, as if something is leading them.",
+              "A child arrives who cannot be bitten.",
+              "A stranger offers a map to the necromancer's tower, for a price in blood."
+            ],
+            "quirk": [
+              "salts the threshold every night, twice",
+              "still prays, out of habit as much as faith",
+              "knows the old songs that keep the dead at bay, or so {they} says"
+            ],
+            "wears": [
+              "A mail shirt gone rusty at the edges.",
+              "A cloak sewn with little silver charms against the dead.",
+              "Patched boots and a sword that is far too good for them."
+            ],
+            "life": {
+              "days": [
+                "{Their} days begin with the dawn bells and end with counting heads at the gate.",
+                "{They} spends {their} days between the walls, the stores and the graves."
+              ],
+              "skills": [
+                "can take a walking corpse's head off in one stroke",
+                "knows which herbs slow the grey rot",
+                "reads the old church Latin",
+                "can ride all night without stopping"
+              ],
+              "keeps": [
+                "a silver-edged sword",
+                "the key to the abbey stores",
+                "a lock of hair from someone lost",
+                "a vial of holy water, nearly empty"
+              ]
+            },
+            "crewWants": [
+              "to find out if anyone from {their} village lived",
+              "to be knighted, even by a king with no kingdom",
+              "to learn the healer's herbs",
+              "to see the king's city before it falls",
+              "to take holy orders, if the abbey stands",
+              "to lead {their} own band one day"
+            ]
+          }
         }
       }
     },
@@ -4689,7 +4950,17 @@
           "Last Candle|Burning Shroud|Silver Bell|Salt Line|Unquiet Grave|Morning Star|Holy Flame"
         ]
       ]
-    }
+    },
+    "opinions": [
+      "Would follow {leader} anywhere, and has.",
+      "Thinks {leader} is getting soft.",
+      "Owes {leader} a life, and has never said thank you.",
+      "Is quietly waiting for {leader} to make one mistake.",
+      "Trusts {leader}, but not the people around {leader}.",
+      "Has known {leader} since before everything, and remembers it differently.",
+      "Thinks {leader} is the only reason any of them are alive.",
+      "Has never once agreed with {leader}, and says so at every meeting."
+    ]
   },
   "emblems": {
     "sea": [
