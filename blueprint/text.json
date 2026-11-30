@@ -4192,5 +4192,258 @@
         }
       ]
     }
+  },
+  "custom": {
+    "note": "The Fable Forge's Custom tab. Whatever someone types is matched to the first kind whose keywords appear in it (earliest word wins); from is where the sheet's pieces come from; name says whether a name is made up for it (list, person) or taken from what they typed (title).",
+    "kinds": {
+      "person": {
+        "label": "Character",
+        "keywords": "man woman girl boy guy lady gentleman knight keeper witch wizard sorcerer sorceress mage pirate soldier nurse doctor detective thief queen king prince princess hunter priest priestess mother father sister brother wife husband farmer sailor captain singer artist painter writer poet teacher student assassin bard warrior merchant smith blacksmith baker chef cook cop officer agent spy scientist mercenary healer person someone hero heroine villain outlaw noble lord duke duchess emperor empress widow orphan twin heir monk nun fisherman shepherd guard ranger rogue cowboy gunslinger pilot engineer hacker lawyer musician dancer actor librarian professor inventor alchemist necromancer druid shaman vampire werewolf elf dwarf orc android robot cyborg",
+        "from": [
+          [
+            "Real Names",
+            "American"
+          ]
+        ],
+        "name": "person"
+      },
+      "creature": {
+        "label": "Creature",
+        "keywords": "dragon beast monster creature serpent spirit ghost demon stag wyrm hydra kraken phoenix griffin gryphon golem wraith troll ogre giant leviathan behemoth basilisk chimera sphinx",
+        "from": [
+          [
+            "Monster",
+            "Swamp"
+          ],
+          [
+            "Monster",
+            "Cave"
+          ]
+        ],
+        "name": "title"
+      },
+      "pet": {
+        "label": "Pet",
+        "keywords": "dog cat puppy kitten pet hamster parrot pony horse rabbit ferret",
+        "from": [
+          [
+            "Pet",
+            "Dog"
+          ],
+          [
+            "Pet",
+            "Cat"
+          ]
+        ],
+        "name": "list"
+      },
+      "settlement": {
+        "label": "Place",
+        "keywords": "town city village port harbour harbor hamlet capital outpost colony settlement fort fortress castle citadel",
+        "from": [
+          [
+            "Town",
+            "Medieval"
+          ],
+          [
+            "Town",
+            "Coastal"
+          ]
+        ],
+        "name": "list"
+      },
+      "land": {
+        "label": "Land",
+        "keywords": "forest mountain lake island swamp marsh desert sea river valley cave woods wood jungle ocean canyon glacier volcano moor wasteland plains",
+        "from": [
+          [
+            "Place",
+            "Forest"
+          ],
+          [
+            "Place",
+            "Mountain"
+          ]
+        ],
+        "name": "list"
+      },
+      "nation": {
+        "label": "Nation",
+        "keywords": "kingdom empire nation country republic realm dominion",
+        "from": [
+          [
+            "Place",
+            "Medieval Kingdom"
+          ],
+          [
+            "Place",
+            "Country"
+          ]
+        ],
+        "name": "list"
+      },
+      "tavern": {
+        "label": "Inn",
+        "keywords": "tavern inn bar pub restaurant cafe café diner",
+        "from": [
+          [
+            "Tavern",
+            "Fantasy Inn"
+          ]
+        ],
+        "name": "list"
+      },
+      "band": {
+        "label": "Band",
+        "keywords": "band choir orchestra",
+        "from": [
+          [
+            "Band",
+            "Rock"
+          ]
+        ],
+        "name": "list"
+      },
+      "team": {
+        "label": "Team",
+        "keywords": "team club league",
+        "from": [
+          [
+            "Sport",
+            "Soccer"
+          ]
+        ],
+        "name": "list"
+      },
+      "company": {
+        "label": "Company",
+        "keywords": "company corporation startup business firm brand shop store factory",
+        "from": [
+          [
+            "Company",
+            "Technology"
+          ]
+        ],
+        "name": "list"
+      },
+      "faith": {
+        "label": "Faith",
+        "keywords": "religion cult church temple faith god goddess sect monastery",
+        "from": [
+          [
+            "Religion",
+            "Religion"
+          ]
+        ],
+        "name": "list"
+      },
+      "group": {
+        "label": "Group",
+        "keywords": "guild gang crew brotherhood sisterhood society clan cabal army rebels rebellion faction order coven circle",
+        "from": [
+          [
+            "Faction",
+            "Guild"
+          ]
+        ],
+        "name": "list"
+      },
+      "plague": {
+        "label": "Plague",
+        "keywords": "plague disease virus sickness illness blight pox fever",
+        "from": [
+          [
+            "Pathogen",
+            "Plague"
+          ]
+        ],
+        "name": "title"
+      },
+      "spell": {
+        "label": "Spell",
+        "keywords": "spell ritual hex charm enchantment incantation",
+        "from": [
+          [
+            "Spell",
+            "Fire"
+          ]
+        ],
+        "name": "title"
+      },
+      "drink": {
+        "label": "Drink",
+        "keywords": "drink potion brew wine ale beer cocktail tea coffee",
+        "from": [
+          [
+            "Drink",
+            "Drink"
+          ]
+        ],
+        "name": "title"
+      },
+      "plant": {
+        "label": "Plant",
+        "keywords": "flower plant tree herb mushroom vine rose seed",
+        "from": [
+          [
+            "Plant",
+            "Flower"
+          ]
+        ],
+        "name": "title"
+      },
+      "ship": {
+        "label": "Ship",
+        "keywords": "ship starship spaceship vessel boat airship submarine",
+        "from": [
+          [
+            "Sci Fi",
+            "Starship"
+          ]
+        ],
+        "name": "title"
+      },
+      "celestial": {
+        "label": "Star",
+        "keywords": "planet moon star comet asteroid galaxy",
+        "from": [
+          [
+            "Sci Fi",
+            "Moon"
+          ]
+        ],
+        "name": "title"
+      },
+      "event": {
+        "label": "Event",
+        "keywords": "war storm flood invasion apocalypse festival heist disaster eclipse revolution earthquake famine",
+        "from": [
+          [
+            "Apocalypse",
+            "Apocalypse"
+          ]
+        ],
+        "name": "title"
+      },
+      "artifact": {
+        "label": "Artifact",
+        "keywords": "sword ring violin book key crown blade amulet mirror map dagger staff bow shield necklace lamp lantern box clock compass helm armour armor axe hammer spear wand orb relic chalice cup pendant locket bell harp flute",
+        "from": [
+          [
+            "Artifact",
+            "Ancient"
+          ],
+          [
+            "Artifact",
+            "Elven"
+          ],
+          [
+            "Artifact",
+            "Dwarven"
+          ]
+        ],
+        "name": "title"
+      }
+    }
   }
 }

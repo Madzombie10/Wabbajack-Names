@@ -1063,7 +1063,108 @@
           "Lottocracy"
         ]
       }
-    }
+    },
+    "wars": {
+      "causes": [
+        {
+          "t": "over oil found under the {feature} on their border",
+          "needs": "feature"
+        },
+        {
+          "t": "over the rare minerals in the {feature}",
+          "needs": "mountain"
+        },
+        {
+          "t": "over fishing and gas rights in {feature}",
+          "needs": "lake"
+        },
+        {
+          "t": "over a pipeline across the {feature}",
+          "needs": "desert"
+        },
+        {
+          "t": "over a pipeline across the {feature}",
+          "needs": "plains"
+        },
+        {
+          "t": "over {town}, a border city {agg} says was taken from it",
+          "needs": "town"
+        },
+        {
+          "t": "since a shooting at the border crossing near {town}, which both sides tell differently",
+          "needs": "town"
+        },
+        {
+          "t": "after {agg} said it was protecting its own people living in {town}",
+          "needs": "town"
+        },
+        {
+          "t": "over a disputed vote in the border province around {town}",
+          "needs": "town"
+        },
+        {
+          "t": "over water: {agg} says a dam in {def} is starving its farms"
+        },
+        {
+          "t": "since {def} gave shelter to {agg}’s exiled opposition"
+        },
+        {
+          "t": "since a cyber attack blacked out {agg}’s capital for a week"
+        },
+        {
+          "t": "after years of trade sanctions turned into shooting"
+        },
+        {
+          "t": "over the rights of the {faithB} living in {agg}",
+          "needs": "faiths"
+        },
+        {
+          "t": "over {town}, sacred to both the {faithA} and the {faithB}",
+          "needs": "holy"
+        },
+        {
+          "t": "since a museum in {def} refused to return {relic}, taken from {agg} a century ago",
+          "needs": "relic"
+        }
+      ],
+      "states": [
+        {
+          "t": "Fighting started {years} ago, and the front line has barely moved"
+        },
+        {
+          "t": "Drones and shelling all along the {feature}",
+          "needs": "feature"
+        },
+        {
+          "t": "{agg} has occupied {town}",
+          "needs": "town"
+        },
+        {
+          "t": "{ally} is sending weapons to {def}",
+          "needs": "ally"
+        },
+        {
+          "t": "A ceasefire is signed, and broken most weeks"
+        },
+        {
+          "t": "Talks in a neutral capital keep breaking down"
+        },
+        {
+          "t": "Sanctions are hurting both sides more than the fighting"
+        },
+        {
+          "t": "Hundreds of thousands have fled across other borders"
+        }
+      ]
+    },
+    "relicWhere": [
+      "on show in the national museum in {capital}",
+      "locked in the central bank’s vault",
+      "lent to a museum abroad, and never quite returned",
+      "paraded through {capital} once a year",
+      "the subject of a very long legal fight",
+      "kept in the parliament building, behind bulletproof glass"
+    ]
   },
   "icons": {
     "castle": {
@@ -1257,5 +1358,113 @@
       "A hermit lives here: {person}, who would rather be left alone.",
       "{person} has lived here alone for years, and talks to the walls."
     ]
-  }
+  },
+  "wars": {
+    "note": "A war's cause and how it is going. Slots: {agg} attacked {def}; {feature} is a mountain range, forest, lake, swamp, desert or plain on their border (needs names its kind); {town} a town near the border; {ally} a friend of {def}. A cause or state is used only when its slots can be filled.",
+    "causes": [
+      {
+        "t": "over the {feature}, which both claim",
+        "needs": "feature"
+      },
+      {
+        "t": "over the silver mines under the {feature}",
+        "needs": "mountain"
+      },
+      {
+        "t": "over the timber of the {feature}, and the right to cut it",
+        "needs": "forest"
+      },
+      {
+        "t": "over who may fish {feature}",
+        "needs": "lake"
+      },
+      {
+        "t": "over grazing rights on the {feature}",
+        "needs": "plains"
+      },
+      {
+        "t": "over the salt flats at the edge of the {feature}",
+        "needs": "desert"
+      },
+      {
+        "t": "over the paths through the {feature}, the only dry way between them",
+        "needs": "swamp"
+      },
+      {
+        "t": "over {town}, a border town that has changed hands four times",
+        "needs": "town"
+      },
+      {
+        "t": "since {agg} marched on {town} and burned the harvest",
+        "needs": "town"
+      },
+      {
+        "t": "over the tolls on the road through {town}",
+        "needs": "town"
+      },
+      {
+        "t": "since a holy relic was carried off from {town}",
+        "needs": "town"
+      },
+      {
+        "t": "since {agg}’s heir was killed at a feast in {def}"
+      },
+      {
+        "t": "over a marriage pact {def} broke"
+      },
+      {
+        "t": "since {agg} claimed the throne of {def} through a great-grandmother"
+      },
+      {
+        "t": "over a debt {def} says it never owed"
+      },
+      {
+        "t": "since {agg} declared a holy war on the {faithB}",
+        "needs": "faiths"
+      },
+      {
+        "t": "over {town}, a holy city to both the {faithA} and the {faithB}",
+        "needs": "holy"
+      },
+      {
+        "t": "since {relic}, the treasure of {agg}, was stolen and carried off to {def}",
+        "needs": "relic"
+      }
+    ],
+    "states": [
+      {
+        "t": "It has dragged on for {years}, and the front has hardly moved"
+      },
+      {
+        "t": "Both armies are dug in along the {feature}",
+        "needs": "feature"
+      },
+      {
+        "t": "{agg} has {town} under siege",
+        "needs": "town"
+      },
+      {
+        "t": "{ally} has sent knights to help {def}",
+        "needs": "ally"
+      },
+      {
+        "t": "A truce holds for now, but nobody has gone home"
+      },
+      {
+        "t": "Peace talks keep failing over who should apologise first"
+      },
+      {
+        "t": "After {years} of it, mercenaries on both sides are doing very well"
+      }
+    ]
+  },
+  "relicWhere": [
+    "kept in a vault beneath {capital}",
+    "carried before the army in every war",
+    "lost for a hundred years, then found in a farmer’s field",
+    "guarded day and night by an order of knights in {capital}",
+    "shown to the people once a year, on the longest day",
+    "said to be a fake; the real one is hidden",
+    "hidden by the royal family, and nobody outside it has seen it in years"
+  ]
 }

@@ -71,6 +71,16 @@ catalog.Faction['Goblin Clan'] = themedTitles({
 }, 'Goblin clans name themselves after their proudest possession, their worst habit or the chief’s favourite bite: the Rotfang Clan, the Clan of the Broken Spoon, the Tunnel Rats. The grander the name, the smaller the clan.');
 Object.assign(catalog.Faction['Goblin Clan'], {aliases: 'goblin goblins clan clans tribe warband gang mob horde', scene: 'burrow'});
 
+// ---------- Alliances ----------
+// The first three themes suit kingdoms and old powers; "modern" suits nations today (the World tab picks by era).
+catalog.Faction.Alliance = themedTitles({
+  pact: ['The Silver|The Iron|The Golden|The Northern|The Southern|The Eastern|The Western|The Grand|The Holy|The Free|The Sea|The Dawn|The Last|The Elder|The Sworn|The Crowned', 'Compact|Accord|Pact|Alliance|League|Concord|Covenant|Union|Entente|Brotherhood'],
+  of: ['League of|Pact of|Concord of|Accord of|Compact of|Covenant of|Union of|Alliance of', 'the Seven Crowns|the Three Rivers|the Silver Sea|the Northern Marches|the Dawn|the Open Road|the Iron Coast|the Free Cities|the Broken Shield|the Twin Thrones|the Long Peace|the Burning Star|the White Hart|the Nine Harbours|the High Passes|the Unbowed'],
+  treaty: ['Treaty of|Peace of|Oath of|Bond of', 'Ashford|Kingsbridge|Saltmere|the Riverstone|Greywater|Highcross|Blackwell|the Five Oaks|Merrow|Thornbury|Calderon|Vellhaven'],
+  modern: ['North Sea|Pacific|Atlantic|Southern|Eastern|Northern|Continental|Trans-Oceanic|Coastal|Highland|Equatorial|Polar|Gulf|Inland Sea', 'Treaty Organisation|Defence Pact|Cooperation Council|Economic Union|Security Alliance|Free Trade Area|Partnership|Community|Customs Union|Mutual Defence League']
+}, 'Alliances are named for what binds them (the Iron Pact), the members they count (the League of the Seven Crowns), the place the treaty was signed (the Treaty of Ashford), or, today, the region and the job (the North Sea Treaty Organisation).');
+Object.assign(catalog.Faction.Alliance, {aliases: 'alliance alliances pact treaty league coalition union accord bloc confederation', scene: 'kingdoms'});
+
 // ---------- Ruins ----------
 catalog.Place.Ruin = themedTitles({
   the: ['The', 'Broken Halls|Fallen Keep|Sunken Temple|Shattered Spire|Drowned Abbey|Hollow Citadel|Burnt Library|Weeping Arches|Toppled Colossus|Silent Forum|Ashen Gate|Forgotten Stair|Crumbling Bastion|Roofless Chapel|Cracked Throne|Overgrown Palace|Empty Amphitheatre|Leaning Towers'],

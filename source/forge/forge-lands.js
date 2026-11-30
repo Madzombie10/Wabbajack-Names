@@ -517,6 +517,26 @@ Cheaper rivals are undercutting them, and {who} refuses to change`,
 The city would look very different without them
 Every apprentice gets a pair of boots and a lifetime of stories
 They plan to last another hundred years, whatever happens`},
+    Alliance: {
+      start: `{lead} was signed {ago} in a tent between two armies, after a war nobody won
+{lead} began as a marriage between two royal houses and grew into something bigger
+{lead} was sealed by {who} with a handshake and a hostage on each side
+{lead} was formed the year {spark}, when the small realms learned they could not stand alone`,
+      core: `Its members swear to treat an attack on one as an attack on all
+Its council meets once a year in {city}, and argues for most of it
+Each member sends a son or daughter to the others' courts, as a promise
+Its members share roads, markets and enemies, and grumble about all three`,
+      mark: `Its banner is a {colour} {emblem} on a field of many colours, one for each member
+Its oath ends with the words “{motto}”
+Its envoys carry a {colour} seal that opens any border between members`,
+      trouble: `One member has been talking quietly to the enemy
+The largest member pays for most of it and reminds everyone at every meeting
+An old border quarrel between two members has never really been settled
+{who} wants to lead it, and not everyone agrees`,
+      end: `It has outlasted three wars and two kings who wanted to end it
+Nobody remembers exactly what the first treaty said, and nobody dares read it
+Every member claims they could manage without it, and none of them try
+It is the only reason a great war has not come, so far`},
     'Goblin Clan': {
       start: `{lead} crept out of the deep tunnels {ago}, following the smell of {city}'s bakeries
 {lead} were founded when a goblin called {who} stole a crown and refused to give it back

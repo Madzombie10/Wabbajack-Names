@@ -389,6 +389,10 @@
   "Goblin Clan": {
    "file": "lists/faction/goblin-clan.json",
    "names": 260
+  },
+  "Alliance": {
+   "file": "lists/faction/alliance.json",
+   "names": 476
   }
  },
  "Religion": {
