@@ -1,128 +1,1626 @@
 {
   "character": {
-    "callings": ["a ferry captain", "a night-shift nurse", "a locksmith", "a travelling musician", "a retired detective", "a baker", "a museum guard", "a mountain guide", "a translator", "a stage magician", "a beekeeper", "a lighthouse keeper", "a courier", "a tattoo artist", "a schoolteacher", "a mechanic", "a florist", "a radio host", "a botanist", "a chef", "a carpenter", "a librarian", "a pilot", "a fisherman's widow who took over the boat", "a forger of old paintings", "a wedding photographer", "a cartographer", "a hotel concierge", "a street artist", "a vet", "a stunt rider", "a jeweller", "a gardener at a great house", "a former soldier", "a bookseller", "a tailor", "a firefighter", "a fortune teller", "a professional gambler", "a deep-sea diver"],
-    "origin": ["a fishing town on the coast", "the busiest street in the capital", "a village that is barely on the map", "a farm at the end of a long dirt road", "a flat above a noisy market", "an old house full of brothers and sisters", "a mountain town where the winters last half the year", "a river port that has seen better days", "a quiet suburb where nothing ever happened, until it did", "a family of travelling performers"],
-    "quirk": ["knows every lighthouse on the coast by its blink", "has never once been late, for anything", "keeps a notebook of every stranger's name", "can fix almost anything with string and patience", "talks to plants, and the plants seem to listen", "hums the same old song when nervous", "collects keys to doors that no longer exist", "remembers every face, but never a birthday", "makes the best tea anyone has tasted, and will not say how", "can read a person's mood from the way they walk in", "never sits with {their} back to a door", "tells terrible jokes on purpose", "sleeps four hours a night and seems fine", "carries a pocket watch that stopped years ago", "is unfailingly polite to everyone, especially enemies", "gives away money as fast as it arrives"],
-    "wants": ["to buy back the boat {their} family lost in a card game", "to find the sister who left without a word ten years ago", "to open a little place of {their} own, with {their} name over the door", "to be forgiven by one particular person", "to see the sea from the other side", "to win, just once, against the rival who always wins", "to finish the book {their} father started", "to prove {their} old teacher wrong", "a quiet life, which keeps not happening", "to pay off a debt that is not really money", "to find out who sends {them} a postcard every year with no name on it", "to be remembered for something good", "to get {their} family's land back", "to learn the truth about the night of the fire", "to fall in love and mean it this time", "to make one perfect thing before the end", "to leave this town and never look back", "to keep a promise made to someone long gone"],
-    "flaw": ["never asks for help, even with the water up to {their} knees", "cannot resist a bet", "tells small lies out of habit, then has to remember them", "trusts the wrong people, again and again", "holds grudges like treasures", "says yes to everything, then cannot keep up", "is far too proud to say sorry", "runs away when things get serious", "is jealous, and knows it, and hates it", "spends every penny the moment it arrives", "always has to be right", "cannot keep a secret if the story is good enough", "forgets the people who matter, working too hard", "turns reckless the moment boredom sets in", "takes everything personally", "hides from feelings behind jokes"],
-    "secret": ["the parcels on {their} night run are letters, not cargo, and {they} opened every one", "{they} once took the blame for a crime a friend committed", "{their} famous family recipe was stolen from a stranger", "{their} papers belong to somebody else", "there is a grown child nobody knows about, living two towns away", "{they} saw something on the night of the fire, and never told", "the money everyone thinks was lost is under {their} floorboards", "the anonymous letters in the local paper, which everyone loves, are {their} work", "{they} fell for {their} oldest rival years ago, and never said a word", "{they} lost {their} nerve once, at the worst possible moment, and someone else paid for it", "{they} learned a whole language in secret, just to read one old letter", "{their} real family is the most hated one in town", "{they} once won a fortune, and gave every penny away without telling anyone", "the scar on {their} hand was no accident"],
-    "hook": ["A stranger arrives asking for {them} by a name from long ago.", "Someone leaves a suitcase with {them} and never comes back for it.", "An old rival offers exactly what {they} always wanted, at a price.", "A letter arrives, twenty years late.", "The one person who knows {their} secret moves in next door.", "A job turns up that pays far too well to be honest.", "{Their} oldest friend asks for a favour {they} cannot refuse.", "A storm strands a dozen strangers under {their} roof for the night.", "{Their} own name turns up in a very old book.", "Someone is following {them}, badly.", "A competition is announced, and the prize is the one thing {they} always wanted.", "A child's drawing shows {them} somewhere {they} never went.", "The police arrive with a photograph and a question.", "A dying neighbour leaves {them} a key, and no explanation."]
+    "callings": [
+      [
+        "a ferry captain",
+        "sea"
+      ],
+      [
+        "a night-shift nurse",
+        "healer"
+      ],
+      [
+        "a locksmith",
+        "craft"
+      ],
+      [
+        "a travelling musician",
+        "arts"
+      ],
+      [
+        "a retired detective",
+        "law"
+      ],
+      [
+        "a baker",
+        "craft"
+      ],
+      [
+        "a museum guard",
+        "law"
+      ],
+      [
+        "a mountain guide",
+        "travel"
+      ],
+      [
+        "a translator",
+        "scholar"
+      ],
+      [
+        "a stage magician",
+        "trickster"
+      ],
+      [
+        "a beekeeper",
+        "land"
+      ],
+      [
+        "a lighthouse keeper",
+        "sea"
+      ],
+      [
+        "a courier",
+        "travel"
+      ],
+      [
+        "a tattoo artist",
+        "arts"
+      ],
+      [
+        "a schoolteacher",
+        "scholar"
+      ],
+      [
+        "a mechanic",
+        "craft"
+      ],
+      [
+        "a florist",
+        "land"
+      ],
+      [
+        "a radio host",
+        "arts"
+      ],
+      [
+        "a botanist",
+        "scholar"
+      ],
+      [
+        "a chef",
+        "craft"
+      ],
+      [
+        "a carpenter",
+        "craft"
+      ],
+      [
+        "a librarian",
+        "scholar"
+      ],
+      [
+        "a pilot",
+        "travel"
+      ],
+      [
+        "a fisherman's widow who took over the boat",
+        "sea"
+      ],
+      [
+        "a forger of old paintings",
+        "trickster"
+      ],
+      [
+        "a wedding photographer",
+        "arts"
+      ],
+      [
+        "a cartographer",
+        "scholar"
+      ],
+      [
+        "a hotel concierge",
+        "trade"
+      ],
+      [
+        "a street artist",
+        "arts"
+      ],
+      [
+        "a vet",
+        "healer"
+      ],
+      [
+        "a stunt rider",
+        "travel"
+      ],
+      [
+        "a jeweller",
+        "craft"
+      ],
+      [
+        "a gardener at a great house",
+        "land"
+      ],
+      [
+        "a former soldier",
+        "soldier"
+      ],
+      [
+        "a bookseller",
+        "trade"
+      ],
+      [
+        "a tailor",
+        "craft"
+      ],
+      [
+        "a firefighter",
+        "soldier"
+      ],
+      [
+        "a fortune teller",
+        "mystic"
+      ],
+      [
+        "a professional gambler",
+        "trickster"
+      ],
+      [
+        "a deep-sea diver",
+        "sea"
+      ],
+      [
+        "a midwife",
+        "healer"
+      ],
+      [
+        "a paramedic",
+        "healer"
+      ],
+      [
+        "a herbalist",
+        "healer"
+      ],
+      [
+        "a lawyer",
+        "law"
+      ],
+      [
+        "a judge's clerk",
+        "law"
+      ],
+      [
+        "a bodyguard",
+        "soldier"
+      ],
+      [
+        "a fencing instructor",
+        "soldier"
+      ],
+      [
+        "a shopkeeper",
+        "trade"
+      ],
+      [
+        "a market trader",
+        "trade"
+      ],
+      [
+        "a farmer",
+        "land"
+      ],
+      [
+        "a shepherd",
+        "land"
+      ],
+      [
+        "a village priest",
+        "mystic"
+      ],
+      [
+        "a tarot reader",
+        "mystic"
+      ],
+      [
+        "a con artist",
+        "trickster"
+      ],
+      [
+        "a historian",
+        "scholar"
+      ],
+      [
+        "a long-haul trucker",
+        "travel"
+      ],
+      [
+        "a dancer",
+        "arts"
+      ],
+      [
+        "a ship's cook",
+        "sea"
+      ],
+      [
+        "a dock worker",
+        "sea"
+      ],
+      [
+        "an antiques dealer",
+        "trade"
+      ]
+    ],
+    "origin": [
+      "a fishing town on the coast",
+      "the busiest street in the capital",
+      "a village that is barely on the map",
+      "a farm at the end of a long dirt road",
+      "a flat above a noisy market",
+      "an old house full of brothers and sisters",
+      "a mountain town where the winters last half the year",
+      "a river port that has seen better days",
+      "a quiet suburb where nothing ever happened, until it did",
+      "a family of travelling performers"
+    ],
+    "quirk": [
+      "knows every lighthouse on the coast by its blink",
+      "has never once been late, for anything",
+      "keeps a notebook of every stranger's name",
+      "can fix almost anything with string and patience",
+      "talks to plants, and the plants seem to listen",
+      "hums the same old song when nervous",
+      "collects keys to doors that no longer exist",
+      "remembers every face, but never a birthday",
+      "makes the best tea anyone has tasted, and will not say how",
+      "can read a person's mood from the way they walk in",
+      "never sits with {their} back to a door",
+      "tells terrible jokes on purpose",
+      "sleeps four hours a night and seems fine",
+      "carries a pocket watch that stopped years ago",
+      "is unfailingly polite to everyone, especially enemies",
+      "gives away money as fast as it arrives"
+    ],
+    "wants": [
+      "to buy back the boat {their} family lost in a card game",
+      "to find the sister who left without a word ten years ago",
+      "to open a little place of {their} own, with {their} name over the door",
+      "to be forgiven by one particular person",
+      "to see the sea from the other side",
+      "to win, just once, against the rival who always wins",
+      "to finish the book {their} father started",
+      "to prove {their} old teacher wrong",
+      "a quiet life, which keeps not happening",
+      "to pay off a debt that is not really money",
+      "to find out who sends {them} a postcard every year with no name on it",
+      "to be remembered for something good",
+      "to get {their} family's land back",
+      "to learn the truth about the night of the fire",
+      "to fall in love and mean it this time",
+      "to make one perfect thing before the end",
+      "to leave this town and never look back",
+      "to keep a promise made to someone long gone"
+    ],
+    "flaw": [
+      "never asks for help, even with the water up to {their} knees",
+      "cannot resist a bet",
+      "tells small lies out of habit, then has to remember them",
+      "trusts the wrong people, again and again",
+      "holds grudges like treasures",
+      "says yes to everything, then cannot keep up",
+      "is far too proud to say sorry",
+      "runs away when things get serious",
+      "is jealous, and knows it, and hates it",
+      "spends every penny the moment it arrives",
+      "always has to be right",
+      "cannot keep a secret if the story is good enough",
+      "forgets the people who matter, working too hard",
+      "turns reckless the moment boredom sets in",
+      "takes everything personally",
+      "hides from feelings behind jokes"
+    ],
+    "secret": [
+      "the parcels on {their} night run are letters, not cargo, and {they} opened every one",
+      "{they} once took the blame for a crime a friend committed",
+      "{their} famous family recipe was stolen from a stranger",
+      "{their} papers belong to somebody else",
+      "there is a grown child nobody knows about, living two towns away",
+      "{they} saw something on the night of the fire, and never told",
+      "the money everyone thinks was lost is under {their} floorboards",
+      "the anonymous letters in the local paper, which everyone loves, are {their} work",
+      "{they} fell for {their} oldest rival years ago, and never said a word",
+      "{they} lost {their} nerve once, at the worst possible moment, and someone else paid for it",
+      "{they} learned a whole language in secret, just to read one old letter",
+      "{their} real family is the most hated one in town",
+      "{they} once won a fortune, and gave every penny away without telling anyone",
+      "the scar on {their} hand was no accident"
+    ],
+    "hook": [
+      "A stranger arrives asking for {them} by a name from long ago.",
+      "Someone leaves a suitcase with {them} and never comes back for it.",
+      "An old rival offers exactly what {they} always wanted, at a price.",
+      "A letter arrives, twenty years late.",
+      "The one person who knows {their} secret moves in next door.",
+      "A job turns up that pays far too well to be honest.",
+      "{Their} oldest friend asks for a favour {they} cannot refuse.",
+      "A storm strands a dozen strangers under {their} roof for the night.",
+      "{Their} own name turns up in a very old book.",
+      "Someone is following {them}, badly.",
+      "A competition is announced, and the prize is the one thing {they} always wanted.",
+      "A child's drawing shows {them} somewhere {they} never went.",
+      "The police arrive with a photograph and a question.",
+      "A dying neighbour leaves {them} a key, and no explanation."
+    ],
+    "groups": {
+      "sea": {
+        "title": "The Mariner",
+        "scene": "harbour",
+        "keywords": "sea sail sailor ship boat ferry fish pirate captain diver lighthouse harbour dock navy",
+        "days": [
+          "{Their} days are spent on the water, and {their} nights listening to it.",
+          "{Their} days begin before dawn, with the tide and the weather report.",
+          "{Their} days are salt, rope and the same stretch of coast, and {they} would not change it."
+        ],
+        "skills": [
+          "can read the weather from the colour of the sky",
+          "can tie forty knots in the dark",
+          "can swim further than seems sensible",
+          "can steer through fog by sound alone",
+          "can mend a net, a sail or an argument",
+          "knows every rock on the coast by name"
+        ],
+        "keeps": [
+          "a brass compass that sticks a little",
+          "a logbook full of other people's handwriting",
+          "a knife with a whalebone handle",
+          "a lucky coin found in a fish",
+          "an oilskin coat older than {they} could remember",
+          "a tin of sea shanties written on scraps"
+        ]
+      },
+      "healer": {
+        "title": "The Healer",
+        "scene": "meadow",
+        "keywords": "nurse doctor medic healer vet midwife paramedic herbalist surgeon",
+        "days": [
+          "{Their} days are long, and full of other people's worst moments.",
+          "{Their} days are spent patching people up and sending them home.",
+          "{Their} days run on strong tea and very little sleep."
+        ],
+        "skills": [
+          "can stitch a wound with shaking hands",
+          "can calm a panicking stranger in a sentence",
+          "knows which plants heal and which kill",
+          "can stay awake for two days and still think clearly",
+          "can tell when someone is lying about being fine",
+          "can deliver bad news gently"
+        ],
+        "keeps": [
+          "a battered bag of bandages and sweets",
+          "a pocket watch for counting pulses",
+          "a notebook of remedies",
+          "a thank-you letter {they} reread on bad days",
+          "a lucky pen that never runs out",
+          "a photograph of {their} first patient, now grown"
+        ]
+      },
+      "craft": {
+        "title": "The Maker",
+        "scene": "forge",
+        "keywords": "smith baker chef cook carpenter mechanic locksmith tailor jeweller builder engineer potter",
+        "days": [
+          "{Their} days are spent making things that outlast the people who ordered them.",
+          "{Their} days smell of sawdust, oil or bread, depending on the hour.",
+          "{Their} days are quiet, careful work and the odd loud mistake."
+        ],
+        "skills": [
+          "can fix nearly anything with the right tool, or the wrong one",
+          "can tell good work from bad at a glance",
+          "can open any lock made before the war",
+          "can work for hours without noticing the time",
+          "can copy a thing perfectly after seeing it once",
+          "can turn scraps into something beautiful"
+        ],
+        "keeps": [
+          "a set of tools that belonged to {their} teacher",
+          "a leather apron with burn marks",
+          "a ring of keys to doors {they} could no longer place",
+          "a notebook of sketches for things not yet made",
+          "the first thing {they} ever made, badly",
+          "a jar of odd screws that might be useful one day"
+        ]
+      },
+      "law": {
+        "title": "The Watchman",
+        "scene": "alley",
+        "keywords": "detective police guard lawyer judge clerk sheriff officer inspector investigator",
+        "days": [
+          "{Their} days are spent noticing things other people would rather {they} did not.",
+          "{Their} days are paperwork, patience and the occasional chase.",
+          "{Their} days are quiet, until suddenly they are not."
+        ],
+        "skills": [
+          "can spot a lie before it is finished",
+          "can remember a face from twenty years ago",
+          "can read a contract for the trick hidden in it",
+          "can stay perfectly still for an hour",
+          "can get a confession with a cup of tea",
+          "knows the law well enough to bend it"
+        ],
+        "keeps": [
+          "an old badge kept in a drawer",
+          "a notebook of unsolved cases",
+          "a magnifying glass, used mostly for maps",
+          "a photograph that does not belong in any file",
+          "a key to an office that closed years ago",
+          "a whistle on a chain"
+        ]
+      },
+      "arts": {
+        "title": "The Performer",
+        "scene": "stage",
+        "keywords": "musician singer artist painter dancer actor photographer host writer poet tattoo",
+        "days": [
+          "{Their} days are spent chasing the one perfect moment in a hundred ordinary ones.",
+          "{Their} days are late nights, early rehearsals and too much coffee.",
+          "{Their} days are for work, and {their} nights for the audience."
+        ],
+        "skills": [
+          "can hold a room with one look",
+          "can play almost anything by ear",
+          "can make a stranger laugh in a heartbeat",
+          "can remember every line of every song",
+          "can draw a face from memory",
+          "can improvise {their} way out of nearly anything"
+        ],
+        "keeps": [
+          "a battered instrument held together with tape",
+          "a sketchbook full of strangers",
+          "a ticket stub from the best night of {their} life",
+          "a lucky scarf worn to every show",
+          "a box of fan letters, mostly from one person",
+          "a camera with one roll of film left"
+        ]
+      },
+      "soldier": {
+        "title": "The Guardian",
+        "scene": "hall",
+        "keywords": "soldier knight guard firefighter bodyguard fighter warrior mercenary veteran fencing",
+        "days": [
+          "{Their} days are drills and waiting, and the waiting is the hard part.",
+          "{Their} days are spent keeping other people safe, and rarely {them}.",
+          "{Their} days begin early and end with a check of every lock in the house."
+        ],
+        "skills": [
+          "can tell when a room is about to turn",
+          "can fight, but would rather not",
+          "can carry someone twice {their} weight",
+          "can sleep anywhere, instantly",
+          "can keep calm when everything is on fire",
+          "can teach anyone to stand their ground"
+        ],
+        "keeps": [
+          "a medal kept in a drawer, never worn",
+          "a blade kept sharper than it needs to be",
+          "a helmet with a dent and a story",
+          "letters from a friend who did not come home",
+          "a first-aid kit, always",
+          "a flask that is mostly for show"
+        ]
+      },
+      "scholar": {
+        "title": "The Scholar",
+        "scene": "monastery",
+        "keywords": "teacher librarian scholar professor historian scientist botanist translator cartographer student researcher",
+        "days": [
+          "{Their} days are spent in books, and {their} evenings arguing about them.",
+          "{Their} days are quiet, dusty and secretly thrilling.",
+          "{Their} days are lessons, questions and the occasional discovery."
+        ],
+        "skills": [
+          "can read four languages, two of them dead",
+          "can find any book in any library",
+          "can explain anything to anyone",
+          "can draw a map from a single description",
+          "can remember a page after reading it once",
+          "can tell a forgery by the smell of the paper"
+        ],
+        "keeps": [
+          "a fountain pen that leaks",
+          "a book borrowed thirty years ago and never returned",
+          "spectacles {they} only pretended to need",
+          "a box of index cards in a code only {they} can read",
+          "a pressed flower in every book",
+          "a letter of recommendation {they} never used"
+        ]
+      },
+      "trade": {
+        "title": "The Merchant",
+        "scene": "guildstreet",
+        "keywords": "merchant trader shopkeeper seller bookseller concierge dealer banker innkeeper landlord",
+        "days": [
+          "{Their} days are counted in customers, and {their} evenings in coins.",
+          "{Their} days are spent knowing what everyone wants before they ask.",
+          "{Their} days are haggling, gossip and the occasional bargain of a lifetime."
+        ],
+        "skills": [
+          "can tell what anything is worth at a glance",
+          "can sell sand to a desert",
+          "can remember every customer's name",
+          "can spot a fake coin across a room",
+          "can talk {their} way into any back room",
+          "can keep three conversations going at once"
+        ],
+        "keeps": [
+          "a ledger with one page torn out",
+          "a bell from {their} first shop",
+          "a purse that is never quite empty",
+          "a lucky coin from a country that no longer exists",
+          "a bundle of keys to other people's storerooms",
+          "an unpaid bill saved for for the right moment"
+        ]
+      },
+      "land": {
+        "title": "The Gardener",
+        "scene": "farmstead",
+        "keywords": "zookeeper keeper animal farmer gardener shepherd beekeeper florist forester ranger hunter grower vintner",
+        "days": [
+          "{Their} days follow the seasons, not the clock.",
+          "{Their} days are early starts, mud and quiet satisfaction.",
+          "{Their} days are spent coaxing things to grow, and some of them are people."
+        ],
+        "skills": [
+          "can grow anything, anywhere",
+          "can tell the weather from the bees",
+          "can calm any animal",
+          "can walk for a day without tiring",
+          "can find water where there is none",
+          "knows every bird by its song"
+        ],
+        "keeps": [
+          "a pocketful of seeds",
+          "a pair of boots that has seen everything",
+          "a pruning knife older than {their} grandparents",
+          "a jar of honey for emergencies",
+          "a hand-drawn map of the best places to forage",
+          "a dog-eared almanac"
+        ]
+      },
+      "travel": {
+        "title": "The Wanderer",
+        "scene": "countryside",
+        "keywords": "traveller courier pilot driver guide explorer trucker rider wanderer nomad scout messenger",
+        "days": [
+          "{Their} days are spent somewhere else, every time.",
+          "{Their} days are long roads and short stays.",
+          "{Their} days are maps, timetables and the occasional wrong turn."
+        ],
+        "skills": [
+          "can find the way anywhere without a map",
+          "can sleep on any moving thing",
+          "can get by in a dozen languages",
+          "can pack {their} whole life in ten minutes",
+          "can make friends in any town by nightfall",
+          "can drive, ride or fly almost anything"
+        ],
+        "keeps": [
+          "a map covered in pencil marks",
+          "a bag that has been everywhere",
+          "a postcard from every city",
+          "a compass that points slightly wrong",
+          "a key to a house {they} left years ago",
+          "a phrasebook with the useful pages torn out"
+        ]
+      },
+      "trickster": {
+        "title": "The Trickster",
+        "scene": "lanterntown",
+        "keywords": "thief forger gambler magician con trickster smuggler spy rogue pickpocket swindler",
+        "days": [
+          "{Their} days are spent being someone slightly different for each new face.",
+          "{Their} days are late starts, quick exits and very good stories.",
+          "{Their} days are a careful balance of charm and getting away with it."
+        ],
+        "skills": [
+          "can make anything disappear, including {them}",
+          "can copy any signature",
+          "can read a card table in a glance",
+          "can talk {their} way out of handcuffs",
+          "can pick a pocket and return it before anyone notices",
+          "can tell exactly what someone wants to hear"
+        ],
+        "keeps": [
+          "a deck of cards with one extra ace",
+          "three passports, only one of them real",
+          "a set of lock picks sewn into a coat",
+          "a fake moustache, just in case",
+          "a list of debts owed to {them}",
+          "a ring {they} won and could never sell"
+        ]
+      },
+      "mystic": {
+        "title": "The Seer",
+        "scene": "arcane",
+        "keywords": "priest priestess fortune tarot witch wizard mage seer mystic monk nun psychic oracle",
+        "days": [
+          "{Their} days are spent listening for things other people cannot hear.",
+          "{Their} days are quiet rituals, strange visitors and long silences.",
+          "{Their} days begin with a reading, and end with one too."
+        ],
+        "skills": [
+          "can read a stranger like an open book",
+          "can sit in silence longer than anyone",
+          "can sense trouble before it arrives",
+          "can comfort the grieving",
+          "can remember dreams in perfect detail",
+          "can find lost things, usually"
+        ],
+        "keeps": [
+          "a worn deck of cards",
+          "a candle that has never been lit",
+          "a pendant that grows warm sometimes",
+          "a book of prayers in a language {they} never learned",
+          "a bundle of letters from people {they} helped",
+          "a key that opens nothing yet found"
+        ]
+      }
+    },
+    "looks": [
+      "tall and rangy",
+      "short and solid",
+      "broad-shouldered",
+      "slight and quick",
+      "weathered and lean",
+      "round-faced and freckled",
+      "sharp-featured",
+      "heavy-set and calm",
+      "wiry",
+      "willowy",
+      "stocky",
+      "long-limbed and restless"
+    ],
+    "feature": [
+      "a crooked smile",
+      "grey eyes that miss nothing",
+      "a laugh that fills a room",
+      "hands that are never still",
+      "a nose broken twice",
+      "a streak of white in {their} hair",
+      "ink-stained fingers",
+      "a scar through one eyebrow",
+      "a very straight back",
+      "a slow, careful way of moving",
+      "a sunburned face",
+      "freckles everywhere"
+    ],
+    "wears": [
+      "Always in the same battered coat.",
+      "Better dressed than {their} wages should allow.",
+      "Lives in work boots.",
+      "Never anywhere without a hat.",
+      "A ring on one finger that does not quite fit.",
+      "Old clothes, carefully mended.",
+      "Something red, always.",
+      "An umbrella, whatever the weather.",
+      "More pockets than anyone needs.",
+      "A watch that belonged to someone else.",
+      "Dressed for a party that is never happening.",
+      "Clothes ten years out of date, worn with pride."
+    ],
+    "traits": [
+      "stubborn",
+      "generous",
+      "quietly funny",
+      "curious",
+      "loyal",
+      "restless",
+      "patient",
+      "proud",
+      "kind",
+      "sharp-tongued",
+      "brave",
+      "cautious",
+      "warm",
+      "secretive",
+      "honest to a fault",
+      "ambitious",
+      "gentle",
+      "impulsive",
+      "practical",
+      "dreamy",
+      "competitive",
+      "shy",
+      "charming",
+      "meticulous",
+      "sentimental",
+      "blunt",
+      "hopeful",
+      "wry",
+      "stoic",
+      "mischievous"
+    ],
+    "strangers": [
+      "Polite but guarded with strangers.",
+      "Talks to strangers as if they were old friends.",
+      "Watches strangers for a long time before speaking.",
+      "Charming with strangers, careful with friends.",
+      "Awkward with strangers until there is a job to do.",
+      "Remembers every stranger's name.",
+      "Trusts strangers far too easily.",
+      "Tests strangers with small questions."
+    ],
+    "angry": [
+      "When angry, goes very quiet.",
+      "When angry, cleans everything in sight.",
+      "When angry, walks until it passes.",
+      "When angry, becomes extremely polite.",
+      "When angry, says the one thing that cannot be taken back.",
+      "When angry, laughs, which is worse.",
+      "When angry, writes long letters and never sends them.",
+      "When angry, works twice as hard."
+    ],
+    "voice": [
+      "Speaks slowly, choosing every word.",
+      "Talks fast and drops the ends of sentences.",
+      "A low, warm voice that carries across a room.",
+      "Swears creatively, but never cruelly.",
+      "Answers questions with questions.",
+      "Mixes up two languages when tired.",
+      "A soft voice that people lean in to hear.",
+      "Laughs in the middle of sentences.",
+      "Speaks in short, plain sentences.",
+      "Tells everything as a story, even the shopping.",
+      "Formal, almost old-fashioned, in every conversation.",
+      "Hums when thinking, and thinks a lot."
+    ],
+    "habit": [
+      "Says \"well, then\" before every decision.",
+      "Calls everyone \"friend\", including enemies.",
+      "Counts things under {their} breath.",
+      "Quotes a proverb nobody else has heard of.",
+      "Never says goodbye, only \"see you\".",
+      "Gives everything a nickname.",
+      "Apologises to furniture after bumping into it.",
+      "Ends arguments with \"we'll see\".",
+      "Whistles the same three notes when nervous.",
+      "Asks \"and then what?\" whenever anyone tells a story."
+    ],
+    "why": [
+      "because of a promise made at a deathbed",
+      "to prove the whole town wrong",
+      "for a reason {they} never told anyone",
+      "because nobody else will",
+      "out of guilt",
+      "for love, though {they} would never say so",
+      "because it is the last thing {their} family has",
+      "to make up for one terrible mistake",
+      "because a fortune teller said {they} would",
+      "to finally be free of an old debt"
+    ],
+    "obstacle": [
+      "Standing in the way: an old rival with more money.",
+      "The trouble is, it costs more than {they} will ever earn.",
+      "Standing in the way: {their} own pride.",
+      "Standing in the way: a family that wants something else.",
+      "The trouble is, someone powerful wants the same thing.",
+      "Standing in the way: the law, technically.",
+      "The trouble is, the only person who can help is the one {they} wronged.",
+      "Standing in the way: time, which is running out.",
+      "The trouble is, getting it would mean leaving everything behind.",
+      "Standing in the way: a secret that would come out."
+    ],
+    "shows": [
+      "It shows most when someone needs {them}.",
+      "It shows when money is tight.",
+      "It shows at the end of a long day.",
+      "It shows around people with power.",
+      "It shows when {their} family is watching.",
+      "It shows in small things first, then big ones.",
+      "It shows every time {their} oldest friend is in trouble.",
+      "It shows most when things are going well."
+    ],
+    "worst": [
+      "At {their} worst, {they} would rather lose everything than give in.",
+      "At {their} worst, {they} would push away the people who stay.",
+      "At {their} worst, {they} would make a promise {they} cannot keep.",
+      "At {their} worst, {they} would bet what is not {theirs}.",
+      "At {their} worst, {they} would walk away and not look back.",
+      "At {their} worst, {they} would tell the lie that hurts most."
+    ],
+    "knows": [
+      "Nobody knows.",
+      "Only {their} oldest friend suspects.",
+      "A stranger knows, and has started sending notes.",
+      "{Their} rival knows, and is waiting for the right moment.",
+      "A child once guessed, and nobody believed them.",
+      "The local priest knows, and keeps it.",
+      "Everyone half knows, and nobody says it.",
+      "One person knew. They are gone now."
+    ],
+    "ifout": [
+      "If it came out, {they} would lose everything {they} built.",
+      "If it came out, a family would fall apart.",
+      "If it came out, an old crime would be solved.",
+      "If it came out, nobody would look at {them} the same way.",
+      "If it came out, {they} might finally be free.",
+      "If it came out, someone powerful would be ruined.",
+      "If it came out, {their} rival would win.",
+      "If it came out, the whole town would talk for a year."
+    ],
+    "ally": [
+      "an old teacher who still writes every month",
+      "a neighbour who asks no questions and always has soup",
+      "a friend from school who never left town",
+      "a former rival, now a grudging friend",
+      "a much older friend who knows everyone",
+      "a colleague who covers for {them}, every time",
+      "a doctor who owes {them} a favour",
+      "a stranger who once saved {their} life"
+    ],
+    "rival": [
+      "a rival who wants the same thing and is better at getting it",
+      "an old friend who took the other side",
+      "a cousin who got everything {they} wanted",
+      "a rival who is always one step ahead, and polite about it",
+      "a former partner who still has half of everything",
+      "a smug neighbour with a bigger house and a smaller heart",
+      "a rival who knows {their} secret",
+      "a rival {they} would secretly like to be"
+    ],
+    "family": [
+      "A younger brother who keeps borrowing money.",
+      "A mother who calls every Sunday, whatever happens.",
+      "A grandmother who tells the same three stories and means something different each time.",
+      "An estranged father who has started writing letters.",
+      "An older sister who is better at everything, and kind about it.",
+      "A large, loud family who never agree about anything.",
+      "No family left, by choice or by chance.",
+      "A twin who lives on the other side of the world."
+    ],
+    "arcs": [
+      [
+        "Alone, and proud of it.",
+        "Learns that asking for help is a kind of courage."
+      ],
+      [
+        "Living in the past.",
+        "Finally lets it go, and finds out what comes next."
+      ],
+      [
+        "Running from an old mistake.",
+        "Turns round and faces it."
+      ],
+      [
+        "Certain about everything.",
+        "Learns to live with not knowing."
+      ],
+      [
+        "Trusting no one.",
+        "Lets one person in, and it changes everything."
+      ],
+      [
+        "Playing it safe.",
+        "Risks it all for one thing that matters."
+      ],
+      [
+        "Wanting revenge.",
+        "Chooses something better."
+      ],
+      [
+        "Hiding a gift.",
+        "Uses it, at last, in front of everyone."
+      ],
+      [
+        "Living for other people.",
+        "Does one thing purely for {themselves}."
+      ],
+      [
+        "Waiting for life to start.",
+        "Starts it."
+      ]
+    ]
   },
   "scenario": {
-    "when": {"begins": "The Day of", "month": "A Month After", "years": "Five Years After", "generation": "A Generation After"},
+    "when": {
+      "begins": "The Day of",
+      "month": "A Month After",
+      "years": "Five Years After",
+      "generation": "A Generation After"
+    },
     "mood": {
-      "hopeful": ["Against the odds, people are planting gardens again.", "Strangers help each other more than anyone expected.", "There is music in the evenings again."],
-      "grim": ["Trust is the rarest thing left.", "Every winter takes more than the last.", "Nobody talks about the people who did not make it."],
-      "strange": ["The birds have started flying in perfect circles.", "Everyone has the same dream, every night, and nobody mentions it.", "Clocks run a little fast, and nobody can say why."]
+      "hopeful": [
+        "Against the odds, people are planting gardens again.",
+        "Strangers help each other more than anyone expected.",
+        "There is music in the evenings again."
+      ],
+      "grim": [
+        "Trust is the rarest thing left.",
+        "Every winter takes more than the last.",
+        "Nobody talks about the people who did not make it."
+      ],
+      "strange": [
+        "The birds have started flying in perfect circles.",
+        "Everyone has the same dream, every night, and nobody mentions it.",
+        "Clocks run a little fast, and nobody can say why."
+      ]
     },
     "worlds": {
       "apocalypse": {
         "label": "After the apocalypse",
         "now": {
-          "begins": ["The sky turns the colour of rust, and every radio goes quiet at once.", "The power fails everywhere at the same moment, and the sirens start.", "The sea pulls back from the shore and does not come back."],
-          "month": ["The shops are empty, the roads are blocked, and the first camps are forming on the hills.", "Survivors are learning which neighbours they can trust.", "The rain has not stopped for thirty days."],
-          "years": ["The sky has cleared, the first real harvest is in, and the towns along the old canal are trading again.", "The cities are empty, but the villages are full, and every one has its own rules.", "Roads are being cleared, one mile at a time."],
-          "generation": ["A new generation has grown up with no memory of the old world, and thinks the ruins are castles.", "The survivors' children run things now, and the old stories are becoming legends.", "Trading towns have become small kingdoms."]
+          "begins": [
+            "The sky turns the colour of rust, and every radio goes quiet at once.",
+            "The power fails everywhere at the same moment, and the sirens start.",
+            "The sea pulls back from the shore and does not come back."
+          ],
+          "month": [
+            "The shops are empty, the roads are blocked, and the first camps are forming on the hills.",
+            "Survivors are learning which neighbours they can trust.",
+            "The rain has not stopped for thirty days."
+          ],
+          "years": [
+            "The sky has cleared, the first real harvest is in, and the towns along the old canal are trading again.",
+            "The cities are empty, but the villages are full, and every one has its own rules.",
+            "Roads are being cleared, one mile at a time."
+          ],
+          "generation": [
+            "A new generation has grown up with no memory of the old world, and thinks the ruins are castles.",
+            "The survivors' children run things now, and the old stories are becoming legends.",
+            "Trading towns have become small kingdoms."
+          ]
         },
-        "power": ["{faction} keep the lights on, and want a say in everything because of it.", "{faction} control the only clean water for a hundred miles.", "{faction} run the markets, and take a cut of every trade.", "{faction} promise safety to anyone who joins them."],
-        "factions": [["Religion", "Cult"], ["Faction", "Rebel"], ["Faction", "Guild"]],
-        "place": ["{town}, a market town built inside a stranded cruise ship.", "{town}, a walled village made of shipping containers.", "{town}, a farming settlement in the grounds of an old stadium.", "{town}, a trading post on the last working bridge over the river."],
-        "towns": [["Town", "Western"], ["Town", "Rural"], ["Town", "Coastal"]],
-        "danger": ["The old reservoir is cracking, and nobody alive knows how to fix a dam.", "Raiders have started using the old motorway.", "A sickness is spreading through the livestock.", "The winter stores will not last until spring.", "Something lives in the old underground, and it is getting bolder."],
-        "meet": ["a radio operator who swears to have heard a voice from across the sea", "a former teacher who runs the only school for fifty miles", "a scavenger who knows every ruin by name", "a doctor who learned everything from one old book", "a trader with a cart full of things nobody has seen in years"],
-        "people": [["Real Names", null]],
-        "hooks": ["A caravan arrives with seeds nobody has seen before.", "The power comes back on in one building, for one night.", "Someone finds a map of a place that is supposed to be gone.", "A stranger knows the old password.", "The rationing gets stricter, and nobody will say why."]
+        "power": [
+          "{faction} keep the lights on, and want a say in everything because of it.",
+          "{faction} control the only clean water for a hundred miles.",
+          "{faction} run the markets, and take a cut of every trade.",
+          "{faction} promise safety to anyone who joins them."
+        ],
+        "factions": [
+          [
+            "Religion",
+            "Cult"
+          ],
+          [
+            "Faction",
+            "Rebel"
+          ],
+          [
+            "Faction",
+            "Guild"
+          ]
+        ],
+        "place": [
+          "{town}, a market town built inside a stranded cruise ship.",
+          "{town}, a walled village made of shipping containers.",
+          "{town}, a farming settlement in the grounds of an old stadium.",
+          "{town}, a trading post on the last working bridge over the river."
+        ],
+        "towns": [
+          [
+            "Town",
+            "Western"
+          ],
+          [
+            "Town",
+            "Rural"
+          ],
+          [
+            "Town",
+            "Coastal"
+          ]
+        ],
+        "danger": [
+          "The old reservoir is cracking, and nobody alive knows how to fix a dam.",
+          "Raiders have started using the old motorway.",
+          "A sickness is spreading through the livestock.",
+          "The winter stores will not last until spring.",
+          "Something lives in the old underground, and it is getting bolder."
+        ],
+        "meet": [
+          "a radio operator who swears to have heard a voice from across the sea",
+          "a former teacher who runs the only school for fifty miles",
+          "a scavenger who knows every ruin by name",
+          "a doctor who learned everything from one old book",
+          "a trader with a cart full of things nobody has seen in years"
+        ],
+        "people": [
+          [
+            "Real Names",
+            null
+          ]
+        ],
+        "hooks": [
+          "A caravan arrives with seeds nobody has seen before.",
+          "The power comes back on in one building, for one night.",
+          "Someone finds a map of a place that is supposed to be gone.",
+          "A stranger knows the old password.",
+          "The rationing gets stricter, and nobody will say why."
+        ],
+        "how": [
+          "It started far away, as a story on the news that nobody took seriously.",
+          "It came in a single night, and the morning after nothing worked.",
+          "Scientists had warned about it for years; when it came, it was faster than any of them thought."
+        ],
+        "life": [
+          "People trade in batteries, seeds and favours.",
+          "Every town has a bell that rings when strangers come.",
+          "Children learn to fish, fix and find before they learn to read."
+        ],
+        "rumours": [
+          "There is a city in the north where the lights still work.",
+          "Someone has been seen wearing the old uniform again.",
+          "The radio tower on the hill is sending a signal, every night at nine.",
+          "One of the old bunkers is still sealed, and still full."
+        ],
+        "scene": "pyre"
       },
       "fantasy": {
         "label": "Fantasy kingdom",
-        "event": ["the Dragon's Return", "the Old King's Death", "the Sundered Crown", "the Night of Falling Stars", "the Great Thaw"],
+        "event": [
+          "the Dragon's Return",
+          "the Old King's Death",
+          "the Sundered Crown",
+          "the Night of Falling Stars",
+          "the Great Thaw"
+        ],
         "now": {
-          "begins": ["The bells of the capital ring all night, and nobody will say why.", "A dragon is seen over the mountains for the first time in a hundred years.", "The heir disappears on the morning of the coronation."],
-          "month": ["Two lords both claim the throne, and the roads are full of soldiers.", "The harvest festival has been cancelled for the first time in living memory.", "Refugees from the border villages crowd the city gates."],
-          "years": ["A fragile peace holds, and the old enemies trade at the border fairs.", "The new queen is popular in the towns and hated by the old nobles.", "The magic that faded is slowly coming back, and not everyone is pleased."],
-          "generation": ["The war is a story told in taverns, and the heroes are old and grumpy.", "The kingdom is richer than ever, and the old families are restless.", "A new order of knights has grown powerful enough to frighten the crown."]
+          "begins": [
+            "The bells of the capital ring all night, and nobody will say why.",
+            "A dragon is seen over the mountains for the first time in a hundred years.",
+            "The heir disappears on the morning of the coronation."
+          ],
+          "month": [
+            "Two lords both claim the throne, and the roads are full of soldiers.",
+            "The harvest festival has been cancelled for the first time in living memory.",
+            "Refugees from the border villages crowd the city gates."
+          ],
+          "years": [
+            "A fragile peace holds, and the old enemies trade at the border fairs.",
+            "The new queen is popular in the towns and hated by the old nobles.",
+            "The magic that faded is slowly coming back, and not everyone is pleased."
+          ],
+          "generation": [
+            "The war is a story told in taverns, and the heroes are old and grumpy.",
+            "The kingdom is richer than ever, and the old families are restless.",
+            "A new order of knights has grown powerful enough to frighten the crown."
+          ]
         },
-        "power": ["{faction} have the ear of the crown, and use it.", "{faction} guard the mountain passes and charge every traveller.", "{faction} own half the land and all of the grain.", "{faction} keep the old magic, and decide who may learn it."],
-        "factions": [["Faction", "Order"], ["Faction", "Guild"], ["Religion", "Religion"]],
-        "place": ["{town}, a market town where three rivers meet.", "{town}, a hill fort that has never been taken.", "{town}, a village famous for its witches, all of them helpful.", "{town}, a harbour town where every second house is an inn."],
-        "towns": [["Town", "Medieval"], ["Town", "Fantasy"]],
-        "danger": ["The forest is creeping closer to the villages every year.", "A cursed sword has been stolen from the cathedral vault.", "The giants in the north have started moving south.", "Someone at court is poisoning the king, slowly.", "The bridges are washing away, one by one."],
-        "meet": ["a hedge witch who sells cures and asks no questions", "a knight who has lost every tournament and keeps entering", "a royal cartographer who has drawn a country that does not exist", "a dragon-scholar who has never seen a dragon", "a retired assassin running a bakery"],
-        "people": [["Fantasy", "Elf"], ["Fantasy", "Dwarven Names"], ["Hero", "Medieval Knight"]],
-        "hooks": ["A message arrives sealed with a crest everyone thought was extinct.", "The court wizard asks for help, very quietly.", "A tournament is announced, with an impossible prize.", "A map in the royal library has changed overnight.", "A stranger pays for a room with coins from a kingdom that fell five hundred years ago."]
+        "power": [
+          "{faction} have the ear of the crown, and use it.",
+          "{faction} guard the mountain passes and charge every traveller.",
+          "{faction} own half the land and all of the grain.",
+          "{faction} keep the old magic, and decide who may learn it."
+        ],
+        "factions": [
+          [
+            "Faction",
+            "Order"
+          ],
+          [
+            "Faction",
+            "Guild"
+          ],
+          [
+            "Religion",
+            "Religion"
+          ]
+        ],
+        "place": [
+          "{town}, a market town where three rivers meet.",
+          "{town}, a hill fort that has never been taken.",
+          "{town}, a village famous for its witches, all of them helpful.",
+          "{town}, a harbour town where every second house is an inn."
+        ],
+        "towns": [
+          [
+            "Town",
+            "Medieval"
+          ],
+          [
+            "Town",
+            "Fantasy"
+          ]
+        ],
+        "danger": [
+          "The forest is creeping closer to the villages every year.",
+          "A cursed sword has been stolen from the cathedral vault.",
+          "The giants in the north have started moving south.",
+          "Someone at court is poisoning the king, slowly.",
+          "The bridges are washing away, one by one."
+        ],
+        "meet": [
+          "a hedge witch who sells cures and asks no questions",
+          "a knight who has lost every tournament and keeps entering",
+          "a royal cartographer who has drawn a country that does not exist",
+          "a dragon-scholar who has never seen a dragon",
+          "a retired assassin running a bakery"
+        ],
+        "people": [
+          [
+            "Fantasy",
+            "Elf"
+          ],
+          [
+            "Fantasy",
+            "Dwarven Names"
+          ],
+          [
+            "Hero",
+            "Medieval Knight"
+          ]
+        ],
+        "hooks": [
+          "A message arrives sealed with a crest everyone thought was extinct.",
+          "The court wizard asks for help, very quietly.",
+          "A tournament is announced, with an impossible prize.",
+          "A map in the royal library has changed overnight.",
+          "A stranger pays for a room with coins from a kingdom that fell five hundred years ago."
+        ],
+        "how": [
+          "It began with an omen nobody could agree on.",
+          "It started with a death at court, and a will that nobody could find.",
+          "It began the night a comet split in two over the capital."
+        ],
+        "life": [
+          "Market day still comes once a week, war or no war.",
+          "Every village has a wise woman, and every wise woman has an opinion.",
+          "Travellers carry iron and salt, just in case."
+        ],
+        "rumours": [
+          "The old king is not dead, only sleeping.",
+          "A dragon has been seen nesting in the old mines.",
+          "The queen's advisor is not human.",
+          "There is a door in the castle cellars that was not there last year."
+        ],
+        "scene": "kingdoms"
       },
       "cyberpunk": {
         "label": "Cyberpunk city",
-        "event": ["the Blackout", "the Great Merger", "the Data Crash", "the Riots", "the Flood"],
+        "event": [
+          "the Blackout",
+          "the Great Merger",
+          "the Data Crash",
+          "the Riots",
+          "the Flood"
+        ],
         "now": {
-          "begins": ["Every screen in the city goes dark, then shows the same message.", "The biggest company in the city buys the police force.", "The sea wall fails, and the lower city floods overnight."],
-          "month": ["Curfews, checkpoints and drones on every corner.", "The black markets are booming, and the corporations are pretending not to notice.", "Half the city's implants have stopped working, and nobody knows why."],
-          "years": ["The company owns the water, the power and the news, and most people have stopped arguing.", "The lower city runs itself, out of sight of the towers.", "Everyone has an implant, and everyone is a little afraid of them."],
-          "generation": ["A generation raised by machines is starting to ask what they are for.", "The towers are old now, and the street gangs have become respectable.", "Real food is a luxury, and real sunlight is a rumour."]
+          "begins": [
+            "Every screen in the city goes dark, then shows the same message.",
+            "The biggest company in the city buys the police force.",
+            "The sea wall fails, and the lower city floods overnight."
+          ],
+          "month": [
+            "Curfews, checkpoints and drones on every corner.",
+            "The black markets are booming, and the corporations are pretending not to notice.",
+            "Half the city's implants have stopped working, and nobody knows why."
+          ],
+          "years": [
+            "The company owns the water, the power and the news, and most people have stopped arguing.",
+            "The lower city runs itself, out of sight of the towers.",
+            "Everyone has an implant, and everyone is a little afraid of them."
+          ],
+          "generation": [
+            "A generation raised by machines is starting to ask what they are for.",
+            "The towers are old now, and the street gangs have become respectable.",
+            "Real food is a luxury, and real sunlight is a rumour."
+          ]
         },
-        "power": ["{faction} own the towers, the air and most of the people.", "{faction} sell protection to anyone who can pay.", "{faction} control the network, and so they control everything.", "{faction} fight the towers from the tunnels."],
-        "factions": [["Company", "Technology"], ["Faction", "Rebel"], ["Bank", "Commercial"]],
-        "place": ["{town}, a market district built on old flood barriers.", "{town}, a neighbourhood that only exists on paper.", "{town}, a rooftop village above the smog.", "{town}, a block of noodle bars and repair shops that never sleeps."],
-        "towns": [["City", "Futuristic"], ["Town", "Sci Fi"]],
-        "danger": ["A virus is jumping from implant to implant.", "The water filters are failing in the lower city.", "Someone is buying up the memories of the dead.", "The company is testing something on the night shift.", "The drones have started making their own decisions."],
-        "meet": ["a street doctor with a bag of spare parts", "a fixer who knows everyone and trusts no one", "a corporate executive pretending to be ordinary", "an old hacker who refuses to get an implant", "a noodle-bar owner who hears everything"],
-        "people": [["Sci Fi", "Cyberpunk"]],
-        "hooks": ["A stolen memory chip turns up with a familiar face on it.", "The company offers the whole street a deal too good to be true.", "A drone delivers a package to the wrong address, on purpose.", "Every clock in the district stops at the same minute.", "A famous hacker, thought dead, sends a message."]
+        "power": [
+          "{faction} own the towers, the air and most of the people.",
+          "{faction} sell protection to anyone who can pay.",
+          "{faction} control the network, and so they control everything.",
+          "{faction} fight the towers from the tunnels."
+        ],
+        "factions": [
+          [
+            "Company",
+            "Technology"
+          ],
+          [
+            "Faction",
+            "Rebel"
+          ],
+          [
+            "Bank",
+            "Commercial"
+          ]
+        ],
+        "place": [
+          "{town}, a market district built on old flood barriers.",
+          "{town}, a neighbourhood that only exists on paper.",
+          "{town}, a rooftop village above the smog.",
+          "{town}, a block of noodle bars and repair shops that never sleeps."
+        ],
+        "towns": [
+          [
+            "City",
+            "Futuristic"
+          ],
+          [
+            "Town",
+            "Sci Fi"
+          ]
+        ],
+        "danger": [
+          "A virus is jumping from implant to implant.",
+          "The water filters are failing in the lower city.",
+          "Someone is buying up the memories of the dead.",
+          "The company is testing something on the night shift.",
+          "The drones have started making their own decisions."
+        ],
+        "meet": [
+          "a street doctor with a bag of spare parts",
+          "a fixer who knows everyone and trusts no one",
+          "a corporate executive pretending to be ordinary",
+          "an old hacker who refuses to get an implant",
+          "a noodle-bar owner who hears everything"
+        ],
+        "people": [
+          [
+            "Sci Fi",
+            "Cyberpunk"
+          ]
+        ],
+        "hooks": [
+          "A stolen memory chip turns up with a familiar face on it.",
+          "The company offers the whole street a deal too good to be true.",
+          "A drone delivers a package to the wrong address, on purpose.",
+          "Every clock in the district stops at the same minute.",
+          "A famous hacker, thought dead, sends a message."
+        ],
+        "how": [
+          "It began with a software update that nobody remembered agreeing to.",
+          "It started with a stock crash, and ended with the company owning the city.",
+          "It began the night every security camera turned to face the same building."
+        ],
+        "life": [
+          "Rain never stops, and neither does the advertising.",
+          "Everyone has two jobs and a debt to the company store.",
+          "The noodle bars are the only places nobody listens in."
+        ],
+        "rumours": [
+          "There is a floor in the tallest tower that does not exist on any plan.",
+          "Someone is selling memories that are not theirs.",
+          "The company's founder never died; they uploaded.",
+          "The old subway still runs, at night, with no driver."
+        ],
+        "scene": "neon"
       },
       "space": {
         "label": "Space colony",
-        "event": ["Landing", "the Signal", "the Last Supply Ship", "the Long Eclipse", "First Contact"],
+        "event": [
+          "Landing",
+          "the Signal",
+          "the Last Supply Ship",
+          "the Long Eclipse",
+          "First Contact"
+        ],
         "now": {
-          "begins": ["The colony ship lands, hard, a long way from where it was meant to.", "A signal arrives from somewhere it should not be possible to send one.", "The supply ships stop coming, and nobody back home answers."],
-          "month": ["The first crops are failing, and the domes are crowded.", "The colonists have split into two camps over whether to stay.", "Strange lights move across the plains every night."],
-          "years": ["The colony is self-sufficient, proud and arguing about everything.", "A second settlement has been founded on the far side of the mountains, against all advice.", "Children born here call it home, and Earth a story."],
-          "generation": ["The colony has its own language now, its own songs and its own grudges.", "The first ship in forty years is on its way, and not everyone wants it to land.", "The planet is changing the people, slowly."]
+          "begins": [
+            "The colony ship lands, hard, a long way from where it was meant to.",
+            "A signal arrives from somewhere it should not be possible to send one.",
+            "The supply ships stop coming, and nobody back home answers."
+          ],
+          "month": [
+            "The first crops are failing, and the domes are crowded.",
+            "The colonists have split into two camps over whether to stay.",
+            "Strange lights move across the plains every night."
+          ],
+          "years": [
+            "The colony is self-sufficient, proud and arguing about everything.",
+            "A second settlement has been founded on the far side of the mountains, against all advice.",
+            "Children born here call it home, and Earth a story."
+          ],
+          "generation": [
+            "The colony has its own language now, its own songs and its own grudges.",
+            "The first ship in forty years is on its way, and not everyone wants it to land.",
+            "The planet is changing the people, slowly."
+          ]
         },
-        "power": ["{faction} control the air supply, and everyone knows it.", "{faction} run the only working shuttle.", "{faction} speak for the colony back home, and lie about how well it is doing.", "{faction} believe the planet is alive, and listen to it."],
-        "factions": [["Company", "Industrial"], ["Religion", "Faith"], ["Faction", "Order"]],
-        "place": ["{town}, a dome settlement built around a crashed ship.", "{town}, a mining outpost on the edge of the great canyon.", "{town}, a farming station under a purple sky.", "{town}, a trading port carved into an asteroid."],
-        "towns": [["Town", "Sci Fi"]],
-        "danger": ["The dome is leaking, very slowly.", "Something is eating the crops at night.", "The ship's computer has started giving orders.", "A storm season is coming, and nobody has seen one before.", "The local wildlife is learning."],
-        "meet": ["a botanist who talks to the alien plants", "a pilot who has crashed three times and walked away", "an engineer who keeps the air on with tape and prayer", "a colonist born here, now grown, who has never seen Earth and does not want to", "a quiet stranger who arrived on a ship nobody remembers"],
-        "people": [["Sci Fi", "Spacefarer"]],
-        "hooks": ["A second signal arrives, closer this time.", "A survey team comes back one person short, and one person long.", "Someone finds footprints that are not human.", "The supply ship's cargo list does not match its cargo.", "The oldest colonist dies and leaves a sealed message for the whole colony."]
+        "power": [
+          "{faction} control the air supply, and everyone knows it.",
+          "{faction} run the only working shuttle.",
+          "{faction} speak for the colony back home, and lie about how well it is doing.",
+          "{faction} believe the planet is alive, and listen to it."
+        ],
+        "factions": [
+          [
+            "Company",
+            "Industrial"
+          ],
+          [
+            "Religion",
+            "Faith"
+          ],
+          [
+            "Faction",
+            "Order"
+          ]
+        ],
+        "place": [
+          "{town}, a dome settlement built around a crashed ship.",
+          "{town}, a mining outpost on the edge of the great canyon.",
+          "{town}, a farming station under a purple sky.",
+          "{town}, a trading port carved into an asteroid."
+        ],
+        "towns": [
+          [
+            "Town",
+            "Sci Fi"
+          ]
+        ],
+        "danger": [
+          "The dome is leaking, very slowly.",
+          "Something is eating the crops at night.",
+          "The ship's computer has started giving orders.",
+          "A storm season is coming, and nobody has seen one before.",
+          "The local wildlife is learning."
+        ],
+        "meet": [
+          "a botanist who talks to the alien plants",
+          "a pilot who has crashed three times and walked away",
+          "an engineer who keeps the air on with tape and prayer",
+          "a colonist born here, now grown, who has never seen Earth and does not want to",
+          "a quiet stranger who arrived on a ship nobody remembers"
+        ],
+        "people": [
+          [
+            "Sci Fi",
+            "Spacefarer"
+          ]
+        ],
+        "hooks": [
+          "A second signal arrives, closer this time.",
+          "A survey team comes back one person short, and one person long.",
+          "Someone finds footprints that are not human.",
+          "The supply ship's cargo list does not match its cargo.",
+          "The oldest colonist dies and leaves a sealed message for the whole colony."
+        ],
+        "how": [
+          "It started with a message from home that ended in the middle of a sentence.",
+          "It began when the ship's sleep pods opened twenty years too early.",
+          "It began with a shadow on the long-range scans that grew a little every day."
+        ],
+        "life": [
+          "Water is counted to the drop, and everyone knows their share.",
+          "The colony sings the old songs from Earth, with new words.",
+          "Every child learns to fix an air filter before they learn to ride a bike."
+        ],
+        "rumours": [
+          "The first survey team did not crash; they were brought down.",
+          "Something answers when you shout into the canyon.",
+          "The colony director has a ship hidden in reserve.",
+          "The planet had visitors before, long ago."
+        ],
+        "scene": "warp"
       },
       "town": {
         "label": "Small town",
-        "event": ["the Mill Closed", "the Flood", "the Big Storm", "the Factory Fire", "the Election"],
+        "event": [
+          "the Mill Closed",
+          "the Flood",
+          "the Big Storm",
+          "the Factory Fire",
+          "the Election"
+        ],
         "now": {
-          "begins": ["The mill closes, and half the town loses its job in a single afternoon.", "The river bursts its banks, and the high street becomes a canal.", "A famous stranger buys the old manor house."],
-          "month": ["Everyone is helping everyone, and everyone is gossiping about it.", "The town is split down the middle over what to do next.", "The newspaper has never sold so many copies."],
-          "years": ["The town has reinvented itself, and the tourists have arrived.", "Half the young people have left, and the other half are running things.", "Things are back to normal, mostly, except for the things nobody mentions."],
-          "generation": ["The town's story has become a legend, and everyone tells it differently.", "The children of that year are running for mayor against each other.", "A new mill has opened, owned by someone with a surprising surname."]
+          "begins": [
+            "The mill closes, and half the town loses its job in a single afternoon.",
+            "The river bursts its banks, and the high street becomes a canal.",
+            "A famous stranger buys the old manor house."
+          ],
+          "month": [
+            "Everyone is helping everyone, and everyone is gossiping about it.",
+            "The town is split down the middle over what to do next.",
+            "The newspaper has never sold so many copies."
+          ],
+          "years": [
+            "The town has reinvented itself, and the tourists have arrived.",
+            "Half the young people have left, and the other half are running things.",
+            "Things are back to normal, mostly, except for the things nobody mentions."
+          ],
+          "generation": [
+            "The town's story has become a legend, and everyone tells it differently.",
+            "The children of that year are running for mayor against each other.",
+            "A new mill has opened, owned by someone with a surprising surname."
+          ]
         },
-        "power": ["{faction} run the town council, and the town council runs everything.", "{faction} own the land, the pub and the newspaper.", "{faction} have been here longest, and never let anyone forget it.", "{faction} want to knock it all down and build something new."],
-        "factions": [["Company", "Industrial"], ["Bank", "Cooperative"], ["Faction", "Guild"]],
-        "place": ["{town}, where the high street has one of everything.", "{town}, across the river, which everyone pretends is a different town.", "{town}, an old mill village famous for its bakery.", "{town}, a seaside town with a pier and a secret."],
-        "towns": [["Town", "Rural"], ["Town", "Coastal"]],
-        "danger": ["A developer wants to buy the whole high street.", "The bridge is closed, and the town is cut in two.", "Someone is stealing from the church roof.", "A secret from the night of the fire is about to come out.", "The pub is closing, and nobody can imagine the town without it."],
-        "meet": ["a pub owner who knows every secret in town and keeps most of them", "a vicar who used to be a jazz drummer", "a retired head teacher who still terrifies the mayor", "a newcomer who seems to know the town far too well", "a postman who reads every postcard"],
-        "people": [["Real Names", null]],
-        "hooks": ["A time capsule is opened, and something is missing.", "The town wins a contest nobody remembers entering.", "An old photograph shows someone who never lived here.", "A hiking trail leads somewhere it should not.", "The annual fair is cancelled, and nobody will say why."]
+        "power": [
+          "{faction} run the town council, and the town council runs everything.",
+          "{faction} own the land, the pub and the newspaper.",
+          "{faction} have been here longest, and never let anyone forget it.",
+          "{faction} want to knock it all down and build something new."
+        ],
+        "factions": [
+          [
+            "Company",
+            "Industrial"
+          ],
+          [
+            "Bank",
+            "Cooperative"
+          ],
+          [
+            "Faction",
+            "Guild"
+          ]
+        ],
+        "place": [
+          "{town}, where the high street has one of everything.",
+          "{town}, across the river, which everyone pretends is a different town.",
+          "{town}, an old mill village famous for its bakery.",
+          "{town}, a seaside town with a pier and a secret."
+        ],
+        "towns": [
+          [
+            "Town",
+            "Rural"
+          ],
+          [
+            "Town",
+            "Coastal"
+          ]
+        ],
+        "danger": [
+          "A developer wants to buy the whole high street.",
+          "The bridge is closed, and the town is cut in two.",
+          "Someone is stealing from the church roof.",
+          "A secret from the night of the fire is about to come out.",
+          "The pub is closing, and nobody can imagine the town without it."
+        ],
+        "meet": [
+          "a pub owner who knows every secret in town and keeps most of them",
+          "a vicar who used to be a jazz drummer",
+          "a retired head teacher who still terrifies the mayor",
+          "a newcomer who seems to know the town far too well",
+          "a postman who reads every postcard"
+        ],
+        "people": [
+          [
+            "Real Names",
+            null
+          ]
+        ],
+        "hooks": [
+          "A time capsule is opened, and something is missing.",
+          "The town wins a contest nobody remembers entering.",
+          "An old photograph shows someone who never lived here.",
+          "A hiking trail leads somewhere it should not.",
+          "The annual fair is cancelled, and nobody will say why."
+        ],
+        "how": [
+          "It began on an ordinary Tuesday, the way these things do.",
+          "It started with a letter to the local paper that nobody signed.",
+          "It began when the oldest family in town sold the house on the hill."
+        ],
+        "life": [
+          "Everyone knows everyone, and most of their business.",
+          "The pub quiz is the closest thing the town has to a parliament.",
+          "There is one bus a day, and it is always late."
+        ],
+        "rumours": [
+          "The new owner of the manor has been here before, under another name.",
+          "There is a second set of accounts at the town hall.",
+          "The old mill is not as empty as it looks.",
+          "Someone has been leaving flowers on a grave with no name."
+        ],
+        "scene": "rivertown"
       },
       "haunted": {
         "label": "Haunted",
-        "event": ["the First Sighting", "the Séance", "the Drowning", "the Fire at the Manor", "the Night the Bells Rang"],
+        "event": [
+          "the First Sighting",
+          "the Séance",
+          "the Drowning",
+          "the Fire at the Manor",
+          "the Night the Bells Rang"
+        ],
         "now": {
-          "begins": ["A face appears in the window of a house that has been empty for fifty years.", "Every clock in the village stops at a quarter past three.", "A séance goes right, which is much worse than going wrong."],
-          "month": ["The village has stopped going out after dark.", "Ghost hunters have arrived, and the locals hate them.", "The dead have started leaving notes."],
-          "years": ["The haunting has become part of village life, like the weather.", "The ghost has a name now, and a favourite chair.", "Tourists come for the ghost, and the village is doing very nicely out of it."],
-          "generation": ["Children grow up knowing which rooms not to enter.", "The ghost has outlived three priests and two exorcisms.", "Nobody remembers who the ghost was, only that it is still waiting."]
+          "begins": [
+            "A face appears in the window of a house that has been empty for fifty years.",
+            "Every clock in the village stops at a quarter past three.",
+            "A séance goes right, which is much worse than going wrong."
+          ],
+          "month": [
+            "The village has stopped going out after dark.",
+            "Ghost hunters have arrived, and the locals hate them.",
+            "The dead have started leaving notes."
+          ],
+          "years": [
+            "The haunting has become part of village life, like the weather.",
+            "The ghost has a name now, and a favourite chair.",
+            "Tourists come for the ghost, and the village is doing very nicely out of it."
+          ],
+          "generation": [
+            "Children grow up knowing which rooms not to enter.",
+            "The ghost has outlived three priests and two exorcisms.",
+            "Nobody remembers who the ghost was, only that it is still waiting."
+          ]
         },
-        "power": ["{faction} claim they can keep the dead quiet, for a price.", "{faction} own the manor, and never stay there after dark.", "{faction} meet in secret, and the haunting seems to like them.", "{faction} want the ghost gone, whatever it takes."],
-        "factions": [["Religion", "Cult"], ["Religion", "Faith"], ["Faction", "Order"]],
-        "place": ["{town}, a village built around a drowned church.", "{town}, a moorland hamlet where the fog never lifts.", "{town}, a lighthouse village where the light comes on by itself.", "{town}, an old mining town with a sealed shaft."],
-        "towns": [["Town", "Rural"], ["Town", "Mountainous"], ["Town", "Medieval"]],
-        "danger": ["The ghost is getting stronger.", "Someone in the village is helping it.", "The dead are leaving the graveyard, one at a time.", "The haunting has spread to a second house.", "Nobody who sleeps in the manor wakes up quite the same."],
-        "meet": ["a medium who is a terrible fraud with one real gift", "a gravedigger who chats to the residents", "a historian writing a book about the haunting", "an old housekeeper who still sets a place for the ghost", "a sceptic who has started to wonder"],
-        "people": [["Real Names", null]],
-        "hooks": ["The ghost writes a name in the frost on a window.", "A sealed room is found in the manor, with a fire still burning.", "A photograph from a hundred years ago shows someone in the village today.", "The bells ring at midnight, though the church has no bells.", "Someone receives a letter from a person who died before they were born."]
+        "power": [
+          "{faction} claim they can keep the dead quiet, for a price.",
+          "{faction} own the manor, and never stay there after dark.",
+          "{faction} meet in secret, and the haunting seems to like them.",
+          "{faction} want the ghost gone, whatever it takes."
+        ],
+        "factions": [
+          [
+            "Religion",
+            "Cult"
+          ],
+          [
+            "Religion",
+            "Faith"
+          ],
+          [
+            "Faction",
+            "Order"
+          ]
+        ],
+        "place": [
+          "{town}, a village built around a drowned church.",
+          "{town}, a moorland hamlet where the fog never lifts.",
+          "{town}, a lighthouse village where the light comes on by itself.",
+          "{town}, an old mining town with a sealed shaft."
+        ],
+        "towns": [
+          [
+            "Town",
+            "Rural"
+          ],
+          [
+            "Town",
+            "Mountainous"
+          ],
+          [
+            "Town",
+            "Medieval"
+          ]
+        ],
+        "danger": [
+          "The ghost is getting stronger.",
+          "Someone in the village is helping it.",
+          "The dead are leaving the graveyard, one at a time.",
+          "The haunting has spread to a second house.",
+          "Nobody who sleeps in the manor wakes up quite the same."
+        ],
+        "meet": [
+          "a medium who is a terrible fraud with one real gift",
+          "a gravedigger who chats to the residents",
+          "a historian writing a book about the haunting",
+          "an old housekeeper who still sets a place for the ghost",
+          "a sceptic who has started to wonder"
+        ],
+        "people": [
+          [
+            "Real Names",
+            null
+          ]
+        ],
+        "hooks": [
+          "The ghost writes a name in the frost on a window.",
+          "A sealed room is found in the manor, with a fire still burning.",
+          "A photograph from a hundred years ago shows someone in the village today.",
+          "The bells ring at midnight, though the church has no bells.",
+          "Someone receives a letter from a person who died before they were born."
+        ],
+        "how": [
+          "It began with a knock at the door, at three in the morning, and nobody there.",
+          "It started when the old well was opened for the first time in a century.",
+          "It began on the night of a wedding that never finished."
+        ],
+        "life": [
+          "Nobody whistles after dark.",
+          "Every house leaves a candle in the window on the last night of the month.",
+          "The children play a game whose rules nobody taught them."
+        ],
+        "rumours": [
+          "The ghost only appears to people who are lying.",
+          "The first owner of the manor never left.",
+          "There is a room in the inn that is never rented out.",
+          "The ghost is trying to warn the village about something."
+        ],
+        "scene": "moor"
       }
-    }
+    },
+    "clock": [
+      "It will come to a head before the first snow.",
+      "Someone has to act within the month.",
+      "Nobody has noticed yet, but they will by spring.",
+      "It gets worse every night.",
+      "There is a year, perhaps less.",
+      "It could happen any day now."
+    ]
   }
 }
