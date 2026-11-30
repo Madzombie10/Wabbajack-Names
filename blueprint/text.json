@@ -1622,5 +1622,2386 @@
       "There is a year, perhaps less.",
       "It could happen any day now."
     ]
+  },
+  "sparks": {
+    "creature": {
+      "noun": "Creature",
+      "emblem": "claw",
+      "roman": [
+        "XIII",
+        "LXVI",
+        "CCC",
+        "DCLXVI"
+      ],
+      "quotes": [
+        "If you can hear it breathing, it is already too close.",
+        "Leave it a gift, and it might leave you alone.",
+        "Nobody who has seen it up close agrees on its colour.",
+        "It is older than the road you came in on.",
+        "The dogs know before anyone else.",
+        "It never hunts on a full moon. Nobody knows why."
+      ],
+      "rows": [
+        [
+          "First seen",
+          [
+            "{num:40-900} years ago, by shepherds",
+            "in the year of the long winter",
+            "by a lighthouse keeper, who was not believed",
+            "in the old maps, drawn in the margins",
+            "by a hunting party, of which one came home"
+          ]
+        ],
+        [
+          "Size",
+          [
+            "about the size of a horse",
+            "bigger than a barn",
+            "small enough to hide in a well",
+            "as long as a river barge",
+            "no one has seen all of it at once"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "looks",
+          "label": "What it looks like",
+          "parts": [
+            [
+              "Scales like wet slate, and eyes that catch the light like coins.",
+              "Long and low, with too many joints in its legs.",
+              "Feathered along the spine, bald and pale underneath.",
+              "Its hide is covered in old scars, each one a story.",
+              "From a distance it looks like a fallen tree, until it moves.",
+              "It glows faintly at night, the colour of a dying fire."
+            ],
+            [
+              "It smells of rain and iron.",
+              "It leaves no tracks on stone.",
+              "Its voice is a low hum you feel in your teeth.",
+              "It sheds once a year, and the shed skin sells for a fortune.",
+              "It never blinks."
+            ]
+          ]
+        },
+        {
+          "key": "home",
+          "label": "Where it lives",
+          "parts": [
+            [
+              "Deep in the caves under {place}, where the water is warm.",
+              "In the marshes, between the reed beds and the drowned church.",
+              "High on the cliffs, in a nest of bones and ship timbers.",
+              "In the old forest, where the trees grow too close for horses.",
+              "Under the lake, coming up only in fog.",
+              "In the ruins of a castle nobody remembers building."
+            ]
+          ]
+        },
+        {
+          "key": "habits",
+          "label": "Habits",
+          "parts": [
+            [
+              "It hunts at dusk and sleeps through storms.",
+              "It collects bright things and never lets any go.",
+              "It follows travellers for miles without ever attacking.",
+              "It sings, badly, when the moon is new.",
+              "It returns to the same spot every spring, as if waiting for someone.",
+              "It plays with its prey for days."
+            ]
+          ]
+        },
+        {
+          "key": "wants",
+          "label": "What it wants",
+          "parts": [
+            [
+              "To be left alone, mostly.",
+              "Its stolen egg, which sits in a nobleman’s hall in {place}.",
+              "Revenge on the hunter who took its eye.",
+              "Company, though nobody has worked that out yet.",
+              "The land it lived on before the farms came.",
+              "Something buried under the old chapel."
+            ]
+          ]
+        },
+        {
+          "key": "danger",
+          "label": "How dangerous",
+          "parts": [
+            [
+              "It has never killed anyone, but it has ruined a lot of trousers.",
+              "Deadly when cornered, harmless otherwise.",
+              "It took a whole village’s cattle in one night.",
+              "Its bite carries a sleeping sickness that lasts a week.",
+              "It once sank a warship, and seemed pleased about it.",
+              "Only dangerous to liars, apparently."
+            ]
+          ]
+        },
+        {
+          "key": "weakness",
+          "label": "Its weakness",
+          "secret": true,
+          "parts": [
+            [
+              "It cannot cross running water.",
+              "A single silver bell will send it running.",
+              "It will stop for anyone who sings its mother’s song.",
+              "It is nearly blind in daylight.",
+              "It cannot refuse a riddle.",
+              "It is terrified of cats."
+            ]
+          ]
+        },
+        {
+          "key": "legend",
+          "label": "Legend",
+          "parts": [
+            [
+              "They say {person} once rode it across the bay, and was never quite right afterwards.",
+              "The old songs say it was a person once, cursed for breaking a promise.",
+              "Every child in {place} is told it eats those who whistle after dark.",
+              "The monks keep a book of everyone it has spared.",
+              "A knight once swore to slay it and instead became its friend."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A reward is posted for its head, and the poster is signed by someone long dead.",
+              "It is seen far from home, and badly hurt.",
+              "A child says it talks, and proves it.",
+              "Someone is selling its scales in the market, and they are fresh.",
+              "It leaves something on {person}’s doorstep every night.",
+              "The hunt sets out at dawn, and someone wants it to fail.",
+              "Its tracks lead straight into the town hall."
+            ]
+          ]
+        }
+      ]
+    },
+    "pet": {
+      "noun": "Companion",
+      "emblem": "paw",
+      "roman": [
+        "I",
+        "II",
+        "III",
+        "VII",
+        "IX"
+      ],
+      "quotes": [
+        "Has never once been on time for anything except dinner.",
+        "Thinks the whole house belongs to them. It probably does.",
+        "Sleeps eighteen hours a day and is still tired.",
+        "Will sell you out for a biscuit.",
+        "Loyal to the end, and the end of the sofa.",
+        "Afraid of nothing except the hoover."
+      ],
+      "rows": [
+        [
+          "Age",
+          [
+            "{num:1-14} years old",
+            "a puppy at heart, whatever the vet says",
+            "old enough to know better"
+          ]
+        ],
+        [
+          "Lives with",
+          [
+            "{person}, who adores them",
+            "a family of five, and rules it",
+            "a retired sea captain",
+            "the owner of a small bakery",
+            "whoever feeds them, really"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "looks",
+          "label": "Looks",
+          "parts": [
+            [
+              "Soft, round and permanently surprised.",
+              "One ear up, one ear down, always.",
+              "Patchy colours, as if painted by a toddler.",
+              "Sleek, elegant and well aware of it.",
+              "Scruffy in a way that looks expensive.",
+              "Small, loud and fearless."
+            ]
+          ]
+        },
+        {
+          "key": "personality",
+          "label": "Personality",
+          "parts": [
+            [
+              "Bossy with the other animals, soppy with people.",
+              "Shy with strangers, a clown at home.",
+              "Brave, in the sense of not understanding danger.",
+              "Clever enough to open doors, not clever enough to close them.",
+              "Dramatic about everything, especially baths.",
+              "Calm, patient and secretly plotting."
+            ]
+          ]
+        },
+        {
+          "key": "loves",
+          "label": "Favourite things",
+          "parts": [
+            [
+              "Warm laundry, cheese and the sound of the fridge.",
+              "Sunny windowsills and chasing nothing.",
+              "The postman, for reasons nobody understands.",
+              "Cardboard boxes, bigger than seems possible.",
+              "Being carried like royalty.",
+              "Socks, preferably someone else’s."
+            ]
+          ]
+        },
+        {
+          "key": "habits",
+          "label": "Bad habits",
+          "parts": [
+            [
+              "Steals food off plates with total confidence.",
+              "Barks at their own reflection.",
+              "Sleeps on whoever is busiest.",
+              "Brings home presents nobody wanted.",
+              "Escapes the garden at least once a week.",
+              "Sits on the keyboard during important emails."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "When nobody is looking",
+          "secret": true,
+          "parts": [
+            [
+              "Visits the neighbours for a second dinner.",
+              "Has a whole second family three streets away.",
+              "Talks to the moon, quietly.",
+              "Is the leader of every animal in the street.",
+              "Hides a hoard of stolen spoons under the shed.",
+              "Watches television with great interest."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "Goes missing for a day and comes back with a gold ring.",
+              "A stranger insists it is their pet, and has photos.",
+              "Wins a prize at the village show by accident.",
+              "Keeps digging in one spot, and there is something there.",
+              "Is the only witness to a crime.",
+              "Is invited to a very posh party."
+            ]
+          ]
+        }
+      ]
+    },
+    "artifact": {
+      "noun": "Artifact",
+      "emblem": "artifact",
+      "roman": [
+        "CCC",
+        "DCCC",
+        "M",
+        "MCC",
+        "MMM"
+      ],
+      "quotes": [
+        "Nobody has ever held it for longer than seven years.",
+        "It is warm to the touch, even in winter.",
+        "Every owner swears it chose them.",
+        "It hums, very softly, near running water.",
+        "Three kings have died for it, and none of them used it.",
+        "It has a name, and it does not like being called anything else."
+      ],
+      "rows": [
+        [
+          "Made",
+          [
+            "about {num:120-1900} years ago",
+            "before the old kingdom fell",
+            "in the year the comet came",
+            "nobody is sure, which is part of the problem",
+            "in a single night, they say"
+          ]
+        ],
+        [
+          "Last seen",
+          [
+            "in {place}",
+            "at an auction, three years ago",
+            "in a painting that has since been stolen",
+            "around the neck of {person}",
+            "in a monastery cellar, under a lot of dust"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "looks",
+          "label": "What it is",
+          "parts": [
+            [
+              "Smaller than you would expect, and heavier.",
+              "Plain at first glance; the runes only show in candlelight.",
+              "Gold and black, with a crack running through it that nobody can mend.",
+              "Beautiful, in an unsettling way.",
+              "Worn smooth where a thousand hands have held it.",
+              "Made of a metal nobody has been able to name."
+            ],
+            [
+              "It is always cold.",
+              "It hums near lies.",
+              "It never shows up on maps of the treasury.",
+              "There is a name scratched on the bottom.",
+              "It weighs more at night."
+            ]
+          ]
+        },
+        {
+          "key": "maker",
+          "label": "Who made it",
+          "parts": [
+            [
+              "{person}, a smith who never made anything again afterwards.",
+              "A circle of seven mages, of whom only one survived the making.",
+              "Nobody knows; it was found, not made.",
+              "A blind jeweller in {place}, working from a dream.",
+              "Monks, over forty years, in total silence.",
+              "A dragon, according to the dragon."
+            ]
+          ]
+        },
+        {
+          "key": "power",
+          "label": "Its power",
+          "parts": [
+            [
+              "It makes its bearer impossible to lie to.",
+              "It brings good harvests to whatever land it is kept in.",
+              "It opens any lock, once.",
+              "It lets the holder speak to the dead, briefly and unreliably.",
+              "It turns away arrows, but not words.",
+              "It shows the way home, wherever home is."
+            ]
+          ]
+        },
+        {
+          "key": "price",
+          "label": "The price",
+          "secret": true,
+          "parts": [
+            [
+              "Every use takes one happy memory.",
+              "It only works for those who did not want it.",
+              "Its bearer slowly forgets their own name.",
+              "It must be given away, never sold, or it turns.",
+              "Each time it is used, someone, somewhere, has a bad day.",
+              "It calls to its maker, who is not quite dead."
+            ]
+          ]
+        },
+        {
+          "key": "story",
+          "label": "Its story",
+          "parts": [
+            [
+              "Lost in a card game, stolen twice, buried with a king and dug up again.",
+              "Carried into battle by three generations, and never once drawn.",
+              "Thrown into the sea by a grieving queen; washed up a year later at her feet.",
+              "Kept in a museum, until the museum burned and it did not.",
+              "Hidden in plain sight as a doorstop for a hundred years."
+            ]
+          ]
+        },
+        {
+          "key": "now",
+          "label": "Where it is now",
+          "parts": [
+            [
+              "Propping open a barn door; the farmer has no idea.",
+              "In a locked vault in {place}, guarded by people who have never seen it.",
+              "With {person}, who is beginning to suspect.",
+              "For sale, very quietly, to the highest bidder.",
+              "Nobody knows, which worries several powerful people."
+            ]
+          ]
+        },
+        {
+          "key": "seekers",
+          "label": "Who seeks it",
+          "parts": [
+            [
+              "An order of knights who believe it belongs to them.",
+              "{person}, who sold it once and regrets it.",
+              "A collector who does not take no for an answer.",
+              "The maker’s last descendant.",
+              "A thief who has stolen it twice and wants a third time."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A copy turns up, and it works better than the original.",
+              "Its current owner dies, and leaves it to a stranger.",
+              "It starts working again after centuries of silence.",
+              "Someone hires a thief to steal it back for its maker.",
+              "It is the only thing that can stop what is coming.",
+              "Three people claim to own it, and all have papers.",
+              "It is found in a child’s toy box."
+            ]
+          ]
+        }
+      ]
+    },
+    "settlement": {
+      "noun": "Town",
+      "emblem": "town",
+      "roman": [
+        "L",
+        "CC",
+        "CCCXL",
+        "DC",
+        "M"
+      ],
+      "quotes": [
+        "Every house has a boat, and every boat has a grudge.",
+        "Nobody locks their doors, and everyone knows why.",
+        "The bakery opens before the church, and draws a bigger crowd.",
+        "You can tell a local by how they argue about the bridge.",
+        "Strangers are welcome, briefly.",
+        "The bells ring on the hour, and sometimes between."
+      ],
+      "rows": [
+        [
+          "Founded",
+          [
+            "{num:60-900} years ago",
+            "by shipwrecked salt-traders",
+            "around a well that never runs dry",
+            "by monks who wanted to be left alone",
+            "by accident, as a camp that never moved on"
+          ]
+        ],
+        [
+          "People",
+          [
+            "about {num:300-4000}",
+            "more in summer than in winter",
+            "fewer every year",
+            "about {num:20-90} thousand, packed tight",
+            "too many for the old walls"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "look",
+          "label": "First look",
+          "parts": [
+            [
+              "Grey stone houses stacked up a hill like crooked teeth.",
+              "Timber houses leaning over narrow lanes, close enough to shake hands across.",
+              "A neat square, a church, and far too many pubs.",
+              "Towers and smoke and the smell of tanneries.",
+              "Whitewashed walls, blue doors and cats on every step.",
+              "A walled old town, with a sprawl of new streets outside."
+            ],
+            [
+              "Gulls on every chimney.",
+              "Washing lines across every street.",
+              "A river runs right through the middle.",
+              "Everything smells faintly of bread.",
+              "The roads all curve, nobody knows why."
+            ]
+          ]
+        },
+        {
+          "key": "began",
+          "label": "How it began",
+          "parts": [
+            [
+              "A ship ran aground in a storm; the crew stayed, and so did the salt.",
+              "Two feuding families built on opposite banks and eventually met in the middle.",
+              "A saint is supposed to have rested here, so pilgrims never stopped coming.",
+              "It grew up around a silver mine that ran out long ago.",
+              "It was a fort once; the soldiers married locals and forgot to leave."
+            ]
+          ]
+        },
+        {
+          "key": "runs",
+          "label": "Who runs it",
+          "parts": [
+            [
+              "A mayor elected every spring, mostly for their cheese.",
+              "The guild of merchants, whatever the council thinks.",
+              "{person}, whose family has run it for five generations.",
+              "A council of the oldest residents, who rarely agree.",
+              "Officially the lord in the castle; really, the innkeeper."
+            ]
+          ]
+        },
+        {
+          "key": "life",
+          "label": "Daily life",
+          "parts": [
+            [
+              "Up at four for the tide, market at six, gossip by seven.",
+              "Market day is Thursday, and nothing else happens on Thursdays.",
+              "Everyone walks to the well, even those with pipes.",
+              "Work stops at noon for an hour of shouting about politics.",
+              "Night is busier than day, thanks to the docks."
+            ]
+          ]
+        },
+        {
+          "key": "landmarks",
+          "label": "Landmarks",
+          "parts": [
+            [
+              "The Bell That Fell, which rings when nobody touches it.",
+              "A leaning lighthouse that has been about to fall for two hundred years.",
+              "The old gallows, now a very popular tea garden.",
+              "A bridge with houses on it, and a ghost under it.",
+              "A statue of a founder nobody can name.",
+              "The town clock, always eleven minutes slow."
+            ]
+          ]
+        },
+        {
+          "key": "trouble",
+          "label": "Trouble",
+          "parts": [
+            [
+              "The fish have gone, and nobody will say why.",
+              "A new road will bypass the town entirely.",
+              "Someone is stealing lead off the church roof.",
+              "Two families are feuding over a wedding that never happened.",
+              "The mine is open again, and people are getting sick.",
+              "Strangers keep buying up houses, and never moving in."
+            ]
+          ]
+        },
+        {
+          "key": "legend",
+          "label": "Local legend",
+          "secret": true,
+          "parts": [
+            [
+              "The founder is buried under the market square, with their treasure.",
+              "Once a year the drowned village under the lake rings its bells.",
+              "Anyone who leaves on a Friday never quite comes back the same.",
+              "There is a tunnel from the church to the pub, and both deny it.",
+              "A wolf saved the town once, and the town still owes it."
+            ]
+          ]
+        },
+        {
+          "key": "meet",
+          "label": "Who to meet",
+          "parts": [
+            [
+              "{person}, who sells charms and the truth, in that order.",
+              "{person}, the innkeeper, who hears everything.",
+              "{person}, a schoolteacher with a dangerous past.",
+              "{person}, who has been mayor three times and arrested twice.",
+              "{person}, the oldest resident, who remembers it differently."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A stranger arrives with a deed to the whole town.",
+              "The well runs dry for the first time in living memory.",
+              "The annual festival is cancelled, and nobody will say who decided.",
+              "A body is found in the bell tower.",
+              "Everyone receives the same letter, unsigned.",
+              "The town is offered a fortune to change its name."
+            ]
+          ]
+        }
+      ]
+    },
+    "land": {
+      "noun": "Land",
+      "emblem": "mountain",
+      "roman": [
+        "M",
+        "MM",
+        "MMM",
+        "X",
+        "C"
+      ],
+      "quotes": [
+        "The maps are wrong here, and the locals like it that way.",
+        "Go in summer. Leave before the fog.",
+        "Every path looks the same after dark.",
+        "It is beautiful, and it knows it.",
+        "Nobody owns it, though plenty have tried.",
+        "The weather changes its mind every hour."
+      ],
+      "rows": [
+        [
+          "Size",
+          [
+            "about {num:3-90} days to cross on foot",
+            "bigger than three kingdoms",
+            "small enough to walk round in a day",
+            "nobody has measured it properly",
+            "it seems larger on the way back"
+          ]
+        ],
+        [
+          "Climate",
+          [
+            "wet, then wetter",
+            "cold and bright",
+            "hot by day, freezing at night",
+            "mild, apart from the storms",
+            "it depends who you ask"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "sight",
+          "label": "First sight",
+          "parts": [
+            [
+              "A sweep of grey-green under a huge sky.",
+              "Jagged, white-topped and silent.",
+              "Mist lying in the hollows like spilled milk.",
+              "Golden in the evening, colourless at noon.",
+              "Dark water as far as the eye can see.",
+              "Red rock carved into towers by the wind."
+            ],
+            [
+              "Birds everywhere.",
+              "Not a road in sight.",
+              "Smoke rising from somewhere far off.",
+              "A single tree in the middle of it all.",
+              "The air tastes of salt."
+            ]
+          ]
+        },
+        {
+          "key": "life",
+          "label": "What lives there",
+          "parts": [
+            [
+              "Wild horses, eagles, and very stubborn goats.",
+              "Fireflies by the million in midsummer.",
+              "Wolves, mostly polite.",
+              "Fish as long as a man, at the deepest points.",
+              "Herders who move with the seasons, and the odd hermit.",
+              "Things the locals do not name."
+            ]
+          ]
+        },
+        {
+          "key": "claims",
+          "label": "Who claims it",
+          "parts": [
+            [
+              "Three kingdoms, none of whom have been there.",
+              "The herders, by right of being there first.",
+              "A monastery on its edge, which taxes travellers.",
+              "Nobody, officially, which suits the smugglers.",
+              "{person}, who bought it from a man who did not own it."
+            ]
+          ]
+        },
+        {
+          "key": "danger",
+          "label": "Dangers",
+          "parts": [
+            [
+              "Sudden fog, and the bogs hidden under it.",
+              "Rockfalls in spring, avalanches in winter.",
+              "Water that looks drinkable and is not.",
+              "Bandits on the only pass.",
+              "Getting lost is easy; getting found is not."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "A hidden place",
+          "secret": true,
+          "parts": [
+            [
+              "A valley that only appears on maps drawn by children.",
+              "A ruined city under the water, its towers still standing.",
+              "A cave where the walls are painted with stars that move.",
+              "A garden kept perfectly by no one.",
+              "A door in a cliff, locked from the inside."
+            ]
+          ]
+        },
+        {
+          "key": "legend",
+          "label": "Local legend",
+          "parts": [
+            [
+              "A giant sleeps under it, and the hills are its knees.",
+              "Whoever drinks from the black spring forgets their name.",
+              "An army marched in once and never marched out.",
+              "On the longest night, the dead walk the old road.",
+              "The first queen is buried here, with her horse."
+            ]
+          ]
+        },
+        {
+          "key": "advice",
+          "label": "Advice for travellers",
+          "parts": [
+            [
+              "Never camp in the hollows.",
+              "Pay the ferryman in silver, never copper.",
+              "Carry salt, and do not ask why.",
+              "Follow the cairns, not the paths.",
+              "If someone offers you directions, ask them their name first."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A map turns up showing a road that should not exist.",
+              "A whole expedition walks out, and none of them remember a thing.",
+              "The herders are leaving, all at once.",
+              "Someone has built a tower in the middle of it overnight.",
+              "An old treaty says it belongs to a beggar in {place}.",
+              "The weather stops changing."
+            ]
+          ]
+        }
+      ]
+    },
+    "nation": {
+      "noun": "Nation",
+      "emblem": "crown",
+      "roman": [
+        "C",
+        "CCC",
+        "D",
+        "M",
+        "MD"
+      ],
+      "quotes": [
+        "Long may it last, and it usually does.",
+        "Its laws are strict, its people are not.",
+        "Every border guard has a different idea of the rules.",
+        "Strong walls, stronger opinions.",
+        "Its motto is older than its borders.",
+        "A great place to visit, a difficult place to leave."
+      ],
+      "rows": [
+        [
+          "Founded",
+          [
+            "{num:90-1500} years ago",
+            "after a war nobody won",
+            "by a marriage of two old houses",
+            "in a revolution that lasted a weekend",
+            "by treaty, signed in a tavern"
+          ]
+        ],
+        [
+          "Capital",
+          [
+            "{place}",
+            "{place}, on the river",
+            "{place}, though the court moves each summer"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "founding",
+          "label": "How it began",
+          "parts": [
+            [
+              "A rebel general seized the throne and then, to everyone’s surprise, gave it back.",
+              "Seven towns swore an oath on a stone that still stands in the capital.",
+              "It broke away from a crumbling empire and has been nervous ever since.",
+              "A queen united the clans, mostly by outliving them.",
+              "Merchants bought the land, then bought the army."
+            ]
+          ]
+        },
+        {
+          "key": "rules",
+          "label": "Who rules",
+          "parts": [
+            [
+              "{person}, who has ruled for thirty years and intends thirty more.",
+              "A council of nine, elected for life, which can be short.",
+              "Officially the crown; in practice, whoever controls the grain.",
+              "{person}, a young ruler with old advisors.",
+              "A parliament that argues for months and then votes in an afternoon."
+            ]
+          ]
+        },
+        {
+          "key": "life",
+          "label": "Daily life",
+          "parts": [
+            [
+              "Bread is cheap, beer is cheaper, and taxes are a national sport.",
+              "Everyone serves two years in the army or the library, by choice.",
+              "Feast days outnumber working days, almost.",
+              "The roads are good, the inns are better.",
+              "Everyone has an opinion about the ruler, quietly."
+            ]
+          ]
+        },
+        {
+          "key": "law",
+          "label": "Laws and customs",
+          "parts": [
+            [
+              "Debts are forgiven every seventh year, which causes chaos every sixth.",
+              "Nobody may carry a sword in the capital, except the cooks.",
+              "Strangers must be fed before they are questioned.",
+              "Lying to a judge is a crime; lying to a tax collector is a tradition.",
+              "Every child plants a tree, and is responsible for it for life."
+            ]
+          ]
+        },
+        {
+          "key": "neighbours",
+          "label": "Friends and enemies",
+          "parts": [
+            [
+              "An old alliance with the river kingdoms, a cold war with the mountains.",
+              "Everyone is its friend, as long as the trade flows.",
+              "A neighbour it fought for a century; now they share a royal family.",
+              "It is at war, technically, though nobody has fought in fifty years.",
+              "Its only friend is the sea."
+            ]
+          ]
+        },
+        {
+          "key": "trouble",
+          "label": "Hidden trouble",
+          "secret": true,
+          "parts": [
+            [
+              "The treasury is empty, and has been for years.",
+              "The heir is not who everyone thinks.",
+              "The army answers to someone other than the crown.",
+              "A plague is spreading in the south, and nobody has been told.",
+              "The founding oath was forged."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "The ruler disappears the night before a great festival.",
+              "An envoy arrives from a country that does not exist.",
+              "The crown jewels are stolen, and replaced with better ones.",
+              "A border village votes to join the neighbours.",
+              "An old law is rediscovered, and it changes everything.",
+              "Two heirs appear, each with a good claim."
+            ]
+          ]
+        }
+      ]
+    },
+    "celestial": {
+      "noun": "Body",
+      "emblem": "planet",
+      "roman": [
+        "I",
+        "IV",
+        "IX",
+        "XII",
+        "XL"
+      ],
+      "quotes": [
+        "It was there before the first star chart, and it will be there after the last.",
+        "Sailors steer by it; astronomers argue about it.",
+        "It has never been where the maths says it should be.",
+        "Beautiful from far away. Indifferent up close.",
+        "Its light left long before anyone was born.",
+        "Every civilisation has a story about it."
+      ],
+      "rows": [
+        [
+          "Distance",
+          [
+            "{num:3-900} light years",
+            "closer than anyone is comfortable with",
+            "just out of reach, for now",
+            "about {num:2-90} million kilometres",
+            "it depends on the season"
+          ]
+        ],
+        [
+          "Discovered",
+          [
+            "{num:20-400} years ago",
+            "by a child with a homemade telescope",
+            "by accident, during a war",
+            "by the old ones, who left it a name",
+            "last Tuesday, officially"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "sight",
+          "label": "What you would see",
+          "parts": [
+            [
+              "A pale disc with a faint ring, like a frozen ripple.",
+              "A rust-red glow that flickers on cold nights.",
+              "A tumbling lump of rock and ice, longer than a city.",
+              "A blue-white point so bright it casts shadows.",
+              "Nothing at all, just stars bending around an empty place.",
+              "Swirling bands of cloud the colour of wine."
+            ]
+          ]
+        },
+        {
+          "key": "made",
+          "label": "What it is made of",
+          "parts": [
+            [
+              "Iron, ice and something the probes could not name.",
+              "Mostly hydrogen, plus a great deal of trouble.",
+              "Rock, dust and the frozen remains of an ocean.",
+              "Diamond, if the readings are right, which they rarely are.",
+              "Nobody knows; every sample changes on the way home."
+            ]
+          ]
+        },
+        {
+          "key": "claims",
+          "label": "Who claims it",
+          "parts": [
+            [
+              "Three mining companies, two governments and one cult.",
+              "Nobody, by treaty, which everybody ignores.",
+              "An observatory that has been watching it for a century.",
+              "{person}, who filed the claim first and has not stopped talking about it.",
+              "Something that was there before us."
+            ]
+          ]
+        },
+        {
+          "key": "hazards",
+          "label": "Hazards",
+          "parts": [
+            [
+              "Radiation storms every few hours.",
+              "Gravity that pulls just a little more than expected.",
+              "Dust fine enough to get into anything.",
+              "Its orbit is wobbling, and getting worse.",
+              "Instruments stop working near it, one by one."
+            ]
+          ]
+        },
+        {
+          "key": "anomaly",
+          "label": "The anomaly",
+          "secret": true,
+          "parts": [
+            [
+              "It sends a signal, every 77 hours, in prime numbers.",
+              "Its surface shows the same pattern from every angle.",
+              "It is slowly getting closer.",
+              "There is a structure on its far side.",
+              "It was not there in the oldest star charts."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A probe sent there decades ago suddenly calls home.",
+              "A mining crew stops reporting in.",
+              "It changes colour overnight, visible to everyone.",
+              "Someone is selling tickets to it.",
+              "An old map shows it, labelled in a language nobody speaks.",
+              "Its orbit points straight at us."
+            ]
+          ]
+        }
+      ]
+    },
+    "ship": {
+      "noun": "Ship",
+      "emblem": "ship",
+      "roman": [
+        "I",
+        "VII",
+        "XII",
+        "XXI",
+        "LX"
+      ],
+      "quotes": [
+        "She has been rebuilt so many times, not a bolt of the original is left.",
+        "Fast, ugly and never once late.",
+        "Every crew swears she has moods.",
+        "The engines sing when she is happy.",
+        "She has outlived three captains, and plans to outlive more.",
+        "Never bet against her."
+      ],
+      "rows": [
+        [
+          "Launched",
+          [
+            "{num:4-120} years ago",
+            "from a shipyard that no longer exists",
+            "in a hurry, during a war",
+            "on the same day as her sister ship, now lost"
+          ]
+        ],
+        [
+          "Crew",
+          [
+            "{num:5-40} souls",
+            "a skeleton crew of {num:3-9}",
+            "about {num:100-900}, plus stowaways",
+            "one captain and a very chatty computer"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "look",
+          "label": "What she looks like",
+          "parts": [
+            [
+              "Long, scarred and patched, with a hull the colour of old pewter.",
+              "Sleek and silver, built for a navy that sold her cheap.",
+              "A boxy freighter with far too much engine.",
+              "An old luxury liner, gutted and refitted for work.",
+              "Angular, black and quiet as a held breath."
+            ]
+          ]
+        },
+        {
+          "key": "crew",
+          "label": "Crew",
+          "parts": [
+            [
+              "Captained by {person}, who never takes off their coat.",
+              "A crew of misfits who could each be arrested somewhere.",
+              "Run by the engineer, whatever the captain thinks.",
+              "Mostly family, which is worse than it sounds.",
+              "A crew that has stayed together twenty years, for reasons none will share."
+            ]
+          ]
+        },
+        {
+          "key": "mission",
+          "label": "What she does",
+          "parts": [
+            [
+              "Hauls cargo nobody else will touch.",
+              "Carries mail to the outer colonies, slowly.",
+              "Searches for wrecks and sells what she finds.",
+              "Ferries pilgrims, refugees and the occasional runaway.",
+              "Officially, survey work. Unofficially, much more."
+            ]
+          ]
+        },
+        {
+          "key": "quirk",
+          "label": "Quirks",
+          "parts": [
+            [
+              "The coffee machine has a personality, and it is not a nice one.",
+              "One corridor is always cold, and nobody walks it alone.",
+              "She drifts slightly to the left, always.",
+              "The ship’s cat outranks the first mate.",
+              "The navigation computer tells jokes, badly."
+            ]
+          ]
+        },
+        {
+          "key": "cargo",
+          "label": "Secret cargo",
+          "secret": true,
+          "parts": [
+            [
+              "A sealed crate the captain has never opened.",
+              "A passenger who is not on the manifest, and never ages.",
+              "Stolen star charts that lead somewhere forbidden.",
+              "The last seeds of a world that no longer exists.",
+              "A bomb, possibly. Nobody is sure."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A distress call comes from her lost sister ship.",
+              "The crew wakes up three weeks later than they went to sleep.",
+              "A navy cruiser demands to board her.",
+              "Someone on board is a spy, and everyone suspects someone else.",
+              "She is offered a job that pays far too well.",
+              "Her original builder wants her back."
+            ]
+          ]
+        }
+      ]
+    },
+    "group": {
+      "noun": "Order",
+      "emblem": "banner",
+      "roman": [
+        "III",
+        "VII",
+        "XII",
+        "C",
+        "CCC"
+      ],
+      "quotes": [
+        "Membership is for life, one way or another.",
+        "They meet in public, and then they meet again in private.",
+        "Everyone knows someone who knows someone in it.",
+        "Loyalty first, questions never.",
+        "They pay well, and remember everything.",
+        "Their badge opens doors, and closes others."
+      ],
+      "rows": [
+        [
+          "Founded",
+          [
+            "{num:12-600} years ago",
+            "by {person}, in a tavern back room",
+            "after a scandal nobody mentions",
+            "by accident, as a book club",
+            "in exile"
+          ]
+        ],
+        [
+          "Members",
+          [
+            "about {num:30-900}",
+            "more than anyone admits",
+            "a few dozen, carefully chosen",
+            "thousands, though most have never met"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "what",
+          "label": "What they are",
+          "parts": [
+            [
+              "A sworn brotherhood of knights who have mostly forgotten their oath.",
+              "A guild of craftsmen with very strict ideas about quality.",
+              "A secret society hiding in plain sight as a charity.",
+              "A company that owns half the city and rents out the other half.",
+              "A band of rebels who have, awkwardly, started winning.",
+              "A bank that lends to kings and never forgets a debt."
+            ]
+          ]
+        },
+        {
+          "key": "leads",
+          "label": "Who leads",
+          "parts": [
+            [
+              "{person}, a founder’s grandchild with something to prove.",
+              "A council of masters, elected by a show of rings.",
+              "{person}, who nobody voted for and nobody dares remove.",
+              "Officially no one; really, the treasurer.",
+              "A leader nobody has seen in ten years, who still sends letters."
+            ]
+          ]
+        },
+        {
+          "key": "wants",
+          "label": "What they want",
+          "parts": [
+            [
+              "A seat at the royal council.",
+              "To control the river trade, from source to sea.",
+              "The return of an old king, or at least his crown.",
+              "Respect, which they have never had.",
+              "Money, mostly, and then more money."
+            ]
+          ]
+        },
+        {
+          "key": "how",
+          "label": "How they work",
+          "parts": [
+            [
+              "Through favours, debts and very long memories.",
+              "With contracts that say exactly what they mean, and nothing more.",
+              "In cells of five, who never meet the other cells.",
+              "Openly, generously and with a great many lawyers.",
+              "By marriage, mostly."
+            ]
+          ]
+        },
+        {
+          "key": "rival",
+          "label": "Rivals",
+          "parts": [
+            [
+              "An older order that thinks they are upstarts.",
+              "The crown, which needs them and resents it.",
+              "A splinter group that left over a single word in the charter.",
+              "{person}, a former member who knows too much.",
+              "Everyone, apparently."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "Their secret",
+          "secret": true,
+          "parts": [
+            [
+              "The founder was never real.",
+              "They have been bankrupt for a decade and nobody has noticed.",
+              "Their sacred relic is a fake, and the real one is lost.",
+              "They answer to a foreign power.",
+              "Half their members are spies for the other half."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "Their leader is found dead in a locked room.",
+              "They offer membership to someone who never applied.",
+              "A ledger goes missing, and with it, everyone’s secrets.",
+              "They split in two overnight.",
+              "A recruit turns out to be exactly who they feared.",
+              "They call in a favour from fifty years ago."
+            ]
+          ]
+        }
+      ]
+    },
+    "faith": {
+      "noun": "Faith",
+      "emblem": "candle",
+      "roman": [
+        "I",
+        "III",
+        "VII",
+        "XII",
+        "M"
+      ],
+      "quotes": [
+        "Their hymns are beautiful. Their arguments are endless.",
+        "Light a candle, and someone will listen.",
+        "The gods are patient. The priests are not.",
+        "Every road leads to a shrine, eventually.",
+        "Silence is their loudest prayer.",
+        "Faith is a door; they hold the keys."
+      ],
+      "rows": [
+        [
+          "Began",
+          [
+            "{num:200-3000} years ago",
+            "with a vision on a mountain",
+            "when a stranger walked out of the sea",
+            "with a book found in a cave"
+          ]
+        ],
+        [
+          "Followers",
+          [
+            "about {num:2-900} thousand",
+            "a handful, devoted",
+            "most of the kingdom, on feast days",
+            "fewer each year"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "believe",
+          "label": "What they believe",
+          "parts": [
+            [
+              "That the world is a dream, and someone is about to wake up.",
+              "In a sleeping god who will return when the last bell rings.",
+              "That every kindness is remembered by the stars.",
+              "In the old gods of field and flood, who must be fed.",
+              "That the dead walk beside the living and must be kept happy."
+            ]
+          ]
+        },
+        {
+          "key": "rites",
+          "label": "Rites",
+          "parts": [
+            [
+              "A silent hour at sunset, wherever you are.",
+              "Bread is broken, salt is shared, and everyone sings badly.",
+              "Pilgrims walk barefoot to the coast once in their lives.",
+              "Names are written on lanterns and floated downriver.",
+              "Fasting in spring, feasting in autumn, arguing all year."
+            ]
+          ]
+        },
+        {
+          "key": "holy",
+          "label": "Holy place",
+          "parts": [
+            [
+              "A white temple on a cliff, reached by a thousand steps.",
+              "A cave behind a waterfall, lit by a single flame.",
+              "A grove of ancient oaks where nobody may cut a branch.",
+              "A cathedral in {place} that took three centuries to build.",
+              "A stone circle that hums at midsummer."
+            ]
+          ]
+        },
+        {
+          "key": "clergy",
+          "label": "Its clergy",
+          "parts": [
+            [
+              "Led by {person}, whose sermons are famously short.",
+              "Priests who take a vow of song, and only sing.",
+              "Monks who keep bees, books and secrets.",
+              "Wandering preachers with no temples and no money.",
+              "A high priest chosen by lot every seven years."
+            ]
+          ]
+        },
+        {
+          "key": "split",
+          "label": "The schism",
+          "parts": [
+            [
+              "Two branches split over whether the god sleeps or is dead.",
+              "A reformer wants to sell the temple gold and feed the poor.",
+              "A younger sect worships the same god, but backwards.",
+              "An argument about a comma has lasted four hundred years."
+            ]
+          ]
+        },
+        {
+          "key": "heresy",
+          "label": "The heresy",
+          "secret": true,
+          "parts": [
+            [
+              "The founder’s writings were rewritten after their death.",
+              "The god answers, and the priests do not like what it says.",
+              "The holy relic is a piece of a falling star.",
+              "The high priest stopped believing years ago."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A miracle happens, and nobody wants to take credit.",
+              "The holy flame goes out.",
+              "A child claims to be the god returned.",
+              "A pilgrim arrives carrying the founder’s lost book.",
+              "The temple is sold, by someone who did not own it."
+            ]
+          ]
+        }
+      ]
+    },
+    "team": {
+      "noun": "Team",
+      "emblem": "trophy",
+      "roman": [
+        "I",
+        "II",
+        "X",
+        "XI",
+        "C"
+      ],
+      "quotes": [
+        "Never the best team. Always the loudest fans.",
+        "They lose beautifully.",
+        "Win or lose, the pies are excellent.",
+        "Every season is the season.",
+        "They have not won in decades, and nobody has left.",
+        "Their anthem is sung off-key with total pride."
+      ],
+      "rows": [
+        [
+          "Founded",
+          [
+            "{num:12-140} years ago",
+            "by factory workers, as a Sunday kickabout",
+            "by two brothers who never spoke again",
+            "in a church hall"
+          ]
+        ],
+        [
+          "Ground",
+          [
+            "a crumbling old stadium by the river",
+            "a shiny new arena nobody likes",
+            "a pitch with a famous slope",
+            "a ground shared with a rival, awkwardly"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "style",
+          "label": "How they play",
+          "parts": [
+            [
+              "All attack, no defence, endless drama.",
+              "Slow, patient and maddening to watch.",
+              "Rough, physical and proud of it.",
+              "Brilliant for an hour, then they forget how.",
+              "Like a family that argues, but wins."
+            ]
+          ]
+        },
+        {
+          "key": "star",
+          "label": "The star",
+          "parts": [
+            [
+              "{person}, a veteran who refuses to retire.",
+              "{person}, a teenager everyone wants to sign.",
+              "{person}, a goalkeeper with superstitions about socks.",
+              "{person}, the captain, who scores mostly with their head.",
+              "{person}, signed for a fortune and not yet worth it."
+            ]
+          ]
+        },
+        {
+          "key": "fans",
+          "label": "The fans",
+          "parts": [
+            [
+              "Loyal, loud and convinced the referee is against them.",
+              "Few in number but terrifying in voice.",
+              "Three generations to a season ticket.",
+              "Known for a banner the size of a house.",
+              "They sing for the opposition when it rains."
+            ]
+          ]
+        },
+        {
+          "key": "rival",
+          "label": "Rivals",
+          "parts": [
+            [
+              "The team across the river, forever.",
+              "A rich club from the capital they love to hate.",
+              "Their own former manager, now coaching the enemy.",
+              "Everyone, depending on the table."
+            ]
+          ]
+        },
+        {
+          "key": "glory",
+          "label": "Greatest moment",
+          "parts": [
+            [
+              "A cup final won in the last minute, with ten players.",
+              "Beating the champions in a snowstorm.",
+              "A season unbeaten, followed by bankruptcy.",
+              "A goal from the halfway line that is still argued about."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "Dressing-room secret",
+          "secret": true,
+          "parts": [
+            [
+              "The owner wants to move the club to another city.",
+              "The famous trophy in the cabinet is a copy.",
+              "The captain has already agreed to join the rivals.",
+              "They are about to go bust."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A mystery buyer makes an offer for the club.",
+              "The star player vanishes before the final.",
+              "A curse is blamed for every loss, and someone is making sure.",
+              "The old ground is going to be demolished.",
+              "A fan wins a competition to manage the team for one match."
+            ]
+          ]
+        }
+      ]
+    },
+    "band": {
+      "noun": "Band",
+      "emblem": "note",
+      "roman": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "V"
+      ],
+      "quotes": [
+        "Their second album was better. Fight anyone who disagrees.",
+        "Too loud for the pubs, too odd for the radio.",
+        "They played every gig like it was their last. Some nearly were.",
+        "Nobody remembers the name of the drummer, except the drummer.",
+        "Big in one small country.",
+        "Their fans tattoo the lyrics. Wrongly."
+      ],
+      "rows": [
+        [
+          "Formed",
+          [
+            "{num:2-30} years ago",
+            "in a garage, obviously",
+            "at art school",
+            "after a wedding gig went wrong"
+          ]
+        ],
+        [
+          "Line-up",
+          [
+            "{num:3-6} members, more or less",
+            "a four-piece, plus a very patient manager",
+            "a duo who cannot stand each other",
+            "whoever turns up"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "sound",
+          "label": "Their sound",
+          "parts": [
+            [
+              "Loud guitars, quiet lyrics.",
+              "Synths, heartbreak and a drum machine called Gerald.",
+              "Like a church choir that found a distortion pedal.",
+              "Fast, angry and surprisingly catchy.",
+              "Slow songs that build to a big finish, every time."
+            ]
+          ]
+        },
+        {
+          "key": "members",
+          "label": "The band",
+          "parts": [
+            [
+              "{person} on vocals, who writes everything; {person2} on drums, who disagrees with everything.",
+              "{person}, the frontman, and three friends from school who still cannot believe it.",
+              "Two sisters, a cousin and a bassist found through an advert.",
+              "{person}, who plays every instrument and hires people to stand on stage."
+            ]
+          ]
+        },
+        {
+          "key": "hit",
+          "label": "Their big song",
+          "parts": [
+            [
+              "A love song written for someone who is now suing them.",
+              "A protest song adopted, awkwardly, by a soft drink advert.",
+              "A five-minute ballad that topped the charts in one country only.",
+              "A song about a ferry that everyone sings at weddings."
+            ]
+          ]
+        },
+        {
+          "key": "tour",
+          "label": "On the road",
+          "parts": [
+            [
+              "A van that breaks down in every town.",
+              "Famous for setting off fire alarms.",
+              "Once played a gig to three people and a dog; the dog became their manager.",
+              "Banned from one entire hotel chain."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "Behind the music",
+          "secret": true,
+          "parts": [
+            [
+              "The singer does not actually sing on the records.",
+              "The band name was a typo they were too embarrassed to fix.",
+              "Their first album was recorded in a haunted church, and it shows.",
+              "They have already secretly split up."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A reunion tour is announced, without asking the members.",
+              "An unreleased album turns up at a car boot sale.",
+              "A fan claims to have written their biggest hit.",
+              "They are booked to play a royal wedding.",
+              "Their old van is found with something still inside."
+            ]
+          ]
+        }
+      ]
+    },
+    "plague": {
+      "noun": "Sickness",
+      "emblem": "skull",
+      "roman": [
+        "I",
+        "XIII",
+        "XL",
+        "C",
+        "M"
+      ],
+      "quotes": [
+        "It starts with a cough. Everything starts with a cough.",
+        "The doctors have three theories and no cure.",
+        "Wash your hands, burn your letters.",
+        "It skips some towns entirely. Nobody knows why.",
+        "The rich leave first.",
+        "Ring the bell twice if you need bread."
+      ],
+      "rows": [
+        [
+          "First case",
+          [
+            "{num:3-200} days ago, in {place}",
+            "a sailor, just off a ship",
+            "nobody agrees",
+            "in the royal kitchens, of all places"
+          ]
+        ],
+        [
+          "Spreads",
+          [
+            "by touch",
+            "on the wind",
+            "through the water",
+            "by bite",
+            "nobody knows, which is the worst part"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "signs",
+          "label": "First signs",
+          "parts": [
+            [
+              "A fever, and a craving for salt.",
+              "Silver spots on the fingertips.",
+              "A strange calm, then sleep that will not end.",
+              "Hearing music nobody else can hear.",
+              "A cough that smells faintly of flowers."
+            ]
+          ]
+        },
+        {
+          "key": "course",
+          "label": "How it goes",
+          "parts": [
+            [
+              "Three days of fever, then either recovery or nothing at all.",
+              "It slows the victim down, week by week, until they are still.",
+              "Most recover, but forget the last year of their lives.",
+              "It comes and goes for months, worse each time.",
+              "It turns the skin to bark, slowly, from the feet up."
+            ]
+          ]
+        },
+        {
+          "key": "cure",
+          "label": "Cures and rumours",
+          "parts": [
+            [
+              "A herbalist in {place} swears by willow bark and prayer.",
+              "Bathing in the old spring helps, say the people who sell the water.",
+              "The physicians have a cure, and a price nobody can pay.",
+              "Nothing works, but garlic is very popular.",
+              "Survivors cannot catch it again, and are suddenly in demand."
+            ]
+          ]
+        },
+        {
+          "key": "profit",
+          "label": "Who profits",
+          "parts": [
+            [
+              "The apothecaries, who have tripled their prices.",
+              "{person}, who bought every lemon in the kingdom last month.",
+              "The undertakers, though they are not enjoying it.",
+              "A rival kingdom, watching the borders close.",
+              "The rats, mostly."
+            ]
+          ]
+        },
+        {
+          "key": "origin",
+          "label": "Where it came from",
+          "secret": true,
+          "parts": [
+            [
+              "A sealed tomb was opened last spring.",
+              "It was made, in a laboratory under the university.",
+              "It is a curse, laid by someone who was wronged.",
+              "It came on a ship that was supposed to be empty.",
+              "It has happened before, every hundred years, exactly."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A town declares itself free of it, and closes its gates.",
+              "Someone is selling a cure that actually works.",
+              "The first victim recovers, and remembers something.",
+              "The king falls ill, and it is kept quiet.",
+              "A doctor finds a pattern in where it strikes."
+            ]
+          ]
+        }
+      ]
+    },
+    "spell": {
+      "noun": "Spell",
+      "emblem": "star",
+      "roman": [
+        "I",
+        "III",
+        "V",
+        "VII",
+        "IX"
+      ],
+      "quotes": [
+        "Say it wrong and you will wish you had said nothing.",
+        "Every apprentice tries it once. Most only once.",
+        "It looks easy. That is the trap.",
+        "Old magic, older than the words for it.",
+        "It answers, if you ask nicely.",
+        "Some spells are cast. This one is negotiated."
+      ],
+      "rows": [
+        [
+          "School",
+          [
+            "old and well taught",
+            "forbidden in three kingdoms",
+            "taught only by word of mouth",
+            "mostly forgotten"
+          ]
+        ],
+        [
+          "Difficulty",
+          [
+            "an apprentice can manage it, badly",
+            "a master’s spell",
+            "possible for anyone, deadly for most",
+            "nobody has cast it properly in a century"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "does",
+          "label": "What it does",
+          "parts": [
+            [
+              "It turns the air ice-cold in a heartbeat.",
+              "It calls a storm, but not where you asked for one.",
+              "It closes wounds, and leaves a silver scar.",
+              "It hides the caster from everyone who loves them.",
+              "It wakes the dead for exactly one question.",
+              "It makes plants grow a year in an hour."
+            ]
+          ]
+        },
+        {
+          "key": "casting",
+          "label": "How it is cast",
+          "parts": [
+            [
+              "Seven words in a dead language and a pinch of salt.",
+              "A gesture like closing a book, and a held breath.",
+              "Sung, not spoken, and always in a minor key.",
+              "With a drop of the caster’s blood on cold iron.",
+              "In total silence, which is harder than it sounds."
+            ]
+          ]
+        },
+        {
+          "key": "cost",
+          "label": "The cost",
+          "parts": [
+            [
+              "A night of nightmares.",
+              "The caster’s hands shake for a day.",
+              "A year of the caster’s life, some say.",
+              "Nothing, the first time. Then more each time.",
+              "One small memory, chosen by the spell."
+            ]
+          ]
+        },
+        {
+          "key": "teacher",
+          "label": "Who teaches it",
+          "parts": [
+            [
+              "{person}, a retired mage who charges in stories, not coin.",
+              "The academy, under strict supervision.",
+              "Nobody; it is learned from a burned book.",
+              "A witch in the woods outside {place}, for a favour."
+            ]
+          ]
+        },
+        {
+          "key": "forbidden",
+          "label": "Forbidden use",
+          "secret": true,
+          "parts": [
+            [
+              "Cast backwards, it undoes whatever it touches.",
+              "Cast on a sleeping person, it steals their dreams.",
+              "Cast at the full moon, it can never be undone.",
+              "Cast by two people at once, it opens a door."
+            ]
+          ]
+        },
+        {
+          "key": "famous",
+          "label": "Famous casting",
+          "parts": [
+            [
+              "It saved a city from fire, and drowned it instead.",
+              "{person} used it to win a duel and lost a friend.",
+              "It was cast once at a royal wedding, and nobody has forgotten.",
+              "It stopped a war for a day, which was long enough."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A spellbook is sold with this spell on the missing page.",
+              "The spell starts casting itself.",
+              "An apprentice gets it wrong in a spectacular new way.",
+              "Someone is using it to commit crimes.",
+              "The only person who can cast it is dying."
+            ]
+          ]
+        }
+      ]
+    },
+    "tavern": {
+      "noun": "Tavern",
+      "emblem": "tankard",
+      "roman": [
+        "I",
+        "XII",
+        "L",
+        "C",
+        "CCC"
+      ],
+      "quotes": [
+        "Come for the ale, stay because of the rain.",
+        "Everyone is welcome. Not everyone is served.",
+        "No fighting, no singing, no exceptions. Usually.",
+        "The stew has been going for three years.",
+        "Mind the step. Mind the landlord.",
+        "If the walls could talk, they would ask for a drink."
+      ],
+      "rows": [
+        [
+          "Open since",
+          [
+            "{num:20-400} years ago",
+            "before the town had a name",
+            "last spring, under new management",
+            "nobody remembers it being shut"
+          ]
+        ],
+        [
+          "Landlord",
+          [
+            "{person}",
+            "{person}, who bought it in a card game",
+            "{person}, third of the family to run it"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "look",
+          "label": "First look",
+          "parts": [
+            [
+              "Low beams, a roaring fire and a dog asleep in the best seat.",
+              "A sticky floor, a long bar and a piano nobody admits to playing.",
+              "Neon in the window, smoke in the air, music too loud to think.",
+              "Lantern-lit booths, each with its own secrets.",
+              "Spotless, polished and slightly sinister."
+            ]
+          ]
+        },
+        {
+          "key": "regulars",
+          "label": "The regulars",
+          "parts": [
+            [
+              "A retired soldier who tells the same war story with different endings.",
+              "Two old rivals who play cards every night and never finish a game.",
+              "A poet who pays in verses, which are getting worse.",
+              "A quiet stranger who has been \"just passing through\" for a year.",
+              "The local watch, off duty and very much on gossip."
+            ]
+          ]
+        },
+        {
+          "key": "menu",
+          "label": "House special",
+          "parts": [
+            [
+              "A black ale brewed in the cellar, from a recipe kept in a locked box.",
+              "Pie of the day, every day the same pie.",
+              "A cocktail that changes colour when you lie.",
+              "Noodles, cheap and fierce.",
+              "Mulled wine strong enough to strip paint."
+            ]
+          ]
+        },
+        {
+          "key": "trouble",
+          "label": "Trouble",
+          "parts": [
+            [
+              "A debt to the wrong people is due on Friday.",
+              "Someone is watering the ale, and the landlord blames the ghost.",
+              "A rival has opened across the street, with cheaper beer.",
+              "A famous outlaw drinks here, and everyone pretends not to know."
+            ]
+          ]
+        },
+        {
+          "key": "back",
+          "label": "The back room",
+          "secret": true,
+          "parts": [
+            [
+              "A card game where the stakes are not money.",
+              "A tunnel to the docks, still in use.",
+              "A map of the whole town, covered in pins.",
+              "A locked door the landlord will not discuss."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A stranger buys a round for the whole bar, and then vanishes.",
+              "The landlord is arrested, and asks you to mind the place.",
+              "A brawl breaks out over a map.",
+              "The old sign is taken down, and there is something written behind it.",
+              "Someone leaves a baby on the bar."
+            ]
+          ]
+        }
+      ]
+    },
+    "drink": {
+      "noun": "Drink",
+      "emblem": "glass",
+      "roman": [
+        "I",
+        "III",
+        "VII",
+        "XL"
+      ],
+      "quotes": [
+        "One is perfect. Two is plenty. Three is a story.",
+        "Tastes like summer and regret.",
+        "Served cold, remembered warmly.",
+        "The recipe has been stolen twice.",
+        "Do not drink it near open flames.",
+        "Ask for it by name. They will know."
+      ],
+      "rows": [
+        [
+          "First poured",
+          [
+            "{num:2-300} years ago",
+            "by accident, after a cellar flooded",
+            "at a royal wedding",
+            "last week, and already famous"
+          ]
+        ],
+        [
+          "Strength",
+          [
+            "mild, as these things go",
+            "strong enough to make you honest",
+            "officially illegal",
+            "it depends who is pouring"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "taste",
+          "label": "Look and taste",
+          "parts": [
+            [
+              "Amber, smoky, with a sweet finish that lingers.",
+              "Bright green and fizzing, with a sharp bite.",
+              "Dark as ink, tastes of cherries and woodsmoke.",
+              "Clear as water until you add ice, then it glows.",
+              "Cloudy gold, honey and something like pepper."
+            ]
+          ]
+        },
+        {
+          "key": "maker",
+          "label": "Who makes it",
+          "parts": [
+            [
+              "A family distillery in the hills, with very fierce dogs.",
+              "{person}, a bartender who will not write anything down.",
+              "Monks, who claim it is medicinal.",
+              "A huge company that pretends to be a small one."
+            ]
+          ]
+        },
+        {
+          "key": "effect",
+          "label": "Its effect",
+          "parts": [
+            [
+              "Warms you to the toes and loosens the tongue.",
+              "Makes everyone at the table agree, briefly.",
+              "Gives vivid dreams, mostly pleasant.",
+              "Wakes you up like a slap.",
+              "Nobody remembers exactly."
+            ]
+          ]
+        },
+        {
+          "key": "where",
+          "label": "Where it is served",
+          "parts": [
+            [
+              "Only in the oldest bar in {place}.",
+              "Anywhere with a licence, and a few places without.",
+              "At weddings and funerals, never in between.",
+              "In tiny glasses, at the end of very long nights."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "Secret ingredient",
+          "secret": true,
+          "parts": [
+            [
+              "A herb that grows only on one hillside.",
+              "A splash of seawater, which nobody believes.",
+              "Something that is technically still alive.",
+              "Nothing special; the secret is the barrel."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "The last barrel of the original recipe is up for auction.",
+              "Everyone who drank it at the party is having the same dream.",
+              "A rival claims to have invented it.",
+              "It is banned, and demand triples."
+            ]
+          ]
+        }
+      ]
+    },
+    "plant": {
+      "noun": "Plant",
+      "emblem": "leaf",
+      "roman": [
+        "I",
+        "III",
+        "VII",
+        "XII"
+      ],
+      "quotes": [
+        "Beautiful to look at. Do not touch.",
+        "Grandmothers swear by it.",
+        "It flowers once in seven years, and everyone comes to see.",
+        "Bees love it. Goats do not.",
+        "Plant it by the door to keep bad luck out.",
+        "It grows back, no matter what."
+      ],
+      "rows": [
+        [
+          "Grows",
+          [
+            "in shady woods",
+            "on cliffs by the sea",
+            "in old graveyards",
+            "only where lightning has struck",
+            "in any garden, sadly"
+          ]
+        ],
+        [
+          "Flowers",
+          [
+            "in spring",
+            "at midsummer, at night",
+            "once in seven years",
+            "never, they say, until it does"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "looks",
+          "label": "What it looks like",
+          "parts": [
+            [
+              "Silver leaves and tiny blue flowers that close when you speak.",
+              "A twisted vine with fruit like little lanterns.",
+              "A tall stem with one huge, dark red bloom.",
+              "Moss that glows faintly green at night.",
+              "A small tree with bark that peels like paper."
+            ]
+          ]
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "parts": [
+            [
+              "A tea from its leaves brings sleep.",
+              "Its sap heals burns, and stains forever.",
+              "Its seeds are ground for a spice worth more than silver.",
+              "Woven into baskets that keep bread fresh for weeks.",
+              "A charm against bad dreams, hung over the bed."
+            ]
+          ]
+        },
+        {
+          "key": "danger",
+          "label": "Careful",
+          "parts": [
+            [
+              "The roots are poisonous; the leaves are not.",
+              "Its scent makes people tell the truth.",
+              "It spreads into everything if left alone.",
+              "Touch it and you will itch for a week."
+            ]
+          ]
+        },
+        {
+          "key": "lore",
+          "label": "Lore",
+          "secret": true,
+          "parts": [
+            [
+              "It only grows where someone has wept.",
+              "The first one grew from a saint’s staff.",
+              "Witches pay a fortune for a single flower.",
+              "It is the last of its kind from a drowned island."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "Every plant in the region flowers on the same night.",
+              "A rare specimen is stolen from the botanical garden.",
+              "A cure is found in it, and everyone wants the land it grows on.",
+              "It starts growing in the middle of the town square."
+            ]
+          ]
+        }
+      ]
+    },
+    "event": {
+      "noun": "Catastrophe",
+      "emblem": "flame",
+      "roman": [
+        "I",
+        "V",
+        "X",
+        "L"
+      ],
+      "quotes": [
+        "Nobody remembers the day before.",
+        "The sky has not been the same since.",
+        "We counted the days. Then we stopped.",
+        "Some saw it coming. Nobody listened.",
+        "It took everything, and gave us each other.",
+        "Before, after, and the long night between."
+      ],
+      "rows": [
+        [
+          "When",
+          [
+            "{num:1-40} years ago",
+            "the morning after the comet",
+            "on a Tuesday, of all days",
+            "so long ago it is a story now"
+          ]
+        ],
+        [
+          "Survivors",
+          [
+            "perhaps one in ten",
+            "more than anyone expected",
+            "scattered and suspicious",
+            "nobody has counted"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "day",
+          "label": "The first day",
+          "parts": [
+            [
+              "The lights went out, then the radios, then the birds stopped singing.",
+              "The sky turned red at noon and stayed that way for a week.",
+              "The ground shook, the sea pulled back, and everyone ran.",
+              "People simply stopped, mid-step, and did not start again for hours."
+            ]
+          ]
+        },
+        {
+          "key": "after",
+          "label": "After",
+          "parts": [
+            [
+              "The cities emptied; the villages filled and closed their gates.",
+              "Old skills came back: canning, mending, walking.",
+              "New towns grew around clean water and fair leaders.",
+              "The roads belong to whoever is bravest, or most armed."
+            ]
+          ]
+        },
+        {
+          "key": "survivors",
+          "label": "Who survived",
+          "parts": [
+            [
+              "Farmers, mostly, and anyone who knew how to fix things.",
+              "A school, which locked its doors and became a fortress.",
+              "A ship that was at sea, and came home to nothing.",
+              "{person}, who keeps a list of everyone left."
+            ]
+          ]
+        },
+        {
+          "key": "cause",
+          "label": "What really caused it",
+          "secret": true,
+          "parts": [
+            [
+              "An experiment that worked exactly as intended.",
+              "A warning ignored for fifty years.",
+              "Something that came from very far away.",
+              "It is not over. This was the first wave."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "A radio signal comes through, calling survivors by name.",
+              "Someone claims to know how to undo it.",
+              "A sealed bunker opens, and the people inside think it is still before.",
+              "Strangers arrive with clean water and no explanation.",
+              "The anniversary is coming, and something is planned."
+            ]
+          ]
+        }
+      ]
+    }
   }
 }

@@ -64,3 +64,4 @@ app's corrections and writes one JSON file per category. The Forge's phrase list
 edited in `source/forge/` and split out by `tools/build-forge-text.js`. After a rebuild, commit and push here, then
 point the app at the new commit.
 - `world/text.json`: the words around the names in the app's World maker (peoples, ruler titles, what realms are known for, reasons for wars, alliances, trade and rivalries).
+- `blueprint/text.json` also holds `sparks`: the boxes of the Fable Forge's sheet for each kind of name (artifacts, towns, lands, nations, ships, plagues, spells and more).
