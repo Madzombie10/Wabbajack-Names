@@ -243,7 +243,7 @@
       ]
     },
     {
-      "label": "People of the jade empire",
+      "label": "Folk of the eastern dynasties",
       "names": [
         "Real Names",
         "*"
@@ -455,7 +455,7 @@
     "the oldest forest on the map",
     "its pirates, officially called privateers",
     "the finest maps, all a little bit wrong",
-    "a queen who once lived as a beggar",
+    "a queen of long ago who lived as a beggar before she was crowned",
     "its stubborn farmers and their stubborn sheep",
     "the school where every mage learns",
     "salt flats that glitter like snow",
@@ -488,7 +488,7 @@
     "a court of poets who settle disputes in verse",
     "the tallest lighthouse ever built",
     "a market that never closes",
-    "a queen who reads every petition herself",
+    "a court where every petition is read aloud, every one",
     "a sacred grove where kings are crowned"
   ],
   "reasons": {
@@ -580,6 +580,41 @@
       "Dreads the old prophecy about the realm, and pretends not to.",
       "Is afraid of being forgotten.",
       "Has a secret heir nobody knows about, and fears for them."
+    ],
+    "before": [
+      [
+        "a royal ward, raised far from the throne",
+        "the old ruler's youngest heir"
+      ],
+      [
+        "a provincial governor",
+        "a judge",
+        "speaker of the merchants' guild"
+      ],
+      [
+        "a quiet member of the council",
+        "keeper of the treasury",
+        "the court historian"
+      ],
+      [
+        "captain of the palace guard",
+        "a general out of favour"
+      ],
+      [
+        "heir to the throne",
+        "the heir, kept at a distant court"
+      ],
+      [
+        "third in line to the throne",
+        "a minor royal, fonder of hunting than of court"
+      ],
+      [
+        "a general",
+        "war leader of the border lords"
+      ],
+      [
+        "a common soldier, then a captain, then a general"
+      ]
     ]
   },
   "places": {
@@ -1008,6 +1043,35 @@
         "Dreads a scandal from long ago.",
         "Worries the economy is about to crash.",
         "Fears being remembered for one bad decision."
+      ],
+      "before": [
+        [
+          "leader of the opposition",
+          "mayor of the capital"
+        ],
+        [
+          "deputy leader",
+          "foreign minister"
+        ],
+        [
+          "a party organiser",
+          "a junior minister"
+        ],
+        [
+          "head of the army",
+          "interior minister"
+        ],
+        [
+          "a famous athlete"
+        ],
+        [
+          "the last leader's child and closest adviser"
+        ],
+        [
+          "a campaigner",
+          "a newspaper editor",
+          "a schoolteacher"
+        ]
       ]
     },
     "places": {

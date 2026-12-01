@@ -1418,7 +1418,79 @@
         ]
       }
     },
-    "flavourNote": "groups.<group>.hook/secret/wants and bySection.<section>.* are mixed in with the shared lists: a sheet draws from both, so each kind of life and each kind of character sounds like itself."
+    "flavourNote": "groups.<group>.hook/secret/wants and bySection.<section>.* are mixed in with the shared lists: a sheet draws from both, so each kind of life and each kind of character sounds like itself.",
+    "longLife": [
+      [
+        "an archmage, who bound {their} years to a star long ago",
+        "an archmage of the old order",
+        "mystic",
+        180,
+        900
+      ],
+      [
+        "a mage who stopped counting birthdays a few centuries back",
+        "a court mage",
+        "mystic",
+        300,
+        520
+      ],
+      [
+        "cursed never to die until a broken promise is kept",
+        "a wanderer under a curse",
+        "trickster",
+        150,
+        700
+      ],
+      [
+        "kept unchanged by an ancient relic {they} cannot put down",
+        "keeper of an ancient relic",
+        "scholar",
+        200,
+        1200
+      ],
+      [
+        "bearer of a cursed ring that stopped {their} years the night {they} put it on",
+        "bearer of a cursed ring",
+        "trickster",
+        110,
+        600
+      ],
+      [
+        "drank from a spring that should have stayed hidden",
+        "a hermit of the high hills",
+        "mystic",
+        130,
+        500
+      ],
+      [
+        "made a bargain with something under the hill, and has been paying ever since",
+        "a reluctant bargainer with the fae",
+        "trickster",
+        100,
+        400
+      ],
+      [
+        "the last of an order of monks who learned to slow the heart",
+        "the last monk of a vanished order",
+        "mystic",
+        140,
+        380
+      ],
+      [
+        "an alchemist whose last great work was {their} own long life",
+        "an alchemist",
+        "scholar",
+        150,
+        620
+      ],
+      [
+        "sleeps a decade for every year awake, by an old enchantment",
+        "a sleeper under an old enchantment",
+        "mystic",
+        160,
+        1000
+      ]
+    ]
   },
   "scenario": {
     "when": {
