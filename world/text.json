@@ -1691,6 +1691,230 @@
           "Its scientists found the weakness in {disease}, and are very proud of it."
         ]
       }
+    ],
+    "knownSites": [
+      {
+        "match": "football stadium|national football",
+        "icon": "stadium",
+        "names": [
+          "{capital} National Stadium"
+        ],
+        "about": [
+          "Holds a hundred thousand fans, and every one of them has an opinion."
+        ]
+      },
+      {
+        "match": "tech industry|fastest internet",
+        "icon": "skyscraper",
+        "names": [
+          "{capital} Tech Park"
+        ],
+        "about": [
+          "Glass towers full of start-ups that are going to change the world."
+        ]
+      },
+      {
+        "match": "film studios|film festival",
+        "icon": "hall",
+        "names": [
+          "{capital} Film Studios"
+        ],
+        "about": [
+          "Where half the world's favourite stories are filmed."
+        ]
+      },
+      {
+        "match": "broadcaster|soap opera",
+        "icon": "mast",
+        "names": [
+          "{capital} Broadcasting House"
+        ],
+        "about": [
+          "Its mast can be seen from anywhere in the capital, and so can its arguments."
+        ]
+      },
+      {
+        "match": "central bank|stock market|stock exchange|tax system",
+        "icon": "skyscraper",
+        "names": [
+          "The National Bank Tower",
+          "{capital} Stock Exchange"
+        ],
+        "about": [
+          "The country's money lives here, or at least the numbers do."
+        ]
+      },
+      {
+        "match": "universit",
+        "icon": "library",
+        "names": [
+          "University of {capital}"
+        ],
+        "about": [
+          "Old stone halls, new glass labs and students protesting on the steps."
+        ]
+      },
+      {
+        "match": "space programme",
+        "icon": "rocket",
+        "names": [
+          "The {realm} Launch Site"
+        ],
+        "about": [
+          "Its rockets almost always reach the sky."
+        ]
+      },
+      {
+        "match": "car factories",
+        "icon": "power",
+        "names": [
+          "The {realm} Motor Works"
+        ],
+        "about": [
+          "The assembly lines here never stop."
+        ]
+      },
+      {
+        "match": "bridge",
+        "icon": "bridge",
+        "names": [
+          "The Long Bridge"
+        ],
+        "about": [
+          "The longest bridge on the continent, and the most photographed."
+        ]
+      },
+      {
+        "match": "wind farms|green energy",
+        "icon": "windmill",
+        "names": [
+          "The Hilltop Wind Farm"
+        ],
+        "about": [
+          "Rows of white turbines turning slowly on every hill."
+        ]
+      },
+      {
+        "match": "nuclear",
+        "icon": "power",
+        "names": [
+          "{realm} Nuclear Power Station"
+        ],
+        "about": [
+          "Everyone argues about it, and everyone uses its power."
+        ]
+      },
+      {
+        "match": "chocolate",
+        "icon": "hall",
+        "names": [
+          "The Chocolate Factory"
+        ],
+        "about": [
+          "Tours every hour; the smell is free."
+        ]
+      },
+      {
+        "match": "orchestra",
+        "icon": "hall",
+        "names": [
+          "{capital} Concert Hall"
+        ],
+        "about": [
+          "Home of the famous orchestra, when it is not on tour."
+        ]
+      },
+      {
+        "match": "pop stars",
+        "icon": "stadium",
+        "names": [
+          "{capital} Arena"
+        ],
+        "about": [
+          "Where the pop stars play their homecoming shows."
+        ]
+      },
+      {
+        "match": "ski resorts|winter sports",
+        "icon": "lodge",
+        "names": [
+          "The {realm} Ski Resort"
+        ],
+        "about": [
+          "Expensive, beautiful and always fully booked."
+        ]
+      },
+      {
+        "match": "ancient ruins",
+        "icon": "ruin",
+        "names": [
+          "The Old Ruins"
+        ],
+        "about": [
+          "Tourists climb all over them, despite the signs."
+        ]
+      },
+      {
+        "match": "skyscrapers",
+        "icon": "skyscraper",
+        "names": [
+          "The {capital} Spire"
+        ],
+        "about": [
+          "The newest and tallest of the capital's skyscrapers, until next year."
+        ]
+      },
+      {
+        "match": "royal family",
+        "icon": "castle",
+        "names": [
+          "The Royal Palace"
+        ],
+        "about": [
+          "The royal family still lives here, and opens it to tourists in summer."
+        ]
+      },
+      {
+        "match": "border wall",
+        "icon": "fort",
+        "names": [
+          "The Border Wall"
+        ],
+        "about": [
+          "Long, tall and the subject of every election."
+        ]
+      },
+      {
+        "match": "cheap flights",
+        "icon": "airport",
+        "names": [
+          "{capital} International Airport"
+        ],
+        "about": [
+          "Cheap flights, expensive coffee."
+        ]
+      },
+      {
+        "match": "carnival|central square",
+        "icon": "statue",
+        "names": [
+          "Carnival Square",
+          "The Central Square"
+        ],
+        "about": [
+          "Where the whole country gathers to celebrate, or to protest."
+        ]
+      },
+      {
+        "match": "vineyards",
+        "icon": "lodge",
+        "names": [
+          "The Billionaires' Vineyards"
+        ],
+        "about": [
+          "The old wine estates, now with helipads."
+        ]
+      }
     ]
   },
   "icons": {
@@ -1886,6 +2110,14 @@
       "r": "M11 9h2v3h3v2h-3v3h-2v-3H8v-2h3z",
       "rc": "#d33a3a",
       "k": "M10 22l2-5 2 5z"
+    },
+    "mine": {
+      "b": "M2 22 8 11h8l6 11z",
+      "bc": "#a89a86",
+      "r": "M7 13h10v2H7z",
+      "rc": "#7a5a3a",
+      "k": "M9.5 22v-5a2.5 2.5 0 0 1 5 0v5z",
+      "s": "M8 15v7M16 15v7"
     }
   },
   "caves": {
@@ -2360,5 +2592,328 @@
       "The last case of {disease} recovered in {realm}, and the gates were opened.",
       "{disease} faded away as strangely as it came; healers in {realm} still argue about why."
     ]
-  }
+  },
+  "knownSites": [
+    {
+      "match": "horses",
+      "icon": "lodge",
+      "names": [
+        "The {realm} Stud",
+        "The Great Horse Fair of {capital}"
+      ],
+      "about": [
+        "Where the realm's famous horses are bred, broken and, now and then, stolen."
+      ]
+    },
+    {
+      "match": "library",
+      "icon": "library",
+      "names": [
+        "The Forbidden Library of {capital}",
+        "The Locked Library"
+      ],
+      "about": [
+        "Its doors are chained, its windows bricked up, and its librarians very polite."
+      ]
+    },
+    {
+      "match": "steel|forges|iron roads",
+      "icon": "mine",
+      "names": [
+        "The Deep Iron Mines",
+        "The {capital} Forges"
+      ],
+      "about": [
+        "The iron that made the realm's name comes out of here, and so does the smoke."
+      ]
+    },
+    {
+      "match": "silver mines",
+      "icon": "mine",
+      "names": [
+        "The Silver Mines of {realm}"
+      ],
+      "about": [
+        "Rich, deep and dangerous: a miner who goes in alone does not always come out."
+      ]
+    },
+    {
+      "match": "salt mines",
+      "icon": "mine",
+      "names": [
+        "The Old Salt Mines"
+      ],
+      "about": [
+        "Older than the kingdom, with a chapel carved from salt a mile underground."
+      ]
+    },
+    {
+      "match": "wine",
+      "icon": "lodge",
+      "names": [
+        "The {realm} Vineyards"
+      ],
+      "about": [
+        "Rows of vines on the warm slopes, and a cellar that goes on for miles."
+      ]
+    },
+    {
+      "match": "navy|pirates|privateers|harbour full",
+      "icon": "harbour",
+      "names": [
+        "The Navy Yards of {capital}",
+        "The Privateers' Harbour"
+      ],
+      "about": [
+        "Where the realm's ships are built, mended and quietly armed."
+      ],
+      "coast": true
+    },
+    {
+      "match": "monaster|monks",
+      "icon": "temple",
+      "names": [
+        "The Mountain Monastery",
+        "The Brewing Abbey"
+      ],
+      "about": [
+        "Monks keep their silence, their prayers and their brewing secrets here."
+      ]
+    },
+    {
+      "match": "glassblowers",
+      "icon": "hall",
+      "names": [
+        "The Glassworks of {capital}"
+      ],
+      "about": [
+        "Its furnaces never go out, and nor does the gossip."
+      ]
+    },
+    {
+      "match": "pottery",
+      "icon": "hall",
+      "names": [
+        "The Blue Potteries"
+      ],
+      "about": [
+        "Every famous blue-glazed bowl comes out of these kilns."
+      ]
+    },
+    {
+      "match": "weavers",
+      "icon": "hall",
+      "names": [
+        "The Weavers' Hall"
+      ],
+      "about": [
+        "A hundred looms clatter here from dawn to dark."
+      ]
+    },
+    {
+      "match": "market",
+      "icon": "hall",
+      "names": [
+        "The Great Market",
+        "The Market That Never Closes"
+      ],
+      "about": [
+        "Anything can be bought here, and most things are."
+      ]
+    },
+    {
+      "match": "relic",
+      "icon": "temple",
+      "names": [
+        "The Shrine of Ten Locks"
+      ],
+      "about": [
+        "Where the holy relic is kept, behind ten locks and twenty guards."
+      ]
+    },
+    {
+      "match": "dragon",
+      "icon": "skull",
+      "names": [
+        "The Dragon Boneyard"
+      ],
+      "about": [
+        "Ribs as tall as houses, half sunk in the ground; children dare each other to touch them."
+      ]
+    },
+    {
+      "match": "tallest tower",
+      "icon": "tower",
+      "names": [
+        "The Tallest Tower",
+        "The Sky Tower of {capital}"
+      ],
+      "about": [
+        "You can see three realms from the top, if you can climb that many stairs."
+      ]
+    },
+    {
+      "match": "bridge",
+      "icon": "bridge",
+      "names": [
+        "The Long Bridge",
+        "The Giants' Bridge"
+      ],
+      "about": [
+        "It took longer to build than anyone alive can remember."
+      ]
+    },
+    {
+      "match": "school where every mage|mage",
+      "icon": "library",
+      "names": [
+        "The College of Mages"
+      ],
+      "about": [
+        "Every mage in the world studied here, or claims to have."
+      ]
+    },
+    {
+      "match": "swordsmanship",
+      "icon": "fort",
+      "names": [
+        "The Sword School of {capital}"
+      ],
+      "about": [
+        "Its students practise in the yard from dawn, and the neighbours have stopped complaining."
+      ]
+    },
+    {
+      "match": "lighthouse",
+      "icon": "lighthouse",
+      "names": [
+        "The Great Lighthouse"
+      ],
+      "about": [
+        "Its light can be seen from a day's sail away."
+      ],
+      "coast": true
+    },
+    {
+      "match": "hot springs",
+      "icon": "springs",
+      "names": [
+        "The Treaty Springs"
+      ],
+      "about": [
+        "Where rulers soak, talk and, eventually, sign."
+      ]
+    },
+    {
+      "match": "ravens",
+      "icon": "tower",
+      "names": [
+        "The Raven Tower"
+      ],
+      "about": [
+        "Home of the realm's trained ravens, and very noisy at dawn."
+      ]
+    },
+    {
+      "match": "cathedral",
+      "icon": "gothic",
+      "names": [
+        "The Unfinished Cathedral"
+      ],
+      "about": [
+        "Three centuries of building, and the scaffolding is part of the view."
+      ]
+    },
+    {
+      "match": "tourney|knights",
+      "icon": "fort",
+      "names": [
+        "The Tourney Grounds"
+      ],
+      "about": [
+        "Where knights of the realm have never been beaten, at home."
+      ]
+    },
+    {
+      "match": "mercenaries|never having lost",
+      "icon": "fort",
+      "names": [
+        "The Mercenary Fort",
+        "The Unbeaten Fortress"
+      ],
+      "about": [
+        "Soldiers for hire wait here for their next war."
+      ]
+    },
+    {
+      "match": "cheese",
+      "icon": "windmill",
+      "names": [
+        "The Great Dairy"
+      ],
+      "about": [
+        "The famous cheeses are made and aged here, and can be smelled from the road."
+      ]
+    },
+    {
+      "match": "sheep|farmers",
+      "icon": "windmill",
+      "names": [
+        "The Sheep Fair Meadows"
+      ],
+      "about": [
+        "Every spring the whole realm brings its sheep here and argues about them."
+      ]
+    },
+    {
+      "match": "storytellers|poets",
+      "icon": "hall",
+      "names": [
+        "The Hall of Tales"
+      ],
+      "about": [
+        "Paid storytellers and poets gather here to settle disputes in verse."
+      ]
+    },
+    {
+      "match": "spies",
+      "icon": "tower",
+      "names": [
+        "The Whispering Tower"
+      ],
+      "about": [
+        "Nobody admits to working here."
+      ]
+    },
+    {
+      "match": "maps",
+      "icon": "library",
+      "names": [
+        "The Map House"
+      ],
+      "about": [
+        "The finest maps in the world are drawn here, and each one is a little bit wrong."
+      ]
+    },
+    {
+      "match": "royal family",
+      "icon": "castle",
+      "names": [
+        "The Royal Palace"
+      ],
+      "about": [
+        "The palace where the royal family lives, or at least keeps its things."
+      ]
+    },
+    {
+      "match": "sacred grove",
+      "icon": "stones",
+      "names": [
+        "The Crowning Grove"
+      ],
+      "about": [
+        "The ancient grove where every ruler of the realm is crowned."
+      ]
+    }
+  ]
 }

@@ -4,9 +4,10 @@
   "date": "30 Nov 2026",
   "title": "World, the Fable Forge tab, and new names",
   "changes": [
+   "In World, what a realm or nation is known for now stands on its land: steel and silver mean mines, the tallest tower means the tower, a navy means naval yards on the coast, a space programme means a launch site, a famous orchestra means a concert hall, and so on. Its card's Known for line has a button that flies the map there.",
    "Zooming in and out over big mountain ranges in World no longer stalls: ranges keep their picture while the zoom changes and are sharpened a few at a time once it settles (the slowest moment while zooming went from half a second to a twentieth).",
    "New in World: outbreaks. As the years pass, a realm can be struck by a named plague, or a modern nation by a named virus (from the Plague and Virus lists). It can spread across borders to neighbours and, once it reaches three or more, become a pandemic; then, sooner or later, it ends. Each step goes in the Chronicle with a button to the place, a realm with an outbreak says so on its card (tap the name for its Fable Forge sheet), and a modern nation fighting a virus builds field hospitals, quarantine centres and research labs, each with its own new map icon.",
-   "Kind in the Fable Forge has a Surprise me: sometimes a human, more often one of the other kinds.",
+   "Kind in the Fable Forge starts on Surprise me: sometimes a human, more often one of the other kinds. Choose Human for a person from a real country.",
    "The World Workshop asks for the Age (not the Era), and the number of Realms, or Nations when the modern age is chosen.",
    "In World, Back now goes to the World Workshop, where you can build another world or tap Back to … to return to the one you left (instantly, just as it was). Era and Realms are chosen on the Workshop only.",
    "A realm’s treasure, given a spark from World, now says where it really is in that world (in the sheet’s Where it is row and its Where it is now section) instead of somewhere made up, and treasures guarded by a ruler’s champion or kept in a ruler’s office name that realm’s own ruler.",
