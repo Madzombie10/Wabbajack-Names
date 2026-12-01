@@ -1498,7 +1498,66 @@
       "which turns rubbish into fuel",
       "which connects every school to a single library",
       "which grows meat without animals"
-    ]
+    ],
+    "years": {
+      "peace": [
+        "{winner} won {war}. A treaty handed {took} to {winner}.",
+        "{war} ended after {years} with a ceasefire; {loser} withdrew from {took}.",
+        "Peace talks ended {war}: {loser} gave up {took}."
+      ],
+      "draw": [
+        "{war} ended in a ceasefire after {years}, with the front line where it started.",
+        "Both sides signed an armistice, and {war} froze where it stood."
+      ],
+      "war": [
+        "{a} went to war with {b}, {why}.",
+        "Fighting broke out between {a} and {b}, {why}."
+      ],
+      "ally": [
+        "{a} and {b} signed a defence treaty.",
+        "{a} and {b} became allies after a summit in {a}."
+      ],
+      "allianceNew": [
+        "{a} and {b} founded a new bloc: {alliance}."
+      ],
+      "allianceJoin": [
+        "{a} joined {alliance}."
+      ],
+      "break": [
+        "{a} and {b} cut diplomatic ties over a spying scandal.",
+        "Talks between {a} and {b} collapsed, and the old treaty lapsed."
+      ],
+      "heir": [
+        "{realm} held an election: {new} replaced {old} as {title}.",
+        "{title} {old} of {realm} resigned, and {new} took office.",
+        "After a close vote, {new} became {title} of {realm}."
+      ],
+      "invention": [
+        "A company in {realm} launched {invention}, {use}.",
+        "{realm} unveiled {invention}, {use}."
+      ],
+      "flood": [
+        "Floods along {river} forced thousands from their homes in {realm}.",
+        "{river} broke its levees, flooding towns across {realm}."
+      ],
+      "plague": [
+        "A new virus spread through {realm}, closing schools for a month.",
+        "An outbreak of flu filled the hospitals of {realm}."
+      ],
+      "famine": [
+        "Drought hit {realm}, and food prices doubled.",
+        "A failed harvest left {realm} relying on imports all year."
+      ],
+      "faith": [
+        "{faith} gained a large following in {realm}.",
+        "{faith} opened new centres across {realm}."
+      ],
+      "took": [
+        "the town of {town}",
+        "the border region",
+        "a disputed strip of land"
+      ]
+    }
   },
   "icons": {
     "castle": {
@@ -2014,6 +2073,71 @@
       "Ruled by {ruler}, who trades fish for knives with the harbour towns, and steals the knives back.",
       "Ruled by {ruler}, who croaks the law out loud every morning, and changes it every evening.",
       "Ruled by {ruler}, who is very old, very large and very wet."
+    ]
+  },
+  "years": {
+    "note": "Pass the years in World: what can happen in a turn. Slots: {a} {b} realms; {winner} {loser}; {war}; {took} what changed hands; {why} a reason phrase; {alliance}; {old} {new} rulers with {title}; {realm}; {river}; {invention} {use}; {faith}; {years}.",
+    "peace": [
+      "{winner} won {war}. {loser} gave up {took}.",
+      "{war} ended after {years}: {loser} sued for peace and handed over {took}.",
+      "The banners came down at last. {war} was over, and {took} now flies {winner}’s colours.",
+      "{loser} could fight no longer. {war} ended, and {winner} took {took}."
+    ],
+    "draw": [
+      "{war} ended in an uneasy truce after {years}; neither side gave up an inch.",
+      "Both sides were exhausted, and {war} simply stopped. Nobody won."
+    ],
+    "war": [
+      "{a} went to war with {b}, {why}.",
+      "War broke out between {a} and {b}, {why}.",
+      "{a} marched on {b}, {why}."
+    ],
+    "ally": [
+      "{a} and {b} swore an alliance.",
+      "{a} and {b} signed a pact of friendship, sealed at a great feast.",
+      "Old enemies no longer, {a} and {b} became allies."
+    ],
+    "allianceNew": [
+      "{a} and {b} swore an alliance and named it {alliance}."
+    ],
+    "allianceJoin": [
+      "{a} joined {alliance}."
+    ],
+    "break": [
+      "The friendship between {a} and {b} broke over an insult at court.",
+      "{a} and {b} fell out over a border toll, and their alliance ended.",
+      "{a} left its alliance with {b}, and envoys stopped calling."
+    ],
+    "heir": [
+      "{title} {old} of {realm} died, and {new} took the throne.",
+      "{realm} mourned {title} {old}; {new} rules now.",
+      "{title} {old} of {realm} stepped aside in old age, and {new} was crowned."
+    ],
+    "invention": [
+      "{realm} built {invention}, {use}.",
+      "Inventors in {realm} unveiled {invention}, {use}."
+    ],
+    "flood": [
+      "{river} burst its banks and flooded the farms of {realm}.",
+      "A spring flood on {river} swept away three bridges in {realm}."
+    ],
+    "plague": [
+      "A fever swept through {realm}; the markets stood empty for a season.",
+      "Plague came to {realm} on a merchant ship, and the bells rang for weeks."
+    ],
+    "famine": [
+      "The harvest failed in {realm}, and bread was dear all winter.",
+      "A long drought dried the fields of {realm}."
+    ],
+    "faith": [
+      "{faith} spread to {realm}, and its temples filled.",
+      "Preachers of {faith} won over {realm}."
+    ],
+    "took": [
+      "the town of {town}",
+      "the village of {town}",
+      "a strip of borderland",
+      "a wide stretch of the borderlands"
     ]
   }
 }
