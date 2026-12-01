@@ -5,6 +5,7 @@
   "title": "World, the Fable Forge tab, and new names",
   "changes": [
    "In World, Back now goes to the World Workshop, where you can build another world or tap Back to … to return to the one you left (instantly, just as it was). Era and Realms are chosen on the Workshop only.",
+   "A realm’s treasure, given a spark from World, now says where it really is in that world (in the sheet’s Where it is row and its Where it is now section) instead of somewhere made up, and treasures guarded by a ruler’s champion or kept in a ruler’s office name that realm’s own ruler.",
    "New in the Fable Forge: Kind. Choose Human or one of 37 other kinds (elves, dwarves, vampires, dragons, kitsune, androids and more), each with its own names and its own lifespan, so a 300-year-old elf is young and a dragon of 1,200 is in its prime.",
    "Very old people in the Fable Forge: type an age like 412 (or “ancient”), or let Surprise me now and then turn one up, and the sheet says why they are still alive: an archmage, a curse, an ancient or cursed relic, a bargain under the hill, a hidden spring.",
    "The Fable Forge is more consistent: a sheet never repeats a story hook, a young character has no decades-long feuds, someone of 400 has no parents waiting at home, and the family line always agrees with the wants and secrets.",

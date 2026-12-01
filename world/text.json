@@ -1453,7 +1453,7 @@
       "kept in a bank vault under the capital, with three keys held by three ministers",
       "on loan to a museum in a rival nation, which keeps finding reasons to keep it",
       "in a glass case at the national library, gathering fingerprints",
-      "in the president's office, where it is used as a paperweight",
+      "in the {ruler}'s office, where it is used as a paperweight",
       "stolen once, from a train, and recovered from a pawn shop",
       "in storage, waiting for a museum that is still being built",
       "shown once a year at the national day parade",
@@ -1966,7 +1966,7 @@
     "kept by a family of hermits on a mountain top",
     "sealed in a vault that opens only for a true heir",
     "hanging in the great hall, where nobody dares touch it",
-    "carried by the queen's champion, wherever she rides"
+    "carried by the {ruler}'s champion, wherever the champion rides"
   ],
   "chronicle": {
     "note": "A world's history, oldest first. Slots: {realm} {other} {faith} {alliance} {relic} {war} {feature} {town} {ruler}. A line is used only when its slots can be filled.",
