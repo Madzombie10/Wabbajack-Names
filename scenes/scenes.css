@@ -210,10 +210,10 @@ html[data-theme="dark"] #generator:has(.scene-reef,.scene-siren,.scene-camelot,.
 .scene-reefbed .clam .pearl{fill:#fff6f0;filter:drop-shadow(0 0 3px #fff)}
 .scene-reefbed .clam .pearl-glow{fill:url(#reefGlow);opacity:0;animation:scenePearl 9s ease-in-out infinite}
 .scene-reefbed .clam .lid{transform-box:view-box;transform-origin:var(--ox) var(--oy);animation:sceneClam 9s ease-in-out infinite}
-html[data-motion="reduce"] .scene-reefbed .clam .lid{rotate:30deg}
-html[data-motion="reduce"] .scene-reefbed .clam .pearl-glow{opacity:.7}
+html[data-motion="reduce"] .scene-reefbed .clam .lid,html[data-saver="on"] .scene-reefbed .clam .lid{rotate:30deg}
+html[data-motion="reduce"] .scene-reefbed .clam .pearl-glow,html[data-saver="on"] .scene-reefbed .clam .pearl-glow{opacity:.7}
 .category-scene .vent-bubble{position:absolute;width:var(--s);height:var(--s);margin-left:calc(var(--s) / -2);animation:sceneVent var(--d) ease-in var(--dl) infinite}
-html[data-motion="reduce"] .category-scene .vent-bubble{transform:translateY(calc(var(--rise) * .4))}
+html[data-motion="reduce"] .category-scene .vent-bubble,html[data-saver="on"] .category-scene .vent-bubble{transform:translateY(calc(var(--rise) * .4))}
 .scene-siren .night{position:absolute;inset:0;background:linear-gradient(var(--night-top),var(--night-mid) 40%,transparent 75%)}
 html[data-theme="light"] .scene-siren .star{display:none}
 .scene-siren .moon-disc{position:absolute;width:76px;translate:-50% -50%;filter:drop-shadow(0 0 18px var(--moon-halo)) drop-shadow(0 0 6px var(--moon-halo))}
@@ -369,7 +369,7 @@ html[data-theme="dark"] .category-scene .flock{color:#0a0a0c}
 html[data-theme="dark"] .category-scene .maze path{stroke:#6a5038}
 .category-scene .big-eye{opacity:.85}
 .category-scene .big-eye svg{transform-box:fill-box;transform-origin:50% 50%;animation:uEye 7s ease-in-out infinite}
-html[data-motion="reduce"] .category-scene .big-eye svg{scale:1 1}
+html[data-motion="reduce"] .category-scene .big-eye svg,html[data-saver="on"] .category-scene .big-eye svg{scale:1 1}
 .category-scene .hammer-arm svg{display:block;width:100%}
 .category-scene .u-flapper-w g,.category-scene .u-flapper-w{transform-box:fill-box;transform-origin:50% 100%;animation:uFlap .3s ease-in-out infinite alternate}
 .category-scene .moon-plain{width:70px;height:70px;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 40% 38%,#fffaf0,#e8dcc0 70%);box-shadow:0 0 30px #fff6dc66}

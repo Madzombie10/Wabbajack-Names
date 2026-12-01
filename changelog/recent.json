@@ -4,6 +4,11 @@
   "date": "30 Nov 2026",
   "title": "World, the Fable Forge tab, and new names",
   "changes": [
+   "New in Settings: Battery saver. For a low battery or an older phone: backgrounds hold still, World and the World Workshop stop moving on their own (they still fly, turn and zoom when you ask), and blur effects are off.",
+   "Share a world: tap Share world under any world to copy its code (like WAB-FT8-K3X9QZ). Anyone can paste it into Have a world code? on the World Workshop and build exactly the same world, years passed and all. Copy world includes the code too.",
+   "Towns, villages, landmarks and moons in World are easier to tap with a finger.",
+   "Categories open sooner: while you look at a tab, its names download quietly in the background (not with Battery saver on, or when your phone is saving data).",
+   "Fixed: a government name listed under two kinds could show the wrong type on its Fable Forge sheet, depending on which list arrived first.",
    "World is quicker: choosing a realm or nation no longer pauses before the map flies to it, zooming in to a place draws faster, building a world keeps the screen moving (its longest freeze is less than half what it was), and the World Workshop’s planets use about half the battery.",
    "New in World: satellites and space stations. Modern worlds have a few circling the globe, futuristic worlds many, alien worlds their own living seed-stations, and a ruined world only dead ones still tumbling in orbit. Tap one for its card and a Fable Forge sheet.",
    "New on the World Workshop: State, with Thriving, Futuristic, Ruined or Surprise me. A futuristic world is the same lands centuries on: realms become megastates, technates and corporate states led by directors and CEO-regents, each with an arcology and a spaceport, capitals of glass towers, and the sky busy with stations.",
