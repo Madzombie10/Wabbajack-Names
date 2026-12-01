@@ -360,3 +360,31 @@ Object.assign(catalog.Town.Alien, {displayName: 'Alien Settlement', aliases: 'al
 Object.assign(catalog.Artifact.Alien, {displayName: 'Alien Artifact', aliases: 'alien artifact alien relic alien technology xenotech extraterrestrial', scene: 'warp'});
 Object.assign(catalog.Monster.Alien, {displayName: 'Alien Creature', aliases: 'alien creature alien beast alien monster xenomorph extraterrestrial animal', scene: 'warp'});
 Object.assign(catalog.Plant.Alien, {displayName: 'Alien Plant', aliases: 'alien plant alien flower alien fungus alien flora xenoflora extraterrestrial', scene: 'glowshrooms'});
+
+// ---------- The future: stations and satellites in orbit, and the arcologies, spaceports and megastates below ----------
+catalog['Sci Fi']['Space Station'] = themedTitles({
+  hope: ['Meridian|Halcyon|Aurora|Zenith|Harmony|Concord|Ascension|Providence|Serenity|Vanguard|Horizon|Equinox|Solstice|Daybreak|Lodestar|Waypoint', 'Station|Orbital|Platform|Ring|Spire|Habitat|Dock', ' '],
+  port: ['Port|Fort|Camp|Outpost|Haven|Gateway', 'Aurora|Kepler|Gagarin|Tereshkova|Armstrong|Sagan|Halley|Hubble|Vega|Lyra|Nova|Polaris|Tycho|Herschel', ' '],
+  wheel: ['The Great|The Silver|The Second|The Outer|The High|The Long', 'Wheel|Ring|Torus|Spindle|Lantern|Harbour|Cradle|Garden', ' ']
+}, 'Space stations are named for hopes (Harmony Station), for the explorers and stars they honour (Port Kepler), or for what they look like from below: a great wheel, a silver ring, a lantern in the sky.');
+catalog['Sci Fi'].Satellite = themedTitles({
+  myth: ['Argus|Sentinel|Hermes|Iris|Echo|Mercury|Polaris|Orion|Atlas|Vigil|Lumen|Beacon|Tethys|Helios|Pharos|Janus', 'I|II|III|IV|V|VI|VII|IX|X|XII', ' '],
+  code: ['SAT|GEO|NAV|COM|SKY|ORB|LINK|EYE', '-1|-2|-3|-4|-7|-9|-11|-12|-23|-40|-88', '']
+}, 'Satellites get a myth-name and a number (Argus VII, the watcher with a hundred eyes) or a plain code for what they do: NAV for navigation, COM for communications, EYE for watching the ground.');
+catalog.City.Arcology = themedTitles({
+  tower: ['Spire|Tower|Column|Needle|Pillar|Stack|Hive|Ziggurat', 'One|Prime|Zero|Nine|Twelve|Alpha|Omega|Apex', ' '],
+  name: ['Neo|New|Nova|Arc|Hyper|Omni|Sky|Terra', 'Babel|Eden|Olympus|Shangri-La|Avalon|Elysium|Atlantis|Xanadu|Valhalla|Arcadia', '-'],
+  corp: ['Kessler|Ashford|Yamato|Okonkwo|Varga|Lindqvist|Moreau|Castellan', 'Arcology|Tower|Habitat|Stack', ' ']
+}, 'Arcologies are whole cities in a single building: named like towers (Spire Nine), like old dream-cities made new (Neo-Babel), or for the company that built them (the Kessler Arcology).');
+catalog.Place.Spaceport = themedTitles({
+  port: ['Starport|Spaceport|Launchfield|Skyport|Orbital Port', 'Alpha|Prime|One|Meridian|Zenith|Horizon|Vanguard|Kepler|Tsiolkovsky|Goddard', ' '],
+  field: ['The', 'High Field|Star Field|Long Runway|Launch Mesa|Sky Harbour|Gantry Plain|Rocket Coast', ' ']
+}, 'Spaceports: starports and skyports named for horizons and the dreamers of spaceflight, or for the ground they launch from.');
+catalog.Company.Megacorp = themedTitles({
+  corp: ['Kessler|Ashford|Yamato|Okonkwo|Varga|Lindqvist|Moreau|Castellan|Helix|Arcadia|Tessaract|Omnis', 'Dynamics|Industries|Holdings|Systems|Combine|Concern|Syndicate|Biotech|Orbital|Heavy', ' '],
+  brand: ['Omni|Neo|Hyper|Axion|Nexa|Vire|Cyra|Quanta|Solis|Tetra', 'Corp|Tek|Gen|Dyne|Cyte|Logic|Works|Mesh', '']
+}, 'Megacorporations of the future: old founding families with a word of industry (Kessler Dynamics), or one bright invented brand (OmniCorp, Nexagen).');
+Object.assign(catalog['Sci Fi'].Satellite, {displayName: 'Satellite', aliases: 'satellite satellites orbiter probe spy satellite communications satellite', scene: 'stars'});
+Object.assign(catalog.City.Arcology, {displayName: 'Arcology', aliases: 'arcology arcologies megacity tower city future city mega city', scene: 'neon'});
+Object.assign(catalog.Place.Spaceport, {displayName: 'Spaceport', aliases: 'spaceport starport launch site rocket port skyport', scene: 'warp'});
+Object.assign(catalog.Company.Megacorp, {displayName: 'Megacorp', aliases: 'megacorp megacorporation corporation future company cyberpunk company', scene: 'neon'});

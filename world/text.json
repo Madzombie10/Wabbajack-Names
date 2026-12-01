@@ -4050,5 +4050,59 @@
       "The Night Haulers",
       "The Dust Devils"
     ]
+  },
+  "future": {
+    "note": "A futuristic world: the same lands and peoples, centuries on. Realms become megastates, arcologies and spaceports rise, and the sky fills with stations and satellites.",
+    "realm": [
+      "The {short} Directorate",
+      "The {short} Technate",
+      "{short} Megastate",
+      "The United {short} Accord",
+      "{short} Corporate State",
+      "The {short} Synthesis"
+    ],
+    "rulers": [
+      "Director|Director",
+      "Chancellor|Chancellor",
+      "Prime Executive|Prime Executive",
+      "First Citizen|First Citizen",
+      "CEO-Regent|CEO-Regent",
+      "Overseer|Overseer"
+    ],
+    "chronicle": [
+      "The Ascension: the first arcology rose over {capital}, and within a lifetime the old world had become the new one.",
+      "The Ascension: {realm} launched the first station into orbit, and the rest of the world followed it into the sky."
+    ],
+    "arcology": [
+      "A whole city in a single tower: a million people who rarely need to go outside.",
+      "Its upper floors are above the clouds; its lower ones have not seen the sun in decades.",
+      "Gardens on every level, and lifts that take an hour to reach the top."
+    ],
+    "spaceport": [
+      "Shuttles lift off from here every hour, day and night.",
+      "The busiest launch field on the planet, and the loudest.",
+      "Ships to every station in orbit leave from these pads."
+    ],
+    "station": [
+      "A great wheel turning in orbit, home to thousands.",
+      "A trading station where the ships from every nation dock.",
+      "A research platform, officially; nobody is quite sure what they study up there.",
+      "A habitat ring with farms, schools and a famously bad hotel."
+    ],
+    "satellite": [
+      "Watches the weather, officially.",
+      "Relays every call on the planet, and keeps a copy.",
+      "A navigation beacon that every ship steers by.",
+      "An old spy satellite that still reports to a government that no longer exists."
+    ],
+    "dead": [
+      "A dead satellite, tumbling slowly, its lights long out.",
+      "What is left of a station: a dark ring, venting the last of its air."
+    ],
+    "alienStation": [
+      "A living station, grown in orbit from a single seed.",
+      "A crystal lattice in orbit that sings when the sun touches it.",
+      "A swarm of drones that hold together as one great station."
+    ]
   }
 }

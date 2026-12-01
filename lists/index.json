@@ -213,6 +213,14 @@
   "Black Hole": {
    "file": "lists/sci-fi/black-hole.json",
    "names": 94
+  },
+  "Space Station": {
+   "file": "lists/sci-fi/space-station.json",
+   "names": 244
+  },
+  "Satellite": {
+   "file": "lists/sci-fi/satellite.json",
+   "names": 248
   }
  },
  "Mythology": {
@@ -425,6 +433,10 @@
   "Ruin": {
    "file": "lists/place/ruin.json",
    "names": 283
+  },
+  "Spaceport": {
+   "file": "lists/place/spaceport.json",
+   "names": 57
   }
  },
  "City": {
@@ -467,6 +479,10 @@
   "Alien": {
    "file": "lists/city/alien.json",
    "names": 332
+  },
+  "Arcology": {
+   "file": "lists/city/arcology.json",
+   "names": 175
   }
  },
  "Faction": {
@@ -521,6 +537,10 @@
   "Technology": {
    "file": "lists/company/technology.json",
    "names": 396
+  },
+  "Megacorp": {
+   "file": "lists/company/megacorp.json",
+   "names": 200
   }
  },
  "Bank": {
