@@ -262,9 +262,207 @@ on a spire of rock above the clouds`,
       look: `lean and grey, with a barbed tail that drips venom
 leathery-winged and bronze-green, with eyes like a hawk's
 smaller than a dragon and twice as bad-tempered
-scarred and storm-dark, with a crest of ragged spines`}
+scarred and storm-dark, with a crest of ragged spines`},
+    Harpy: {role: `a storm-harpy
+a harpy who carries messages for the gods
+a cliff-harpy who steals shiny things
+a harpy who sings the storms in`, home: `on a crag above the storm-sea
+in an eyrie of driftwood and bones
+where the sea-cliffs meet the clouds`,
+      look: `sharp-taloned and storm-grey, with wings like a squall
+wild-haired and bright-eyed, with feathers of rust and gold
+lean and fierce, with a scream that carries for miles`},
+    Wolfkin: {role: `a pack scout
+a wolfkin ranger of the borderlands
+a wolfkin smith
+a tracker who never loses a trail
+a wolfkin who left the pack`, home: `from a forest village where the pack hunts together
+of the high northern woods
+from a mountain clan that howls at every full moon`,
+      look: `grey-eared and amber-eyed, with a bushy tail that gives away every mood
+lean and watchful, with silver in their fur
+broad-shouldered and shaggy, with a wolf's grin`},
+    Catkin: {role: `a catkin thief with a heart of gold
+a catkin dancer
+a catkin scholar who naps in the library
+a shopkeeper who knows every rumour
+a catkin sailor who hates getting wet`, home: `from a hill town of crooked rooftops
+of the warm southern ports
+from a temple where cats have always been sacred`,
+      look: `sleek and quick, with ears that swivel at every sound
+soft-furred and green-eyed, with a tail that curls when pleased
+small and graceful, always landing on their feet`},
+    Bunnykin: {role: `a bunnykin gardener
+a warren scout
+a bunnykin baker
+a courier who is never late
+a bunnykin who dreams of the city`, home: `from a warren under the clover meadows
+of the rolling hill country
+from a village of round doors and carrot fields`,
+      look: `long-eared and twitchy-nosed, always alert
+soft and quick, with a white tuft of a tail
+small and bright-eyed, ready to run`},
+    Merfolk: {role: `a merfolk pearl-diver
+a mermaid singer of the coral court
+a merman guard of the sunken gate
+a merfolk healer who knows every sea-herb
+a merfolk scholar of the drowned libraries`, home: `from a coral city beneath the waves
+of the kelp forests off the western coast
+from a sunken palace lit by glowing fish`,
+      look: `silver-tailed and sea-eyed, with hair full of shells
+scaled in deep blue and green, with fins like silk
+graceful in the water and awkward on land, with a voice like the tide`},
+    Ogre: {role: `an ogre cook
+a bridge-keeper ogre
+an ogre who keeps sheep
+a village ogre who is better than his reputation
+an ogre champion of the fighting pits`, home: `from a cave full of bones and cooking pots
+in a hut at the edge of the swamp
+of the hills where the villagers lock their doors`,
+      look: `huge and warty, with a belly like a barrel
+lumbering and grinning, with tusks and a soft voice
+green-grey and enormous, carrying a club made of a whole tree`},
+    Troll: {role: `a bridge troll
+a cave troll
+a troll who collects riddles
+a mountain troll who guards the pass
+a troll who is trying to be good`, home: `under the old stone bridge
+in a mountain hall where the sun never reaches
+from the mossy hills of the north`,
+      look: `mossy and craggy, like a boulder that stood up
+long-nosed and lumpy, with lichen in its beard
+great and grey, stiff and slow until night falls`},
+    Griffin: {creature: true, role: `a griffin
+a royal griffin of the king's eyrie
+a griffin who guards a treasury
+a wild griffin of the mountain winds`, home: `on a peak above the clouds
+in a nest lined with stolen gold
+above the gates of the old capital`,
+      look: `golden-feathered in front and tawny-furred behind, with an eagle's glare
+huge and proud, with wings like sails
+scarred from a hundred fights, and very good at holding a grudge`},
+    Chimera: {creature: true, role: `a chimera
+a three-headed horror of the burning hills
+a chimera made by a mad wizard
+a chimera that guards a volcano`, home: `in a smoking cave in the red hills
+among the ruins of a sorcerer's tower
+near a crater that still breathes fire`,
+      look: `a lion with a goat's head on its back and a serpent for a tail
+three heads, three tempers and one very short fuse
+scorched and smoking, with three voices that never agree`},
+    Hydra: {creature: true, role: `a hydra
+a many-headed marsh serpent
+the hydra of the poisoned fen
+a hydra that has never lost a head for long`, home: `in a swamp where nothing else will live
+in a flooded ruin full of bones
+beneath the black water of the marsh`,
+      look: `nine heads on long swaying necks, each one hungry
+scaled in moss-green, with breath like a rotten pond
+vast and coiling, growing two heads for every one lost`},
+    Basilisk: {creature: true, role: `a basilisk
+the king of serpents
+a basilisk sleeping beneath the city
+a crowned serpent that guards a forbidden library`, home: `in a dry well under the old palace
+in a sealed vault that nobody remembers sealing
+in the desert where nothing grows`,
+      look: `small and crowned, with eyes that turn living things to stone
+long and pale, with a crest like a king's crown
+slithering and silent, leaving withered grass behind it`},
+    'Hell Hound': {creature: true, role: `a hell hound
+the guardian of the gates of the dead
+a black dog of the crossroads
+a hound that hunts lost souls`, home: `at the gate of the underworld
+at a crossroads where nobody should walk at night
+on the moor above the old churchyard`,
+      look: `black as soot, with eyes like burning coals
+huge and smoking, with three heads that never sleep at once
+lean and silent, its paw prints scorched into the ground`},
+    Manticore: {creature: true, role: `a manticore
+the terror of the caravans
+a manticore that speaks in riddles
+a desert manticore with a taste for travellers`, home: `in the red desert beyond the last well
+in a cave of bones above the trade road
+among the ruins of a sand-buried city`,
+      look: `a red lion with a human face and three rows of teeth
+lion-bodied and bat-winged, with a tail of poisoned spines
+golden and smiling, which is the most frightening part`},
+    Pegasus: {creature: true, role: `a pegasus
+a winged steed of the heroes
+a pegasus who carries the thunder
+a wild pegasus of the cloud plains`, home: `on a mountain where the Muses' spring flows
+above the clouds, where only birds can follow
+in a hidden meadow on the highest peak`,
+      look: `white and shining, with wings like a swan's
+dapple-grey and swift, with a mane like a storm cloud
+proud and gentle, letting only the worthy ride`},
   };
   const MYTH = {
+    'Sea Serpent': {creature: true, role: `a sea serpent
+the world-serpent of the north
+a sea serpent who follows the fishing boats
+the serpent of the deep strait`, home: `beneath the grey northern waters
+in a sea cave beneath the cliffs
+where the ocean is deepest and coldest`,
+      look: `endless and coiling, its back like a line of islands
+silver-scaled and long as a fleet
+green and barnacled, with eyes that glow beneath the waves`},
+    Leviathan: {creature: true, role: `a leviathan
+the oldest thing in the ocean
+a leviathan that sleeps beneath a continent
+the great beast of the deep`, home: `in the abyss where no light reaches
+beneath the edge of the world
+in the sea before the sea began`,
+      look: `larger than any island, its scales like shields
+vast and slow, its breath a whirlpool
+ancient and dark, its back mistaken for land by sailors`},
+    'Giant Squid': {creature: true, role: `a giant squid
+a hunter of the midnight sea
+a giant squid that wrestles whales
+a squid sailors swear is a kraken`, home: `in the dark water a mile below the waves
+in a trench full of whale bones
+where the ocean turns black and cold`,
+      look: `ten-armed and lantern-eyed, longer than a ship
+red and white, flickering colours as it hunts
+ghostly pale, with eyes the size of dinner plates`},
+    Wendigo: {creature: true, role: `a wendigo
+a spirit of starving winter
+a wendigo that walks the frozen lakes
+a hunger that was once a person`, home: `in the deep winter woods
+on the frozen shore where the wind never stops
+far beyond the last trapper's cabin`,
+      look: `gaunt and frost-white, impossibly tall
+hollow-eyed and antlered, its ribs showing through grey skin
+a shape in the snow that is always just behind you`},
+    Yokai: {creature: true, role: `a yokai
+a mountain tengu
+a mischievous kappa of the river
+an oni of the city gate
+a shape-changing tanuki`, home: `in a mountain shrine where the cedars grow tall
+in the river by the old mill
+in an abandoned house at the edge of the town`,
+      look: `small and strange, with a face that changes in lantern-light
+red-faced and long-nosed, with wings like a crow
+horned and grinning, carrying an iron club`},
+    'Chinese Creature': {creature: true, role: `a qilin
+a fenghuang
+a guardian pixiu
+a fox spirit
+a spirit beast from the old classics`, home: `on the slopes of the holy mountain
+in the gardens of the jade palace
+beside a river that flows from the stars`,
+      look: `scaled and antlered, with a mane like a cloud
+five-coloured and shining, with a voice like music
+fierce and golden-winged, guarding a treasure`},
+    'Folklore Creature': {creature: true, role: `a creature of old folk tales
+a water-horse
+a forest spirit
+a guardian of the crossroads
+a trickster from a grandmother's stories`, home: `at the edge of the village
+in the river under the old bridge
+deep in the forest where the paths change`,
+      look: `strange and half-seen, different in every story
+like a person until you look at its feet
+wet-maned and wild-eyed, dripping with river weed`},
     God: {role: `a god of the harvest
 a god of storms and oaths
 a goddess of the hearth

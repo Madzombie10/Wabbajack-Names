@@ -161,7 +161,7 @@
       "label": "Merfolk",
       "names": [
         "Fantasy",
-        "Fishfolk"
+        "Merfolk"
       ],
       "city": [
         "City",
@@ -225,6 +225,160 @@
       ],
       "weight": 1,
       "icon": "lodge"
+    },
+    {
+      "label": "Eastern islanders",
+      "names": [
+        "Real Names",
+        "*"
+      ],
+      "country": "Japan",
+      "city": [
+        "Town",
+        "Japanese-Inspired"
+      ],
+      "town": [
+        "Town",
+        "Japanese-Inspired"
+      ],
+      "weight": 1.5,
+      "icon": "pagoda",
+      "coast": true,
+      "east": "japan",
+      "realm": [
+        "The Shogunate of {c}|Shogunate",
+        "The Empire of {c}|Island empire",
+        "The Island Kingdom of {c}|Feudal kingdom",
+        "The Court of {c}|Court of the chrysanthemum throne",
+        "The Province of {c}|Province of warring lords"
+      ],
+      "rulers": [
+        "Shogun",
+        "Emperor|Empress",
+        "Daimyo",
+        "Regent",
+        "High Priest|High Priestess"
+      ]
+    },
+    {
+      "label": "People of the jade empire",
+      "names": [
+        "Real Names",
+        "*"
+      ],
+      "country": "China",
+      "city": [
+        "Town",
+        "Chinese-Inspired"
+      ],
+      "town": [
+        "Town",
+        "Chinese-Inspired"
+      ],
+      "weight": 1.5,
+      "icon": "pagoda",
+      "east": "china",
+      "realm": [
+        "The Jade Empire of {c}|Jade court",
+        "The Celestial Kingdom of {c}|Celestial empire",
+        "The {c} Dynasty|Dynasty",
+        "The Middle Kingdom of {c}|Kingdom under Heaven",
+        "The Warring State of {c}|Warring state"
+      ],
+      "rulers": [
+        "Emperor|Empress",
+        "King|Queen",
+        "Grand Chancellor",
+        "Son of Heaven|Daughter of Heaven",
+        "Prince Regent|Princess Regent"
+      ]
+    },
+    {
+      "label": "Wolfkin packs",
+      "names": [
+        "Fantasy",
+        "Wolfkin"
+      ],
+      "city": [
+        "Town",
+        "Fantasy"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "lodge"
+    },
+    {
+      "label": "Catkin",
+      "names": [
+        "Fantasy",
+        "Catkin"
+      ],
+      "city": [
+        "Town",
+        "Fantasy"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "spire"
+    },
+    {
+      "label": "Harpy flocks",
+      "names": [
+        "Fantasy",
+        "Harpy"
+      ],
+      "city": [
+        "Town",
+        "Mountainous"
+      ],
+      "town": [
+        "Town",
+        "Mountainous"
+      ],
+      "weight": 0.7,
+      "icon": "tower",
+      "high": true
+    },
+    {
+      "label": "Trolls",
+      "names": [
+        "Fantasy",
+        "Troll"
+      ],
+      "city": [
+        "Town",
+        "Mountainous"
+      ],
+      "town": [
+        "Town",
+        "Mountainous"
+      ],
+      "weight": 0.8,
+      "icon": "stones",
+      "high": true
+    },
+    {
+      "label": "Ogres",
+      "names": [
+        "Fantasy",
+        "Ogre"
+      ],
+      "city": [
+        "Town",
+        "Medieval"
+      ],
+      "town": [
+        "Town",
+        "Medieval"
+      ],
+      "weight": 0.7,
+      "icon": "fort"
     }
   ],
   "governments": [
@@ -1341,8 +1495,28 @@
         "A peace prize is waiting for whoever ends it.",
         "It may end the way it started: with a phone call.",
         "It will end in a stalemate both sides call victory."
+      ],
+      "invention": [
+        "{realm} unveiled {invention}, {use}.",
+        "{invention}, {use}, was launched in {realm}, and everyone wanted one."
       ]
-    }
+    },
+    "seaMonster": [
+      "A research ship filmed {monster} here, and the footage is still argued over.",
+      "Trawlers have brought up tentacles longer than their boats; the scientists call it {monster}."
+    ],
+    "inventionUse": [
+      "which charges every phone in the country from the sea",
+      "which translates any language in real time",
+      "which makes cars drive themselves, mostly",
+      "which prints houses in a day",
+      "which cleans the air of whole cities",
+      "which lets doctors see inside a body without cutting",
+      "which stores the sun's power through the night",
+      "which turns rubbish into fuel",
+      "which connects every school to a single library",
+      "which grows meat without animals"
+    ]
   },
   "icons": {
     "castle": {
@@ -1505,6 +1679,11 @@
       "bc": "#8d857a",
       "b": "M1 22c2-8 6-14 11-14s9 6 11 14z",
       "k": "M7.5 22c0-4.5 2-7.5 4.5-7.5s4.5 3 4.5 7.5z"
+    },
+    "pagoda": {
+      "b": "M9 22v-4h6v4zM8 16v-3h8v3zM9 11V8h6v3z",
+      "r": "M4 18h16l-3-2H7zM5 13h14l-3-2H8zM6 8h12l-3-2.5H9zM11.5 5.5V2.5h1v3z",
+      "k": "M11 22v-2.5h2V22z"
     }
   },
   "caves": {
@@ -1535,6 +1714,12 @@
     "hermit": [
       "A hermit lives here: {person}, who would rather be left alone.",
       "{person} has lived here alone for years, and talks to the walls."
+    ],
+    "eastern": [
+      "{monster} has made its home in the ruins, and the villagers leave it offerings of rice and sake.",
+      "The shrine here belongs to {monster} now; travellers bow as they pass.",
+      "{monster} haunts these ruins on moonless nights, and is said to grant one wish to the polite.",
+      "Lanterns still burn here every night, lit by {monster}, though nobody has lived here for a century."
     ]
   },
   "wars": {
@@ -1736,6 +1921,80 @@
       "It will end when the harvest fails, and both sides go home to eat.",
       "A tourney between champions has been proposed, and refused twice.",
       "The church has offered to judge it, and both sides fear its judgement."
+    ],
+    "invention": [
+      "{invention}, {use}, was invented in {realm}.",
+      "Engineers in {realm} built {invention}, {use}.",
+      "{invention} was first shown at the court of {realm}: a marvel {use}."
     ]
-  }
+  },
+  "seaMonster": [
+    "{monster} lurks in these waters, and sailors pour rum over the side for luck.",
+    "Ships give these waters a wide berth: {monster} hunts here.",
+    "Fishermen still talk of the night {monster} rose beside the lighthouse.",
+    "{monster} sleeps somewhere below, and the whole sea seems to hold its breath.",
+    "Charts mark the deep water here with a warning and a drawing of {monster}."
+  ],
+  "merCity": {
+    "note": "Merfolk cities under the sea, in fantasy worlds. {root} is a sea-name; a merfolk king or queen rules each.",
+    "names": [
+      "The Coral Court of {root}",
+      "The Sunken City of {root}",
+      "The Pearl Throne of {root}",
+      "The Drowned Spires of {root}",
+      "The Kelp Palace of {root}",
+      "{root}, City Beneath the Waves",
+      "The Tide-Halls of {root}"
+    ],
+    "roots": [
+      "Pellucia",
+      "Thalassor",
+      "Nerellis",
+      "Maribel",
+      "Abyssia",
+      "Coralline",
+      "Ondaris",
+      "Undara",
+      "Lumaris",
+      "Pelagia",
+      "Shellhaven",
+      "Aquamar",
+      "Seafoam",
+      "Brinemere",
+      "Delphine",
+      "Oceanis"
+    ],
+    "about": [
+      "Its towers of living coral glow at night, and fishermen above see the light through the water.",
+      "Its gates open only at the turn of the tide.",
+      "It trades pearls and secrets with the harbour towns, and sinks ships that cheat it.",
+      "Whale-song carries the city's news from one sea to the next.",
+      "It was a human city once, before the sea rose, and the merfolk moved in."
+    ],
+    "rulers": [
+      "King|Queen",
+      "High Tide-King|High Tide-Queen",
+      "Pearl Prince|Pearl Princess",
+      "Sea Lord|Sea Lady"
+    ],
+    "line": [
+      "Ruled by {ruler}, who has not left the throne since the last great storm.",
+      "Ruled by {ruler}, who sends envoys to the land kings every midsummer.",
+      "Ruled by {ruler}, whose songs can calm a storm, or start one."
+    ]
+  },
+  "inventionUse": [
+    "which can find water anywhere",
+    "which keeps the harvest from spoiling",
+    "which lets the court speak across the realm in an instant",
+    "which makes its armies march without tiring",
+    "which lights every street at night",
+    "which turns lead into almost-gold",
+    "which predicts storms a week ahead",
+    "which flies, a little, if the wind is right",
+    "which counts every citizen and every coin",
+    "which brews medicine from moss",
+    "which carries messages by clockwork bird",
+    "which plays music to make the fields grow"
+  ]
 }

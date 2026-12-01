@@ -191,3 +191,121 @@ Object.assign(catalog['Sci Fi'], {
 });
 for (const [key, aliases, scene] of [['Moon', 'moon moons satellite space planet', 'moon'], ['Asteroid', 'asteroid asteroids space rock belt', 'stars'],
   ['Comet', 'comet comets space tail', 'stars'], ['Black Hole', 'black hole black holes space singularity void', 'warp']]) Object.assign(catalog['Sci Fi'][key], {aliases, scene, fixed: true});
+
+// ---------- Beastfolk and legendary creatures ----------
+// Harpies, animalkin (wolf-, cat- and rabbit-folk), merfolk, ogres and trolls are peoples, with given and family names.
+// The great beasts (griffins, hydras, basilisks…) are named like dragons: a name and a byname.
+Object.assign(catalog.Fantasy, {
+  Harpy: people('', 'Aello|Ocypete|Celaeno|Podarge|Aellopus|Thyella|Nikothoe|Skreea|Kyrra|Vashti|Zephyra|Tempra|Rhaxa|Kestra|Shrike|Talona|Gusta|Erinna|Pellira|Strixa|Corva|Ylsa',
+    'Stormfeather|Cliffshriek|Galewing|Rookclaw|Thundertalon|Ashplume|Crowcall|Windrend|Skyrend|Rainscream|Duskwing|Bonepeak|Hailstrike|Ravenhook|Squallwing|Craghollow',
+    'Harpies are the storm-winged women of Greek myth; Aello, Ocypete, Celaeno and Podarge are named in the old poems, as "storm-swift", "swift-wing", "the dark one" and "swift-foot". Their family names are the cliffs and weathers they nest in.', {genders: ['female']}),
+  Wolfkin: character('Fenric|Rook|Garrow|Ulric|Brannoc|Lupo|Hrolf|Kael|Vargas|Tyr|Rafe|Ashur|Torvin|Wulfric|Marrok|Dakar',
+    'Luna|Fenna|Runa|Skadi|Vela|Ylva|Sabine|Wren|Inga|Lyka|Raina|Tova|Kira|Asta|Nell|Brisa',
+    'Grey|Moon|Frost|Pine|Ash|Iron|Silver|Winter|Storm|Shadow|Red|Hollow', 'fang|howl|pelt|paw|mane|tail|run|track|ridge|wood', 'Wolfkin are wolf-folk: people with a wolf’s ears and tail, and a wolf’s sense of family. Ulric, Wulfric and Ylva all mean “wolf” in old Germanic tongues; their pack names come from fur, season and hunting ground.'),
+  Catkin: character('Felix|Tomas|Mikan|Sorin|Jasper|Kit|Orrin|Taro|Leo|Ash|Pip|Sable|Mio|Rasmus|Kai|Tibbs',
+    'Mina|Nala|Suki|Cleo|Luna|Mochi|Kiki|Tama|Isis|Bastet|Mei|Nyla|Saffi|Pixie|Lila|Yuki',
+    'Velvet|Whisker|Silk|Ginger|Tabby|Cream|Sun|Moon|Smoke|Amber|Pepper|Shadow', 'paw|tail|purr|step|lick|nap|pounce|claw|ear|stripe', 'Catkin are cat-folk: graceful, curious people with a cat’s ears and tail. Bastet was the Egyptian cat goddess, and Tama and Mochi are common Japanese cat names; family names come from coat, colour and favourite habits.'),
+  Bunnykin: character('Hazel|Clover|Bramble|Thistle|Fiver|Pip|Barley|Juniper|Sorrel|Dandelion|Tobin|Rowan',
+    'Daisy|Poppy|Clover|Honey|Bluebell|Primrose|Willow|Heather|Lark|Bryony|Mallow|Sage',
+    'Meadow|Burrow|Briar|Dew|Sweet|Soft|Quick|Long|Field|Clover|Moss|Tumble', 'ear|hop|foot|warren|bob|leap|tuft|nose|down|dash', 'Bunnykin are rabbit-folk: quick, watchful people with long ears, who live in warrens under the meadows. Their names come from the plants and fields of the countryside.'),
+  Merfolk: character('Nerio|Triton|Coralan|Marin|Pelagos|Kaimana|Doros|Glaukos|Brann|Ondrin|Nautilo|Ekkehard|Kai|Loch|Ronan|Thalos',
+    'Ariel|Marina|Nerissa|Coralie|Thalassa|Ondine|Pearl|Maris|Lorelei|Undina|Galatea|Amphitrite|Kailani|Sirena|Muirgen|Delphine',
+    'Coral|Pearl|Tide|Deep|Kelp|Shell|Wave|Brine|Foam|Reef|Current|Silver', 'fin|scale|song|tail|crest|fall|drift|crown|spray|gleam', 'Merfolk are the sea people of a hundred coasts: mermaids and mermen. Triton, Amphitrite and Galatea come from Greek myth, Ondine and Undina from European water-spirit tales, Muirgen from Irish legend, and Kailani is Hawaiian for “sea and sky”.'),
+  Ogre: character('Grumbold|Thog|Murg|Blunderbore|Gorrock|Haggar|Brug|Oggin|Drubb|Krom|Lunk|Grimble|Thudd|Bogg',
+    'Gretta|Hagga|Mudra|Brunhild|Groma|Ogla|Thudda|Bertha|Grizzel|Morga|Hulda|Gunna',
+    'Bone|Mud|Stone|Boulder|Gut|Club|Bog|Rock|Turnip|Mutton|Cabbage|Pudding', 'crusher|belly|fist|chomp|foot|smash|gobble|stomp|bottom|thump', 'Ogres are the hungry giants of European fairy tale; Blunderbore comes from the English tale of Jack the Giant Killer. Ogre families are named for their favourite food, or the thing they last sat on.'),
+  Troll: character('Grokk|Ulf|Torgrim|Bjarg|Skrolk|Hrungnir|Mossi|Klunk|Gnarl|Stenvar|Dolgr|Fjell|Rulle|Trondur',
+    'Grima|Bergta|Skuld|Hulda|Mossa|Trolla|Gunnvor|Stenna|Ragna|Hildur|Bjorka|Fjola',
+    'Stone|Bridge|Moss|Fell|Crag|Root|Fjord|Cave|Lichen|Granite|Peat|Bog', 'heart|back|nose|knuckle|under|beard|toe|grip|hide|lump', 'Trolls come from Scandinavian folklore, where they live in mountains and under bridges and turn to stone in sunlight. Their names lean Norse, and their family names come from the rocks and bridges they claim.'),
+  Griffin: epithets('Aquilon|Gryphara|Talonar|Skyrek|Valkyra|Aurelion|Kestrix|Hrafn|Sorrowind|Zephyrion|Brightbeak|Ostrava|Calyx|Arrakh|Saffrys',
+    'the Sun-Guard|Keeper of the Gold|of the High Eyrie|the Royal Steed|Who Watches the Pass|the Lion of the Sky|Talon of Kings|the Proud|Guardian of the Treasury|of the Seven Winds',
+    'Griffins, half eagle and half lion, guard gold in ancient Greek and Persian stories. Their names here are proud and sky-bright, with a byname for what they guard.'),
+  Chimera: epithets('Chimaera|Khimar|Vorrex|Trisgard|Malgorath|Sulphyra|Kharnag|Thrax|Brimmar|Hydrex|Gorgonath|Pyrrhax',
+    'the Three-Headed|Breath of Sulphur|of the Burning Hills|the Lion-Goat-Serpent|Bane of Heroes|the Misbegotten|Who Speaks in Three Voices|of the Smoking Pit',
+    'The Chimaera of Greek myth was a fire-breathing lion with a goat’s head on its back and a serpent for a tail, slain by Bellerophon. These chimeras are named for their many heads and their smoke.'),
+  Hydra: epithets('Lerneth|Hydrax|Polycephalos|Vassyra|Nythera|Myrrkhaal|Skolthys|Hessira|Ophyra|Gorgaleth|Thalyx|Morvassa',
+    'of the Nine Heads|Who Grows Back|the Marsh Queen|of the Poisoned Fen|the Ever-Living|Many-Throated|the Swamp Coil|Terror of Lerna',
+    'The Hydra of Lerna was a many-headed water serpent that grew two heads for every one cut off, killed by Heracles. These hydras are named for marshes, poison and their stubborn heads.'),
+  Basilisk: epithets('Basilix|Cockatrix|Ssorn|Regulon|Vharsk|Glaurung|Ixathys|Serrok|Mordrix|Zylthar|Kessrith|Vennoth',
+    'the Stone-Gaze|King of Serpents|of the Silent Halls|Whose Eye Is Death|the Crowned Worm|Lord of the Dry Wells|the Petrifier|of the Sunken Library',
+    'The basilisk, “little king” in Greek, was the king of serpents, whose look could kill or turn to stone; medieval tales crossed it with the cockatrice. Their bynames warn travellers.'),
+  'Hell Hound': epithets('Garm|Cerberus|Ashmaw|Cinderfang|Brimstone|Gorehound|Barghest|Black Shuck|Scorchjaw|Mournhowl|Emberpelt|Grimmhound|Cŵn Annwn',
+    'Gatekeeper of the Dead|of the Burning Pit|Who Follows the Damned|the Ember-Eyed|Hunter of Lost Souls|the Black Dog|of the Crossroads|Herald of Doom',
+    'Hell hounds guard the underworld across many traditions: Cerberus in Greek myth, Garm in Norse, the Cŵn Annwn of Welsh legend, and the black dogs Barghest and Black Shuck of English folklore.'),
+  Manticore: epithets('Martikhora|Mantichor|Rhaxis|Skorrath|Vexmane|Sandmaw|Tarkhul|Zhaleth|Korrinth|Venomane|Ishkar|Dunetail',
+    'the Man-Eater|of the Red Desert|Spine-Tailed|Who Speaks with a Human Voice|the Desert Lion|Scourge of Caravans|of the Burning Sands|the Smiling Death',
+    'The manticore comes from Persian lore (its name means “man-eater”), passed on by Greek writers: a red lion with a human face, three rows of teeth and a tail of poisoned spines.'),
+  Pegasus: epithets('Pegasos|Aethon|Celerix|Starmane|Cloudhoof|Zephyra|Aurora|Skyprance|Nimbus|Lumen|Silverwing|Halcyon|Astraeus',
+    'the Winged Steed|of the Morning Star|Born of the Sea-Foam|Who Carries Heroes|the Thunder-Bearer|of the Muses’ Spring|Sky-Dancer|the White Wind',
+    'Pegasus, the winged horse of Greek myth, sprang from Medusa’s blood, struck the spring of the Muses from a mountain and carried Zeus’s thunderbolts. These winged horses are named for sky, speed and light.')
+});
+Object.assign(catalog.Mythology, {
+  'Sea Serpent': epithets('Jörmungandr|Iormungand|Leviathyr|Ceto|Kelpra|Ophion|Brinecoil|Tidesnake|Hafsorm|Saltscale|Morgawr|Selma|Nessa|Mishipeshu',
+    'the World-Coil|of the Northern Waters|Who Circles the Ships|the Endless Tail|Bane of Fishermen|of the Grey Strait|the Silver Coil|Who Swallows Moons',
+    'Sea serpents swim through the tales of sailors everywhere: Jörmungandr encircles the world in Norse myth, Ceto is a Greek sea-monster goddess, Morgawr haunts the Cornish coast and Selma a Norwegian lake.'),
+  Leviathan: epithets('Leviathan|Livyatan|Tannin|Rahab|Lotan|Bahamut|Hakuja|Thalorrax|Deepking|Abyssal Throne|Great Tidebane|Old Ocean',
+    'Lord of the Deep|the Coiled Twister|Older Than the Sea|Who Makes the Deep Boil|the Unbreakable|of the Abyss|the Sea’s First Child|Who Sleeps Beneath Continents',
+    'Leviathan is the great sea monster of Hebrew scripture, kin to Lotan of Canaanite myth and Tannin and Rahab of the deep; Bahamut is the vast fish of Arabian cosmology that holds up the world.'),
+  'Giant Squid': epithets('Architeuthis|Inkmaw|Abyssa|Tentacula|Glimmerdeep|Squall|Grasping Grey|Mesonych|Lantern-Eye|Krakenkin|Coldcoil|Silt',
+    'of the Midnight Zone|Who Wrestles Whales|the Lantern-Eyed|Ten-Armed Terror|of the Black Water|the Ink Cloud|Hunter Below|the Dinner-Plate Eyes',
+    'The giant squid, Architeuthis, is real: it lives in the dark ocean, has the largest eyes of any animal, and fights sperm whales. Sailors’ legends of the kraken may well have begun with it.'),
+  Wendigo: epithets('Wendigo|Witiko|Windigo|Hollowmaw|Frostgaunt|Ribcage|Starvelight|Antlerkin|Rimehunger|Bonewind',
+    'of the Starving Winter|Who Is Never Full|the Frozen Heart|of the Deep Snow|the Hollow Hunter|Who Walks Behind You|the Ice-Gaunt|of the Long Night',
+    'The wendigo comes from the stories of Algonquian-speaking peoples, such as the Anishinaabe and Cree: a spirit of winter, hunger and greed, whose hunger grows the more it eats. It is a serious figure in those cultures, not only a monster.'),
+  Yokai: themedTitles({
+    named: ['Akaname|Kuchisake|Nurarihyon|Rokurokubi|Yuki-onna|Jorōgumo|Kasa-obake|Nopperabō|Ittan-momen|Bakeneko|Nekomata|Ubume|Sazae-oni|Hitotsume-kozō|Futakuchi-onna', 'of the Old Bathhouse|of Kyoto|of the Snow Road|Under the Bridge|of the Mountain Inn|of the Bamboo Grove|at the Crossroads|of the Lantern Festival'],
+    tengu: ['Kurama|Tarōbō|Sōjōbō|Hōkibō|Jirōbō|Sanjakubō|Akiba|Arakawa', 'the Tengu|the Mountain Tengu|the Crow Tengu|Tengu of the Cedar Peak'],
+    kappa: ['Kawatarō|Gataro|Kawako|Medochi|Suiko|Enkō', 'the Kappa|Kappa of the Millpond|Kappa of the Rice Canal|the River Imp'],
+    oni: ['Shuten-dōji|Ibaraki-dōji|Ōtake-maru|Akuro-ō|Kidōmaru|Aka-oni|Ao-oni', 'of Mount Ōe|the Red Oni|the Blue Oni|of Rashōmon Gate|King of Oni'],
+    tanuki: ['Danzaburō|Shibaemon|Kinchō|Hage-tanuki|Bunbuku', 'the Tanuki|the Teakettle Tanuki|Tanuki of Sado Island|the Shape-Changer']
+  }, 'Yokai are the spirits and monsters of Japanese folklore: tengu of the mountains, kappa of the rivers, oni of the gates, shape-changing tanuki and cats, and household things that come alive after a hundred years. Many names here are the traditional names of famous yokai.'),
+  'Chinese Creature': themedTitles({
+    shou: ['Qilin|Fenghuang|Bixie|Pixiu|Bai Ze|Tianlu|Xiezhi|Taotie|Pulao|Chiwen|Baxia', 'of the Jade Gate|of the Western Mountains|Who Guards the Treasury|of the Emperor’s Hall|of the Yellow River|of the Five Peaks|Who Judges the Wicked|of the Moon Palace'],
+    jing: ['Huli Jing|Jiangshi|Nian|Hou Yi’s Crow|Jade Rabbit|Baigujing|Shuimu|Mogwai', 'of the Silk Road|of the Old Capital|of the Lantern Night|of the Bamboo Sea|of Mount Kunlun|of the Ancestral Hall'],
+    named: ['Zhulong|Jiuying|Fei Lian|Bashe|Gudiao|Kun|Peng|Luduan|Hundun', 'the Torch Dragon|the Nine-Headed|the Wind Beast|the Elephant-Swallowing Serpent|the Horned Eagle|the Great Fish|the Great Bird|the Truth-Speaker|the Faceless']
+  }, 'Legendary creatures of Chinese myth: the qilin and fenghuang (the Chinese phoenix) that appear in times of peace, the treasure-guarding pixiu, the all-knowing Bai Ze, the hungry taotie, fox spirits (huli jing), hopping jiangshi, the New Year beast Nian, and the creatures of the Shan Hai Jing, the ancient Classic of Mountains and Seas.'),
+  'Folklore Creature': themedTitles({
+    slavic: ['Leshy|Rusalka|Domovoi|Vodyanoy|Kikimora|Baba Yaga|Zmey|Alkonost|Gamayun', 'of the Birch Forest|of the Mill Pond|Under the Stove|of the River Bend|of the Chicken-Legged Hut|of the Steppe'],
+    celtic: ['Kelpie|Selkie|Each-Uisge|Púca|Dullahan|Bean Nighe|Cù-Sìth|Fachan|Nuckelavee', 'of Loch Ness|of the Western Isles|of the Bog Road|of the Standing Stones|of the Orkney Shore|of Samhain Night'],
+    norse: ['Draugr|Nøkk|Huldra|Lindworm|Fossegrim|Myling|Mara', 'of the Barrow|of the Waterfall|of the Pine Wood|of the Frozen Fjord|of the Midnight Sun'],
+    korean: ['Gumiho|Dokkaebi|Bulgasari|Haetae|Imugi|Samjokgu', 'of the Hanok Village|of the Mountain Temple|of the Iron Market|of the Palace Gate'],
+    filipino: ['Tikbalang|Aswang|Kapre|Diwata|Manananggal|Sarimanok|Bakunawa', 'of the Balete Tree|of the Rice Terraces|of the Moonless Night|of the Mangrove Coast'],
+    african: ['Grootslang|Mokele-mbembe|Inkanyamba|Impundulu|Ninki Nanka|Abiku|Tokoloshe', 'of the Diamond Cave|of the Congo Basin|of the Waterfall Pool|of the Lightning Storm|of the Gambia River'],
+    americas: ['Ahuizotl|Cipactli|Camazotz|Tunda|Encantado|Boitatá|Curupira|Thunderbird', 'of the Lake of Mexico|of the Bat House|of the Amazon|of the Mangrove Swamp|of the High Plains']
+  }, 'Creatures from folk tales around the world: Slavic forest and water spirits, Celtic water-horses and seal-folk, Norse barrow-ghosts and waterfall players, Korean goblins and nine-tailed foxes, Filipino tree-dwellers and moon-eating serpents, African river serpents and lightning birds, and creatures from Mexican, Maya and Brazilian legend.')
+});
+catalog.Mythology['Chinese Creature'].displayName = 'Chinese Legendary Creature';
+for (const [section, key] of [['Fantasy', 'Harpy'], ['Fantasy', 'Merfolk'], ['Fantasy', 'Wolfkin'], ['Fantasy', 'Catkin'], ['Fantasy', 'Bunnykin']]) catalog[section][key].keepGiven = true;
+for (const [section, key, aliases, scene] of [
+  ['Fantasy', 'Harpy', 'harpy harpies bird woman winged storm', 'giantpass'], ['Fantasy', 'Wolfkin', 'wolfkin wolf girl wolfgirl wolf boy animalkin beastkin kemonomimi wolf folk', 'moon'],
+  ['Fantasy', 'Catkin', 'catkin cat girl catgirl cat boy animalkin beastkin kemonomimi neko cat folk', 'windowsill'], ['Fantasy', 'Bunnykin', 'bunnykin bunny girl rabbit folk animalkin beastkin hare', 'meadow'],
+  ['Fantasy', 'Merfolk', 'merfolk mermaid mermaids merman mermen sea people underwater', 'reef'], ['Fantasy', 'Ogre', 'ogre ogres giant brute', 'swamp'], ['Fantasy', 'Troll', 'troll trolls bridge troll cave troll', 'giantpass'],
+  ['Fantasy', 'Griffin', 'griffin griffins gryphon gryphons eagle lion', 'giantpass'], ['Fantasy', 'Chimera', 'chimera chimaera three headed monster', 'hellfire'], ['Fantasy', 'Hydra', 'hydra hydras many headed serpent', 'swamp'],
+  ['Fantasy', 'Basilisk', 'basilisk basilisks cockatrice serpent king', 'labyrinth'], ['Fantasy', 'Hell Hound', 'hell hound hellhound hellhounds cerberus black dog barghest', 'hellfire'],
+  ['Fantasy', 'Manticore', 'manticore manticores lion scorpion', 'oasis'], ['Fantasy', 'Pegasus', 'pegasus pegasi winged horse', 'olympus'],
+  ['Mythology', 'Sea Serpent', 'sea serpent sea serpents sea snake jormungandr loch ness', 'shipwreck'], ['Mythology', 'Leviathan', 'leviathan leviathans sea monster bahamut', 'shipwreck'],
+  ['Mythology', 'Giant Squid', 'giant squid squid colossal squid tentacles', 'shipwreck'], ['Mythology', 'Wendigo', 'wendigo windigo winter spirit', 'snow'],
+  ['Mythology', 'Yokai', 'yokai youkai japanese monster spirit tengu kappa oni tanuki', 'shrine'], ['Mythology', 'Chinese Creature', 'chinese creature qilin fenghuang pixiu jiangshi huli jing chinese myth', 'clouddragon'],
+  ['Mythology', 'Folklore Creature', 'folklore creature kelpie selkie rusalka leshy dokkaebi gumiho tikbalang folk monster', 'moor']]) Object.assign(catalog[section][key], {aliases, scene});
+
+// ---------- Towns of fantasy Japanese- and Chinese-inspired kingdoms (used by World's eastern realms too) ----------
+catalog.Town['Japanese-Inspired'] = themedTitles({
+  joined: ['Kaze|Yama|Kawa|Shiro|Kuro|Aka|Ao|Tsuki|Hoshi|Kiri|Matsu|Sakura|Fuji|Ishi|Mori|Hana|Taka|Mizu|Kita|Minami|Higashi|Nishi|Asa|Yoru|Tora|Kame|Suzu|Kumo', 'mura|machi|yama|shima|kawa|saki|hara|sato|zawa|oka|gawa|ura|bashi|dera|mine|tani', ''],
+  two: ['Kaze no|Tsuki no|Hoshi no|Yuki no|Hana no', 'Mori|Sato|Oka|Hama|Tani|Yama|Shima']
+}, 'Japanese place names are built from meaningful parts: kaze (wind), yama (mountain), kawa (river), tsuki (moon) and mori (forest), with endings like -mura (village), -machi (town), -shima (island) and -saki (cape). These are invented in that style for fantasy kingdoms.');
+catalog.Town['Chinese-Inspired'] = themedTitles({
+  joined: ['Jin|Lan|Yun|Long|Feng|Bai|Hei|Qing|Huang|Ming|An|Xi|Nan|Bei|Dong|Shan|He|Hai|Jiang|Yu|Lin|Song|Yan|Zhu|Hua|Tian|Shui|Yue', 'zhou|ling|an|yang|cheng|du|jing|kou|men|shan|ning|ping|tai|hu|guan|lou', ''],
+  two: ['Jade|Golden|Cloud|Dragon|Phoenix|Willow|Pearl|Crane|Lotus|Peach Blossom', 'Gate|Pavilion|Terrace|Bridge|Valley|Harbour|Pass|Court']
+}, 'Chinese place names join meaningful syllables: jin (gold), yun (cloud), long (dragon), shan (mountain) and hai (sea), with endings like -zhou (prefecture), -an (peace), -yang (sunny side) and -men (gate). These are invented in that style, beside poetic names like Jade Gate and Cloud Terrace.');
+for (const [key, aliases, scene, display] of [['Japanese-Inspired', 'japanese town japan village fantasy japan feudal japan samurai', 'shrine', 'Japanese-Inspired Town'], ['Chinese-Inspired', 'chinese town china village fantasy china imperial china wuxia', 'clouddragon', 'Chinese-Inspired Town']])
+  Object.assign(catalog.Town[key], {aliases, scene, displayName: display});
+
+// ---------- Inventions ----------
+// Old-world inventions are named for their maker or what drives them; modern ones like products.
+catalog.Artifact.Invention = themedTitles({
+  maker: ['Brassworth’s|Quill’s|Doctor Vance’s|Madame Orrel’s|Professor Penhallow’s|Old Tamsin’s|Kessler’s|Lady Ashgrove’s|Tinker Mott’s|Wexley’s|Master Haldane’s|Signora Bellini’s',
+    'Self-Pouring Kettle|Perpetual Lantern|Weather Engine|Thinking Loom|Pocket Thunderbox|Clockwork Courier|Singing Telescope|Dream Recorder|Rain-Calling Bell|Mechanical Gardener|Gravity Umbrella|Memory Jar|Talking Compass|Walking Chair|Automatic Scribe|Lightning Bottle'],
+  engine: ['The Aether|The Lumen|The Brass|The Tidal|The Ember|The Starlight|The Mirror|The Whisper|The Iron|The Echo|The Moonlit|The Cloud', 'Engine|Loom|Lens|Bell|Press|Furnace|Wheel|Telegraph|Mill|Clock|Harp|Glass|Orrery|Kiln'],
+  modern: ['Omni|Hyper|Nano|Quantum|Echo|Luma|Sky|Ever|Pulse|Neuro|Aero|Holo|Vita|Terra', 'phone|drive|lens|bot|link|cell|grid|pod|band|scope|wave|mesh|core|loop', '']
+}, 'Inventions are named for the people who made them (Madame Orrel’s Gravity Umbrella), for what drives them (the Aether Engine), or, in modern worlds, like products (Lumalink, Neuroband).');
+Object.assign(catalog.Artifact.Invention, {aliases: 'invention inventions gadget device machine contraption steampunk clockwork technology', scene: 'gears'});

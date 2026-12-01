@@ -103,6 +103,62 @@
   "Wyvern": {
    "file": "lists/fantasy/wyvern.json",
    "names": 224
+  },
+  "Harpy": {
+   "file": "lists/fantasy/harpy.json",
+   "names": 38
+  },
+  "Wolfkin": {
+   "file": "lists/fantasy/wolfkin.json",
+   "names": 152
+  },
+  "Catkin": {
+   "file": "lists/fantasy/catkin.json",
+   "names": 152
+  },
+  "Bunnykin": {
+   "file": "lists/fantasy/bunnykin.json",
+   "names": 144
+  },
+  "Merfolk": {
+   "file": "lists/fantasy/merfolk.json",
+   "names": 152
+  },
+  "Ogre": {
+   "file": "lists/fantasy/ogre.json",
+   "names": 146
+  },
+  "Troll": {
+   "file": "lists/fantasy/troll.json",
+   "names": 146
+  },
+  "Griffin": {
+   "file": "lists/fantasy/griffin.json",
+   "names": 150
+  },
+  "Chimera": {
+   "file": "lists/fantasy/chimera.json",
+   "names": 96
+  },
+  "Hydra": {
+   "file": "lists/fantasy/hydra.json",
+   "names": 96
+  },
+  "Basilisk": {
+   "file": "lists/fantasy/basilisk.json",
+   "names": 96
+  },
+  "Hell Hound": {
+   "file": "lists/fantasy/hell-hound.json",
+   "names": 103
+  },
+  "Manticore": {
+   "file": "lists/fantasy/manticore.json",
+   "names": 96
+  },
+  "Pegasus": {
+   "file": "lists/fantasy/pegasus.json",
+   "names": 104
   }
  },
  "Sci Fi": {
@@ -239,6 +295,34 @@
   "Eldritch Being": {
    "file": "lists/mythology/eldritch-being.json",
    "names": 224
+  },
+  "Sea Serpent": {
+   "file": "lists/mythology/sea-serpent.json",
+   "names": 112
+  },
+  "Leviathan": {
+   "file": "lists/mythology/leviathan.json",
+   "names": 96
+  },
+  "Giant Squid": {
+   "file": "lists/mythology/giant-squid.json",
+   "names": 95
+  },
+  "Wendigo": {
+   "file": "lists/mythology/wendigo.json",
+   "names": 80
+  },
+  "Yokai": {
+   "file": "lists/mythology/yokai.json",
+   "names": 222
+  },
+  "Chinese Creature": {
+   "file": "lists/mythology/chinese-creature.json",
+   "names": 217
+  },
+  "Folklore Creature": {
+   "file": "lists/mythology/folklore-creature.json",
+   "names": 270
   }
  },
  "Place": {
@@ -461,6 +545,10 @@
   "Ancient Artifact": {
    "file": "lists/artifact/ancient-artifact.json",
    "names": 151
+  },
+  "Invention": {
+   "file": "lists/artifact/invention.json",
+   "names": 556
   }
  },
  "Pet": {
@@ -577,6 +665,14 @@
   "Mountainous": {
    "file": "lists/town/mountainous.json",
    "names": 286
+  },
+  "Japanese-Inspired": {
+   "file": "lists/town/japanese-inspired.json",
+   "names": 480
+  },
+  "Chinese-Inspired": {
+   "file": "lists/town/chinese-inspired.json",
+   "names": 524
   }
  },
  "Pathogen": {

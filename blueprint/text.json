@@ -5485,7 +5485,146 @@
         }
       ]
     },
-    "byNote": "sparks.<kind>.by.<category>.<box> (and .quotes): a category's own lines, mixed in with the kind's shared ones, so taverns, faiths, governments, plagues, plants, pets and skies of different kinds read differently."
+    "byNote": "sparks.<kind>.by.<category>.<box> (and .quotes): a category's own lines, mixed in with the kind's shared ones, so taverns, faiths, governments, plagues, plants, pets and skies of different kinds read differently.",
+    "invention": {
+      "noun": "invention",
+      "emblem": "craft",
+      "roman": [
+        "I",
+        "II",
+        "III",
+        "IV",
+        "VII",
+        "X"
+      ],
+      "quotes": [
+        "It works. Nobody is quite sure why.",
+        "Patent pending, and pending, and pending.",
+        "The first one exploded. The second one is fine. Mostly.",
+        "Ahead of its time, and slightly on fire."
+      ],
+      "rows": [
+        [
+          "Invented",
+          [
+            "{num:2-90} years ago, in a workshop above a bakery",
+            "last spring, by accident",
+            "during the long winter, when everyone was bored",
+            "{num:3-40} years ago, on a bet"
+          ]
+        ],
+        [
+          "Inventor",
+          [
+            "{person}, a self-taught tinkerer",
+            "{person}, who was expelled from three academies",
+            "{person}, a royal engineer",
+            "{person}, a schoolteacher with a shed"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "does",
+          "label": "What it does",
+          "list": true,
+          "parts": [
+            [
+              "Makes tea at exactly the right moment, every time.",
+              "Translates the speech of birds, badly.",
+              "Predicts the weather three days ahead, and sulks when wrong.",
+              "Keeps a room cool in summer and warm in winter.",
+              "Records dreams and plays them back on a wall.",
+              "Finds lost things, as long as they are made of metal.",
+              "Writes letters in its owner's handwriting.",
+              "Lifts heavy loads with a single crank.",
+              "Lets two people talk across a city.",
+              "Sorts the post faster than ten clerks.",
+              "Makes plants grow twice as fast, and twice as strange.",
+              "Stops clocks for exactly one minute.",
+              "Turns seawater into drinking water.",
+              "Plays music nobody has ever heard before.",
+              "Shows the stars even on cloudy nights.",
+              "Counts the coins in a room without opening a purse.",
+              "Draws a map of anywhere it is carried.",
+              "Warns of lies with a small bell.",
+              "Cleans a house while everyone sleeps.",
+              "Remembers every face it has ever seen."
+            ]
+          ]
+        },
+        {
+          "key": "how",
+          "label": "How it works",
+          "parts": [
+            [
+              "Brass gears, a spring wound by hand, and a crystal nobody can name.",
+              "A small steam boiler and a great deal of optimism.",
+              "Lightning caught in a jar, and a very careful switch.",
+              "A lens ground from a fallen star.",
+              "Electricity, magnets and one part the inventor refuses to explain.",
+              "Clockwork, mostly, and a hamster wheel in an emergency."
+            ]
+          ]
+        },
+        {
+          "key": "side",
+          "label": "Side effects",
+          "parts": [
+            [
+              "It hums the same tune for hours afterwards.",
+              "Anyone nearby dreams of the sea.",
+              "It occasionally works backwards.",
+              "It attracts cats from miles around.",
+              "Its owner's hair stands on end for a day.",
+              "It must be thanked, politely, or it stops working."
+            ]
+          ]
+        },
+        {
+          "key": "wants",
+          "label": "Who wants it",
+          "parts": [
+            [
+              "The crown, for its armies.",
+              "A rival inventor who swears it was stolen from her.",
+              "A merchant house that wants a hundred of them by spring.",
+              "The church, which thinks it is unholy, and wants it destroyed.",
+              "A foreign spy, very politely.",
+              "A museum, for when it inevitably explodes."
+            ]
+          ]
+        },
+        {
+          "key": "story",
+          "label": "Its story",
+          "parts": [
+            [
+              "The first one was built to impress a sweetheart, and it worked.",
+              "It was banned for a year after the incident at the fair.",
+              "The inventor died before finishing it; an apprentice finished it, differently.",
+              "It was meant to do something else entirely.",
+              "Only three were ever made, and one is missing."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "The prototype is stolen the night before it is shown to the king.",
+              "It starts doing something new, all by itself.",
+              "The inventor vanishes, leaving a note: do not switch it off.",
+              "A copy turns up in a rival kingdom, with improvements.",
+              "It predicts something terrible, and nobody believes it.",
+              "Every one of them stops working at the same moment."
+            ]
+          ]
+        }
+      ]
+    }
   },
   "custom": {
     "note": "The Fable Forge's Custom tab. Whatever someone types is matched to the first kind whose keywords appear in it (earliest word wins); from is where the sheet's pieces come from; name says whether a name is made up for it (list, person) or taken from what they typed (title).",
