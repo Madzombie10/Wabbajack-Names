@@ -1,0 +1,94 @@
+[
+ {
+  "version": "1.80",
+  "date": "30 Nov 2026",
+  "title": "World, the Fable Forge tab, and new names",
+  "changes": [
+   "New: World, the third tab in the bar. It draws a whole planet on a globe you can spin, with seas, mountains and ice, divided into realms. Each realm has a name and government from the Government lists, a people, a ruler, a capital and towns, and relations with the others: allied, at war, trading or rivals. Tap a realm on the globe or in the list to see it, with lines to its friends and enemies. Pick few, some or many realms, make a new world any time, and copy it all as text. Your world is kept for next time. Zoom in (pinch, or the + and − buttons; the map holds still while you do) to see roads, sea lanes, villages, deep pine woods, snow-capped mountain ranges, each people’s own kind of capital and unique landmarks to tap. Tap a realm’s ruler, capital or towns for a little profile, and give any of them a spark for the full Fable Forge sheet. Some worlds have moons (up to three), each with its own name, colour and orbit; tap one to meet it. Worlds can be fantasy or modern (choose, or let it surprise you, and a choice made while a world is still being drawn is never lost): modern worlds are made of nations, with names like the Republic of Aldermark, presidents and prime ministers, city skylines, suburbs, highways, railways, stadiums, airports, dams and launch sites. The list of realms folds away under its heading. Some realms and nations have an island all of their own. Roads, highways, railways and village trails go through tunnels under the mountains. Coastlines and borders are smooth, and each mountain range is one great mountain, with lone peaks standing on their own. Soft clouds drift over the globe. Close up there are swamps with reeds and pools, grasslands, deserts with dunes and caves in the hills, and the biggest swamps, deserts and grasslands have names. Ruins and caves may be home to a goblin clan, a monster, outlaws or a hermit; tap one to meet them. Oceans, seas, lakes, mountain ranges and the great forests all have names; tap one for its story. Towns up in the mountains have mountain-town names. The seas have depth: bright shallows along the coasts, deep open ocean, warm tropical water, grey polar seas and sea ice, with the sun glinting off the water, and waves and foam close up.",
+   "New: the Fable Forge has its own tab. Tap any name in any list and choose Give it a spark: the Forge builds a whole sheet for it, to suit what it is. A sword gets its maker, power, price and whereabouts; a town its founding, landmarks, trouble and a local legend; a plague its first signs, cures and origin; a band its sound, big song and life on the road; and so on for every kind of name. People get a full character sheet, starting with their fable. Each box is drafted in turn, and any box can be folded away or drawn again; secrets start face down. The Forge also makes characters and scenarios from scratch (this was the Concept Blueprint), and keeps your recent sparks. The quick story is still there when you tap a name.",
+   "The Fable Forge sheet opens with only The Fable showing; tap any other heading to open it. Recent sparks (the last three) reopen right where you left them, and clear when you close the app. Scenarios have more to choose: your own world in your own words, Tense and Cosy moods, a focus (survival, mystery, politics, adventure, romance or horror), and More options for what happened, a place, who rules and anything else.",
+   "Tech and industrial companies now get modern Fable Forge stories (no more wizards in the boardroom), and a spark sheet of their own: what they make, who runs it, the culture inside, rivals and a scandal.",
+   "Wars in World are fought over real things on the border (a mountain range, a forest, a lake, a town both sides claim), old grudges, faiths and stolen treasures, and say how they are going: sieges, truces, allies sending help. Realms now have faiths, many keep a treasure (tap it to give it a spark), and friendly realms form named alliances.",
+   "New category: Alliance Names, in the Factions, with their own Fable Forge stories, from the Silver Compact to the North Sea Treaty Organisation.",
+   "New in the Fable Forge: Custom. Type any idea, a person, a place, a thing, and the Forge works out what it is and builds a whole sheet around it. Ideas set in a world (a zombie apocalypse, a cursed kingdom, a cyberpunk city) get that world too, and leaders get their own group, the people under them and rival factions. Draw the card again to re-deal the world: a zombie apocalypse is modern, but now and then comes back as a fantasy one, risen from a curse or a magic plague.",
+   "New categories: Harpy, Wolfkin, Catkin, Bunnykin, Merfolk, Ogre, Troll, Griffin, Chimera, Hydra, Basilisk, Hell Hound, Manticore and Pegasus in Fantasy; Sea Serpent, Leviathan, Giant Squid, Wendigo, Yokai, Chinese Legendary Creatures and Folklore Creatures (from Slavic, Celtic, Norse, Korean, Filipino, African and American tales) in Mythology; Japanese- and Chinese-Inspired Towns; and Inventions, each with Fable Forge stories.",
+   "New in World: fantasy Japanese- and Chinese-inspired kingdoms (shogunates and jade empires, with yokai and spirit beasts in their ruins), wolfkin, catkin, harpy, troll and ogre realms, merfolk cities beneath the sea (merfolk live only under the sea now, and fishfolk only in the water: raft and stilt towns on top of it, or warrens in the mud below), sea monsters in the oceans, and inventions that some realms have made. The map now opens full width when you zoom in, with no frame, and has a full-screen button. Mountains now follow the high ground: wherever the map shows grey rock or snow, peaks stand on it, along bends and forks instead of one straight line. Town names fit where towns stand: seaside names only on the coast (and coastal towns often take one), inland city names only away from the sea, mountain names only up high. Two new name lists: Water City (stilt towns, floating markets, canal cities) and Underwater City.",
+   "New in the Fable Forge: a padlock beside every part of a sheet. Lock the parts you like and draw the sheet again: they stay, and everything else changes. The dice beside each part still redraws just that part.",
+   "The Fable Forge remembers what it has shown you lately and picks something else, so sheets and sparks drawn one after another no longer keep saying the same things.",
+   "The Fragment Engine now also invents wholly new names in the sound of each list (new elves sound elven, new orcs orcish), about half as many again as the list has, and never a famous name from a book or game. Switch it off to see only the list’s own names.",
+   "Anything sparked from World (a town, a ruler, a faith, a treasure, an invention, a merfolk queen) arrives in the Fable Forge knowing where it stands: its realm, faith, ruler, wars, rivals, trade, alliance and inventions, in a new In this world box, and in Copy as a Kin.",
+   "World in full screen: tapping a town, ruler, landmark, sea, moon or realm opens its card over the map instead of leaving full screen (See everything opens the realm in full). The zoom buttons are round again, and World is smoother: the map is drawn lighter while it moves and sharp when it stops, and labels, mountains and trees are only redrawn when the view changes.",
+   "New: themes. In Settings, under Appearance, dark mode has four (Daedric Red, Graphite Gold, Rose Noir and Frost) and light mode three (Parchment Green, Terracotta Orange and Rose Lite), each mode remembering its own. Or choose Custom: pick a colour, slide through them, or type a hex code, and Wabbajack nudges it if it would be hard to read. A soft background glow in the theme’s colour can be switched off.",
+   "Sheets from World and from name lists now open over the page you are on, so nothing is lost: Back to World returns to the same world (still full screen if it was), and Back to Siren Names (or whichever list) to the same names. People on a sheet still get their own sheets, one over the other.",
+   "Mountains in World no longer join up with long grey bands across towns and gaps, and are quicker to draw: the shading waits until the map stops moving, and the peaks on wide high ground are spaced a little wider.",
+   "Smaller and quicker: name lists are now sent as the word pieces they are built from (the names download is less than half the size), and World’s code loads only when World is first opened.",
+   "More variety everywhere: the seven Custom worlds have three to five times as many hooks, secrets, wants, people and rivals; characters draw on twice as many lines, plus their own for each kind of life (sailors, healers, soldiers…) and each kind of character (fantasy, myth, sci-fi, heroes, casters); taverns, faiths, governments, plagues, plants, pets and skies each have their own flavour; and World has many more reasons for alliances and rivalries, things realms are known for, treasures, chronicle entries, battles and endings.",
+   "Fixed: place names starting with “The” read naturally mid-sentence, scenario titles no longer say “the the”, nobody is called “Salem Salem”, a few names filed under the wrong gender are gone, and realms are no longer called just “Communes”.",
+   "Settings has a new Appearance section that folds away, with Dark and Light inside: themes and your own colours will go there next.",
+   "New in the Fable Forge: Copy as a Kin turns a character into the four parts Kindroid asks for (backstory, key memories, response directive and an example message), each within its limit and with its own Copy button. Save to shelf keeps any sheet for next time. Tap anyone on a sheet and choose Give them a full sheet for a character of their own, linked back. Ideas set in a cyberpunk city, a space colony, a haunted town, a fantasy kingdom, the age of pirates or the Old West get that world in full: its own background, crew, rivals, secrets and story hooks. Place in World puts a character into a realm of your World.",
+   "New in World: a Chronicle of each world’s history, from its founding to today’s wars; tap a war for its own page (the sides and who backs them, why, how it is going, the battle it is remembered for and how it might end); save worlds you like and come back to them; and see who you have placed in each realm.",
+   "Fable Forge sheets now fit their world: a zombie apocalypse gets ruined skyscrapers behind it, and secrets, wants, family, daily life and story hooks to match (no letters or borrowed money at the end of the world). Tap anyone named on a sheet (crew, faction leaders, allies, rivals) for a little card about them; tap outside to close it. A ruler sent from World arrives as who they are there: their title, realm and faith, their real allies and enemies, and their wars.",
+   "What’s new keeps the latest six updates; older ones are fetched when you ask for them, and let go again when you close it. The app is a little smaller, too.",
+   "Modern worlds are more like the real one: only people live there, each nation takes after a real country (neighbours often share a part of the world), and each has its own made-up flag, a population and its own money.",
+   "In World, tap the name of whoever lives in a ruin or cave (a goblin clan, its chief, a monster or outlaws) to give them a spark. The dice on the search bar’s Surprise me now rolls like Roll 6 names.",
+   "New category: Goblin Clan Names, in the Factions, with their own Fable Forge stories (for goblins themselves, see Goblin Names).",
+   "New category: Ruin Names, in the Lands collection, with its own Fable Forge stories. Ruins also turn up across every World.",
+   "Thirty-two new categories, each with its own Fable Forge stories: a Heroes and villains tab (superheroes, villains, medieval knights); Viking, Shieldmaiden, Wyvern and Eldritch Being names; oceans, medieval kingdoms and ancient civilisations; moons, asteroids, comets and black holes.",
+   "Also new: bars, cyberpunk bars, restaurants and cyberpunk restaurants (the Inns tab is now Inns, bars and restaurants); ancient artifacts, ancient religions and cults; Synthwave and Metal bands; and three new tabs in Bits n Bobs: Sports teams, Drinks and Apocalypses.",
+   "Every category’s names now arrive the first time you open it, as Real World names already did. The app is much smaller, with room for many more categories.",
+   "The main menu now fits on one screen: the Recently opened row is gone, and the Names | Fable Forge | World bar sits at the bottom.",
+   "Smoother tabs: tapping quickly between tabs such as Fantasy and Spell casters no longer stutters.",
+   "Fixed: the Last names switch was missing the first time you opened a Real World country.",
+   "Surprise me now shows example names for Real World picks too."
+  ]
+ },
+ {
+  "version": "1.79",
+  "date": "30 Nov 2026",
+  "title": "Lighter and quicker",
+  "changes": [
+   "Wabbajack is much smaller and opens faster. Real World names, Fable Forge stories, background scenes and maps now arrive the first time you need them, so the very first time can take a moment (and needs an internet connection).",
+   "Background scenes play as recordings of the same scenes.",
+   "Fixed: tapping quickly between categories could leave a blank page with only the settings button showing."
+  ]
+ },
+ {
+  "version": "1.78",
+  "date": "29 Nov 2026",
+  "title": "Wild lands",
+  "changes": [
+   "New in Lands: names for the wild places of a world: forests, mountains, hills, valleys, canyons, rivers, lakes, seas, coasts, islands, swamps, deserts, plains, glaciers, volcanoes and caves.",
+   "The Fable Forge writes each one’s story: what it looks like, what lives there, a local legend and a warning for travellers.",
+   "A government’s ruler now shows with their title first, like Queen Igone Cuevas or First Marshal Leopoldo Sarasola."
+  ]
+ },
+ {
+  "version": "1.77",
+  "date": "29 Nov 2026",
+  "title": "Governments",
+  "changes": [
+   "New in Bits n Bobs: Governments, with ten kinds: kingdoms and empires, republics, dictatorships and juntas, theocracies, oligarchies and merchant states, communes and councils, federations and leagues, magical realms, star nations, and New & Strange.",
+   "Every nation has its type of government, from constitutional monarchies and fascist states to magocracies and hive minds, shown when you forge its story. New & Strange invents its own, like an ailurocracy (ruled by cats) or a rotating triumvirate of the Bell.",
+   "The Fable Forge writes each nation’s story (how it was founded, how power passes on, what is going wrong) with a sheet showing its type, ruler, capital and motto."
+  ]
+ },
+ {
+  "version": "1.76",
+  "date": "29 Nov 2026",
+  "title": "Grown-ups only",
+  "changes": [
+   "Every age on a character sheet is now 18 or over, including the special ones (a phoenix’s current life, an android’s build date).",
+   "A demigod who is the child of a god and a mortal shows as a Demigod on the character sheet."
+  ]
+ },
+ {
+  "version": "1.75",
+  "date": "29 Nov 2026",
+  "title": "Character sheets",
+  "changes": [
+   "Fable Forge stories for people and folk now open with a little character sheet: their age and their calling. The story always matches the calling on the sheet.",
+   "Ages suit the folk: elves live for centuries, dwarves for hundreds of years, dragons for thousands. Some have their own way of counting: vampires look young but were born long ago, a kitsune’s age goes with its tails, a phoenix counts its rebirths, and androids show when they were built.",
+   "Copy story includes the character sheet."
+  ]
+ }
+]
