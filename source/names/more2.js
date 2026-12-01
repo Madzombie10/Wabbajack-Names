@@ -327,3 +327,36 @@ catalog.City.Underwater = themedTitles({
 }, 'Cities under the sea: merfolk courts of living coral and pearl, drowned palaces of an older age, and old sea-names from Greek and Latin roots, thalassa and mare (sea), pelagos (open water). Fishfolk dig muddier homes in the silt.');
 Object.assign(catalog.City.Water, {displayName: 'Water City', aliases: 'water city floating city stilt town canal city lagoon raft town venice fishfolk merfolk lake town', scene: 'harbour'});
 Object.assign(catalog.City.Underwater, {displayName: 'Underwater City', aliases: 'underwater city sunken city undersea atlantis merfolk mermaid fishfolk coral city ocean city', scene: 'reef'});
+
+// ---------- Alien worlds: places, things, creatures and plants named in alien tongues (no English words in them) ----------
+catalog.City.Alien = themedTitles({
+  breath: ['Xan|Vel|Thra|Qir|Zo|Uth|Kae|Ry|Oss|Ix|Nhar|Pyl|Vaa|Shen|Thuu|Ery', "'tharr|'iri|oth|aal|unex|'vos|irrah|ethis|qa|zun|'Kesh|'Oom", ''],
+  tone: ['Ka|Vo|Zhi|Teq|Oru|Sae|Mekh|Ilu|Draa|Yv', 'Nesh|Vaar|Tul|Qoor|Ixa|Sheen|Rho|Umbra', '-'],
+  hum: ['Oo|Aa|Uu|Ee|Ii', 'mvaal|lothi|ssura|nnek|rrith|vvan', ''],
+  click: ['Kz|Tch|Xh|Qk|Zr|Vk', "'arrak|'ittik|'uuk|'ezzt|'okra", '']
+}, 'Alien cities, in their own tongues: sounds that humans write down with apostrophes for breaths, hyphens for changes of tone, doubled vowels for the long hums and clusters of consonants for clicks.');
+catalog.Town.Alien = themedTitles({
+  short: ['Ki|Vo|Zu|Pa|Ree|Tho|Ix|Ul|Sa|Mo|Qi|Ny|Ve|Ka|Eu|Lo', "'k|tha|ra|'n|ssa|ul|ix|po|een|'vu|mi", ''],
+  pair: ['Ul|Ek|Yo|Zi|Ra|Mo', 'ul|ek|yo|zi|ra|mo', '-'],
+  hum: ['Oo|Uu|Aa|Ee', 'm|n|l|v', '']
+}, 'Smaller alien settlements: short names, often a sound said twice or a single breath, as hard to spell as the cities but quicker to say.');
+catalog.Artifact.Alien = themedTitles({
+  relic: ['Oru|Vash|Theq|Ilu|Kzar|Myrrh|Saal|Ezo|Qel|Uvai|Nhem|Yxa|Thul|Eith', "'Tal|-Vesh|'Ommar|-Ix|'Uruun|-Sael|'Kett|-Oro|'Zhan|-Quu", ''],
+  hum: ['Aum|Eel|Ooth|Iiv|Uul', "'Tessaract|'Varn|'Sohm|'Eluu|'Krith", ''],
+  glyph: ['Xk|Zv|Qr|Tk|Vh', "'ezz|'akk|'irr|'ott", '']
+}, 'Alien artifacts keep the names their makers gave them, which humans can only spell, never translate: some are words, some are hums, and some are a single click.');
+catalog.Monster.Alien = themedTitles({
+  beast: ['Gor|Vrak|Ssil|Tharn|Kroo|Zeth|Ulg|Mox|Rhaz|Quil|Hrok|Yss|Drae|Oob|Skrel|Gnar', "'ath|'zul|ka|ix|oth|uun|arr|ezz|ith|ul|akk|ozz", ''],
+  swarm: ['Ki|Tik|Chi|Zz|Pik|Ssk|Kri|Tch', '-tikka|-zzit|tik|kree|ssik|chak', ''],
+  deep: ['Ooo|Uul|Mmor|Lhu|Vuu|Aoo|Nhol|Ghu', 'loth|mnar|ggoth|uula|vhren|thuul', '']
+}, 'Alien creatures, named by the aliens who live alongside them: hunters with growled names, swarms named for the sound of their wings, and deep things named with a long, low hum.');
+catalog.Plant.Alien = themedTitles({
+  bloom: ['Vel|Ish|Oro|Yla|Phe|Tzi|Mae|Qua|Uvi|Zae|Lio|Sae|Ny|Ee', "'vari|nthi|'lume|ossa|ihra|'quo|eel|ythe|arra|oona", ''],
+  spore: ['Pff|Ssp|Mm|Hh|Fff', 'oolu|ira|aath|uum|eeso', ''],
+  vine: ['Kha|Zii|Vuu|Thoo|Raa', 'n-Kha|n-Zii|l-Vuu|th-Raa', '']
+}, 'Alien plants: flowers and fungi named in alien tongues, some for their colours, some for the sound their spores make, and some just a word said twice.');
+Object.assign(catalog.City.Alien, {displayName: 'Alien City', aliases: 'alien city alien cities alien world alien planet hive spire extraterrestrial', scene: 'warp'});
+Object.assign(catalog.Town.Alien, {displayName: 'Alien Settlement', aliases: 'alien town alien village alien settlement outpost colony extraterrestrial', scene: 'warp'});
+Object.assign(catalog.Artifact.Alien, {displayName: 'Alien Artifact', aliases: 'alien artifact alien relic alien technology xenotech extraterrestrial', scene: 'warp'});
+Object.assign(catalog.Monster.Alien, {displayName: 'Alien Creature', aliases: 'alien creature alien beast alien monster xenomorph extraterrestrial animal', scene: 'warp'});
+Object.assign(catalog.Plant.Alien, {displayName: 'Alien Plant', aliases: 'alien plant alien flower alien fungus alien flora xenoflora extraterrestrial', scene: 'glowshrooms'});

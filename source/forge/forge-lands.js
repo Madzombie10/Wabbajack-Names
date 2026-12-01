@@ -1037,3 +1037,29 @@ A word of warning: {warn}`
     ], 2);
   };
 })();
+
+// ---- Alien things: settlements, artifacts, creatures and plants of an alien world, told without humans in them ----
+(() => {
+  const {pick} = FORGE;
+  const ALIEN = {
+    City: [['{Name} grew from a single seed-tower, and has never stopped growing; its spires hum in a chord that changes with the seasons.', '{Name} is a city of a million minds that think as one, and of tunnels that go down further than its towers go up.', '{Name} floats on the warm shallows, anchored by roots as thick as ships, and drifts a little closer to the sea every cycle.'],
+      ['Visitors are tasted, not greeted, at its gates.', 'Its streets are lit by glowing spores that follow whoever walks there.', 'Nothing in it is built; everything is grown, and some of it is still alive.', 'Its singers keep the city’s memory in one endless song.'],
+      ['Nobody has counted its people, because they do not count themselves one at a time.', 'Once a cycle the whole city falls silent for a day, and nobody will say why.', 'Its oldest tower was there before the city, and nobody knows who grew it.']],
+    Town: [['{Name} is a small settlement where the spore-fields meet the crystal flats.', '{Name} is an outpost of a few hundred shells, gathered round a warm vent.', '{Name} is a farming colony whose crops glow faintly at night.'],
+      ['Everyone there shares a single garden, and a single opinion.', 'Its people still sing the old songs, the ones the cities have forgotten.', 'Its eggs are laid in the warm mud by the vent, and guarded by everyone.'],
+      ['Travellers are welcome, if they bring news from the stars.', 'Nothing has changed there in a thousand cycles, and the settlers like it that way.']],
+    Artifact: [['{Name} fell from the sky in a ball of fire, and has been humming ever since.', '{Name} was grown, not made, in the deepest garden of a people now gone.', '{Name} is older than the planet’s oldest hive, and nobody knows what it is for.'],
+      ['It warms to the touch of some and burns the touch of others.', 'Those who hold it hear a voice counting, very slowly, down.', 'It shows the stars as they were a million cycles ago.', 'It can open any door, if it agrees with you.'],
+      ['Three wars have been fought over it, and none of the winners kept it long.', 'It is kept in a vault that was grown around it, sealed with song.', 'Whoever last carried it walked into the sea, and it washed back up alone.']],
+    Monster: [['{Name} hunts in the deep places, where the light of the moons never reaches.', '{Name} is a swarm that thinks as one creature, and is very hungry.', '{Name} drifts through the upper air like a jellyfish the size of a hill.'],
+      ['It sings before it hunts, a low note felt in the bones.', 'Its shell is harder than crystal, and the hives use cast-off pieces for armour.', 'It can taste fear on the wind from a day away.'],
+      ['The hives leave it offerings, and it mostly leaves the hives alone.', 'Nobody who has seen it up close has managed to describe it.']],
+    Plant: [['{Name} grows in rings that glow when anything walks near.', '{Name} is a fungus whose spores carry dreams from one mind to another.', '{Name} is a tall, slow flower that turns to follow the moons, not the sun.'],
+      ['Its fruit is sweet, and its roots are poisonous; the hives eat both.', 'Its spores sound like rain when they fall.', 'It flowers once every hundred cycles, and the whole planet comes to see.'],
+      ['Healers grind it for fevers; warriors chew it before battle.', 'It is said to remember everyone who has ever touched it.']]
+  };
+  FORGE.tales.alien = (ctx, section) => {
+    const set = ALIEN[section] || ALIEN.City, name = ctx.lead || ctx.mid;
+    return set.map(list => pick(list)).join(' ').replace(/\{Name\}/g, name);
+  };
+})();

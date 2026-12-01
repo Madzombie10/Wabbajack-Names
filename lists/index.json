@@ -463,6 +463,10 @@
   "Underwater": {
    "file": "lists/city/underwater.json",
    "names": 656
+  },
+  "Alien": {
+   "file": "lists/city/alien.json",
+   "names": 332
   }
  },
  "Faction": {
@@ -557,6 +561,10 @@
   "Invention": {
    "file": "lists/artifact/invention.json",
    "names": 556
+  },
+  "Alien": {
+   "file": "lists/artifact/alien.json",
+   "names": 185
   }
  },
  "Pet": {
@@ -643,6 +651,10 @@
   "Vine": {
    "file": "lists/plant/vine.json",
    "names": 128
+  },
+  "Alien": {
+   "file": "lists/plant/alien.json",
+   "names": 181
   }
  },
  "Town": {
@@ -681,6 +693,10 @@
   "Chinese-Inspired": {
    "file": "lists/town/chinese-inspired.json",
    "names": 524
+  },
+  "Alien": {
+   "file": "lists/town/alien.json",
+   "names": 228
   }
  },
  "Pathogen": {
@@ -825,6 +841,10 @@
   "Sky": {
    "file": "lists/monster/sky.json",
    "names": 144
+  },
+  "Alien": {
+   "file": "lists/monster/alien.json",
+   "names": 286
   }
  },
  "Caster": {

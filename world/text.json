@@ -2915,5 +2915,1140 @@
         "The ancient grove where every ruler of the realm is crowned."
       ]
     }
-  ]
+  ],
+  "alien": {
+    "note": "An alien world: only alien peoples, named in their own tongues. These lines take the place of the fantasy ones when the Alien age is chosen.",
+    "peoples": [
+      {
+        "label": "Hive-dwellers, many-legged and many-minded",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 2,
+        "icon": "ziggurat",
+        "realm": [
+          "The {c} Hive|Hive",
+          "The Swarm of {c}|Swarm",
+          "The {c} Brood|Brood"
+        ],
+        "rulers": [
+          "Hive Mother",
+          "Overmind",
+          "Brood Queen|Brood Queen"
+        ]
+      },
+      {
+        "label": "Crystal-born, who grow rather than age",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "obelisk",
+        "realm": [
+          "The {c} Lattice|Lattice",
+          "The Resonance of {c}|Resonance",
+          "The {c} Prism|Prism"
+        ],
+        "rulers": [
+          "First Facet",
+          "Harmonic",
+          "Prism-Speaker"
+        ]
+      },
+      {
+        "label": "Tide-singers of the shallow seas",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "coral",
+        "realm": [
+          "The {c} Chorus|Chorus",
+          "The Shoal of {c}|Shoal",
+          "The {c} Current|Current"
+        ],
+        "rulers": [
+          "High Singer",
+          "Tide-Mother|Tide-Mother",
+          "First Voice"
+        ]
+      },
+      {
+        "label": "Spore-kin, who think together underground",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "mushroom",
+        "realm": [
+          "The {c} Mycelium|Mycelium",
+          "The Bloom of {c}|Bloom",
+          "The {c} Network|Network"
+        ],
+        "rulers": [
+          "Root-Mind",
+          "Eldest Bloom",
+          "Spore-Speaker"
+        ]
+      },
+      {
+        "label": "Shell-walkers of the cold uplands",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "spire",
+        "realm": [
+          "The {c} Hegemony|Hegemony",
+          "The {c} Carapace|Carapace",
+          "The Citadel of {c}|Citadel"
+        ],
+        "rulers": [
+          "Exarch",
+          "Shell-Lord|Shell-Lady",
+          "Prime Warden"
+        ]
+      },
+      {
+        "label": "Sky-drifters, light as gas and twice as clever",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1,
+        "icon": "observatory",
+        "realm": [
+          "The {c} Concord|Concord",
+          "The Drift of {c}|Drift",
+          "The {c} Assembly|Assembly"
+        ],
+        "rulers": [
+          "Speaker of Winds",
+          "Prime Drifter",
+          "High Navigator"
+        ]
+      },
+      {
+        "label": "Machine-minded, who built themselves",
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ],
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1,
+        "icon": "tower",
+        "realm": [
+          "The {c} Directive|Directive",
+          "The {c} Array|Array",
+          "The Protocol of {c}|Protocol"
+        ],
+        "rulers": [
+          "Prime Process",
+          "Arbiter",
+          "Core Intelligence"
+        ]
+      }
+    ],
+    "known": [
+      "the tallest spire on the planet",
+      "singing crystals that can be heard across the sea",
+      "its living ships, grown not built",
+      "a hive that has never slept",
+      "spore-gardens that glow at night",
+      "its star-charts, the oldest on the planet",
+      "a law that every egg must be counted",
+      "the deepest mines on the planet",
+      "an archive of every thought ever shared",
+      "its war-beasts, bred for a thousand cycles",
+      "a sky-harbour where the drifters dock",
+      "a sea that sings at the turning of the moons",
+      "its silent monks of the inner shell",
+      "a market where memories are traded",
+      "machines that repair the land itself"
+    ],
+    "knownSites": [
+      {
+        "match": "tallest spire",
+        "icon": "spire",
+        "names": [
+          "The Great Spire of {capital}"
+        ],
+        "about": [
+          "It pierces the clouds, and hums when the wind blows."
+        ]
+      },
+      {
+        "match": "singing crystals",
+        "icon": "obelisk",
+        "names": [
+          "The Singing Crystals"
+        ],
+        "about": [
+          "A field of crystal pillars that ring like bells at dawn."
+        ]
+      },
+      {
+        "match": "living ships|sky-harbour",
+        "icon": "harbour",
+        "names": [
+          "The {realm} Ship-Gardens"
+        ],
+        "about": [
+          "Where ships are grown on great trellises, and launched when ripe."
+        ],
+        "coast": true
+      },
+      {
+        "match": "hive",
+        "icon": "ziggurat",
+        "names": [
+          "The Ever-Waking Hive"
+        ],
+        "about": [
+          "Its tunnels hum day and night; nothing inside has ever slept."
+        ]
+      },
+      {
+        "match": "spore-gardens",
+        "icon": "mushroom",
+        "names": [
+          "The Glowing Spore-Gardens"
+        ],
+        "about": [
+          "Giant fungi that light up the dark in slow blue waves."
+        ]
+      },
+      {
+        "match": "star-charts",
+        "icon": "observatory",
+        "names": [
+          "The Star-Chart Observatory"
+        ],
+        "about": [
+          "Its astronomers have been mapping the sky for ten thousand cycles."
+        ]
+      },
+      {
+        "match": "deepest mines",
+        "icon": "mine",
+        "names": [
+          "The Deep Mines of {realm}"
+        ],
+        "about": [
+          "Shafts so deep the walls are warm."
+        ]
+      },
+      {
+        "match": "archive|memories",
+        "icon": "library",
+        "names": [
+          "The Archive of Shared Thoughts"
+        ],
+        "about": [
+          "Every thought ever shared is kept here, and some are best left unread."
+        ]
+      },
+      {
+        "match": "war-beasts",
+        "icon": "fort",
+        "names": [
+          "The War-Beast Pens"
+        ],
+        "about": [
+          "Huge, armoured and very well fed."
+        ]
+      },
+      {
+        "match": "monks",
+        "icon": "temple",
+        "names": [
+          "The Inner Shell Monastery"
+        ],
+        "about": [
+          "Its monks have not spoken in a hundred cycles."
+        ]
+      },
+      {
+        "match": "machines that repair",
+        "icon": "power",
+        "names": [
+          "The Great Repair Engine"
+        ],
+        "about": [
+          "It mends rivers, hills and forests, slowly and without being asked."
+        ]
+      }
+    ],
+    "reasons": {
+      "war": [
+        "over a crystal field both claim",
+        "over breeding grounds on the border",
+        "because one hive insulted the other's queen",
+        "over the sea where both sing",
+        "over a fallen star and what was inside it"
+      ],
+      "ally": [
+        "bound by a shared song",
+        "joined by an old spore-pact",
+        "sworn together against the dark between the stars"
+      ],
+      "trade": [
+        "in crystal and spores",
+        "in star-charts and ship-seeds",
+        "in memories and metal"
+      ],
+      "rival": [
+        "over who reached the moons first",
+        "over the deep mines",
+        "over an ancient grudge nobody can translate"
+      ]
+    },
+    "relicWhere": [
+      "kept in a vault beneath {capital}",
+      "held in the mind of the {ruler}, who will not say where",
+      "grown into the walls of {capital}",
+      "orbiting the planet, out of anyone's reach",
+      "buried in the deep mines, humming"
+    ],
+    "landmarks": [
+      {
+        "icon": "rocket",
+        "names": [
+          "The Fallen Star",
+          "The Crashed Seed-Ship",
+          "The Wreck of the First Ship"
+        ],
+        "about": [
+          "It fell from the sky before memory, and it still hums.",
+          "Nobody has managed to open the last door."
+        ]
+      },
+      {
+        "icon": "obelisk",
+        "names": [
+          "The Humming Stones",
+          "The Glass Monoliths",
+          "The Listening Pillars"
+        ],
+        "about": [
+          "They sing when the moons align.",
+          "Older than every people on the planet."
+        ]
+      },
+      {
+        "icon": "mushroom",
+        "names": [
+          "The Glowing Grove",
+          "The Giant Spore-Caps"
+        ],
+        "about": [
+          "Fungi as tall as towers, glowing softly at night.",
+          "Their spores make visitors dream of other worlds."
+        ]
+      },
+      {
+        "icon": "observatory",
+        "names": [
+          "The Sky-Ear",
+          "The Signal Dish"
+        ],
+        "about": [
+          "It listens to the stars, and once, it is said, the stars answered."
+        ]
+      },
+      {
+        "icon": "ruin",
+        "names": [
+          "The Ruins of the First Ones",
+          "The Silent Hive"
+        ],
+        "about": [
+          "Built by a people who left long before anyone came.",
+          "Its walls are covered in a script nobody can read."
+        ]
+      },
+      {
+        "icon": "springs",
+        "names": [
+          "The Boiling Pools",
+          "The Steaming Vents"
+        ],
+        "about": [
+          "Warm, bright blue and slightly fizzy."
+        ]
+      }
+    ],
+    "places": {
+      "capital": [
+        "The heart of the {realm}, where every decision is made.",
+        "Its towers grow a little taller every cycle.",
+        "It never sleeps, and never stops humming."
+      ],
+      "town": [
+        "A small settlement on the road to {capital}.",
+        "A farming colony among the spore-fields.",
+        "A mining outpost where the crystal is cut."
+      ]
+    },
+    "ruler": {
+      "rise": [
+        "Was chosen by the whole hive in a single night.",
+        "Hatched from the royal egg, as foretold.",
+        "Was grown for the role, cell by cell.",
+        "Won the great singing, and the right to lead.",
+        "Took power when the old mind went quiet.",
+        "Was the only one who could hear the stars."
+      ],
+      "before": [
+        [
+          "a worker of the inner hive",
+          "a guardian of the eggs"
+        ],
+        [
+          "the royal egg"
+        ],
+        [
+          "a seed in the deep gardens"
+        ],
+        [
+          "a singer of the outer shoals",
+          "a chorus-leader"
+        ],
+        [
+          "the old mind's closest voice"
+        ],
+        [
+          "a listener at the Sky-Ear"
+        ]
+      ],
+      "style": [
+        "Rules by song, and everyone sings along.",
+        "Decides everything in one long, slow thought.",
+        "Is everywhere at once, or seems to be.",
+        "Listens to every voice, then chooses alone.",
+        "Governs by numbers, and the numbers are always right."
+      ],
+      "fear": [
+        "Fears the silence between the stars.",
+        "Dreads the day the hive stops listening.",
+        "Worries that the moons are drifting closer.",
+        "Fears the old ones will come back for what they left."
+      ]
+    },
+    "chronicle": {
+      "founded": [
+        "{realm} grew from a single seed, carried on the wind.",
+        "{realm} was founded where the first egg hatched.",
+        "{realm} began when a lone singer found an empty sea.",
+        "{realm} was built around a fallen star."
+      ],
+      "faith": [
+        "{faith} began when a mind heard a voice from the stars.",
+        "{faith} spread from hive to hive in a single cycle."
+      ],
+      "alliance": [
+        "{alliance} was sealed by sharing a single thought.",
+        "{alliance} was sung into being over a hundred cycles."
+      ],
+      "pastWar": [
+        "{realm} and {other} fought the Long Swarming; {realm} won, and still sings of it.",
+        "{other} invaded {realm} across the {feature}, and was driven back."
+      ],
+      "relic": [
+        "{relic} fell from the sky over {realm}.",
+        "{relic} was grown in the deepest garden of {realm}.",
+        "{relic} was found humming in the ruins of the first ones, in {realm}."
+      ],
+      "stolen": [
+        "{relic} was taken from {realm} by raiders from {other}.",
+        "{relic} was carried off to {other}, which says it was theirs first."
+      ],
+      "disaster": [
+        "A blight swept through {realm}'s spore-gardens; the hives went hungry.",
+        "The {feature} cracked open, and the sky was dark for a cycle.",
+        "A storm from the stars burned {realm}'s crops to glass."
+      ],
+      "warBegan": [
+        "{war} began: {agg} against {def}."
+      ],
+      "battle": [
+        "the Battle of {town}, fought in a single long night",
+        "a siege of {town} that lasted a whole cycle",
+        "the burning of the spore-fields outside {town}"
+      ],
+      "ending": [
+        "It will end when one hive runs out of warriors.",
+        "A shared thought could end it, if both minds would listen.",
+        "It will end when the moons say so."
+      ],
+      "invention": [
+        "{realm} grew {invention}, {use}."
+      ]
+    },
+    "wars": {
+      "causes": [
+        {
+          "t": "over the {feature}, which both claim",
+          "needs": "feature"
+        },
+        {
+          "t": "over the crystal under the {feature}",
+          "needs": "mountain"
+        },
+        {
+          "t": "over {town}, where both hives lay their eggs",
+          "needs": "town"
+        },
+        {
+          "t": "because a ship from {def} crashed in {agg}'s gardens"
+        },
+        {
+          "t": "over a song one side says the other stole"
+        },
+        {
+          "t": "since {def} refused to return {relic}",
+          "needs": "relic"
+        }
+      ],
+      "states": [
+        {
+          "t": "It has dragged on for {years}, and neither hive will yield"
+        },
+        {
+          "t": "The front has not moved in {years}"
+        },
+        {
+          "t": "Both sides are running short of warriors"
+        }
+      ]
+    },
+    "years": {
+      "peace": [
+        "{winner} won {war}. {loser} gave up {took}.",
+        "{war} ended after {years}: {loser} fell silent and handed over {took}."
+      ],
+      "draw": [
+        "{war} ended in an uneasy quiet after {years}; neither hive gave up anything."
+      ],
+      "war": [
+        "{a} went to war with {b}, {why}.",
+        "The swarms of {a} crossed into {b}, {why}."
+      ],
+      "ally": [
+        "{a} and {b} shared a thought, and became allies.",
+        "{a} and {b} sang together, and swore an alliance."
+      ],
+      "allianceNew": [
+        "{a} and {b} joined minds and named it {alliance}."
+      ],
+      "allianceJoin": [
+        "{a} joined {alliance}."
+      ],
+      "break": [
+        "The bond between {a} and {b} broke over a song neither would finish."
+      ],
+      "heir": [
+        "{title} {old} of {realm} went quiet, and {new} rose in their place.",
+        "{old} returned to the soil, and {new} became {title} of {realm}."
+      ],
+      "invention": [
+        "{realm} grew {invention}, {use}."
+      ],
+      "flood": [
+        "{river} rose and drowned the spore-fields of {realm}."
+      ],
+      "famine": [
+        "The gardens of {realm} withered, and the hives went hungry for a cycle.",
+        "A blight turned {realm}'s crops to dust."
+      ],
+      "faith": [
+        "{faith} spread to {realm}, and its towers began to sing."
+      ],
+      "took": [
+        "the settlement of {town}",
+        "a field of singing crystal",
+        "a strip of the border",
+        "the breeding grounds of the border"
+      ],
+      "outbreak": [
+        "A parasite, {disease}, spread through the hives of {realm}. Whole colonies sealed themselves off.",
+        "{disease} appeared in {capital}, and the gardens of {realm} were burned to stop it."
+      ],
+      "spread": [
+        "{disease} crossed from {from} into {realm}.",
+        "Swarms carried {disease} from {from} to {realm}."
+      ],
+      "pandemic": [
+        "{disease} is in {n} realms now; every hive on the planet has sealed its doors."
+      ],
+      "outbreakEnd": [
+        "{disease} burned itself out, and the hives of {realm} opened again.",
+        "{realm} found the cure for {disease} in its deepest garden."
+      ]
+    },
+    "dwellers": {
+      "lair": [
+        "{creature} has made its nest here.",
+        "{creature} lives here, and does not like visitors."
+      ]
+    },
+    "seaMonster": [
+      "{monster} lurks in these waters, and the singers go quiet when it passes.",
+      "Ships give these waters a wide berth: {monster} hunts here."
+    ]
+  },
+  "ruin": {
+    "note": "A ruined world: something ended the old world, and survivors cling on in its ruins. Each cause says which ages it can happen in, how the land is tinted, and who haunts the ruins.",
+    "causes": {
+      "pandemic": {
+        "label": "a pandemic",
+        "eras": [
+          "old",
+          "modern",
+          "alien"
+        ],
+        "tint": [
+          150,
+          150,
+          140
+        ],
+        "line": [
+          "{disease} swept the whole world {ago}; nine in ten died, and the cities emptied in a single season.",
+          "{ago}, {disease} spread faster than anyone could run; the few immune rebuilt in the ruins."
+        ],
+        "about": [
+          "Its streets are silent; doors are still marked with the sign of the sick.",
+          "Nobody has lived here since the sickness."
+        ]
+      },
+      "flares": {
+        "label": "solar flares",
+        "eras": [
+          "modern",
+          "alien"
+        ],
+        "tint": [
+          190,
+          140,
+          90
+        ],
+        "line": [
+          "{ago} the sun flared for nine days; the grids burned, the crops scorched, and the world went dark.",
+          "{ago} a storm from the sun burned the sky white, and every machine on the planet died at once."
+        ],
+        "about": [
+          "Melted glass and scorched stone, still faintly warm.",
+          "Its towers stand black and empty under a fierce sun."
+        ]
+      },
+      "zombies": {
+        "label": "the walking dead",
+        "eras": [
+          "old",
+          "modern"
+        ],
+        "tint": [
+          120,
+          135,
+          110
+        ],
+        "line": [
+          "{ago} the dead rose; within a year the living were the few.",
+          "{ago} a bite became a fever, and the fever became a hunger; the cities fell one by one."
+        ],
+        "about": [
+          "The dead still walk its streets at night.",
+          "Barricades, broken; the shamblers got in."
+        ],
+        "dwellers": {
+          "kind": "undead",
+          "line": [
+            "A horde of the walking dead shambles through it.",
+            "The dead have made it theirs; nobody goes in after dark."
+          ]
+        }
+      },
+      "curse": {
+        "label": "a curse",
+        "eras": [
+          "old"
+        ],
+        "tint": [
+          110,
+          100,
+          130
+        ],
+        "line": [
+          "{ago} a dying sorcerer cursed the world; the harvests failed, the rivers soured and the dead would not rest.",
+          "{ago} the sky turned violet and stayed that way; nothing has grown right since."
+        ],
+        "about": [
+          "Thorns have swallowed it, and the thorns whisper.",
+          "Its people turned to stone where they stood."
+        ],
+        "dwellers": {
+          "kind": "monster",
+          "line": [
+            "Wraiths drift through its empty halls.",
+            "Something born of the curse nests in its ruins."
+          ]
+        }
+      },
+      "asteroid": {
+        "label": "an asteroid",
+        "eras": [
+          "old",
+          "modern",
+          "alien"
+        ],
+        "tint": [
+          140,
+          125,
+          110
+        ],
+        "line": [
+          "{ago} a star fell from the sky; the land burned, the sky went dark for three years, and the world starved.",
+          "{ago} an asteroid struck the world; the winter that followed lasted a generation."
+        ],
+        "about": [
+          "Half buried in ash, and still in the shadow of the crater's rim.",
+          "Flattened by the blast that came after the fire."
+        ],
+        "crater": true
+      },
+      "invasion": {
+        "label": "an alien invasion",
+        "eras": [
+          "modern",
+          "old",
+          "alien"
+        ],
+        "tint": [
+          120,
+          140,
+          150
+        ],
+        "line": [
+          "{ago} the ships came out of the sky; the armies of the world lasted a month.",
+          "{ago} they came from the stars, took what they wanted, and left the rest in ruins."
+        ],
+        "about": [
+          "Black glass towers of the invaders still stand among the old streets.",
+          "Burned out by the invaders' beams; nothing has moved here since."
+        ],
+        "dwellers": {
+          "kind": "monster",
+          "line": [
+            "Invader drones still patrol its streets.",
+            "The invaders left something behind, and it is still awake."
+          ]
+        }
+      },
+      "nuclear": {
+        "label": "a nuclear war",
+        "eras": [
+          "modern"
+        ],
+        "tint": [
+          150,
+          150,
+          120
+        ],
+        "line": [
+          "{ago} the bombs fell in a single afternoon; the long winter that followed killed more than the fire.",
+          "{ago} the great war ended the only way it could, and the world was left to the survivors."
+        ],
+        "about": [
+          "The air still clicks on the counters; scavengers go in quickly and come out quicker.",
+          "Craters where the city centre was; shadows burned onto the walls."
+        ],
+        "dwellers": {
+          "kind": "outlaws",
+          "line": [
+            "Scavenger gangs pick through its ruins.",
+            "Raiders hold it, and charge a toll to pass."
+          ]
+        }
+      },
+      "machines": {
+        "label": "a machine uprising",
+        "eras": [
+          "modern"
+        ],
+        "tint": [
+          130,
+          135,
+          145
+        ],
+        "line": [
+          "{ago} the machines woke, and decided they no longer needed us.",
+          "{ago} the networks turned on their makers in a single night."
+        ],
+        "about": [
+          "Its factories still run, building things for no one.",
+          "Drones circle overhead, waiting."
+        ],
+        "dwellers": {
+          "kind": "monster",
+          "line": [
+            "Machines still guard it, for reasons of their own.",
+            "A rogue factory here builds drones that never stop hunting."
+          ]
+        }
+      },
+      "ice": {
+        "label": "the long winter",
+        "eras": [
+          "old",
+          "alien"
+        ],
+        "tint": [
+          205,
+          215,
+          225
+        ],
+        "line": [
+          "{ago} the winter came and did not end; ice crept down from the poles, and the world froze.",
+          "{ago} the sun dimmed, the seas froze, and the world grew white and silent."
+        ],
+        "about": [
+          "Buried in snow up to its rooftops.",
+          "Frozen solid, its people still at their tables."
+        ]
+      }
+    },
+    "realm": [
+      "The Remnant of {short}",
+      "The {short} Enclave",
+      "The Last of {short}",
+      "Free {short}",
+      "The {short} Survivors"
+    ],
+    "rulers": [
+      "Warlord|Warlord",
+      "Elder|Elder",
+      "Speaker|Speaker",
+      "Last King|Last Queen",
+      "Keeper|Keeper",
+      "Captain|Captain"
+    ],
+    "town": [
+      "Survivors cling on here behind high walls.",
+      "One of the few places where people still live.",
+      "A settlement built from the bones of the old world."
+    ],
+    "chronicle": [
+      "The Fall: {line}",
+      "After the Fall, the survivors of {realm} gathered behind new walls."
+    ]
+  },
+  "featureFolk": {
+    "note": "Who lives in a forest, mountain range, swamp or desert: [section, list, kind] by land type and age; the lines by kind.",
+    "who": {
+      "old": {
+        "forest": [
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ],
+          [
+            "Monster",
+            "Forest",
+            "monster"
+          ],
+          [
+            "Fantasy",
+            "Werewolf",
+            "werewolf"
+          ],
+          [
+            "Mythology",
+            "Folklore Creature",
+            "monster"
+          ],
+          [
+            "Fantasy",
+            "Ent",
+            "legend"
+          ]
+        ],
+        "mountain": [
+          [
+            "Fantasy",
+            "Giant",
+            "giant"
+          ],
+          [
+            "Fantasy",
+            "Troll",
+            "troll"
+          ],
+          [
+            "Fantasy",
+            "Wyvern",
+            "legend"
+          ],
+          [
+            "Monster",
+            "Mountain",
+            "monster"
+          ],
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ],
+          [
+            "Fantasy",
+            "Dragon",
+            "dragon"
+          ]
+        ],
+        "swamp": [
+          [
+            "Fantasy",
+            "Witch",
+            "witch"
+          ],
+          [
+            "Monster",
+            "Swamp",
+            "monster"
+          ],
+          [
+            "Fantasy",
+            "Hydra",
+            "legend"
+          ],
+          [
+            "Fantasy",
+            "Witch",
+            "witch"
+          ]
+        ],
+        "desert": [
+          [
+            "Monster",
+            "Desert",
+            "monster"
+          ],
+          [
+            "Fantasy",
+            "Manticore",
+            "legend"
+          ],
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ]
+        ]
+      },
+      "modern": {
+        "forest": [
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ],
+          [
+            "Monster",
+            "Forest",
+            "cryptid"
+          ]
+        ],
+        "mountain": [
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ],
+          [
+            "Monster",
+            "Mountain",
+            "cryptid"
+          ]
+        ],
+        "swamp": [
+          [
+            "Monster",
+            "Swamp",
+            "cryptid"
+          ]
+        ],
+        "desert": [
+          [
+            "Faction",
+            "Rebel",
+            "bandits"
+          ]
+        ]
+      },
+      "alien": {
+        "forest": [
+          [
+            "Monster",
+            "Alien",
+            "alien"
+          ]
+        ],
+        "mountain": [
+          [
+            "Monster",
+            "Alien",
+            "alien"
+          ]
+        ],
+        "swamp": [
+          [
+            "Monster",
+            "Alien",
+            "alien"
+          ]
+        ],
+        "desert": [
+          [
+            "Monster",
+            "Alien",
+            "alien"
+          ]
+        ]
+      }
+    },
+    "lines": {
+      "bandits": [
+        "{who} hide out here, and rob anyone who passes.",
+        "Travellers pay {who} to pass, or do not pass at all.",
+        "{who} rule these paths; even soldiers go round."
+      ],
+      "monster": [
+        "{who} lives deep inside; few who go looking come back.",
+        "Locals leave offerings at the edge for {who}, and do not go further.",
+        "On still nights, {who} can be heard moving through it."
+      ],
+      "werewolf": [
+        "A werewolf, {who}, hunts here when the moon is full.",
+        "Woodcutters bar their doors at the full moon: {who} hunts these woods."
+      ],
+      "legend": [
+        "{who} is said to live at its heart, and few have seen it and lived.",
+        "{who} nests here; its shadow passes over the villages at dusk."
+      ],
+      "giant": [
+        "The giant {who} lives up here, and throws rocks at anyone who climbs too high.",
+        "{who}, a giant, sleeps under the highest peak; the mountain shakes when he snores."
+      ],
+      "troll": [
+        "The troll {who} guards the only pass, and charges a toll in riddles.",
+        "{who}, a troll, lives in the caves of the high passes."
+      ],
+      "dragon": [
+        "The dragon {who} lairs among the peaks; the villages below pay it in gold.",
+        "Smoke rises from the highest peak: the dragon {who} is home."
+      ],
+      "witch": [
+        "{who}, a witch, lives in a hut on stilts at its heart, and grants wishes at a price.",
+        "Ask {who}, the swamp witch, for a cure, and be ready to pay with something you love.",
+        "The witch {who} and her familiars keep the swamp; lanterns that float over the water are hers."
+      ],
+      "cryptid": [
+        "Locals swear {who} lives out here; nobody has ever got a clear photo.",
+        "Hikers report {who} every summer, and the tourist shops sell the T-shirts."
+      ],
+      "alien": [
+        "{who} hunts here, and the hives keep well away.",
+        "{who} nests here, and its calls carry for miles."
+      ]
+    },
+    "bandits": [
+      "The Red Hand",
+      "The Crows",
+      "The Hollow Knives",
+      "The Grey Hoods",
+      "The Black Wolves",
+      "The Merry Few",
+      "The Broken Arrows",
+      "The Cutpurse Company",
+      "The Ravens of the Pass",
+      "The Thornbacks",
+      "The Night Riders",
+      "The Lost Sons",
+      "The Ash Hoods",
+      "The Wolfshead Band",
+      "The Silent Twelve",
+      "The Rope Dancers",
+      "The Lantern Thieves",
+      "The Mud Kings"
+    ],
+    "modernBandits": [
+      "The Ridge Runners",
+      "The Pine Rats",
+      "The Canyon Boys",
+      "The Backroad Crew",
+      "The Hollow Gang",
+      "The Night Haulers",
+      "The Dust Devils"
+    ]
+  }
 }
