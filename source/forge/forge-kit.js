@@ -6,7 +6,8 @@
 //   {once|long ago|in the old days}   a choice made on the spot
 // Within one story, a list never gives the same phrase twice while it has others left.
 const FORGE = (() => {
-  const pick = list => list[Math.floor(Math.random() * list.length)];
+  // The Fable Forge's memory of lines shown lately (blueprint.js), so stories drawn one after another vary.
+  const pick = list => typeof window !== 'undefined' && window.freshPick ? window.freshPick(list) : list[Math.floor(Math.random() * list.length)];
   const chance = p => Math.random() < p;
   const shuffle = list => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const cap = s => s.replace(/^([“"'(]?)(\p{L})/u, (m, q, c) => q + c.toUpperCase());

@@ -23,7 +23,7 @@ function combine(left, right, joiner) {
   return [...new Set(words(left).flatMap(a => words(right).filter(b => !repeats(a, b)).map(b => a + joiner + b)))];
 }
 function character(male, female, roots, endings, note) {
-  return {male:words(male), female:words(female), last:combine(roots,endings,''), note};
+  return {male:words(male), female:words(female), last:combine(roots,endings,''), lastParts:{left:words(roots), right:words(endings), joiner:''}, note};
 }
 function titles(left, right, joiner, note) {
   return {titles:combine(left,right,joiner), parts:{left:words(left), right:words(right), joiner}, note};
