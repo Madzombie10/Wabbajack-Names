@@ -254,15 +254,15 @@ Object.assign(catalog.Mythology, {
     'The wendigo comes from the stories of Algonquian-speaking peoples, such as the Anishinaabe and Cree: a spirit of winter, hunger and greed, whose hunger grows the more it eats. It is a serious figure in those cultures, not only a monster.'),
   Yokai: themedTitles({
     named: ['Akaname|Kuchisake|Nurarihyon|Rokurokubi|Yuki-onna|Jorōgumo|Kasa-obake|Nopperabō|Ittan-momen|Bakeneko|Nekomata|Ubume|Sazae-oni|Hitotsume-kozō|Futakuchi-onna', 'of the Old Bathhouse|of Kyoto|of the Snow Road|Under the Bridge|of the Mountain Inn|of the Bamboo Grove|at the Crossroads|of the Lantern Festival'],
-    tengu: ['Kurama|Tarōbō|Sōjōbō|Hōkibō|Jirōbō|Sanjakubō|Akiba|Arakawa', 'the Tengu|the Mountain Tengu|the Crow Tengu|Tengu of the Cedar Peak'],
-    kappa: ['Kawatarō|Gataro|Kawako|Medochi|Suiko|Enkō', 'the Kappa|Kappa of the Millpond|Kappa of the Rice Canal|the River Imp'],
-    oni: ['Shuten-dōji|Ibaraki-dōji|Ōtake-maru|Akuro-ō|Kidōmaru|Aka-oni|Ao-oni', 'of Mount Ōe|the Red Oni|the Blue Oni|of Rashōmon Gate|King of Oni'],
-    tanuki: ['Danzaburō|Shibaemon|Kinchō|Hage-tanuki|Bunbuku', 'the Tanuki|the Teakettle Tanuki|Tanuki of Sado Island|the Shape-Changer']
+    tengu: ['Kurama|Tarōbō|Sōjōbō|Hōkibō|Jirōbō|Sanjakubō|Akiba|Arakawa', 'the Tengu|the Mountain Tengu|the Crow Tengu|Tengu of the Cedar Peak', ', '],
+    kappa: ['Kawatarō|Gataro|Kawako|Medochi|Suiko|Enkō', 'the Kappa|Kappa of the Millpond|Kappa of the Rice Canal|the River Imp', ', '],
+    oni: ['Shuten-dōji|Ibaraki-dōji|Ōtake-maru|Akuro-ō|Kidōmaru', 'Oni of Mount Ōe|the Red Oni|the Blue Oni|Oni of Rashōmon Gate|King of Oni', ', '],
+    tanuki: ['Danzaburō|Shibaemon|Kinchō|Hage-tanuki|Bunbuku', 'the Tanuki|the Teakettle Tanuki|Tanuki of Sado Island|the Shape-Changer', ', ']
   }, 'Yokai are the spirits and monsters of Japanese folklore: tengu of the mountains, kappa of the rivers, oni of the gates, shape-changing tanuki and cats, and household things that come alive after a hundred years. Many names here are the traditional names of famous yokai.'),
   'Chinese Creature': themedTitles({
-    shou: ['Qilin|Fenghuang|Bixie|Pixiu|Bai Ze|Tianlu|Xiezhi|Taotie|Pulao|Chiwen|Baxia', 'of the Jade Gate|of the Western Mountains|Who Guards the Treasury|of the Emperor’s Hall|of the Yellow River|of the Five Peaks|Who Judges the Wicked|of the Moon Palace'],
-    jing: ['Huli Jing|Jiangshi|Nian|Hou Yi’s Crow|Jade Rabbit|Baigujing|Shuimu|Mogwai', 'of the Silk Road|of the Old Capital|of the Lantern Night|of the Bamboo Sea|of Mount Kunlun|of the Ancestral Hall'],
-    named: ['Zhulong|Jiuying|Fei Lian|Bashe|Gudiao|Kun|Peng|Luduan|Hundun', 'the Torch Dragon|the Nine-Headed|the Wind Beast|the Elephant-Swallowing Serpent|the Horned Eagle|the Great Fish|the Great Bird|the Truth-Speaker|the Faceless']
+    shou: ['Qilin|Fenghuang|Bixie|Pixiu|Bai Ze|Tianlu|Xiezhi|Taotie|Pulao|Chiwen|Baxia', 'of the Jade Gate|of the Western Mountains|Who Guards the Treasury|of the Emperor’s Hall|of the Yellow River|of the Five Peaks|Who Judges the Wicked|of the Moon Palace', ', '],
+    jing: ['Huli Jing|Jiangshi|Nian|Hou Yi’s Crow|Jade Rabbit|Baigujing|Shuimu|Mogwai', 'of the Silk Road|of the Old Capital|of the Lantern Night|of the Bamboo Sea|of Mount Kunlun|of the Ancestral Hall', ', '],
+    named: ['Zhulong|Jiuying|Fei Lian|Bashe|Gudiao|Kun|Peng|Luduan|Hundun', 'the Ancient|of the Kunlun Peaks|of the Eastern Sea|of the Thousand Clouds|the Unbowed|from the Classic of Mountains and Seas', ', ']
   }, 'Legendary creatures of Chinese myth: the qilin and fenghuang (the Chinese phoenix) that appear in times of peace, the treasure-guarding pixiu, the all-knowing Bai Ze, the hungry taotie, fox spirits (huli jing), hopping jiangshi, the New Year beast Nian, and the creatures of the Shan Hai Jing, the ancient Classic of Mountains and Seas.'),
   'Folklore Creature': themedTitles({
     slavic: ['Leshy|Rusalka|Domovoi|Vodyanoy|Kikimora|Baba Yaga|Zmey|Alkonost|Gamayun', 'of the Birch Forest|of the Mill Pond|Under the Stove|of the River Bend|of the Chicken-Legged Hut|of the Steppe'],
@@ -275,7 +275,9 @@ Object.assign(catalog.Mythology, {
   }, 'Creatures from folk tales around the world: Slavic forest and water spirits, Celtic water-horses and seal-folk, Norse barrow-ghosts and waterfall players, Korean goblins and nine-tailed foxes, Filipino tree-dwellers and moon-eating serpents, African river serpents and lightning birds, and creatures from Mexican, Maya and Brazilian legend.')
 });
 catalog.Mythology['Chinese Creature'].displayName = 'Chinese Legendary Creature';
-for (const [section, key] of [['Fantasy', 'Harpy'], ['Fantasy', 'Merfolk'], ['Fantasy', 'Wolfkin'], ['Fantasy', 'Catkin'], ['Fantasy', 'Bunnykin']]) catalog[section][key].keepGiven = true;
+// Real names from folklore are never blended into new ones.
+for (const key of ['Yokai', 'Chinese Creature', 'Folklore Creature']) catalog.Mythology[key].fixed = true;
+for (const [section, key] of [['Fantasy', 'Harpy'], ['Fantasy', 'Merfolk'], ['Fantasy', 'Wolfkin'], ['Fantasy', 'Catkin'], ['Fantasy', 'Bunnykin'], ['Fantasy', 'Ogre'], ['Fantasy', 'Troll']]) catalog[section][key].keepGiven = true;
 for (const [section, key, aliases, scene] of [
   ['Fantasy', 'Harpy', 'harpy harpies bird woman winged storm', 'giantpass'], ['Fantasy', 'Wolfkin', 'wolfkin wolf girl wolfgirl wolf boy animalkin beastkin kemonomimi wolf folk', 'moon'],
   ['Fantasy', 'Catkin', 'catkin cat girl catgirl cat boy animalkin beastkin kemonomimi neko cat folk', 'windowsill'], ['Fantasy', 'Bunnykin', 'bunnykin bunny girl rabbit folk animalkin beastkin hare', 'meadow'],

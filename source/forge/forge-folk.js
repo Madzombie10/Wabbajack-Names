@@ -303,8 +303,8 @@ from a village of round doors and carrot fields`,
 soft and quick, with a white tuft of a tail
 small and bright-eyed, ready to run`},
     Merfolk: {role: `a merfolk pearl-diver
-a mermaid singer of the coral court
-a merman guard of the sunken gate
+a singer of the coral court
+a guard of the sunken gate
 a merfolk healer who knows every sea-herb
 a merfolk scholar of the drowned libraries`, home: `from a coral city beneath the waves
 of the kelp forests off the western coast
@@ -433,26 +433,25 @@ far beyond the last trapper's cabin`,
       look: `gaunt and frost-white, impossibly tall
 hollow-eyed and antlered, its ribs showing through grey skin
 a shape in the snow that is always just behind you`},
-    Yokai: {creature: true, role: `a yokai
-a mountain tengu
-a mischievous kappa of the river
-an oni of the city gate
-a shape-changing tanuki`, home: `in a mountain shrine where the cedars grow tall
-in the river by the old mill
-in an abandoned house at the edge of the town`,
+    Yokai: {creature: true, role: `a yokai of the old tales
+a mischievous spirit
+a spirit who keeps old grudges
+a shape-changer
+a spirit who is kinder than its stories`, home: `in a mountain shrine where the cedars grow tall
+in an abandoned house at the edge of the town
+beneath the old stone bridge outside the castle town`,
       look: `small and strange, with a face that changes in lantern-light
-red-faced and long-nosed, with wings like a crow
-horned and grinning, carrying an iron club`},
-    'Chinese Creature': {creature: true, role: `a qilin
-a fenghuang
-a guardian pixiu
-a fox spirit
-a spirit beast from the old classics`, home: `on the slopes of the holy mountain
+half-seen at the edge of a lantern's glow
+exactly as the old scrolls paint it, and somehow worse`},
+    'Chinese Creature': {creature: true, role: `a spirit beast from the old classics
+a guardian of the emperor's palace
+a creature of good omen
+a wild spirit of the mountains`, home: `on the slopes of the holy mountain
 in the gardens of the jade palace
 beside a river that flows from the stars`,
-      look: `scaled and antlered, with a mane like a cloud
-five-coloured and shining, with a voice like music
-fierce and golden-winged, guarding a treasure`},
+      look: `shining and many-coloured, exactly as the old paintings show
+fierce and proud, with eyes like polished jade
+strange beyond describing, which is why the scrolls disagree`},
     'Folklore Creature': {creature: true, role: `a creature of old folk tales
 a water-horse
 a forest spirit

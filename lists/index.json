@@ -314,11 +314,11 @@
   },
   "Yokai": {
    "file": "lists/mythology/yokai.json",
-   "names": 222
+   "names": 218
   },
   "Chinese Creature": {
    "file": "lists/mythology/chinese-creature.json",
-   "names": 217
+   "names": 190
   },
   "Folklore Creature": {
    "file": "lists/mythology/folklore-creature.json",
