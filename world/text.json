@@ -331,7 +331,29 @@
     "its lighthouses, one for every lost ship",
     "a crown that is passed by riddle",
     "its iron roads and smoking forges",
-    "an old curse that everyone politely ignores"
+    "an old curse that everyone politely ignores",
+    "a bridge built by giants, or so they say",
+    "its wine, which is better than its manners",
+    "a royal family with more scandals than castles",
+    "the loudest festival on the continent",
+    "a forest where the trees are older than the kingdom",
+    "its monks, who brew and pray in equal measure",
+    "knights who have never lost a tourney at home",
+    "a harbour full of foreign ships and foreign spies",
+    "its salt mines, older than the kingdom itself",
+    "a famous school of swordsmanship",
+    "its blue-glazed pottery, sold across the world",
+    "the coldest winters and the warmest welcomes",
+    "a cathedral that has been under construction for three centuries",
+    "an army of mercenaries for hire",
+    "horses bred for war, and sold to both sides",
+    "a law that every traveller must be fed",
+    "its dragons, or the bones of them",
+    "a court of poets who settle disputes in verse",
+    "the tallest lighthouse ever built",
+    "a market that never closes",
+    "a queen who reads every petition herself",
+    "a sacred grove where kings are crowned"
   ],
   "reasons": {
     "war": [
@@ -350,7 +372,18 @@
       "since they fought side by side",
       "by a treaty signed on a battlefield",
       "because their rulers are cousins",
-      "by an oath neither dares break"
+      "by an oath neither dares break",
+      "by a shared hatred of the same old empire",
+      "since a prince of one married a princess of the other, happily for once",
+      "because neither can feed itself without the other's grain",
+      "by a pact sealed with an exchange of swords",
+      "since their armies broke a siege together",
+      "bound by the same faith and the same saints",
+      "because their merchants are already one guild in all but name",
+      "since one sheltered the other's royal family through a civil war",
+      "by a treaty written in both their languages, and argued over in both",
+      "because they share a river, and have agreed to share it peacefully",
+      "sworn on the bones of a saint they both claim"
     ],
     "trade": [
       "in grain and iron",
@@ -368,7 +401,17 @@
       "in everything, from wool to war-horses",
       "over an old insult",
       "for the title of oldest realm",
-      "over who builds the taller towers"
+      "over who builds the taller towers",
+      "over whose bards sing the better songs",
+      "over a border stone that keeps moving at night",
+      "for the hand of the same foreign princess",
+      "over which of them owns the best horses",
+      "over the right to host the great summer fair",
+      "since one stole the other's master builder",
+      "over an insult at a royal wedding a century ago",
+      "for the favour of the same powerful church",
+      "over who first discovered the islands between them",
+      "over a fishing ground, and the fish"
     ]
   },
   "ruler": {
@@ -727,7 +770,30 @@
       "green energy, wind farms on every hill",
       "a border wall that nobody can agree on",
       "its pop stars, adored across the world",
-      "a capital that never stops building skyscrapers"
+      "a capital that never stops building skyscrapers",
+      "a famous chocolate factory, and its tours",
+      "the fastest internet in the world",
+      "a tax system nobody understands, including its ministers",
+      "its anime and comics, loved everywhere",
+      "a coastline of empty white beaches",
+      "its bureaucracy, the slowest in the world",
+      "a famous orchestra that tours every continent",
+      "the world's biggest film festival",
+      "its national football team, which always nearly wins",
+      "a central square full of pigeons and protesters",
+      "an old royal family that no longer rules but still opens shopping centres",
+      "its vineyards, now owned by tech billionaires",
+      "an underground railway that runs all night",
+      "a nuclear power plant everyone argues about",
+      "fashion houses copied the world over",
+      "its long-running soap opera, watched by half the world",
+      "winter sports and very expensive ski resorts",
+      "a national dish that every visitor must try",
+      "an annual carnival that shuts the capital for a week",
+      "its ancient ruins, and the tourists who climb on them",
+      "a stock exchange that never sleeps",
+      "a strict but famously beautiful postal service",
+      "the world's oldest university"
     ],
     "reasons": {
       "war": [
@@ -742,7 +808,17 @@
         "through a defence treaty signed decades ago",
         "as founding members of the same trade bloc",
         "since they rebuilt each other after the last war",
-        "by a shared currency and very close banks"
+        "by a shared currency and very close banks",
+        "through a mutual defence pact",
+        "by a shared language and an open border",
+        "since one rescued the other in an earthquake",
+        "as partners in the same space programme",
+        "through intelligence they quietly share",
+        "by a free trade agreement nobody reads but everyone uses",
+        "since their leaders went to university together",
+        "through a joint army stationed on the border",
+        "by a pipeline both depend on",
+        "as co-hosts of the last world games"
       ],
       "trade": [
         "in microchips and grain",
@@ -756,7 +832,17 @@
         "in the space race",
         "over who hosts the next world games",
         "in everything, from banks to football",
-        "for the biggest economy in the region"
+        "for the biggest economy in the region",
+        "over who has the tallest skyscraper",
+        "over a disputed island and its oil",
+        "in a trade war over steel",
+        "over the right to a shared river's water",
+        "for tourists, investment and football players",
+        "in an arms race neither can afford",
+        "over who invented a famous dish",
+        "over a contested election result next door",
+        "in a bitter rivalry between their capitals' football clubs",
+        "for the same seat on the world council"
       ]
     },
     "ruler": {
@@ -1163,7 +1249,15 @@
       "lent to a museum abroad, and never quite returned",
       "paraded through {capital} once a year",
       "the subject of a very long legal fight",
-      "kept in the parliament building, behind bulletproof glass"
+      "kept in the parliament building, behind bulletproof glass",
+      "kept in a bank vault under the capital, with three keys held by three ministers",
+      "on loan to a museum in a rival nation, which keeps finding reasons to keep it",
+      "in a glass case at the national library, gathering fingerprints",
+      "in the president's office, where it is used as a paperweight",
+      "stolen once, from a train, and recovered from a pawn shop",
+      "in storage, waiting for a museum that is still being built",
+      "shown once a year at the national day parade",
+      "in a private collection, whose owner refuses to say whose"
     ],
     "chronicle": {
       "founded": [
@@ -1179,11 +1273,22 @@
       ],
       "faith": [
         "The {faith} was founded by a radio preacher.",
-        "The {faith} split over whether to allow television, and never quite healed."
+        "The {faith} split over whether to allow television, and never quite healed.",
+        "The {faith} opened its first temple in the capital, to protests outside.",
+        "A televangelist of the {faith} was arrested for fraud, and the faith grew anyway.",
+        "The {faith} held the largest gathering in the country's history.",
+        "The {faith} split over whether women could be priests, and reunited over football.",
+        "A pilgrimage of the {faith} closed the borders for a week.",
+        "The leader of the {faith} met the president, and the photograph went everywhere.",
+        "The {faith} bought a television channel."
       ],
       "alliance": [
         "{alliance} was founded at a summit nobody expected to succeed.",
-        "{alliance} was signed after a long night of talks in a neutral capital."
+        "{alliance} was signed after a long night of talks in a neutral capital.",
+        "{alliance} began as a coal and steel agreement.",
+        "{alliance} was formed during a war, and outlasted it.",
+        "{alliance} was founded by six countries at a summit nobody expected to succeed.",
+        "{alliance} was signed on a ship in neutral waters."
       ],
       "pastWar": [
         "{realm} and {other} fought a short border war; the ceasefire line is still disputed.",
@@ -1192,16 +1297,23 @@
       ],
       "relic": [
         "{relic} was dug up by builders in {realm}, and moved to a museum.",
-        "{relic} was bought at auction by the state of {realm}."
+        "{relic} was bought at auction by the state of {realm}.",
+        "{relic} was found in an attic in {realm}, and sold for a fortune.",
+        "{relic} was returned to {realm} after decades in a foreign museum."
       ],
       "stolen": [
-        "{relic} was taken from {realm} by {other} soldiers, and never returned."
+        "{relic} was taken from {realm} by {other} soldiers, and never returned.",
+        "{relic} vanished from {realm}'s museum, and turned up in a collection in {other}."
       ],
       "disaster": [
         "A financial crash wiped out half the savings in {realm}.",
         "An earthquake levelled the old town of {realm}'s capital.",
         "A pandemic closed the borders of {realm} for two years.",
-        "A nuclear plant in {realm} came very close to disaster, and everyone still argues about how close."
+        "A nuclear plant in {realm} came very close to disaster, and everyone still argues about how close.",
+        "A tsunami swept the coast of {realm}.",
+        "A stock market crash in {realm} spread to the whole world.",
+        "A dam failed above a city in {realm}.",
+        "Wildfires burned a third of {realm}'s forests."
       ],
       "warBegan": [
         "{war} began: {agg} against {def}."
@@ -1210,13 +1322,25 @@
         "the shelling of {town}, which went on for months",
         "the fight for the bridges at {town}",
         "a drone war over the {feature}",
-        "the siege of {town}, broken by a convoy in the night"
+        "the siege of {town}, broken by a convoy in the night",
+        "a tank battle across the {feature}",
+        "the evacuation of {town} under fire",
+        "a cyber attack that turned off every light in {town}",
+        "a ceasefire broken within the hour at {town}",
+        "the fight for the airport outside {town}",
+        "a naval blockade that starved {town} for a winter"
       ],
       "ending": [
         "Talks in a neutral capital may end it, if both sides can stop shooting long enough.",
         "It will end when the money runs out, and it is running out.",
         "It will end the day {ally} stops sending weapons.",
-        "Nobody expects it to end soon."
+        "Nobody expects it to end soon.",
+        "A world summit is being planned to end it.",
+        "It will end when the oil runs out, or the money does.",
+        "An election on either side could end it overnight.",
+        "A peace prize is waiting for whoever ends it.",
+        "It may end the way it started: with a phone call.",
+        "It will end in a stalemate both sides call victory."
       ]
     }
   },
@@ -1519,7 +1643,12 @@
     "guarded day and night by an order of knights in {capital}",
     "shown to the people once a year, on the longest day",
     "said to be a fake; the real one is hidden",
-    "hidden by the royal family, and nobody outside it has seen it in years"
+    "hidden by the royal family, and nobody outside it has seen it in years",
+    "buried with the founder, under the throne room",
+    "kept by a family of hermits on a mountain top",
+    "sealed in a vault that opens only for a true heir",
+    "hanging in the great hall, where nobody dares touch it",
+    "carried by the queen's champion, wherever she rides"
   ],
   "chronicle": {
     "note": "A world's history, oldest first. Slots: {realm} {other} {faith} {alliance} {relic} {war} {feature} {town} {ruler}. A line is used only when its slots can be filled.",
@@ -1538,11 +1667,21 @@
     "faith": [
       "The {faith} was founded by a wandering preacher.",
       "The {faith} split in two over the colour of a holy flame, and healed the rift a century later.",
-      "Pilgrims built the first temple of the {faith}."
+      "Pilgrims built the first temple of the {faith}.",
+      "A prophet walked out of the desert and founded the {faith}.",
+      "The {faith} was declared heresy, and then, fifty years later, the faith of the land.",
+      "The great temple of the {faith} burned, and was rebuilt in a single year.",
+      "Monks of the {faith} copied every book in the realm to save them from a fire.",
+      "A child-saint of the {faith} was found, crowned and lost within a single summer.",
+      "The {faith} sent its first missionaries across the sea."
     ],
     "alliance": [
       "{alliance} was sealed by a marriage and a hostage on each side.",
-      "{alliance} was signed in a tent between two armies."
+      "{alliance} was signed in a tent between two armies.",
+      "{alliance} was formed after both kings were ambushed on the same day.",
+      "{alliance} was sworn at a wedding that nearly ended in war.",
+      "{alliance} began as a pact against pirates, and grew from there.",
+      "{alliance} was signed under an oak that still stands on the border."
     ],
     "pastWar": [
       "{realm} and {other} fought the Hundred Days War; {realm} won, and has never let anyone forget it.",
@@ -1551,16 +1690,25 @@
     ],
     "relic": [
       "{relic} was found in a farmer's field in {realm}.",
-      "{relic} was forged for the first ruler of {realm}."
+      "{relic} was forged for the first ruler of {realm}.",
+      "{relic} was won in a game of riddles with a dragon, for {realm}.",
+      "{relic} was raised from a shipwreck off the coast of {realm}.",
+      "{relic} was gifted to {realm} by a dying queen."
     ],
     "stolen": [
-      "{relic} was stolen from {realm} and carried off to {other}."
+      "{relic} was stolen from {realm} and carried off to {other}.",
+      "{relic} was taken from {realm} by raiders from {other}, who say it was theirs first.",
+      "Thieves from {other} took {relic} from {realm} during a coronation."
     ],
     "disaster": [
       "A great plague swept through {realm}; one in three died.",
       "The {feature} erupted in fire and ash, and the harvests failed for three years.",
       "A flood drowned the low towns of {realm}.",
-      "A comet hung over {realm} for a month, and nobody slept."
+      "A comet hung over {realm} for a month, and nobody slept.",
+      "A dragon burned the capital of {realm}, and was never seen again.",
+      "A hard winter froze the rivers of {realm} for a whole year.",
+      "A famine drove half of {realm} to the coast.",
+      "An earthquake split the old road through {realm} in two."
     ],
     "warBegan": [
       "{war} began: {agg} against {def}."
@@ -1569,13 +1717,25 @@
       "the Battle of {town}, fought in a single bloody afternoon",
       "a siege of {town} that lasted all winter",
       "a night battle in the {feature} that both sides claim to have won",
-      "a cavalry charge across the {feature} that is already in songs"
+      "a cavalry charge across the {feature} that is already in songs",
+      "the Battle of the Burning Bridge at {town}",
+      "a duel of champions outside {town} that settled nothing",
+      "the long retreat through the {feature} in the snow",
+      "the drowning of an army crossing the {feature}",
+      "a siege of {town} broken by a single gate left open",
+      "a battle fought in fog so thick both sides lost"
     ],
     "ending": [
       "It will end when one side runs out of soldiers, or of money.",
       "A royal marriage could end it, if anyone dared suggest it.",
       "It will end the day {ally} stops sending help.",
-      "Nobody alive expects to see it end."
+      "Nobody alive expects to see it end.",
+      "It may end when one king dies, if his heir is wiser.",
+      "A plague may end it before any army does.",
+      "It will end with a treaty nobody will read.",
+      "It will end when the harvest fails, and both sides go home to eat.",
+      "A tourney between champions has been proposed, and refused twice.",
+      "The church has offered to judge it, and both sides fear its judgement."
     ]
   }
 }
