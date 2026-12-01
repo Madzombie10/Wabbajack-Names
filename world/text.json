@@ -1620,6 +1620,25 @@
         "the town of {town}",
         "the border region",
         "a disputed strip of land"
+      ],
+      "outbreak": [
+        "A new virus, {disease}, was found in {realm}. Within weeks there were field hospitals on the edge of {capital}.",
+        "Doctors in {capital} identified {disease}, and {realm} closed its schools and borders.",
+        "{disease} broke out in {realm}; the government set up quarantine centres and a research lab overnight."
+      ],
+      "spread": [
+        "{disease} spread from {from} to {realm}, despite the border checks.",
+        "Cases of {disease} were confirmed in {realm}, carried in by travellers from {from}.",
+        "{realm} reported its first cases of {disease}, traced to a flight from {from}."
+      ],
+      "pandemic": [
+        "With {disease} in {n} nations, it has been declared a pandemic.",
+        "{disease} is now a pandemic: {n} nations are fighting it at once."
+      ],
+      "outbreakEnd": [
+        "{disease} is over: a vaccine made in {realm} brought it to an end.",
+        "The last field hospital fighting {disease} in {realm} closed its doors.",
+        "{realm} declared {disease} beaten, and the quarantine centres were emptied."
       ]
     },
     "dwellers": {
@@ -1637,7 +1656,42 @@
         "{cult} hold candlelit gatherings here at the full moon.",
         "Locals say {cult} use it for something they will not talk about."
       ]
-    }
+    },
+    "outbreakSites": [
+      {
+        "icon": "clinic",
+        "names": [
+          "{capital} Field Hospital",
+          "{town} Emergency Hospital"
+        ],
+        "about": [
+          "Built in a week when {disease} arrived, and still smells of new paint.",
+          "Its tents and wards have room for a thousand patients, and needed every bed."
+        ]
+      },
+      {
+        "icon": "tent",
+        "names": [
+          "{town} Quarantine Centre",
+          "The {capital} Isolation Camp"
+        ],
+        "about": [
+          "Rows of white tents, a fence and a great deal of very bored people.",
+          "Everyone arriving from abroad spent two weeks here while {disease} lasted."
+        ]
+      },
+      {
+        "icon": "lab",
+        "names": [
+          "The {realm} Virus Research Institute",
+          "{capital} Vaccine Laboratory"
+        ],
+        "about": [
+          "Where scientists worked day and night on a cure for {disease}.",
+          "Its scientists found the weakness in {disease}, and are very proud of it."
+        ]
+      }
+    ]
   },
   "icons": {
     "castle": {
@@ -1811,6 +1865,27 @@
       "r": "M2 9l5-4 5 4zM12 8l5-4 5 4z",
       "k": "M4 14h1.4v7H4zM8.6 14H10v7H8.6zM14 13h1.4v8H14zM18.6 13H20v8h-1.4zM6 10h2v2H6zM16 9h2v2h-2z",
       "s": "M1.5 19.5c2-1.5 3-1.5 5 0s3 1.5 5 0 3-1.5 5 0 3 1.5 5 0"
+    },
+    "clinic": {
+      "b": "M3 22V9h18v13z",
+      "bc": "#eef0f2",
+      "r": "M10.5 11h3v3h3v3h-3v3h-3v-3h-3v-3h3z",
+      "rc": "#d33a3a",
+      "k": "M2 9h20v1.6H2z"
+    },
+    "lab": {
+      "b": "M4 22V12h16v10z",
+      "bc": "#e3e8ee",
+      "r": "M3 12l9-6 9 6z",
+      "rc": "#8fa0b3",
+      "k": "M10.5 22v-4.5L8.5 15h7l-2 2.5V22z"
+    },
+    "tent": {
+      "b": "M2 22 12 6l10 16z",
+      "bc": "#f1f2f4",
+      "r": "M11 9h2v3h3v2h-3v3h-2v-3H8v-2h3z",
+      "rc": "#d33a3a",
+      "k": "M10 22l2-5 2 5z"
     }
   },
   "caves": {
@@ -2265,6 +2340,25 @@
         "The town hall is flattened; the giant sleeps where the market was.",
         "Whole houses lie on their sides, as if kicked."
       ]
-    }
+    },
+    "outbreak": [
+      "A sickness nobody had seen before, {disease}, broke out in {realm}. The sick were shut in their houses and the healers ran out of herbs.",
+      "{disease} came to {realm} on a merchant ship, and the bells rang for weeks.",
+      "{disease} appeared in {capital}. The gates of {realm} were closed, and the markets stood empty."
+    ],
+    "spread": [
+      "{disease} crossed the border from {from} into {realm}.",
+      "Travellers carried {disease} out of {from}; now {realm} has it too.",
+      "Despite closed gates, {disease} reached {realm} from {from}."
+    ],
+    "pandemic": [
+      "{disease} is in {n} realms now. People everywhere call it the Great Dying, and nobody travels who does not have to.",
+      "With {disease} raging in {n} realms at once, the whole world holds its breath."
+    ],
+    "outbreakEnd": [
+      "{disease} burned itself out at last. {realm} counts its dead and rings the bells again.",
+      "The last case of {disease} recovered in {realm}, and the gates were opened.",
+      "{disease} faded away as strangely as it came; healers in {realm} still argue about why."
+    ]
   }
 }
