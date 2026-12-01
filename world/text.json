@@ -1557,6 +1557,22 @@
         "the border region",
         "a disputed strip of land"
       ]
+    },
+    "dwellers": {
+      "outlaws": [
+        "A gang uses it as a hideout: {band}.",
+        "{band} meet here after dark, and the police know it.",
+        "{band} have painted their sign on every wall here."
+      ],
+      "hermit": [
+        "A squatter lives here: {person}, who would rather be left alone.",
+        "{person} has lived in a tent here for years and gives tours to anyone who asks."
+      ],
+      "cult": [
+        "A cult meets here at night: {cult}.",
+        "{cult} hold candlelit gatherings here at the full moon.",
+        "Locals say {cult} use it for something they will not talk about."
+      ]
     }
   },
   "icons": {
@@ -1767,6 +1783,12 @@
       "The shrine here belongs to {monster} now; travellers bow as they pass.",
       "{monster} haunts these ruins on moonless nights, and is said to grant one wish to the polite.",
       "Lanterns still burn here every night, lit by {monster}, though nobody has lived here for a century."
+    ],
+    "lair": [
+      "{creature} has made its lair here.",
+      "{creature} lives here, and does not welcome visitors.",
+      "Bones litter the way in: {creature} lives here.",
+      "Nobody goes near any more. {creature} sleeps inside, on a bed of everything it has taken."
     ]
   },
   "wars": {
@@ -2138,6 +2160,47 @@
       "the village of {town}",
       "a strip of borderland",
       "a wide stretch of the borderlands"
-    ]
+    ],
+    "ravage": {
+      "dragon": [
+        "{creature} came down on {town} in fire. Nothing is left of it but blackened stone, and the dragon has made its lair in the ruins.",
+        "{town} in {realm} burned in a single night. {creature} sleeps now on what is left of it.",
+        "The bells of {town} rang too late: {creature} burned it to the ground and nests in its ruins."
+      ],
+      "giant": [
+        "{creature} walked down out of the hills and stamped {town} flat. The giant lives in its ruins now, and {realm} dares not go near.",
+        "{town} is gone: {creature} tore down its walls and roofs and has made a home of the wreckage.",
+        "{creature} wanted {town} for itself. The people of {realm} fled, and the giant sleeps among the broken houses."
+      ],
+      "troll": [
+        "{creature} came out of the dark and drove every soul from {town}. The troll keeps the ruins now.",
+        "Nobody lives in {town} any more: {creature} smashed it apart and squats in what is left."
+      ],
+      "cyclops": [
+        "{creature} hurled boulders at {town} until nothing stood. The cyclops has made the ruins its home.",
+        "{town} in {realm} was crushed by {creature}, who now lives among its fallen stones."
+      ]
+    },
+    "lair": [
+      "{creature} drove {old} out of {site} and made it a lair.",
+      "{site} has a new master: {creature}, who chased {old} out.",
+      "{creature} has claimed {site}. {old} fled and did not come back."
+    ],
+    "lairEmpty": [
+      "{creature} has made {site} its lair. The roads near it are empty now.",
+      "{creature} has settled in {site}, and travellers go the long way round."
+    ],
+    "ruinAbout": {
+      "dragon": [
+        "Only scorched stones are left of the town.",
+        "The streets are black glass where the fire was hottest.",
+        "Smoke still rises from the cellars on cold mornings."
+      ],
+      "giant": [
+        "Broken roofs and toppled walls, and footprints the size of carts.",
+        "The town hall is flattened; the giant sleeps where the market was.",
+        "Whole houses lie on their sides, as if kicked."
+      ]
+    }
   }
 }
