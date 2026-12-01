@@ -455,6 +455,14 @@
   "Ancient Greek": {
    "file": "lists/city/ancient-greek.json",
    "names": 200
+  },
+  "Water": {
+   "file": "lists/city/water.json",
+   "names": 576
+  },
+  "Underwater": {
+   "file": "lists/city/underwater.json",
+   "names": 656
   }
  },
  "Faction": {

@@ -158,24 +158,6 @@
       "icon": "ziggurat"
     },
     {
-      "label": "Merfolk",
-      "names": [
-        "Fantasy",
-        "Merfolk"
-      ],
-      "city": [
-        "City",
-        "Coastal"
-      ],
-      "town": [
-        "Town",
-        "Coastal"
-      ],
-      "weight": 1,
-      "coast": true,
-      "icon": "coral"
-    },
-    {
       "label": "Fae",
       "names": [
         "Fantasy",
@@ -1684,6 +1666,12 @@
       "b": "M9 22v-4h6v4zM8 16v-3h8v3zM9 11V8h6v3z",
       "r": "M4 18h16l-3-2H7zM5 13h14l-3-2H8zM6 8h12l-3-2.5H9zM11.5 5.5V2.5h1v3z",
       "k": "M11 22v-2.5h2V22z"
+    },
+    "stilts": {
+      "b": "M3 14V9h8v5zM13 13V8h8v5z",
+      "r": "M2 9l5-4 5 4zM12 8l5-4 5 4z",
+      "k": "M4 14h1.4v7H4zM8.6 14H10v7H8.6zM14 13h1.4v8H14zM18.6 13H20v8h-1.4zM6 10h2v2H6zM16 9h2v2h-2z",
+      "s": "M1.5 19.5c2-1.5 3-1.5 5 0s3 1.5 5 0 3-1.5 5 0 3 1.5 5 0"
     }
   },
   "caves": {
@@ -1936,7 +1924,7 @@
     "Charts mark the deep water here with a warning and a drawing of {monster}."
   ],
   "merCity": {
-    "note": "Merfolk cities under the sea, in fantasy worlds. {root} is a sea-name; a merfolk king or queen rules each.",
+    "note": "Merfolk live only under the sea: these are their cities, in fantasy worlds. {root} is a sea-name; a merfolk king or queen rules each.",
     "names": [
       "The Coral Court of {root}",
       "The Sunken City of {root}",
@@ -1996,5 +1984,36 @@
     "which brews medicine from moss",
     "which carries messages by clockwork bird",
     "which plays music to make the fields grow"
-  ]
+  ],
+  "fishCity": {
+    "note": "Fishfolk live only in the water: raft and stilt towns on top of it, or warrens in the mud beneath. {ruler} is a fishfolk name with a title.",
+    "rulers": [
+      "Chief|Chief",
+      "Elder Gulper|Elder Gulper",
+      "Spawn-King|Spawn-Mother",
+      "Big Fin|Big Fin",
+      "Tide-Speaker|Tide-Speaker",
+      "Bubble-Lord|Bubble-Lady"
+    ],
+    "float": [
+      "Its huts stand on stilts over the shallows, joined by rope bridges that sway in the swell.",
+      "Hundreds of rafts lashed together make one town, and it drifts a little further along the coast each year.",
+      "Its market sells anything that floats, and plenty that has sunk.",
+      "The whole town can be untied and rowed away in a night, and has been, twice.",
+      "Nets hang from every roof, and the smell reaches ships a mile off.",
+      "Its lanterns float out on the water at dusk, so the fish know the way home."
+    ],
+    "under": [
+      "A warren of tunnels dug into the silt of the seabed, lit by glowing weed.",
+      "Its burrows are cut into an old shipwreck, and the fishfolk sleep in the cargo hold.",
+      "The mud here is warm from a vent below, and the fishfolk raise their spawn in it.",
+      "Its doors are clam shells, and they snap shut at the first sign of a net."
+    ],
+    "line": [
+      "Ruled by {ruler}, who can hold a grudge longer than a breath.",
+      "Ruled by {ruler}, who trades fish for knives with the harbour towns, and steals the knives back.",
+      "Ruled by {ruler}, who croaks the law out loud every morning, and changes it every evening.",
+      "Ruled by {ruler}, who is very old, very large and very wet."
+    ]
+  }
 }

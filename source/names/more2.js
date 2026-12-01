@@ -311,3 +311,19 @@ catalog.Artifact.Invention = themedTitles({
   modern: ['Omni|Hyper|Nano|Quantum|Echo|Luma|Sky|Ever|Pulse|Neuro|Aero|Holo|Vita|Terra', 'phone|drive|lens|bot|link|cell|grid|pod|band|scope|wave|mesh|core|loop', '']
 }, 'Inventions are named for the people who made them (Madame Orrel’s Gravity Umbrella), for what drives them (the Aether Engine), or, in modern worlds, like products (Lumalink, Neuroband).');
 Object.assign(catalog.Artifact.Invention, {aliases: 'invention inventions gadget device machine contraption steampunk clockwork technology', scene: 'gears'});
+
+// ---------- Cities on and under the water (merfolk, fishfolk, lake and lagoon peoples) ----------
+catalog.City.Water = themedTitles({
+  stilts: ['Reed|Heron|Lantern|Mist|Willow|Lily|Rain|Eel|Lotus|Frog|Silt|Mangrove|Pike|Carp|Dragonfly|Bog|Otter|Rush|Kingfisher|Moss', 'stilts|float|raft|pier|wharf|mere|landing|deck|jetty|lagoon|piles|moorings', ''],
+  floating: ['The Floating|The Drifting|The Anchored|The Lantern-Lit|The Hundred-Bridge|The Tide-Borne|The Rope-Bound|The Lily-Pad', 'Market|City|Isles|Rafts|Docks|Gardens|Halls|Quarter|Bazaar'],
+  canal: ['Vel|Mur|Cal|Lid|Mar|Ven|Tor|Ser|Aqu|Riv|Lag|Can|Brin|Ost', 'ezza|ano|etto|issa|ona|ella|ago|ina|uria|essa|ale|ora', ''],
+  gill: ['Bubble|Gill|Fin|Scale|Spawn|Ripple|Splash|Puddle|Glub|Mudskip|Tadpole|Bladder', 'pool|float|raft|pond|marsh|weir|lock|wallow', '']
+}, 'Cities built on the water: villages on stilts over a marsh, markets of boats lashed together, and canal cities in the Venetian style, where the streets are water. Fishfolk build crowded raft towns with names like Bubblepond.');
+catalog.City.Underwater = themedTitles({
+  coral: ['Coral|Pearl|Kelp|Shell|Abyss|Tide|Nacre|Brine|Current|Anemone|Urchin|Conch|Trench|Glow|Sapphire|Moonshell|Starfish|Seaglass', 'spire|deep|hold|hollow|throne|court|reach|vault|crown|reef|grotto|halls|gate|dome', ''],
+  sunken: ['The Sunken|The Drowned|The Glowing|The Coral|The Pearl|The Silent|The Shimmering|The Bubble|The Abyssal|The Kelp', 'Palace|Court|Spires|Halls|Gardens|Throne|Citadel|Dome|Cathedral|Labyrinth'],
+  sea: ['Thal|Ner|Mar|Pel|Aby|Und|Ond|Cor|Lum|Aqu|Ocea|Sel|Nauti|Hali', 'assa|eris|ina|agia|ssia|ara|aris|ella|ora|enne|ys|oth|on|ea', ''],
+  murk: ['Murk|Gill|Silt|Ooze|Barnacle|Mud|Bog|Slime|Glub|Bladder|Sludge|Weed', 'pit|grot|warren|deeps|sump|hole|bottom|burrow|hollow', '']
+}, 'Cities under the sea: merfolk courts of living coral and pearl, drowned palaces of an older age, and old sea-names from Greek and Latin roots, thalassa and mare (sea), pelagos (open water). Fishfolk dig muddier homes in the silt.');
+Object.assign(catalog.City.Water, {displayName: 'Water City', aliases: 'water city floating city stilt town canal city lagoon raft town venice fishfolk merfolk lake town', scene: 'harbour'});
+Object.assign(catalog.City.Underwater, {displayName: 'Underwater City', aliases: 'underwater city sunken city undersea atlantis merfolk mermaid fishfolk coral city ocean city', scene: 'reef'});
