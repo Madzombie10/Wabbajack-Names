@@ -4,6 +4,10 @@
   "date": "30 Nov 2026",
   "title": "World, the Fable Forge tab, and new names",
   "changes": [
+   "A new bar at the bottom of every page: Index (Names, Fable Forge and World Workshop, as a book’s tabs that slide out from the side), Cover, and Back. The back buttons at the top of pages are gone for now.",
+   "Fixed: in a ruined world, a realm with no towns left showed an empty Towns row.",
+   "The Fable Forge’s country menu groups countries the same way as the Real World tabs (Afghanistan and Pakistan in the Middle East; Armenia, Azerbaijan and Georgia in Asia).",
+   "A little smaller again: World’s and the Fable Forge’s looks now arrive with them the first time they open.",
    "New in Settings: Battery saver. For a low battery or an older phone: backgrounds hold still, World and the World Workshop stop moving on their own (they still fly, turn and zoom when you ask), and blur effects are off.",
    "Share a world: tap Share world under any world to copy its code (like WAB-FT8-K3X9QZ). Anyone can paste it into Have a world code? on the World Workshop and build exactly the same world, years passed and all. Copy world includes the code too.",
    "Towns, villages, landmarks and moons in World are easier to tap with a finger.",

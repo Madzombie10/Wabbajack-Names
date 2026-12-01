@@ -1,0 +1,88 @@
+/* Styles for the Fable Forge, fetched when it is first opened (ensureStyle, in lazy.js). Moved here from the app by tools/split-part-css.js. */
+.bp-intro{margin:0 0 16px;color:var(--sub)}
+.bp-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;margin-bottom:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.bp-modes button{min-height:44px;border:0;border-radius:9px;background:none;color:var(--sub);font:500 1rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-modes button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink);font-weight:700}
+.bp-panel{display:flex;flex-direction:column;gap:14px;padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.bp-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bp-hint{margin:12px 0;text-align:center;color:var(--sub);font-size:.85rem}
+.bp-draw:disabled{opacity:.6;cursor:progress}
+.bp-change{margin-bottom:14px;background:color-mix(in srgb,var(--surface) 82%,transparent)}
+.bp-hero{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.bp-tarot{position:relative;flex:none;width:112px;height:170px;box-sizing:border-box;padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;border:1.5px solid var(--accent);border-radius:12px;background:linear-gradient(var(--surface2),var(--surface));box-shadow:0 12px 30px #0008;transform:rotate(-4deg);color:var(--text);font:inherit;cursor:pointer}
+.bp-tarot::before{content:"";position:absolute;inset:6px;border:1px solid var(--line);border-radius:8px;pointer-events:none}
+html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
+.bp-roman{font-size:.65rem;letter-spacing:.15em;color:var(--sub)}
+.bp-emblem{color:var(--accent);line-height:0}
+.bp-tarot-name{font:.85rem/1.15 "Baskervville",Georgia,serif}
+.bp-who{display:flex;flex-direction:column;gap:7px;min-width:0}
+#bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:anywhere;text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
+.bp-facts{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.bp-facts span{padding:3px 10px;border:1px solid var(--line);border-radius:12px;color:var(--sub);background:color-mix(in srgb,var(--bg) 70%,transparent);font-size:.82rem}
+.bp-quote{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub);text-shadow:0 0 8px var(--bg),0 0 3px var(--bg)}
+.bp-sheet{display:flex;flex-direction:column;gap:2px;padding:14px 16px 16px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent);margin-bottom:12px}
+.bp-rows{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:0 0 4px;padding-bottom:10px;border-bottom:1px dashed var(--line);font-size:.9rem}
+.bp-rows dt{color:var(--sub)}
+.bp-rows dd{margin:0}
+.bp-box{display:grid;grid-template-columns:1fr auto;align-items:start;column-gap:10px;padding:8px 0 10px;border-bottom:1px solid var(--line2)}
+.bp-box-head{margin:0;font:inherit}
+.bp-toggle{display:flex;align-items:center;gap:6px;width:100%;min-height:36px;padding:0;border:0;background:none;color:var(--accent);font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:left;cursor:pointer}
+.bp-chev{flex:none;color:var(--sub);transition:transform .2s}
+.bp-toggle[aria-expanded="false"] .bp-chev{transform:rotate(-90deg)}
+.bp-redraw{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:9px;background:none;color:var(--sub);cursor:pointer}
+.bp-redraw:disabled{opacity:.35;cursor:default}
+.bp-tools{display:flex;gap:6px}
+.bp-lock{width:36px;height:36px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:9px;background:none;color:var(--sub);cursor:pointer;opacity:.6}
+.bp-lock[aria-pressed="true"]{opacity:1;color:var(--accent);border-color:var(--accent)}
+.bp-locked .bp-box-body{box-shadow:inset 3px 0 0 var(--accent);padding-left:10px}
+.bp-box-body{grid-column:1/-1;display:flex;flex-direction:column;gap:6px}
+.bp-line{margin:0;font:1rem/1.45 "Baskervville",Georgia,serif}
+.bp-lead{font:700 .78rem "DM Sans",system-ui,sans-serif;letter-spacing:.06em;color:var(--sub);text-transform:uppercase}
+.bp-hooks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.92rem;line-height:1.45}
+.bp-hooks li::before{content:"✥ ";color:var(--accent)}
+.bp-loading{display:flex;align-items:center;gap:10px;min-height:28px;color:var(--sub);font-size:.85rem}
+.bp-facedown{min-height:42px;border:1px solid var(--line);border-radius:8px;background:repeating-linear-gradient(45deg,var(--surface) 0 6px,var(--surface2) 6px 12px);color:var(--sub);font:.85rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-secret-text{display:flex;flex-direction:column;gap:6px}
+.bp-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#bpShuffle{border:1px solid var(--line);background:var(--surface);color:var(--text)}
+#bpCopy{width:auto;font-weight:700}
+.bp-hooks li{margin:0;padding:0;border:0;min-height:0;background:none;box-shadow:none;font:.92rem/1.45 "DM Sans",system-ui,sans-serif;color:var(--text)}
+html[data-theme="light"] #bpTitle,html[data-theme="light"] .bp-quote{text-shadow:0 0 10px var(--l-bg,#f7f3e9),0 0 4px var(--l-bg,#f7f3e9)}
+html[data-theme="light"] .bp-facts span{background:#f7f3e9cc}
+.bp-recent{margin-top:18px}
+.bp-recent-h{margin:0 0 4px;font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+#bpRecentList{margin:0;padding:0;list-style:none}
+#bpRecentList li{margin:0;padding:0;border:0;border-bottom:1px solid var(--line2);min-height:0;background:none}
+.bp-recent-row{display:flex;flex-direction:column;align-items:flex-start;gap:1px;width:100%;min-height:48px;padding:7px 0 7px 24px;border:0;background:none;color:var(--text);text-align:left;cursor:pointer;position:relative}
+.bp-recent-row::before{content:"✦";position:absolute;left:2px;top:10px;color:#e0a82e}
+.bp-recent-name{font:1rem "Baskervville",Georgia,serif}
+.bp-recent-kind{font-size:.78rem;color:var(--sub)}
+.bp-box[data-state="loading"] .bp-toggle[aria-expanded="false"]::after{content:"";width:12px;height:12px;margin-left:4px;box-sizing:border-box;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:bpSpin .8s linear infinite}
+html[data-motion="reduce"] .bp-box[data-state="loading"] .bp-toggle[aria-expanded="false"]::after{animation:none}
+.bp-more{border-top:1px dashed var(--line);padding-top:10px}
+.bp-more summary{min-height:40px;display:flex;align-items:center;gap:8px;color:var(--text);font:600 .92rem "DM Sans",system-ui,sans-serif;cursor:pointer;list-style:none}
+.bp-more summary::-webkit-details-marker{display:none}
+.bp-more summary::before{content:"+";display:grid;place-items:center;width:22px;height:22px;border:1px solid var(--line);border-radius:50%;color:var(--accent)}
+.bp-more[open] summary::before{content:"−"}
+.bp-more-body{display:flex;flex-direction:column;gap:12px;padding-top:6px}
+.bp-person{min-height:0;border:0;padding:0;background:none;color:var(--accent);font:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.bp-pop-scrim{position:fixed;inset:0;z-index:40;background:#0008}
+.bp-pop{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:41;width:min(340px,calc(100vw - 32px));max-height:80vh;overflow:auto;box-sizing:border-box;padding:18px 18px 12px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 20px 50px #000a}
+.bp-pop h3{margin:0 40px 2px 0;font:400 1.35rem/1.2 "Baskervville",Georgia,serif;color:var(--accent);outline:none}
+.bp-pop-sub{margin:0 0 10px;color:var(--sub);font-size:.85rem}
+.bp-pop.bp-pop-wide{width:min(420px,calc(100vw - 24px));max-height:86vh}
+.bp-kin-field{margin:12px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface2)}
+.bp-kin-head{display:flex;align-items:center;gap:8px}
+.bp-kin-head strong{font-size:.9rem}
+.bp-kin-count{margin-left:auto;color:var(--sub);font-size:.75rem}
+.bp-kin-copy{min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);font:600 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-kin-text{margin:8px 0 0;white-space:pre-wrap;font-size:.85rem;line-height:1.45;color:var(--sub);max-height:9.5em;overflow:auto}
+.bp-shelf-item{display:flex;align-items:center}
+.bp-shelf-item .bp-recent-row{flex:1}
+.bp-shelf .bp-recent-row::before{content:"★"}
+.bp-pop-spark{display:block;width:100%;min-height:44px;margin:12px 0 4px;border:1px solid #f2c66d88;border-radius:12px;background:linear-gradient(90deg,#3a2a1a,#2a1e1e);color:#f2c66d;font:700 .95rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+html[data-theme="light"] .bp-pop-spark{background:#fbf1d8;color:#8a5a12;border-color:#d8b46a}
+html[data-forge="overlay"] .bp-pop-scrim{z-index:66}
+html[data-forge="overlay"] .bp-pop{z-index:67}
+.lead{display:flex;align-items:flex-start;gap:6px;margin-bottom:12px}
+.lead p{margin:0;flex:1;padding-top:10px}
