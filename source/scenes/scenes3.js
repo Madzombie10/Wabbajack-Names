@@ -323,7 +323,7 @@ Object.assign(categoryScenes, {
 // Which categories get which of these scenes.
 for (const [scene, places] of Object.entries({
   swamp: [['Fantasy', 'Lizardmen']], savanna: [['Fantasy', 'Gnoll']], glade: [['Fantasy', 'Unicorn']], contract: [['Fantasy', 'Devil']],
-  fairyring: [['Fantasy', 'Fae']], moor: [['Fantasy', 'Wraith']], boudoir: [['Fantasy', 'Incubus and Succubus']], elements: [['Fantasy', 'Elemental']],
+  moor: [['Fantasy', 'Wraith']], boudoir: [['Fantasy', 'Incubus and Succubus']], elements: [['Fantasy', 'Elemental']],
   cathedral: [['Fantasy', 'Gargoyle']], giantpass: [['Fantasy', 'Giant']]
 })) for (const [section, key] of places) if (catalog[section]?.[key]) catalog[section][key].scene = scene;
 
