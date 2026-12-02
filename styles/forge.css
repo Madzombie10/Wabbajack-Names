@@ -86,3 +86,4 @@ html[data-forge="overlay"] .bp-pop-scrim{z-index:66}
 html[data-forge="overlay"] .bp-pop{z-index:67}
 .lead{display:flex;align-items:flex-start;gap:6px;margin-bottom:12px}
 .lead p{margin:0;flex:1;padding-top:10px}
+.bp-fixed{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 50%,transparent);color:var(--accent);font-size:.74rem;white-space:nowrap}

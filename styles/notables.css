@@ -1,0 +1,20 @@
+/* Notable people of a nation (World), their cards, and the family tree. Fetched when a world is first shown. */
+.nt-box{margin:14px 0 4px;padding:12px 0 0;border-top:1px solid var(--line)}
+.nt-box h5{margin:0 0 8px;font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.nt-row{display:flex;gap:11px;align-items:flex-start;width:100%;padding:9px 0;border:0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);border-radius:0;background:none;text-align:left;color:var(--text);font:inherit;cursor:pointer}
+.nt-row:last-child{border-bottom:0}
+.nt-ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1rem;background:color-mix(in srgb,var(--accent) 16%,var(--surface2));border:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.nt-row b{display:block;font:600 1rem "Baskervville",Georgia,serif;color:var(--accent)}
+.nt-row i{display:block;font-style:normal;color:var(--sub);font-size:.84rem;line-height:1.3;margin-top:1px}
+.nt-yr{margin-left:auto;flex:none;color:var(--sub);font-size:.76rem;padding-top:3px;white-space:nowrap}
+.nt-fam{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.nt-fam h5{margin:0 0 6px;font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.nt-tree{display:flex;flex-direction:column;align-items:center;margin:6px 0 4px}
+.nt-lvl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.nt-node{padding:7px 10px;border-radius:12px;border:1px solid var(--line);background:var(--surface2);font:600 .86rem/1.15 "Baskervville",Georgia,serif;text-align:center;color:var(--text);cursor:pointer;max-width:46vw}
+.nt-node small{display:block;font:500 .66rem "DM Sans",system-ui,sans-serif;color:var(--sub);margin-top:2px}
+.nt-node.me{border-color:var(--accent);box-shadow:0 0 18px color-mix(in srgb,var(--accent) 38%,transparent);color:var(--accent);cursor:default}
+.nt-node.gone{opacity:.62}
+.nt-link{width:1px;height:14px;background:var(--line)}
+.nt-hbar{height:1px;width:56%;background:var(--line)}
+@media (prefers-reduced-motion:no-preference){html:not([data-motion=reduce]) .nt-node{transition:border-color .2s}}
