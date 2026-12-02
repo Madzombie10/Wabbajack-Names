@@ -11,7 +11,7 @@ html[data-page="vault"] body::after{content:"";position:fixed;inset:0;z-index:0;
 #vault button{font-family:inherit;color:inherit;cursor:pointer}
 .vt-loading{text-align:center;color:var(--vt-sub);font:italic 500 1.1rem "Cormorant Garamond",Georgia,serif;padding:80px 0}
 .vt-top{text-align:center;padding:8px 0 4px}
-.vt-title{margin:0;font:700 2rem "WJ Cinzel","Cinzel",Georgia,serif;text-shadow:0 2px 14px #000;letter-spacing:.02em}
+.vt-title{margin:0;font:700 2rem "WJ Cinzel","Cinzel",Georgia,serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;text-shadow:0 2px 14px #000;letter-spacing:.02em}
 .vt-sub{margin:4px 0 12px;text-align:center;color:var(--vt-sub);font:italic 500 1.08rem "WJ Garamond","Cormorant Garamond",Georgia,serif}
 .vt-hint{margin:6px 0 16px;text-align:center;color:var(--vt-brass);font:italic 500 1.02rem "WJ Garamond","Cormorant Garamond",Georgia,serif}
 /* Search */
@@ -34,7 +34,7 @@ html[data-page="vault"] body::after{content:"";position:fixed;inset:0;z-index:0;
 .vt-arch{position:absolute;inset:0;border-radius:130px 130px 10px 10px;background:radial-gradient(120% 90% at 50% 100%,#2a2a3a,#0d0d14 75%);box-shadow:inset 0 0 40px #000,inset 0 0 0 6px #2a2630,0 0 0 3px #1a1822,0 14px 30px #000b;overflow:hidden;transition:box-shadow .2s}
 .vt-door:hover .vt-arch,.vt-door:focus-visible .vt-arch{box-shadow:inset 0 0 40px #000,inset 0 0 0 6px #5a3a32,0 0 0 2px var(--vt-accent),0 0 30px #e2583f55}
 .vt-door:focus-visible{outline:0}
-.vt-rune{position:absolute;left:50%;top:-16px;z-index:2;transform:translateX(-50%);padding:3px 16px;border-radius:999px;background:#241a1c;border:1px solid var(--vt-brass);font:700 1rem "WJ Cinzel","Cinzel",Georgia,serif;box-shadow:0 0 14px #d9a85b44;white-space:nowrap}
+.vt-rune{position:absolute;left:50%;top:-16px;z-index:2;transform:translateX(-50%);padding:3px 16px;border-radius:999px;background:#241a1c;border:1px solid var(--vt-brass);font:700 1rem "WJ Cinzel","Cinzel",Georgia,serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;box-shadow:0 0 14px #d9a85b44;white-space:nowrap}
 .vt-peek{position:absolute;left:22px;right:22px;top:46px;bottom:34px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
 .vt-mini{display:flex;gap:8px;justify-content:center;min-height:28px}
 .vt-mini i{width:28px;height:28px;border-radius:50%;background:#2c4f6e;background-size:auto 100%;box-shadow:0 0 12px #8fd0ff66,inset -6px -5px 8px #000a,inset 3px 3px 6px #fff3;animation:vt-roll 18s linear infinite}
@@ -52,7 +52,7 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 /* Inside a vault */
 .vt-bar{display:flex;justify-content:space-between;gap:10px;margin:2px 0 10px;padding-right:56px}
 .vt-pill{padding:9px 15px;border:1px solid #5a5262;border-radius:999px;background:#1c1a22e6;font:700 .86rem "DM Sans",system-ui,sans-serif}
-.vt-plate{display:table;margin:4px auto 0;padding:5px 26px;border-radius:999px;background:#241a1c;border:1px solid var(--vt-brass);font:700 1.5rem "WJ Cinzel","Cinzel",Georgia,serif;box-shadow:0 0 18px #d9a85b44;white-space:nowrap}
+.vt-plate{display:table;margin:4px auto 0;padding:5px 26px;border-radius:999px;background:#241a1c;border:1px solid var(--vt-brass);font:700 1.5rem "WJ Cinzel","Cinzel",Georgia,serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;box-shadow:0 0 18px #d9a85b44;white-space:nowrap}
 .vt-lab{margin:20px 0 10px;text-align:center;font:700 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--vt-brass)}
 .vt-shelf{position:relative;margin:0 2px}
 .vt-emptytext{position:relative;margin:0;padding:22px 20px;text-align:center;color:var(--vt-sub);font:italic 500 1rem "WJ Garamond","Cormorant Garamond",Georgia,serif}
@@ -86,7 +86,7 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 .vt-band{position:absolute;top:0;bottom:0;width:7px;background:linear-gradient(90deg,#8a6a2c,#f1cf7a 45%,#8a6a2c);box-shadow:0 0 0 1px #0007,2px 0 5px #0008;z-index:1}
 .vt-b1{left:15px}.vt-b2{left:calc(69% - 9px)}
 .vt-label{position:absolute;inset:0;display:flex;align-items:center;z-index:2}
-.vt-label b{display:block;box-sizing:border-box;width:69%;min-width:0;padding:0 14px 0 30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 .92rem "WJ Cinzel","Cinzel",Georgia,serif;letter-spacing:.02em;color:#f6dc9a;text-shadow:0 1px 0 #000,0 0 8px #000a}
+.vt-label b{display:block;box-sizing:border-box;width:69%;min-width:0;padding:0 14px 0 30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 .92rem "WJ Cinzel","Cinzel",Georgia,serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;letter-spacing:.02em;color:#f6dc9a;text-shadow:0 1px 0 #000,0 0 8px #000a}
 .vt-label small{display:block;width:31%;padding:0 6px 0 4px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 .68rem "DM Sans",system-ui,sans-serif;letter-spacing:.04em;color:#4a3b20;mix-blend-mode:multiply}
 .vt-pile .vt-c:nth-child(2n){margin-left:12px;margin-right:-6px}.vt-pile .vt-c:nth-child(3){margin-left:-4px;margin-right:8px}
 .vt-c:hover{filter:brightness(1.1)}
@@ -103,12 +103,12 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 /* An opened world, over the Vault */
 .vt-panel{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}
 .vt-scrim{position:absolute;inset:0;background:#000b}
-.vt-sheet{position:relative;font-family:"DM Sans",system-ui,sans-serif;width:min(100%,42rem);max-height:calc(100dvh - 40px);overflow:auto;margin:0 8px;padding:16px 16px calc(96px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:linear-gradient(#262030,#17151d);border:1px solid #6a5a48;border-bottom:0;box-shadow:0 -10px 40px #000c;color:var(--vt-text);animation:vt-up .28s cubic-bezier(.2,.8,.3,1)}
+.vt-sheet{position:relative;font-family:"DM Sans",system-ui,sans-serif;width:min(100%,42rem);max-height:calc(100dvh - 40px);overflow:auto;overscroll-behavior:contain;margin:0 8px;padding:16px 16px calc(96px + env(safe-area-inset-bottom));border-radius:22px 22px 0 0;background:linear-gradient(#262030,#17151d);border:1px solid #6a5a48;border-bottom:0;box-shadow:0 -10px 40px #000c;color:var(--vt-text);animation:vt-up .28s cubic-bezier(.2,.8,.3,1)}
 @keyframes vt-up{from{transform:translateY(40px);opacity:0}}
 html[data-motion="reduce"] .vt-sheet{animation:none}
 .vt-x{position:absolute;right:12px;top:12px;padding:8px 13px;border:1px solid #5a5262;border-radius:999px;background:#1c1a22;font:700 .8rem "DM Sans",system-ui,sans-serif}
 .vt-from{margin:0 90px 4px 0;font:italic 500 .9rem "WJ Garamond","Cormorant Garamond",Georgia,serif;color:var(--vt-brass)}
-.vt-name{margin:0;font:700 1.5rem "WJ Cinzel","Cinzel",Georgia,serif}
+.vt-name{margin:0;font:700 1.5rem "WJ Cinzel","Cinzel",Georgia,serif;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0}
 .vt-tag{margin:2px 0 0;color:var(--vt-sub);font:italic 500 1.05rem "WJ Garamond","Cormorant Garamond",Georgia,serif}
 .vt-bigball{display:flex;justify-content:center;margin:14px 0 4px}
 .vt-bigball .vt-ball{box-shadow:0 0 36px #8fd0ff55,0 14px 24px #000c;touch-action:none;cursor:grab}
@@ -128,7 +128,7 @@ html[data-vault-open] #bottomBar,html[data-vault-open] #barHandle{z-index:70}
 button.vt-plate{display:flex;align-items:center;gap:10px;margin:4px auto 0;border:1px solid var(--vt-brass)}
 .vt-pen{font-size:.9rem;color:var(--vt-brass);opacity:.8}
 .vt-rename{display:flex;gap:8px;align-items:center;justify-content:center;margin:4px 0 0;flex-wrap:wrap}
-.vt-rename input{flex:1 1 170px;max-width:260px;height:44px;padding:0 16px!important;border-radius:999px!important;border:1px solid var(--vt-brass)!important;background:#241a1c!important;color:var(--vt-text)!important;font:700 1.15rem "WJ Cinzel","Cinzel",Georgia,serif!important;text-align:center;box-shadow:0 0 18px #d9a85b44!important;outline:0}
+.vt-rename input{flex:1 1 170px;max-width:260px;height:44px;padding:0 16px!important;border-radius:999px!important;border:1px solid var(--vt-brass)!important;background:#241a1c!important;color:var(--vt-text)!important;font:700 1.15rem "WJ Cinzel","Cinzel",Georgia,serif!important;font-kerning:none;font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;text-align:center;box-shadow:0 0 18px #d9a85b44!important;outline:0}
 .vt-ok{background:var(--vt-brass);color:#1a1208!important;border-color:var(--vt-brass)}
 /* Moons going round a little world: each rides a tilted track, out to one side and back, in front then behind */
 .vt-orb{position:relative;display:block;width:var(--d);height:var(--d);flex:none}
