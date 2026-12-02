@@ -1144,3 +1144,17 @@ html[data-theme="light"] .scene-lunarscape{--lu1:#9aa8d0;--lu2:#dce4f8;--lu-ridg
 .scene-lunarscape .lu-ground{inset:auto 0 0 0;height:22vh}.scene-lunarscape .plain{fill:var(--lu-plain)}.scene-lunarscape .crater{fill:var(--lu-crater)}
 .scene-lunarscape .lu-dust{top:100vh;width:3px;height:3px;border-radius:50%;background:#c8cce0;animation:s9Rise var(--d) linear var(--dl) infinite!important}
 .scene-lunarscape .lu-meteor{width:100px;height:2px;opacity:0;rotate:-29.5deg;transform-origin:0 50%}.scene-lunarscape .lu-meteor .tail{inset:0;background:linear-gradient(90deg,#fff,transparent);box-shadow:0 0 8px #fff}
+
+/* Batch 5+ (scenes10.js onward): shared keyframes; the scenes style themselves inline */
+@keyframes s10Ripple{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+@keyframes s10Flicker{0%,100%{opacity:1}45%{opacity:.7}55%{opacity:.95}70%{opacity:.6}}
+@keyframes s10Drift{from{transform:translateX(-3vw)}to{transform:translateX(3vw)}}
+@keyframes s10Pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes s10Flag{from{transform:skewY(-6deg) scaleX(.92)}to{transform:skewY(6deg) scaleX(1.05)}}
+@keyframes s10Slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes s10Sweep{from{transform:rotate(-28deg)}to{transform:rotate(28deg)}}
+@keyframes s10Season{0%,100%{fill:#5aa83a}22%{fill:#e0a02a}30%{fill:#c0602a}50%{fill:#eef4ff}78%{fill:#ffb0cc}88%{fill:#6ab84a}}
+@keyframes s10Ground{0%,100%{fill:#3a8a3a}25%{fill:#8a6a30}50%{fill:#e8f0ff}75%{fill:#6aa84a}}
+@keyframes s10Sky{0%,100%{filter:hue-rotate(0)}25%{filter:hue-rotate(-30deg)}50%{filter:hue-rotate(20deg) brightness(1.1)}75%{filter:hue-rotate(40deg)}}
+@keyframes s10Billow{from{transform:skewX(-5deg) scaleX(.96)}to{transform:skewX(6deg) scaleX(1.06)}}
+@keyframes s10Flame{0%,100%{transform:scaleY(1) scaleX(1)}30%{transform:scaleY(1.18) scaleX(.92)}60%{transform:scaleY(.9) scaleX(1.06)}}

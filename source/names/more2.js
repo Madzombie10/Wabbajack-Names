@@ -393,7 +393,14 @@ Object.assign(catalog.Company.Megacorp, {displayName: 'Megacorp', aliases: 'mega
 {
   const REDONE = {swamp: 'bogmire', giantpass: 'crags', moor: 'haunt', reef: 'coral', shipwreck: 'deepsea', snow: 'fjord', clouddragon: 'skydragon', rift: 'voidrift',
     neon: 'neonrain', stars: 'nebula', pyre: 'caldera', oasis: 'dunes', harbour: 'tideline', glowshrooms: 'glowcave',
-    meadow: 'sunmeadow', alpine: 'highpeaks', countryside: 'farmland', farmstead: 'farmland', grove: 'deepwood', frontier: 'dustdusk', savanna: 'goldplain', elements: 'thunderhead', moon: 'lunarscape'};
+    meadow: 'sunmeadow', alpine: 'highpeaks', countryside: 'farmland', farmstead: 'farmland', grove: 'deepwood', frontier: 'dustdusk', savanna: 'goldplain', elements: 'thunderhead', moon: 'lunarscape',
+    acropolis: 'sunmarble', temple: 'sunmarble', olympus: 'sunmarble', radiance: 'godrays', shrine: 'toriimist', lotus: 'lotuspond', siren: 'moonlagoon', glade: 'stillglade',
+    leaves: 'elvenwood', motes: 'elvenwood', fairyring: 'mooncircle', fishingvillage: 'fogvillage', rivertown: 'riverbend', burgh: 'castlehill', camelot: 'castlehill', kingdoms: 'castlehill',
+    lanterntown: 'lanternnight', colony: 'redplanet', chart: 'worldglobe', gears: 'smokestacks', labyrinth: 'stonemaze', keening: 'gravemist', cathedral: 'spirecloud', chapel: 'spirecloud',
+    sanctum: 'spirecloud', monastery: 'spirecloud', briarwall: 'thornwall', hearth: 'firelight', reliquary: 'firelight', forge: 'emberforge', stage: 'stagelights', discoball: 'mirrorlight',
+    alley: 'backstreet', barricade: 'backstreet', guildstreet: 'backstreet', hall: 'backstreet', windowsill: 'rainwindow', bedroom: 'rainwindow', park: 'greenpark', branch: 'treetop',
+    cellar: 'dustbeams', mousehole: 'dustbeams', seasons: 'fourseasons', apothecary: 'herbgarden', boudoir: 'velvetmoon', vault: 'goldvault', burrow: 'underroot', hutch: 'sunmeadow',
+    archer: 'goldplain', coopgarden: 'farmland', sunrock: 'dunes'};
   for (const section of Object.values(catalog)) for (const entry of Object.values(section)) if (REDONE[entry?.scene]) entry.scene = REDONE[entry.scene];
   catalog.Fantasy.Wolfkin.scene = 'howl';
 }
