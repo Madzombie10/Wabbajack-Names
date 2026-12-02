@@ -21,7 +21,7 @@ Object.assign(categoryScenes, {
       await eyes.animate([{opacity: 0, transform: 'translateY(6px)'}, {opacity: 1, transform: 'none', offset: .2}, {opacity: 1, offset: .55}, {opacity: .1, offset: .6}, {opacity: 1, offset: .65}, {opacity: 1, offset: .85}, {opacity: 0, transform: 'translateY(6px)'}], {duration: sceneRand(5000, 8000)}).finished; }, [2000, 6000]);
   },
 
-  // Giants, wyverns, harpies, trolls: a high mountain pass. Clouds go through the peaks, a wyvern crosses far away, rocks tumble from the crags.
+  // Giants, wyverns, harpies, trolls: a high mountain pass. Clouds go through the peaks rocks tumble from the crags.
   crags(box) {
     const still = sceneStill();
     sceneEl(box, 'cg-sky');
@@ -29,17 +29,12 @@ Object.assign(categoryScenes, {
     sceneLayer(box, 'cg-peaks far', `<path d="${sceneRidge(100, 100, 30, 62, 6, false)}"/>`, '0 0 100 100');
     for (let k = 0; k < 3; k++) sceneEl(box, 'cg-cloud', sceneSvg('<path d="M0 30Q8 8 26 14Q36 -2 56 8Q74 0 84 16Q100 14 100 30Q50 38 0 30Z"/>', '0 0 100 36'), `--y:${12 + k * 20}%;--d:${60 + k * 22}s;--dl:${-k * 24}s;--s:${(1 + k * .45).toFixed(2)}`);
     sceneLayer(box, 'cg-peaks mid', `<path d="${sceneRidge(100, 100, 45, 80, 9, false)}"/>`, '0 0 100 100');
-    const wy = sceneEl(box, 'cg-wyvern', sceneSvg('<path d="M2 22L18 18L24 4Q30 14 40 16L60 6Q56 18 46 24L66 34Q50 34 40 30L30 40L24 28Z"/>', '0 0 66 44'));
-    sceneLoop(box, still, async done => { const y = sceneRand(10, 40), dir = Math.random() < .5 ? 1 : -1, size = sceneRand(60, 120); wy.style.cssText += `;top:${y}%;left:0;width:${size}px;scale:${dir} 1`; if (done) { wy.style.opacity = 1; wy.style.transform = 'translateX(35vw)'; return; }
-      wy.firstElementChild.animate([{transform: 'scaleY(1)'}, {transform: 'scaleY(.45)'}], {duration: 520, direction: 'alternate', iterations: 14});
-      const [a, b] = dir > 0 ? [-20, 110] : [110, -20];
-      await wy.animate([{transform: `translate(${a}vw,0)`}, {transform: `translate(${(a + b) / 2}vw,${sceneRand(-6, 8)}vh)`, offset: .5}, {transform: `translate(${b}vw,${sceneRand(-8, 4)}vh)`}], {duration: sceneRand(9000, 14000), easing: 'linear'}).finished; }, [2500, 7000]);
     sceneLayer(box, 'cg-peaks near', `<path d="${sceneRidge(100, 100, 66, 92, 7, false)}"/>`, '0 0 100 100');
     scenePieces(box, 14, 'fall', piece => piece.classList.add('cg-rock'), [3, 7]);
     scenePieces(box, 30, 'fall', piece => piece.classList.add('cg-snow'), [8, 16]);
   },
 
-  // Ruin, wraith, folklore: a moor under a veiled moon. Pale shrouds drift low over the heather, a lantern sways on a broken arch, a crow watches.
+  // Ruin, wraith, folklore: a moor under a veiled moon. Pale shrouds drift low over the heather, a lantern sways on a broken arch.
   haunt(box) {
     const still = sceneStill();
     sceneEl(box, 'ht-sky');
@@ -50,9 +45,6 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'ht-lantern', '<i class="cord"></i><i class="lamp"></i>');
     for (let k = 0; k < 5; k++) sceneEl(box, 'ht-shroud', sceneSvg('<path d="M20 4Q8 4 8 18Q8 30 2 50Q14 44 14 56Q20 46 26 56Q26 44 38 50Q32 30 32 18Q32 4 20 4Z"/><ellipse class="eye" cx="15" cy="17" rx="2" ry="3"/><ellipse class="eye" cx="25" cy="17" rx="2" ry="3"/>', '0 0 40 60'), `--y:${54 + (k % 3) * 8 + sceneRand(-3, 3)}%;--s:${sceneRand(.6, 1.2).toFixed(2)};--d:${sceneRand(40, 70).toFixed(0)}s;--dl:${-sceneRand(0, 60).toFixed(0)}s`);
     for (let k = 0; k < 3; k++) sceneEl(box, 'ht-mist', '', `--y:${64 + k * 10}%;--d:${28 + k * 12}s;--dl:${-k * 10}s`);
-    const crow = sceneEl(box, 'ht-crow', sceneSvg('<path d="M4 20Q8 6 20 8Q24 2 32 6L40 4L34 10Q40 20 28 28L24 40L20 28Q10 30 4 20Z"/><circle class="eye" cx="30" cy="8" r="1.4"/>', '0 0 44 44'));
-    sceneLoop(box, still, async done => { if (done) { crow.style.opacity = 1; return; }
-      await crow.animate([{opacity: 0}, {opacity: 1, offset: .1}, {opacity: 1, transform: 'rotate(-5deg)', offset: .5}, {opacity: 1, offset: .8}, {opacity: 0}], {duration: 10000}).finished; }, [3000, 8000]);
   },
 
   // Fishfolk, merfolk, islands: sunlit reef water. Light sways down through it, shoals turn and cross, a jellyfish pulses, bubbles climb.
@@ -87,7 +79,7 @@ Object.assign(categoryScenes, {
     scenePieces(box, 14, 'rise', piece => piece.classList.add('ds-bubble'), [6, 11]);
   },
 
-  // Norse, shieldmaidens, glaciers: a frozen fjord at night. Green light waves across the sky, a longship slides past, snow falls, torches burn on the shore.
+  // Norse, shieldmaidens, glaciers: a frozen fjord at night. Green light waves across the sky, snow falls, torches burn on the shore.
   fjord(box) {
     const still = sceneStill();
     sceneEl(box, 'fj-sky');
@@ -95,10 +87,6 @@ Object.assign(categoryScenes, {
     for (let k = 0; k < 3; k++) sceneEl(box, 'fj-aurora a' + k, '', `--d:${11 + k * 5}s;--dl:${-k * 4}s`);
     sceneLayer(box, 'fj-peaks', `<path d="${sceneRidge(100, 100, 34, 60, 8, false)}"/>`, '0 0 100 100');
     sceneEl(box, 'fj-sea');
-    const ship = sceneEl(box, 'fj-ship', sceneSvg('<path class="hull" d="M2 22Q10 38 40 38Q70 38 78 22L74 22Q60 30 40 30Q20 30 6 22Z"/><path class="mast" d="M40 4V30"/><path class="sail" d="M40 6L66 12L40 24Z"/><path class="prow" d="M2 22Q-2 10 6 4Q4 14 8 22Z"/>', '-4 0 84 44'));
-    sceneLoop(box, still, async done => { ship.style.cssText += ';left:0'; if (done) { ship.style.transform = 'translateX(52vw)'; return; }
-      ship.firstElementChild.animate([{transform: 'translateY(-3px) rotate(-1.5deg)'}, {transform: 'translateY(3px) rotate(1.5deg)'}], {duration: 2600, direction: 'alternate', iterations: Infinity, easing: 'ease-in-out'});
-      await ship.animate([{transform: 'translateX(-30vw)'}, {transform: 'translateX(115vw)'}], {duration: 38000, easing: 'linear'}).finished; }, [500, 4000]);
     sceneLayer(box, 'fj-shore', `<path d="M0 100L0 70Q30 60 50 74Q74 62 100 70L100 100Z"/><g class="torch"><path d="M12 70L12 56"/><path class="f" d="M12 56Q8 50 12 44Q16 50 12 56Z"/></g><g class="torch"><path d="M88 70L88 54"/><path class="f" d="M88 54Q84 48 88 42Q92 48 88 54Z"/></g>`, '0 0 100 100');
     scenePieces(box, 60, 'fall', piece => piece.classList.add('fj-snow'), [7, 14]);
   },

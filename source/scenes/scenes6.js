@@ -51,7 +51,7 @@ Object.assign(categoryScenes, {
       await wing.animate([{transform: 'translateX(-60vw) scale(.7)', opacity: 0}, {opacity: .5, offset: .3}, {opacity: .5, offset: .7}, {transform: 'translateX(120vw) scale(1.3)', opacity: 0}], {duration: sceneRand(5000, 7500), easing: 'ease-in-out'}).finished; }, [6000, 12000]);
   },
 
-  // Vampire: a ruined hall by night. Moonlight falls through tall windows, mist creeps over the floor, bats cross, candles gutter.
+  // Vampire: a ruined hall by night. Moonlight falls through tall windows, mist creeps over the floor, , candles gutter.
   crypt(box) {
     const still = sceneStill();
     sceneEl(box, 'cr-night');
@@ -62,14 +62,6 @@ Object.assign(categoryScenes, {
     sceneLayer(box, 'cr-floor', `<path d="M0 40Q25 28 50 38Q75 48 100 34L100 60L0 60Z"/>`, '0 0 100 60', 'xMidYMax');
     for (let k = 0; k < 4; k++) sceneEl(box, 'cr-mist', '', `--y:${(60 + k * 11) % 100}%;--d:${(26 + k * 9)}s;--dl:${-k * 7}s;--s:${(1.2 + k * .35).toFixed(2)}`);
     scenePieces(box, 22, 'twinkle', piece => piece.classList.add('cr-dust'), [5, 11]);
-    // Bats cross the screen from either side, flapping, at different heights and sizes.
-    const BAT = '<path d="M20 12Q14 2 2 4Q8 8 6 14Q12 10 16 16Q18 12 20 16Q22 12 24 16Q28 10 34 14Q32 8 38 4Q26 2 20 12Z"/>';
-    const bat = sceneEl(box, 'cr-bat', sceneSvg(BAT, '0 0 40 20'));
-    sceneLoop(box, still, async done => { const size = sceneRand(22, 52), y = sceneRand(8, 70), dir = Math.random() < .5 ? 1 : -1; if (done) { bat.style.cssText += `;top:${y}%;left:70%;width:${size}px`; return; }
-      bat.style.cssText += `;top:${y}%;width:${size}px;left:0;scale:${dir} 1`;
-      bat.firstElementChild.animate([{transform: 'scaleY(1)'}, {transform: 'scaleY(.35)'}], {duration: sceneRand(130, 200), direction: 'alternate', iterations: Infinity});
-      const from = dir > 0 ? -12 : 112, to = dir > 0 ? 112 : -12;
-      await bat.animate([{transform: `translate(${from}vw,0)`}, {transform: `translate(${(from + to) / 2}vw,${sceneRand(-8, 8)}vh)`, offset: .5}, {transform: `translate(${to}vw,${sceneRand(-14, 6)}vh)`}], {duration: sceneRand(5500, 9000), easing: 'linear'}).finished; }, [800, 4500]);
     for (let k = 0; k < 3; k++) sceneEl(box, 'cr-candle', `<i class="stick"></i><i class="flame"></i>`, `left:${12 + k * 36 + sceneRand(-6, 6)}%;--d:${sceneRand(.35, .7).toFixed(2)}s;--dl:${-sceneRand(0, 1).toFixed(2)}s`);
     // Blood seeps from the ceiling and drips, as in the old vampire scene.
     categoryScenes.blood(box);
@@ -132,10 +124,6 @@ Object.assign(categoryScenes, {
     let hills = '<path class="hill" d="M0 100L0 58Q16 48 30 54Q46 40 62 52Q80 44 100 56L100 100Z"/>';
     for (let k = 0; k < 14; k++) hills += `<rect class="torch" x="${k * 7.2 + 1}" y="${(50 + sceneRand(-6, 6)).toFixed(1)}" width=".7" height="2.4"/>`;
     sceneLayer(box, 'of-hills', hills, '0 0 100 100');
-    // A warband walks the ridge, tiny and dark, with spears.
-    const band = sceneEl(box, 'of-band', sceneSvg(Array.from({length: 8}, (_, k) => `<g transform="translate(${k * 12} ${k % 2 * 2})"><circle cx="5" cy="4" r="2"/><path d="M2 8L8 8L9 24L1 24Z"/><path class="spear" d="M10 28L12 -4"/></g>`).join(''), '0 0 100 30'));
-    if (!still) sceneRepeat(box, async () => { await sceneWait(sceneRand(1500, 6000)); await band.animate([{transform: 'translateX(-60vw)', opacity: 0}, {opacity: .8, offset: .1}, {opacity: .8, offset: .9}, {transform: 'translateX(110vw)', opacity: 0}], {duration: 26000, easing: 'linear'}).finished; });
-    else band.style.transform = 'translateX(10vw)';
     // Banners on tall poles, each snapping in the wind.
     const banner = (x, h, skew) => `<g class="pole" style="--dl:${-sceneRand(0, 3).toFixed(2)}s"><path class="stick" d="M${x} 100L${x} ${100 - h}"/><path class="cloth" d="M${x} ${100 - h}L${x + 16} ${100 - h + 3}Q${x + 22} ${100 - h + 10} ${x + 14} ${100 - h + 20}L${x} ${100 - h + 24}Z"/><path class="sigil" d="M${x + 4} ${100 - h + 6}L${x + 12} ${100 - h + 12}L${x + 4} ${100 - h + 18}Z"/></g>`;
     sceneLayer(box, 'of-banners', banner(10, 60, 1) + banner(86, 74, -1) + banner(46, 44, 1), '0 0 100 100');

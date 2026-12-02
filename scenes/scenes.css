@@ -929,9 +929,9 @@ html[data-theme="light"] .scene-voidrift{--vr-void:#e8dcf4;--vr-mid:#c9a8e8;--vr
 .scene-voidrift .vr-eye{width:60px;opacity:0}.scene-voidrift .vr-eye .lid{fill:#000;stroke:var(--vr-eye);stroke-width:1.2}.scene-voidrift .vr-eye .iris{fill:var(--vr-eye);filter:drop-shadow(0 0 5px var(--vr-eye))}
 
 /* ---- Batch 3 of the new scenes: neon street, hyperspace, nebula, volcano, dunes, harbour, glow cave, data grid ---- */
-.scene-neonrain svg,.scene-hyperspace svg,.scene-nebula svg,.scene-caldera svg,.scene-dunes svg,.scene-dockside svg,.scene-glowcave svg,.scene-datagrid svg{display:block;width:100%;height:100%}
-.scene-neonrain>*:not(.piece),.scene-hyperspace>*:not(.piece),.scene-nebula>*:not(.piece),.scene-caldera>*:not(.piece),.scene-dunes>*:not(.piece),.scene-dockside>*:not(.piece),.scene-glowcave>*:not(.piece),.scene-datagrid>*:not(.piece){position:absolute}
-.scene-neonrain i,.scene-hyperspace i,.scene-nebula i,.scene-caldera i,.scene-dunes i,.scene-dockside i,.scene-glowcave i,.scene-datagrid i{display:block;position:absolute}
+.scene-neonrain svg,.scene-hyperspace svg,.scene-nebula svg,.scene-caldera svg,.scene-dunes svg,.scene-tideline svg,.scene-glowcave svg,.scene-datagrid svg{display:block;width:100%;height:100%}
+.scene-neonrain>*:not(.piece),.scene-hyperspace>*:not(.piece),.scene-nebula>*:not(.piece),.scene-caldera>*:not(.piece),.scene-dunes>*:not(.piece),.scene-tideline>*:not(.piece),.scene-glowcave>*:not(.piece),.scene-datagrid>*:not(.piece){position:absolute}
+.scene-neonrain i,.scene-hyperspace i,.scene-nebula i,.scene-caldera i,.scene-dunes i,.scene-tideline i,.scene-glowcave i,.scene-datagrid i{display:block;position:absolute}
 @keyframes s8Blink{0%,100%{opacity:.15}8%,40%{opacity:1}44%{opacity:.2}48%,80%{opacity:1}}
 @keyframes s8Rain{from{transform:translate(0,-6vh)}to{transform:translate(-30px,104vh)}}
 @keyframes s8Streak{0%{transform:rotate(var(--a)) translateX(4vw) scaleX(.1);opacity:0}15%{opacity:1}100%{transform:rotate(var(--a)) translateX(90vmax) scaleX(1);opacity:0}}
@@ -1001,18 +1001,6 @@ html[data-theme="light"] .scene-dunes{--dn1:#8ab4e8;--dn2:#ffe0a8;--dn-sun:#fff6
 .scene-dunes .dn-sand{width:2px;height:2px;background:var(--dn-sand);border-radius:50%}
 
 /* Harbour */
-.scene-dockside{--dk1:#1a1a4a;--dk2:#ff9a6a;--dk-sea:#0a1a3a;--dk-sea2:#1a4a7a;--dk-quay:#140c0a;--dk-hull:#0a0608;--dk-sail:#e8d9b8;--dk-lamp:#ffc23a;--dk-moon:#fff6dc}
-html[data-theme="light"] .scene-dockside{--dk1:#8ab4e8;--dk2:#ffe0b8;--dk-sea:#3a7ab0;--dk-sea2:#9ad0e8;--dk-quay:#5a3a28;--dk-hull:#3a2418;--dk-sail:#fffaf0;--dk-lamp:#e0902a;--dk-moon:#fff}
-.scene-dockside .dk-sky{inset:0;background:linear-gradient(var(--dk1),var(--dk2) 55%)}.scene-dockside .dk-moon{right:12%;top:8vh;width:54px;height:54px;border-radius:50%;background:var(--dk-moon);box-shadow:0 0 30px 8px #ffffff55}
-.scene-dockside .dk-cloud{left:0;top:var(--y);width:44vw;height:8vh;border-radius:50%;background:radial-gradient(ellipse,#ffffff44,transparent 70%);filter:blur(6px);animation:s7Cross var(--d) linear var(--dl) infinite}
-.scene-dockside .dk-light{left:78%;bottom:34vh;width:0;height:0}.scene-dockside .dk-light .tower{left:-9px;top:0;width:18px;height:90px;background:linear-gradient(90deg,#e8e0d0 20%,#c8381a 20% 40%,#e8e0d0 40% 60%,#c8381a 60% 80%,#e8e0d0 80%);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}.scene-dockside .dk-light .lamp{left:-9px;top:-14px;width:18px;height:14px;background:#fff3b0;box-shadow:0 0 20px 8px #ffe08a}
-.scene-dockside .dk-light .beam{left:0;top:-8px;width:90vw;height:22px;background:linear-gradient(90deg,#fff3b0cc,transparent);transform-origin:0 50%;margin-left:0;animation:s8Sweep 6s ease-in-out infinite alternate;translate:-100% 0;scale:-1 1;clip-path:polygon(0 40%,100% 0,100% 100%,0 60%)}
-.scene-dockside .dk-sea{inset:auto 0 0 0;height:46vh;background:linear-gradient(var(--dk-sea2),var(--dk-sea))}
-.scene-dockside .dk-ship{bottom:calc(24vh + var(--d) * 1px);width:calc(120px * var(--s));animation:s8Rock var(--d) ease-in-out var(--dl) infinite alternate;transform-origin:50% 90%;bottom:26vh}.scene-dockside .dk-ship .hull{fill:var(--dk-hull)}.scene-dockside .dk-ship .mast{stroke:var(--dk-hull);stroke-width:1.4;fill:none}.scene-dockside .dk-ship .sail{fill:var(--dk-sail)}
-.scene-dockside .dk-wave{left:-10%;width:120%;height:3px;top:var(--y);background:linear-gradient(90deg,transparent,#ffffff55,transparent);animation:s8Wave var(--d) ease-in-out var(--dl) infinite alternate}
-.scene-dockside .dk-quay{inset:auto 0 0 0;height:30vh}.scene-dockside .dk-quay path{fill:var(--dk-quay)}.scene-dockside .dk-quay .post{stroke:var(--dk-quay);stroke-width:1.6;fill:none}
-.scene-dockside .dk-lamp{bottom:calc(30vh + 2px);width:10px;height:14px;border-radius:3px;background:var(--dk-lamp);box-shadow:0 0 16px 6px var(--dk-lamp);animation:s7Flick .7s ease-in-out var(--dl) infinite alternate;margin-bottom:-6px}
-.scene-dockside .dk-gull{width:34px;opacity:0;fill:#f4f4f4}html[data-theme="dark"] .scene-dockside .dk-gull{fill:#cfd8e8}
 
 /* Glow cave */
 .scene-glowcave{--gc1:#04050a;--gc-rock:#0c0f1a;--gc-rock2:#161a2a;--gc-a:#4affb4;--gc-b:#b46bff;--gc-c:#4ab4ff;--gc-water:#4ab4ff55}
@@ -1039,4 +1027,20 @@ html[data-theme="light"] .scene-datagrid{--dg1:#d4eef0;--dg2:#f0fafa;--dg-a:#0a9
 .scene-datagrid .dg-dot{width:3px;height:3px;background:var(--dg-a);border-radius:50%}
 
 @keyframes s8Code{0%{transform:translateY(-30vh);opacity:0}10%{opacity:.8}90%{opacity:.8}100%{transform:translateY(110vh);opacity:0}}
-.scene-dockside .dk-light{bottom:30vh}
+
+.scene-tideline{--tl1:#1a1f4a;--tl2:#ff9a7a;--tl-sea:#12335a;--tl-sea2:#2a6a96;--tl-sand:#3a2a28;--tl-wet:#241a1c;--tl-foam:#ffffffcc;--tl-sun:#ffd9a0}
+html[data-theme="light"] .scene-tideline{--tl1:#8ab4e8;--tl2:#ffe3c0;--tl-sea:#3a8ab8;--tl-sea2:#a8dcea;--tl-sand:#e8d4a8;--tl-wet:#c8b088;--tl-foam:#fff;--tl-sun:#fff6d8}
+.scene-tideline .tl-sky{inset:0;background:linear-gradient(var(--tl1),var(--tl2) 48%)}
+.scene-tideline .tl-sun{left:50%;top:34vh;width:70px;height:70px;margin-left:-35px;border-radius:50%;background:var(--tl-sun);box-shadow:0 0 60px 20px #ffd9a088;animation:s8Pulse 8s ease-in-out infinite alternate}
+.scene-tideline .tl-star{top:var(--y);width:2px;height:2px;border-radius:50%;background:#fff}html[data-theme="light"] .scene-tideline .tl-star{display:none}
+.scene-tideline .tl-cloud{left:0;top:var(--y);width:46vw;height:9vh;border-radius:50%;background:radial-gradient(ellipse,#ffffff55,transparent 70%);filter:blur(8px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-tideline .tl-sea{inset:auto 0 0 0;height:66vh;background:linear-gradient(var(--tl-sea2),var(--tl-sea) 40%)}
+.scene-tideline .tl-glint{top:var(--y);width:14px;height:2px;border-radius:2px;background:#fff;box-shadow:0 0 6px #fff}
+.scene-tideline .tl-wave{left:-10%;width:120%;height:calc(3px * var(--s) + 2px);top:var(--y);background:linear-gradient(90deg,transparent,var(--tl-foam),transparent);opacity:.5;animation:s8Wave var(--d) ease-in-out var(--dl) infinite alternate}
+.scene-tideline .tl-sand{inset:auto 0 0 0;height:20vh;background:linear-gradient(var(--tl-wet),var(--tl-sand));border-radius:60% 40% 0 0/22% 30% 0 0}
+.scene-tideline .tl-wash{inset:auto 0 12vh 0;height:12vh;background:linear-gradient(transparent,#6fb4d655);animation:tlWash 9s ease-in-out infinite;transform-origin:50% 100%}
+.scene-tideline .tl-wash.b{animation-delay:-4.5s}
+.scene-tideline .tl-wash .foam{left:0;top:0;width:100%;height:4px;background:var(--tl-foam);filter:blur(2px)}
+.scene-tideline .tl-mist{left:0;top:var(--y);width:60vw;height:10vh;border-radius:50%;background:radial-gradient(ellipse,#ffffff44,transparent 70%);filter:blur(10px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-tideline .tl-spray{top:var(--y);width:3px;height:3px;border-radius:50%;background:#fff;opacity:.7}
+@keyframes tlWash{0%,100%{transform:translateY(8vh);opacity:0}30%{opacity:1}55%{transform:translateY(-3vh);opacity:1}80%{opacity:.3}}

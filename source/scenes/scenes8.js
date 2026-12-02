@@ -1,7 +1,7 @@
 // Batch 3 of the new background scenes (sci-fi, fire, desert, harbour, caves). Same method as scenes6.js and scenes7.js; the colours
 // and every animation are in scenes/scenes.css under each scene's own name. (sceneLayer, sceneRidge and sceneLoop come from scenes6.js.)
 Object.assign(categoryScenes, {
-  // Cyberpunk and the future: a wet neon street at night. Rain falls, signs flicker, windows blink, steam drifts up.
+  // Cyberpunk and the future: a wet neon street at night. Rain falls, windows blink, steam drifts up.
   neonrain(box) {
     const still = sceneStill();
     sceneEl(box, 'nr-sky');
@@ -13,7 +13,6 @@ Object.assign(categoryScenes, {
         x += w + sceneRand(.4, 1.6); }
       sceneLayer(box, 'nr-city ' + (layer ? 'near' : 'far'), city, '0 0 100 100');
     }
-    ['a', 'b', 'c', 'd'].forEach((k, i) => sceneEl(box, 'nr-sign ' + k, '', `left:${8 + i * 24 + sceneRand(-3, 3)}%;top:${26 + (i % 2) * 14}%;--dl:${-sceneRand(0, 5).toFixed(1)}s`));
     sceneEl(box, 'nr-wet');
     scenePieces(box, 70, 'fall', piece => piece.classList.add('nr-rain'), [.7, 1.4]);
     for (let k = 0; k < 4; k++) sceneEl(box, 'nr-steam', '', `left:${10 + k * 26}%;--dl:${-k * 2}s`);
@@ -43,14 +42,14 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'nb-sat', sceneSvg('<rect x="22" y="18" width="16" height="10" rx="2"/><rect x="2" y="20" width="16" height="6"/><rect x="42" y="20" width="16" height="6"/>', '0 0 60 46'));
   },
 
-  // Phoenix, volcanoes, fire magic: a volcano in the dark. Lava runs down its sides, embers rise, now and then it erupts.
+  // Phoenix, volcanoes, fire magic: a volcano in the dark. Embers rise, now and then it erupts.
   caldera(box) {
     const still = sceneStill();
     sceneEl(box, 'cd-sky');
     sceneEl(box, 'cd-glow');
     for (let k = 0; k < 4; k++) sceneEl(box, 'cd-smoke', '', `left:${40 + sceneRand(-8, 8)}%;--d:${sceneRand(9, 15).toFixed(1)}s;--dl:${-k * 3}s`);
     sceneLayer(box, 'cd-ridge', `<path d="${sceneRidge(100, 100, 56, 78, 8, false)}"/>`, '0 0 100 100');
-    sceneLayer(box, 'cd-volcano', '<path class="rock" d="M-6 100L34 40L40 34L46 36L52 32L58 40L106 100Z"/><path class="lava a" d="M44 38L42 52L46 64L43 80L47 100H52L50 78L55 62L52 46L56 40Z"/><path class="lava b" d="M38 44L32 60L36 74L30 100H35L41 76L39 60L42 50Z"/><ellipse class="crater" cx="46" cy="36" rx="8" ry="2.2"/>', '0 0 100 100');
+    sceneLayer(box, 'cd-volcano', '<path class="rock" d="M-6 100L34 40L40 34L46 36L52 32L58 40L106 100Z"/><ellipse class="crater" cx="46" cy="36" rx="8" ry="2.2"/>', '0 0 100 100');
     scenePieces(box, 36, 'rise', piece => { piece.classList.add('cd-ember'); piece.style.setProperty('--x', (46 + sceneRand(-24, 24)).toFixed(0) + '%'); }, [5, 11]);
     const burst = sceneEl(box, 'cd-burst');
     sceneLoop(box, still, async done => { if (done) return;
@@ -72,18 +71,20 @@ Object.assign(categoryScenes, {
     scenePieces(box, 40, 'fall', piece => piece.classList.add('dn-sand'), [4, 9]);
   },
 
-  // Coasts, ports, pirate taverns: a harbour at dusk. A lighthouse beam sweeps the water, ships rock at anchor, lamps flicker on the quay.
-  dockside(box) {
-    const still = sceneStill();
-    sceneEl(box, 'dk-sky');
-    sceneEl(box, 'dk-moon');
-    for (let k = 0; k < 3; k++) sceneEl(box, 'dk-cloud', '', `--y:${10 + k * 10}%;--d:${60 + k * 20}s;--dl:${-k * 22}s`);
-    sceneEl(box, 'dk-sea');
-    sceneEl(box, 'dk-light', '<i class="beam"></i><i class="tower"></i><i class="lamp"></i>');
-    for (let k = 0; k < 3; k++) sceneEl(box, 'dk-ship s' + k, sceneSvg('<path class="hull" d="M2 52Q30 70 78 52L70 52Q40 62 10 52Z"/><path class="mast" d="M30 52V8M54 52V16"/><path class="sail" d="M32 10L50 26L32 44Z"/><path class="sail" d="M56 18L68 30L56 44Z"/>', '0 0 80 72'), `left:${8 + k * 32}%;--d:${3 + k}s;--dl:${-k}s;--s:${(1 - k * .15).toFixed(2)}`);
-    for (let k = 0; k < 3; k++) sceneEl(box, 'dk-wave', '', `--y:${66 + k * 8}%;--d:${5 + k * 2}s;--dl:${-k * 2}s`);
-    sceneLayer(box, 'dk-quay', '<path d="M0 100L0 70H100V100Z"/><path class="post" d="M6 70V56M30 70V58M54 70V56M78 70V58M96 70V56"/>', '0 0 100 100');
-    for (let k = 0; k < 4; k++) sceneEl(box, 'dk-lamp', '', `left:${8 + k * 26}%;--dl:${-sceneRand(0, 3).toFixed(1)}s`);
+  // Coasts, ports, pirate taverns: a shoreline at first light. Waves roll in and slide back over the sand, foam lines fade, light glints on the water, spray drifts.
+  tideline(box) {
+    sceneEl(box, 'tl-sky');
+    sceneEl(box, 'tl-sun');
+    scenePieces(box, 18, 'twinkle', piece => { piece.classList.add('tl-star'); piece.style.setProperty('--y', sceneRand(0, 30).toFixed(0) + '%'); }, [3, 8]);
+    for (let k = 0; k < 3; k++) sceneEl(box, 'tl-cloud', '', `--y:${8 + k * 9}%;--d:${70 + k * 25}s;--dl:${-k * 28}s`);
+    sceneEl(box, 'tl-sea');
+    scenePieces(box, 40, 'twinkle', piece => { piece.classList.add('tl-glint'); piece.style.setProperty('--y', sceneRand(38, 62).toFixed(0) + '%'); }, [1.5, 4]);
+    for (let k = 0; k < 5; k++) sceneEl(box, 'tl-wave', '', `--y:${50 + k * 8}%;--d:${5 + k * 1.2}s;--dl:${-k * 1.7}s;--s:${(.6 + k * .2).toFixed(2)}`);
+    sceneEl(box, 'tl-sand');
+    sceneEl(box, 'tl-wash', '<i class="foam"></i>');
+    sceneEl(box, 'tl-wash b', '<i class="foam"></i>');
+    for (let k = 0; k < 2; k++) sceneEl(box, 'tl-mist', '', `--y:${44 + k * 8}%;--d:${30 + k * 14}s;--dl:${-k * 12}s`);
+    scenePieces(box, 24, 'rise', piece => { piece.classList.add('tl-spray'); piece.style.setProperty('--y', sceneRand(58, 90).toFixed(0) + '%'); }, [4, 9]);
   },
 
   // Caves, fungus, blight: a cavern lit from within. Mushrooms and crystals glow in turn, drops fall from the roof and ripple, spores drift.
