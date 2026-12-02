@@ -103,7 +103,7 @@ Object.assign(categoryScenes, {
     scenePieces(box, 60, 'fall', piece => piece.classList.add('fj-snow'), [7, 14]);
   },
 
-  // Eastern dragons and the lands they watch over: a misty mountain dawn. A long dragon winds through the clouds, lanterns drift up, clouds roll.
+  // Eastern dragons and the lands they watch over: a misty mountain dawn. Lanterns drift up past the peaks and clouds roll through.
   skydragon(box) {
     const still = sceneStill();
     sceneEl(box, 'sd-sky');
@@ -111,16 +111,6 @@ Object.assign(categoryScenes, {
     sceneLayer(box, 'sd-peaks far', `<path d="M0 100L0 60Q6 40 12 58Q22 20 34 56Q46 36 56 60Q70 24 82 58Q92 44 100 60L100 100Z"/>`, '0 0 100 100');
     for (let k = 0; k < 4; k++) sceneEl(box, 'sd-cloud', sceneSvg('<path d="M0 32Q4 14 18 20Q26 4 42 14Q58 2 70 18Q92 10 100 32Q50 40 0 32Z"/>', '0 0 100 40'), `--y:${14 + k * 15}%;--d:${50 + k * 16}s;--dl:${-k * 20}s;--s:${(1 + k * .3).toFixed(2)}`);
     sceneLayer(box, 'sd-peaks near', `<path d="M0 100L0 76Q10 58 22 74Q34 50 48 76Q62 56 74 74Q88 60 100 76L100 100Z"/>`, '0 0 100 100');
-    // The dragon: a chain of scale-discs following a long wave across the sky, with a horned head in front.
-    const dragon = sceneEl(box, 'sd-dragon');
-    const SEG = 30, make = i => { const s = sceneEl(dragon, i === 0 ? 'seg head' : 'seg', i === 0 ? sceneSvg('<path d="M4 14Q10 2 26 4L38 0L32 10L40 14L30 20Q14 26 4 14Z"/><path class="horn" d="M20 4L24 -6L28 4Z"/><circle class="eye" cx="24" cy="10" r="1.6"/>', '0 0 42 28') : '');
-      s.style.setProperty('--i', i); return s; };
-    const parts = Array.from({length: SEG}, (_, i) => make(i));
-    const place = (t) => parts.forEach((p, i) => { const u = t - i * .035, x = u * 130 - 15, y = 34 + Math.sin(u * 9) * 9 + Math.sin(u * 3.7) * 6; p.style.transform = `translate(${x}vw,${y}vh) scale(${(1 - i / SEG * .6).toFixed(2)})`; });
-    if (still) place(.5); else sceneRepeat(box, async () => {
-      const dur = sceneRand(20000, 26000);
-      parts.forEach((p, i) => { const frames = Array.from({length: 41}, (_, f) => { const u = f / 40 - i * .035, x = u * 130 - 15, y = 34 + Math.sin(u * 9) * 9 + Math.sin(u * 3.7) * 6; return {transform: `translate(${x}vw,${y}vh) scale(${(1 - i / SEG * .6).toFixed(2)})`}; }); p.animate(frames, {duration: dur, easing: 'linear'}); });
-      await sceneWait(dur + 9000); });
     scenePieces(box, 14, 'rise', piece => piece.classList.add('sd-lantern'), [10, 20]);
   },
 
