@@ -133,3 +133,21 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 
 .w-realm-save{display:block;margin:10px 0 2px;padding:9px 16px;border-radius:999px;border:1px solid var(--accent);background:none;color:var(--accent);font:700 .86rem "DM Sans",system-ui,sans-serif;cursor:pointer}
 .w-realm-save[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink,#1a0d0a)}
+
+/* Moved from the app’s settings.css. */
+#world .w-h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#world.w-busy #wGlobe{opacity:.35;transition:opacity .3s}
+#world.w-card-open .w-realms:not(.w-chron),#world.w-card-open .w-chron>:not(#wYears),#world.w-card-open #wGuest,#world.w-card-open #wRealm>:not(.w-profile-slot){display:none}
+
+/* Zoom and full-screen buttons:small and see-through, out of the way of the map. */
+/* Full screen:the map fills the screen above everything, on a deep-space background. */
+#world.w-fullscreen .w-globe{position:fixed;inset:0;z-index:60;margin:0;width:100vw;height:100vh;height:100dvh;justify-content:center;background:radial-gradient(ellipse at 50% 45%,#0c1424,#04060b 75%)}
+html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient(ellipse at 50% 45%,#dfe9f1,#b9c9d6 80%)}
+#world.w-fullscreen #wGlobe,#world.w-fullscreen .w-gl{border-radius:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
+#world.w-fullscreen .w-gl{top:0}
+#world.w-fullscreen .w-zoom{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+#world:not(.w-fullscreen) .w-full-close{display:none}
+#world:not(.w-fullscreen) .w-fullcard{display:none}
+#world.w-carded .w-zoom{display:none}
+/* The Workshop fits on one phone screen: compact choices, each on one row. */
+#world.w-bench .w-count{margin:0 0 6px}#world.w-bench .w-count legend{margin-bottom:4px;font-size:.85rem}#world.w-bench .w-count>div{gap:6px;flex-wrap:wrap}

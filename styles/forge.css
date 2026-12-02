@@ -87,3 +87,39 @@ html[data-forge="overlay"] .bp-pop{z-index:67}
 .lead{display:flex;align-items:flex-start;gap:6px;margin-bottom:12px}
 .lead p{margin:0;flex:1;padding-top:10px}
 .bp-fixed{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 50%,transparent);color:var(--accent);font-size:.74rem;white-space:nowrap}
+
+/* Moved from the app’s settings.css. */
+#blueprint h1{margin-bottom:6px}
+#blueprint.bp-showing>.back{display:none}
+#blueprint.bp-showing>h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bp-field{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;border:0;min-width:0;color:var(--sub);font-size:.85rem}
+.bp-field legend{padding:0;margin-bottom:6px}
+.bp-field input,.bp-field select,.bp-field textarea{margin:0;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg,var(--l-surface,#fffdf7));color:var(--text);font:1rem "DM Sans",system-ui,sans-serif;width:100%;box-sizing:border-box}
+html[data-theme="light"] .bp-field input,html[data-theme="light"] .bp-field select,html[data-theme="light"] .bp-field textarea{background:var(--l-surface,#fffdf7)}
+.bp-chips div{display:flex;flex-wrap:wrap;gap:8px}
+.bp-chip{min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:20px;background:none;color:var(--sub);font:.95rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-chip[aria-pressed="true"]{border-color:var(--accent);color:var(--text);background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.bp-draw,.bp-primary{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink);font:700 1.05rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-status{min-height:1.4em;margin:10px 0 0;text-align:center;color:var(--sub);font-size:.9rem}
+.bp-spin{width:18px;height:18px;box-sizing:border-box;border:2px solid var(--line);border-top-color:var(--accent);border-radius:50%;animation:bpSpin .8s linear infinite}
+html[data-motion="reduce"] .bp-spin{animation:none;border-color:var(--accent);border-right-color:var(--line)}
+@media (prefers-reduced-motion:reduce){.bp-spin{animation:none;border-color:var(--accent);border-right-color:var(--line)}
+}
+.bp-actions button:disabled{opacity:.5;cursor:progress}
+.bp-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.bp-actions button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;font:500 1rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.bp-sheet .bp-actions{margin-top:12px}
+/* Zoomed in:the map runs the full width of the screen, with no frame, fading softly at top and bottom. */
+html .back.bp-change{margin-bottom:22px}
+.bp-field textarea{resize:vertical;min-height:84px;line-height:1.4}
+.bp-actions .bp-kin{grid-column:1/-1;border:1px solid var(--accent);background:none;color:var(--accent);font-weight:700}
+.bp-actions .bp-save{grid-column:1/-1;border:1px solid var(--line);background:none;color:var(--text)}.bp-actions .bp-save[aria-pressed="true"]{color:#e0a82e;border-color:#e0a82e88}.bp-actions .bp-wide{grid-column:1/-1}
+.bp-shelf-remove{min-height:40px;width:40px;border:0;background:none;color:var(--sub);font-size:1rem;cursor:pointer}
+.w-loading .bp-spin{flex:none}
+.bp-actions .bp-place{border:0;background:none;color:var(--accent);font-weight:700;min-height:44px}
+html[data-forge="overlay"] #blueprint{position:fixed;inset:0;z-index:64;margin:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  padding:clamp(18px,5vw,40px) max(clamp(18px,5vw,40px),calc((100vw - 44rem) / 2 + clamp(18px,5vw,40px))) calc(100px + env(safe-area-inset-bottom,0px));background:var(--bg,var(--l-bg,#f7f3e9))}
+html[data-theme="light"][data-forge="overlay"] #blueprint{background:var(--l-bg,#f7f3e9)}
+@media (prefers-reduced-motion:no-preference){html:not([data-motion="reduce"])[data-forge="overlay"] #blueprint{animation:bpOverlayIn .22s ease-out}
+}
+#world.w-bench .w-count .bp-chip{min-height:36px;padding:0 11px;font-size:.88rem;white-space:nowrap;flex:none}
