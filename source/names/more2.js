@@ -388,3 +388,10 @@ Object.assign(catalog['Sci Fi'].Satellite, {displayName: 'Satellite', aliases: '
 Object.assign(catalog.City.Arcology, {displayName: 'Arcology', aliases: 'arcology arcologies megacity tower city future city mega city', scene: 'neon'});
 Object.assign(catalog.Place.Spaceport, {displayName: 'Spaceport', aliases: 'spaceport starport launch site rocket port skyport', scene: 'warp'});
 Object.assign(catalog.Company.Megacorp, {displayName: 'Megacorp', aliases: 'megacorp megacorporation corporation future company cyberpunk company', scene: 'neon'});
+
+// Redone category backgrounds (scenes6.js, scenes7.js): wherever a category still has one of the older scenes below, it gets the new one.
+{
+  const REDONE = {swamp: 'bogmire', giantpass: 'crags', moor: 'haunt', reef: 'coral', shipwreck: 'deepsea', snow: 'fjord', clouddragon: 'skydragon', rift: 'voidrift'};
+  for (const section of Object.values(catalog)) for (const entry of Object.values(section)) if (REDONE[entry?.scene]) entry.scene = REDONE[entry.scene];
+  catalog.Fantasy.Wolfkin.scene = 'howl';
+}

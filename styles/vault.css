@@ -162,3 +162,15 @@ html[data-motion="reduce"] .vt-moon,html[data-saver="on"] .vt-moon{translate:var
 .vt-moondot{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff8,transparent 44%),var(--c);box-shadow:inset -3px -2px 4px #000b}
 .vt-moons b{font:600 1rem "DM Sans",system-ui,sans-serif}.vt-moons span{grid-column:2;color:var(--vt-sub);font-size:.8rem}.vt-moons p{grid-column:2;margin:2px 0 0;font-size:.88rem;line-height:1.4}
 .vt-del{border-color:#8a3a3a;color:#e08a7a!important}
+
+/* A saved nation's flag: cut in slices that rise and fall one after another, so it ripples like cloth in a light breeze. */
+.vt-flag{--fw:60px;display:flex;width:var(--fw);height:calc(var(--fw) * .667);filter:drop-shadow(0 2px 3px #0008)}
+.vt-flag-l{--fw:104px;margin:0 0 10px}
+.vt-slice{display:block;flex:1 1 0;min-width:0;overflow:hidden;animation:vtWave 2.6s ease-in-out infinite;animation-delay:calc(var(--i) * -.22s)}
+.vt-slice svg{display:block;width:var(--fw);height:100%;max-width:none;flex:none}
+@keyframes vtWave{0%,100%{transform:translateY(-1.6px);filter:brightness(1.12)}50%{transform:translateY(1.6px);filter:brightness(.86)}}
+.vt-flag-l .vt-slice{animation-name:vtWaveL}
+@keyframes vtWaveL{0%,100%{transform:translateY(-2.6px);filter:brightness(1.12)}50%{transform:translateY(2.6px);filter:brightness(.84)}}
+.vt-banner.vt-hasflag{display:block;width:auto;height:auto;padding:0;clip-path:none;background:none;margin:4px auto 0}
+.vt-banner.vt-hasflag .vt-flag{--fw:54px}
+html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:none}
