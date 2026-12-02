@@ -262,7 +262,19 @@
       "a farm at the edge of a forest",
       "a household of nine, with one bathroom",
       "the back room of a pawn shop",
-      "a port where every language was spoken"
+      "a port where every language was spoken",
+      "a mill town where the whistle still sets the hours",
+      "an island with one road and no secrets",
+      "a border town that has changed hands four times",
+      "a house on stilts above a tidal marsh",
+      "the top floor of a building that should have been condemned",
+      "a mountain village snowed in half the year",
+      "a market town famous for one cheese and two feuds",
+      "a riverboat that never stayed anywhere long",
+      "a quiet suburb with loud opinions",
+      "a lighthouse keeper's cottage at the end of the world",
+      "a city that never fully woke up after the war",
+      "a valley of orchards and old grudges"
     ],
     "quirk": [
       "knows every lighthouse on the coast by its blink",
@@ -290,7 +302,19 @@
       "collects keys, and has no idea what most of them open",
       "can sleep anywhere, standing included",
       "hums when concentrating, and denies it",
-      "remembers the birthday of everyone {they} has ever met"
+      "remembers the birthday of everyone {they} has ever met",
+      "hums the same four notes when thinking",
+      "always sits facing the door",
+      "remembers birthdays, and nothing else about anyone",
+      "names every plant {they} owns",
+      "can tell the time by the light, to the minute",
+      "cannot walk past a crooked picture",
+      "collects keys to locks {they} has never found",
+      "gives directions using landmarks that no longer exist",
+      "never finishes a cup of tea while it is still warm",
+      "writes letters {they} never sends",
+      "can sleep anywhere, instantly",
+      "knows the name of every dog in the neighbourhood, and none of the owners"
     ],
     "wants": [
       "to buy back the boat {their} family lost in a card game",
@@ -320,7 +344,19 @@
       "to build a house with {their} own hands",
       "to make one real friend in a new place",
       "to repay a debt nobody else knows about",
-      "to see an old enemy happy, and mean it"
+      "to see an old enemy happy, and mean it",
+      "to finish the work {their} old mentor started",
+      "to be the best in the world at one small thing",
+      "to see the sea, just once",
+      "to win back a reputation lost in a single bad night",
+      "to pay off a debt nobody else knows about",
+      "to find out who {they} really is",
+      "to keep one promise, whatever it costs",
+      "to leave the place {they} grew up and never look back",
+      "to make something that outlasts {them}",
+      "to protect one stubborn corner of the world from change",
+      "to hear an apology from someone too proud to give it",
+      "to find the person who saved {their} life and never left a name"
     ],
     "flaw": [
       "never asks for help, even with the water up to {their} knees",
@@ -346,7 +382,19 @@
       "is jealous of people {they} loves",
       "agrees to everything, then disappears",
       "needs to be the smartest person in the room",
-      "cannot sit still when something is unfinished"
+      "cannot sit still when something is unfinished",
+      "holds a grudge longer than most people hold a job",
+      "has to be right, even when it costs {them}",
+      "freezes when it matters most",
+      "keeps everyone at arm's length, just in case",
+      "says yes to everything, then drowns in it",
+      "cannot sit still long enough to finish anything",
+      "would rather be admired than understood",
+      "hides behind jokes when things get serious",
+      "tests people until they fail",
+      "spends money as if tomorrow were cancelled",
+      "cannot forgive {themselves}, so forgives nobody else either",
+      "lets other people decide, then resents them for it"
     ],
     "secret": [
       "the parcels on {their} night run are letters, not cargo, and {they} opened every one",
@@ -376,7 +424,19 @@
       "{they} is the anonymous writer everyone is talking about",
       "{they} was the last person to see a missing friend",
       "{they} has been planning to leave, quietly, for a year",
-      "{they} owes a dangerous person a favour, and the favour has just been called in"
+      "{they} owes a dangerous person a favour, and the favour has just been called in",
+      "{they} has been living under a borrowed name for years",
+      "{they} was there the night of the fire, and said nothing",
+      "{they} is being paid to watch someone close",
+      "{they} won everything {they} owns in a single, crooked game",
+      "{they} once ran, and someone else paid for it",
+      "the scar everyone admires came from something shameful",
+      "{they} has a second home that nobody has ever visited",
+      "{they} cannot read, and has hidden it brilliantly",
+      "{they} knows where a body is buried, literally",
+      "{they} sold an old friend's secret to pay a debt",
+      "{they} has been writing to a stranger in prison for years",
+      "{they} was supposed to die years ago, and somebody else did instead"
     ],
     "hook": [
       "A stranger arrives asking for {them} by a name from long ago.",
@@ -408,7 +468,19 @@
       "Someone offers {them} exactly the job {they} always wanted, in a place {they} swore never to go back to.",
       "{They} wakes up with a name written on {their} hand.",
       "A storm strands strangers in {their} house for three nights.",
-      "A dog follows {them} home and will not leave."
+      "A dog follows {them} home and will not leave.",
+      "A letter arrives addressed to {them}, in {their} own handwriting.",
+      "An old debt is called in, with interest nobody agreed to.",
+      "A stranger hands {them} a key and runs.",
+      "{They} is offered {their} dream job, by the worst possible person.",
+      "Someone is telling {their} life story in a tavern, and getting it right.",
+      "A photograph turns up of {them} somewhere {they} has never been.",
+      "A child knocks on the door and says {they} promised to come back.",
+      "{Their} name appears on a list that nobody will explain.",
+      "The one person {they} trusted asks for an alibi.",
+      "A map {they} drew years ago turns out to be accurate, which is impossible.",
+      "Someone wants to buy {their} oldest possession, for far too much money.",
+      "A friend's last message asks {them} to finish something."
     ],
     "groups": {
       "sea": {
@@ -897,7 +969,15 @@
       "round-faced and rosy",
       "lean and weathered",
       "solidly built and slow-moving",
-      "small and sharp-eyed"
+      "small and sharp-eyed",
+      "long-limbed and a little awkward",
+      "round-faced and steady",
+      "wiry, with a fighter's stance",
+      "solid as a door",
+      "tall and stooped from ducking doorways",
+      "compact and quick on the feet",
+      "elegant without trying",
+      "heavy-set and light on the feet"
     ],
     "feature": [
       "a crooked smile",
@@ -917,7 +997,14 @@
       "a voice too deep for {their} size",
       "a burn scar along one arm",
       "eyes of two different colours",
-      "a nose for trouble and a matching scar"
+      "a nose for trouble and a matching scar",
+      "freckles that darken in summer",
+      "a voice lower than you expect",
+      "a missing front tooth {they} refuses to replace",
+      "a nose broken twice and proud of it",
+      "hair that will not stay tidy",
+      "a smile that arrives late and stays",
+      "laugh lines that tell the truth"
     ],
     "wears": [
       "Always in the same battered coat.",
@@ -939,7 +1026,15 @@
       "A scarf in a colour nobody else would choose.",
       "Everything black, always.",
       "Spectacles pushed up into {their} hair, then lost.",
-      "A hat that has survived three owners."
+      "A hat that has survived three owners.",
+      "Dressed for travel, always, even at home.",
+      "Wears too many rings, each with a story.",
+      "Always one button done up wrong.",
+      "Never seen without a scarf, whatever the weather.",
+      "Dresses in borrowed clothes that fit perfectly.",
+      "Wears the same three colours, and nothing else.",
+      "Keeps a flower in {their} buttonhole, fresh every morning.",
+      "Patched and mended, and proud of every stitch."
     ],
     "traits": [
       "stubborn",
@@ -971,7 +1066,12 @@
       "hopeful",
       "wry",
       "stoic",
-      "mischievous"
+      "mischievous",
+      "watchful",
+      "sly",
+      "romantic",
+      "dry-witted",
+      "hot-headed"
     ],
     "strangers": [
       "Polite but guarded with strangers.",
@@ -985,7 +1085,12 @@
       "Asks strangers too many questions.",
       "Is formal with strangers, then suddenly isn't.",
       "Instantly suspicious of anyone too friendly.",
-      "Remembers every stranger's name, which unsettles them."
+      "Remembers every stranger's name, which unsettles them.",
+      "Overly helpful with strangers, which is suspicious in itself.",
+      "Asks strangers far too many questions.",
+      "Lets strangers do the talking, and remembers all of it.",
+      "Treats strangers like future customers.",
+      "Wary of strangers, but feeds them anyway."
     ],
     "angry": [
       "When angry, goes very quiet.",
@@ -998,7 +1103,12 @@
       "When angry, works twice as hard.",
       "When angry, gets very polite.",
       "When angry, walks for hours.",
-      "When angry, cooks enormous meals."
+      "When angry, cooks enormous meals.",
+      "When angry, starts laughing, which is worse.",
+      "When angry, writes it all down and burns it.",
+      "When angry, gets very, very precise.",
+      "When angry, goes and fixes something, loudly.",
+      "When angry, disappears, and comes back with a plan."
     ],
     "voice": [
       "Speaks slowly, choosing every word.",
@@ -1018,7 +1128,11 @@
       "A quiet, careful voice that makes people lean in.",
       "Loud enough to be heard in the next street.",
       "Speaks softly, and swears creatively.",
-      "A musical accent that changes with {their} mood."
+      "A musical accent that changes with {their} mood.",
+      "Says very little, and makes it count.",
+      "Tells everything as a story, with a moral at the end.",
+      "Speaks softly, so people lean in.",
+      "Has an accent that comes and goes with {their} mood."
     ],
     "habit": [
       "Says \"well, then\" before every decision.",
@@ -1036,7 +1150,12 @@
       "Taps the table twice before speaking.",
       "Hums when lying.",
       "Quotes {their} grandmother in every argument.",
-      "Says people's names a little too often."
+      "Says people's names a little too often.",
+      "Taps the table twice before standing up.",
+      "Always says goodbye twice.",
+      "Keeps score of everything, out loud.",
+      "Says \"anyway\" when a subject gets too close.",
+      "Names {their} tools, and apologises to them."
     ],
     "why": [
       "because of a promise made at a deathbed",
@@ -1054,7 +1173,17 @@
       "to show {their} children it can be done",
       "because {they} owes it to a friend",
       "because the alternative is unbearable",
-      "to make an old wound worth something"
+      "to make an old wound worth something",
+      "because a dream keeps telling {them} to",
+      "because it is the only thing {they} has ever been good at",
+      "out of pure stubbornness",
+      "to make up for a night {they} would rather forget",
+      "because someone once said {they} never could",
+      "for the quiet, at the end of it",
+      "because {they} owes it to a friend who cannot do it now",
+      "because the alternative is standing still",
+      "to feel, just once, that {they} chose {their} own path",
+      "because it was the last thing someone asked of {them}"
     ],
     "obstacle": [
       "Standing in the way: an old rival with more money.",
@@ -1071,7 +1200,16 @@
       "The trouble is, someone else wants exactly the same thing.",
       "Standing in the way: a family that disapproves.",
       "The trouble is, time is running out, and {they} knows it.",
-      "Standing in the way: a promise {they} made long ago."
+      "Standing in the way: a promise {they} made long ago.",
+      "Standing in the way: a law written long ago for exactly this.",
+      "The trouble is, nobody believes {them}.",
+      "Standing in the way: the one person {they} cannot say no to.",
+      "Standing in the way: a powerful family with a long memory.",
+      "The trouble is, getting it means giving up something else {they} loves.",
+      "Standing in the way: {their} own fear, which is very good at excuses.",
+      "The trouble is, someone else wants it more, and plays dirtier.",
+      "Standing in the way: a debt that keeps growing.",
+      "The trouble is, nobody knows where to start looking."
     ],
     "shows": [
       "It shows most when someone needs {them}.",
@@ -1087,7 +1225,15 @@
       "It shows with family, never with strangers.",
       "It shows in letters, never in person.",
       "It shows when {they} has been drinking.",
-      "It shows most when {they} is trying hardest to hide it."
+      "It shows most when {they} is trying hardest to hide it.",
+      "It shows when {they} is tired.",
+      "It shows the moment someone praises a rival.",
+      "It shows whenever plans change at the last minute.",
+      "It shows with people {they} loves most.",
+      "It shows when there is an audience.",
+      "It shows when {they} is scared and will not say so.",
+      "It shows on bad anniversaries.",
+      "It shows when someone gets too close."
     ],
     "worst": [
       "At {their} worst, {they} would rather lose everything than give in.",
@@ -1101,7 +1247,13 @@
       "At {their} worst, {they} says exactly the wrong thing, on purpose.",
       "At {their} worst, {they} believes {their} own excuses.",
       "At {their} worst, {they} blames whoever is closest.",
-      "At {their} worst, {they} gives up on people before they can give up on {them}."
+      "At {their} worst, {they} gives up on people before they can give up on {them}.",
+      "At {their} worst, {they} would walk away without a word.",
+      "At {their} worst, {they} would let someone else take the fall.",
+      "At {their} worst, {they} would choose being right over being kind.",
+      "At {their} worst, {they} would vanish for weeks and call it nothing.",
+      "At {their} worst, {they} would say the one thing that cannot be taken back.",
+      "At {their} worst, {they} would rather be feared than doubted."
     ],
     "knows": [
       "Nobody knows.",
@@ -1117,7 +1269,15 @@
       "A servant knows, and is too loyal to say.",
       "The only witness moved abroad, but writes every Christmas.",
       "Everyone in the village knows, and nobody says.",
-      "A rival knows, and is saving it."
+      "A rival knows, and is saving it.",
+      "Only a priest knows, and priests keep secrets. Usually.",
+      "A child saw something once, and has never forgotten it.",
+      "An old letter knows, if anyone ever finds it.",
+      "{Their} closest friend knows half of it.",
+      "Somebody guessed, and is too kind to say.",
+      "A rival knows, and has decided to wait.",
+      "It is written in a ledger kept in a locked drawer.",
+      "Everyone in the old neighbourhood knows; nobody here does."
     ],
     "ifout": [
       "If it came out, {they} would lose everything {they} built.",
@@ -1133,7 +1293,15 @@
       "If it came out, {their} best friend would never speak to {them} again.",
       "If it came out, an innocent person would finally go free.",
       "If it came out, {they} would lose the one thing {they} is proud of.",
-      "If it came out, everything {they} has built would belong to someone else."
+      "If it came out, everything {they} has built would belong to someone else.",
+      "If it came out, {they} would have to leave town that night.",
+      "If it came out, an old friendship would end.",
+      "If it came out, someone powerful would come looking.",
+      "If it came out, {they} might finally be free of it.",
+      "If it came out, a court case would open again.",
+      "If it came out, {their} whole reputation would turn inside out.",
+      "If it came out, someone innocent would be cleared.",
+      "If it came out, the wrong people would start asking questions."
     ],
     "ally": [
       "an old teacher who still writes every month",
@@ -1153,7 +1321,13 @@
       "a doctor who keeps {their} secrets with {their} bandages",
       "a landlady who forgives the rent in hard months",
       "a former enemy, now the best friend {they} has",
-      "a child who thinks {they} is a hero"
+      "a child who thinks {they} is a hero",
+      "a night-watch guard who owes {them} a favour",
+      "a gossip who hears everything first",
+      "a healer who never asks how it happened",
+      "a child who follows {them} everywhere",
+      "an old enemy who now needs {them} alive",
+      "a shopkeeper who keeps the back door open"
     ],
     "rival": [
       "a rival who wants the same thing and is better at getting it",
@@ -1173,7 +1347,13 @@
       "a former apprentice who surpassed {them}",
       "a charming liar everyone else believes",
       "the person who got the job {they} wanted",
-      "a debt collector with a long memory"
+      "a debt collector with a long memory",
+      "a former partner with half the old secrets",
+      "a charming fraud who keeps winning",
+      "someone who has never forgiven a joke",
+      "a rival who is kind, which is somehow worse",
+      "an official who has a file on {them}",
+      "a protégé who learned everything and left"
     ],
     "family": [
       "A younger brother who keeps borrowing money.",
@@ -1269,6 +1449,38 @@
       [
         "Lost after a loss.",
         "Finds a reason to carry on."
+      ],
+      [
+        "Hiding from the world.",
+        "Steps into the light, on {their} own terms."
+      ],
+      [
+        "Chasing money.",
+        "Learns what it was really chasing."
+      ],
+      [
+        "A follower, always.",
+        "Leads, when nobody else will."
+      ],
+      [
+        "Sure the world is against {them}.",
+        "Finds the people who were on {their} side all along."
+      ],
+      [
+        "Holding on to an old grudge.",
+        "Puts it down, and is lighter for it."
+      ],
+      [
+        "Trusting no one.",
+        "Trusts one person, and it is enough."
+      ],
+      [
+        "Playing it safe.",
+        "Takes the risk, and does not regret it."
+      ],
+      [
+        "Living for someone else.",
+        "Starts living for {themselves}."
       ]
     ],
     "bySection": {
@@ -1533,29 +1745,40 @@
           "begins": [
             "The sky turns the colour of rust, and every radio goes quiet at once.",
             "The power fails everywhere at the same moment, and the sirens start.",
-            "The sea pulls back from the shore and does not come back."
+            "The sea pulls back from the shore and does not come back.",
+            "The phones go dead at noon, and by dusk the roads are full.",
+            "The sirens start, and do not stop for three days."
           ],
           "month": [
             "The shops are empty, the roads are blocked, and the first camps are forming on the hills.",
             "Survivors are learning which neighbours they can trust.",
-            "The rain has not stopped for thirty days."
+            "The rain has not stopped for thirty days.",
+            "Trading posts have sprung up at the crossroads, and the first laws with them.",
+            "People have stopped counting the days, and started counting the supplies."
           ],
           "years": [
             "The sky has cleared, the first real harvest is in, and the towns along the old canal are trading again.",
             "The cities are empty, but the villages are full, and every one has its own rules.",
-            "Roads are being cleared, one mile at a time."
+            "Roads are being cleared, one mile at a time.",
+            "Children who never saw the old world are learning to read from road signs.",
+            "The groups have settled into territories, and the borders are bloody."
           ],
           "generation": [
             "A new generation has grown up with no memory of the old world, and thinks the ruins are castles.",
             "The survivors' children run things now, and the old stories are becoming legends.",
-            "Trading towns have become small kingdoms."
+            "Trading towns have become small kingdoms.",
+            "The old cities are a legend, and scavengers are its historians.",
+            "A new world has grown in the ruins, with its own songs and its own gods."
           ]
         },
         "power": [
           "{faction} keep the lights on, and want a say in everything because of it.",
           "{faction} control the only clean water for a hundred miles.",
           "{faction} run the markets, and take a cut of every trade.",
-          "{faction} promise safety to anyone who joins them."
+          "{faction} promise safety to anyone who joins them.",
+          "{faction} hold the only working water plant, and set the price.",
+          "{faction} keep the peace, by their own definition.",
+          "{faction} control the bridge, and everyone has to cross it eventually."
         ],
         "factions": [
           [
@@ -1575,7 +1798,10 @@
           "{town}, a market town built inside a stranded cruise ship.",
           "{town}, a walled village made of shipping containers.",
           "{town}, a farming settlement in the grounds of an old stadium.",
-          "{town}, a trading post on the last working bridge over the river."
+          "{town}, a trading post on the last working bridge over the river.",
+          "{town}, a fortified shopping centre with a market on the roof.",
+          "{town}, a school turned stronghold, where the bell still rings at nine.",
+          "{town}, a farm behind three fences and a lot of rules."
         ],
         "towns": [
           [
@@ -1596,14 +1822,20 @@
           "Raiders have started using the old motorway.",
           "A sickness is spreading through the livestock.",
           "The winter stores will not last until spring.",
-          "Something lives in the old underground, and it is getting bolder."
+          "Something lives in the old underground, and it is getting bolder.",
+          "The winter is coming, and the stores will not last it.",
+          "A sickness is moving through the camps, and nobody knows its name.",
+          "Someone is stealing children from the outlying farms."
         ],
         "meet": [
           "a radio operator who swears to have heard a voice from across the sea",
           "a former teacher who runs the only school for fifty miles",
           "a scavenger who knows every ruin by name",
           "a doctor who learned everything from one old book",
-          "a trader with a cart full of things nobody has seen in years"
+          "a trader with a cart full of things nobody has seen in years",
+          "a former librarian who now runs the black market in books",
+          "a mechanic who can make anything run on anything",
+          "a teenager who has never known any other world, and is very good at this one"
         ],
         "people": [
           [
@@ -1616,23 +1848,33 @@
           "The power comes back on in one building, for one night.",
           "Someone finds a map of a place that is supposed to be gone.",
           "A stranger knows the old password.",
-          "The rationing gets stricter, and nobody will say why."
+          "The rationing gets stricter, and nobody will say why.",
+          "A radio signal plays music from before.",
+          "A clean, well-fed stranger walks out of the wasteland.",
+          "Someone finds a sealed bunker, and the door is already open."
         ],
         "how": [
           "It started far away, as a story on the news that nobody took seriously.",
           "It came in a single night, and the morning after nothing worked.",
-          "Scientists had warned about it for years; when it came, it was faster than any of them thought."
+          "Scientists had warned about it for years; when it came, it was faster than any of them thought.",
+          "Nobody agrees: some say it was the water, some say the sky.",
+          "It started on the news as a small story on a Tuesday."
         ],
         "life": [
           "People trade in batteries, seeds and favours.",
           "Every town has a bell that rings when strangers come.",
-          "Children learn to fish, fix and find before they learn to read."
+          "Children learn to fish, fix and find before they learn to read.",
+          "Every day starts with water, and ends with a count of who came back.",
+          "There is still music: someone always has a guitar."
         ],
         "rumours": [
           "There is a city in the north where the lights still work.",
           "Someone has been seen wearing the old uniform again.",
           "The radio tower on the hill is sending a signal, every night at nine.",
-          "One of the old bunkers is still sealed, and still full."
+          "One of the old bunkers is still sealed, and still full.",
+          "There is a city in the north with electricity and hot baths.",
+          "The government is still out there, watching, and waiting.",
+          "One of the group leaders caused it, and knows it."
         ],
         "scene": "pyre",
         "keywords": "apocalypse zombie zombies wasteland nuclear plague collapse ruins survivors fallout"
@@ -1650,29 +1892,40 @@
           "begins": [
             "The bells of the capital ring all night, and nobody will say why.",
             "A dragon is seen over the mountains for the first time in a hundred years.",
-            "The heir disappears on the morning of the coronation."
+            "The heir disappears on the morning of the coronation.",
+            "The old king falls at his own feast, and nobody saw the blow.",
+            "The dragons wake, all on the same night."
           ],
           "month": [
             "Two lords both claim the throne, and the roads are full of soldiers.",
             "The harvest festival has been cancelled for the first time in living memory.",
-            "Refugees from the border villages crowd the city gates."
+            "Refugees from the border villages crowd the city gates.",
+            "Three claimants to the throne, and every lord picking a side.",
+            "Refugees crowd the roads, carrying rumours faster than news."
           ],
           "years": [
             "A fragile peace holds, and the old enemies trade at the border fairs.",
             "The new queen is popular in the towns and hated by the old nobles.",
-            "The magic that faded is slowly coming back, and not everyone is pleased."
+            "The magic that faded is slowly coming back, and not everyone is pleased.",
+            "The war has settled into a long, uneasy truce, with skirmishes on market days.",
+            "A new order rules, and the old songs are banned."
           ],
           "generation": [
             "The war is a story told in taverns, and the heroes are old and grumpy.",
             "The kingdom is richer than ever, and the old families are restless.",
-            "A new order of knights has grown powerful enough to frighten the crown."
+            "A new order of knights has grown powerful enough to frighten the crown.",
+            "The heroes of that time are old, and their children are not impressed.",
+            "Nobody remembers how it started, but everyone remembers whose side they were on."
           ]
         },
         "power": [
           "{faction} have the ear of the crown, and use it.",
           "{faction} guard the mountain passes and charge every traveller.",
           "{faction} own half the land and all of the grain.",
-          "{faction} keep the old magic, and decide who may learn it."
+          "{faction} keep the old magic, and decide who may learn it.",
+          "{faction} hold the throne, and the throne is not comfortable.",
+          "{faction} rule from behind a puppet king.",
+          "{faction} own the roads, the tolls and the inns along them."
         ],
         "factions": [
           [
@@ -1692,7 +1945,10 @@
           "{town}, a market town where three rivers meet.",
           "{town}, a hill fort that has never been taken.",
           "{town}, a village famous for its witches, all of them helpful.",
-          "{town}, a harbour town where every second house is an inn."
+          "{town}, a harbour town where every second house is an inn.",
+          "{town}, a city built inside the bones of something enormous.",
+          "{town}, where the castle has more ghosts than guards.",
+          "{town}, a market town on the edge of the enchanted wood."
         ],
         "towns": [
           [
@@ -1709,14 +1965,20 @@
           "A cursed sword has been stolen from the cathedral vault.",
           "The giants in the north have started moving south.",
           "Someone at court is poisoning the king, slowly.",
-          "The bridges are washing away, one by one."
+          "The bridges are washing away, one by one.",
+          "A plague of wild magic, turning wells to wine and men to stone.",
+          "An army of the dead, marching slowly and never resting.",
+          "The old pact with the fae runs out at midsummer."
         ],
         "meet": [
           "a hedge witch who sells cures and asks no questions",
           "a knight who has lost every tournament and keeps entering",
           "a royal cartographer who has drawn a country that does not exist",
           "a dragon-scholar who has never seen a dragon",
-          "a retired assassin running a bakery"
+          "a retired assassin running a bakery",
+          "a court jester who is the cleverest person in the kingdom",
+          "a dragon-hunter who has never actually met a dragon",
+          "a witch who sells cures and curses from the same shelf"
         ],
         "people": [
           [
@@ -1737,23 +1999,33 @@
           "The court wizard asks for help, very quietly.",
           "A tournament is announced, with an impossible prize.",
           "A map in the royal library has changed overnight.",
-          "A stranger pays for a room with coins from a kingdom that fell five hundred years ago."
+          "A stranger pays for a room with coins from a kingdom that fell five hundred years ago.",
+          "A sword is found in a stone, and someone has already pulled it out.",
+          "The heir is found working in a tavern kitchen.",
+          "A map is drawn on the back of a royal proclamation."
         ],
         "how": [
           "It began with an omen nobody could agree on.",
           "It started with a death at court, and a will that nobody could find.",
-          "It began the night a comet split in two over the capital."
+          "It began the night a comet split in two over the capital.",
+          "A prophecy that came true in the worst possible way.",
+          "A single broken oath, and the magic that held it."
         ],
         "life": [
           "Market day still comes once a week, war or no war.",
           "Every village has a wise woman, and every wise woman has an opinion.",
-          "Travellers carry iron and salt, just in case."
+          "Travellers carry iron and salt, just in case.",
+          "Bells for the hours, bread for the poor, and gallows for the unlucky.",
+          "Every village has a wise woman and a grudge against the next village."
         ],
         "rumours": [
           "The old king is not dead, only sleeping.",
           "A dragon has been seen nesting in the old mines.",
           "The queen's advisor is not human.",
-          "There is a door in the castle cellars that was not there last year."
+          "There is a door in the castle cellars that was not there last year.",
+          "The queen is not dead; she is in the tower, writing letters.",
+          "The dragons were never killed, only bribed.",
+          "The court wizard has been dead for a year, and something else wears his robes."
         ],
         "scene": "kingdoms",
         "keywords": "fantasy kingdom magic dragon dragons castle knight elf elves wizard medieval"
@@ -1771,29 +2043,40 @@
           "begins": [
             "Every screen in the city goes dark, then shows the same message.",
             "The biggest company in the city buys the police force.",
-            "The sea wall fails, and the lower city floods overnight."
+            "The sea wall fails, and the lower city floods overnight.",
+            "The network goes down for one hour, and every secret leaks.",
+            "A corporation buys the city council, live on air."
           ],
           "month": [
             "Curfews, checkpoints and drones on every corner.",
             "The black markets are booming, and the corporations are pretending not to notice.",
-            "Half the city's implants have stopped working, and nobody knows why."
+            "Half the city's implants have stopped working, and nobody knows why.",
+            "The streets are run by gangs with sponsorship deals.",
+            "Prices change by the hour, and so do loyalties."
           ],
           "years": [
             "The company owns the water, the power and the news, and most people have stopped arguing.",
             "The lower city runs itself, out of sight of the towers.",
-            "Everyone has an implant, and everyone is a little afraid of them."
+            "Everyone has an implant, and everyone is a little afraid of them.",
+            "Half the city lives online, and the other half sells it things.",
+            "The old neighbourhoods are museums for the rich."
           ],
           "generation": [
             "A generation raised by machines is starting to ask what they are for.",
             "The towers are old now, and the street gangs have become respectable.",
-            "Real food is a luxury, and real sunlight is a rumour."
+            "Real food is a luxury, and real sunlight is a rumour.",
+            "Children trade memories in the schoolyard.",
+            "Nobody remembers who owned the city before; the logos changed too often."
           ]
         },
         "power": [
           "{faction} own the towers, the air and most of the people.",
           "{faction} sell protection to anyone who can pay.",
           "{faction} control the network, and so they control everything.",
-          "{faction} fight the towers from the tunnels."
+          "{faction} fight the towers from the tunnels.",
+          "{faction} own the water, the air and the adverts in between.",
+          "{faction} run the police on a subscription model.",
+          "{faction} keep the lights on, and the lights are watching."
         ],
         "factions": [
           [
@@ -1813,7 +2096,10 @@
           "{town}, a market district built on old flood barriers.",
           "{town}, a neighbourhood that only exists on paper.",
           "{town}, a rooftop village above the smog.",
-          "{town}, a block of noodle bars and repair shops that never sleeps."
+          "{town}, a block of noodle bars and repair shops that never sleeps.",
+          "{town}, a market under a motorway, where everything is for sale.",
+          "{town}, a tower block with its own laws and its own currency.",
+          "{town}, a noodle bar where the best hackers in the city eat."
         ],
         "towns": [
           [
@@ -1830,14 +2116,20 @@
           "The water filters are failing in the lower city.",
           "Someone is buying up the memories of the dead.",
           "The company is testing something on the night shift.",
-          "The drones have started making their own decisions."
+          "The drones have started making their own decisions.",
+          "A rogue program is rewriting people's memories.",
+          "The rain is getting stronger, and stranger.",
+          "A corporate war is about to spill onto the streets."
         ],
         "meet": [
           "a street doctor with a bag of spare parts",
           "a fixer who knows everyone and trusts no one",
           "a corporate executive pretending to be ordinary",
           "an old hacker who refuses to get an implant",
-          "a noodle-bar owner who hears everything"
+          "a noodle-bar owner who hears everything",
+          "a fixer who never meets clients face to face",
+          "a street doctor who installs and removes upgrades, no questions",
+          "a retired corporate assassin who now runs a flower shop"
         ],
         "people": [
           [
@@ -1850,23 +2142,33 @@
           "The company offers the whole street a deal too good to be true.",
           "A drone delivers a package to the wrong address, on purpose.",
           "Every clock in the district stops at the same minute.",
-          "A famous hacker, thought dead, sends a message."
+          "A famous hacker, thought dead, sends a message.",
+          "A dead hacker's ghost starts sending messages.",
+          "Someone sells a memory that belongs to you.",
+          "A corporation offers a job that pays too well to be safe."
         ],
         "how": [
           "It began with a software update that nobody remembered agreeing to.",
           "It started with a stock crash, and ended with the company owning the city.",
-          "It began the night every security camera turned to face the same building."
+          "It began the night every security camera turned to face the same building.",
+          "A merger too big to stop, and a law too slow to try.",
+          "A single bad update, pushed to every device at once."
         ],
         "life": [
           "Rain never stops, and neither does the advertising.",
           "Everyone has two jobs and a debt to the company store.",
-          "The noodle bars are the only places nobody listens in."
+          "The noodle bars are the only places nobody listens in.",
+          "Noodles, neon and a constant hum.",
+          "Rent is due daily, and everyone has a second job."
         ],
         "rumours": [
           "There is a floor in the tallest tower that does not exist on any plan.",
           "Someone is selling memories that are not theirs.",
           "The company's founder never died; they uploaded.",
-          "The old subway still runs, at night, with no driver."
+          "The old subway still runs, at night, with no driver.",
+          "There is a district with no cameras at all.",
+          "The CEO died years ago; the board runs a simulation.",
+          "Someone has found a way to delete themselves from every database."
         ],
         "scene": "neon",
         "keywords": "cyberpunk neon hacker corporate corporation robot robots android future dystopia"
@@ -1884,29 +2186,40 @@
           "begins": [
             "The colony ship lands, hard, a long way from where it was meant to.",
             "A signal arrives from somewhere it should not be possible to send one.",
-            "The supply ships stop coming, and nobody back home answers."
+            "The supply ships stop coming, and nobody back home answers.",
+            "The jump gates go dark, all at once, across the colonies.",
+            "A distress call arrives from a ship that left a century ago."
           ],
           "month": [
             "The first crops are failing, and the domes are crowded.",
             "The colonists have split into two camps over whether to stay.",
-            "Strange lights move across the plains every night."
+            "Strange lights move across the plains every night.",
+            "Rationing has begun, and the stations are arguing over who gets what.",
+            "Every pilot with a working ship is suddenly very rich, or very dead."
           ],
           "years": [
             "The colony is self-sufficient, proud and arguing about everything.",
             "A second settlement has been founded on the far side of the mountains, against all advice.",
-            "Children born here call it home, and Earth a story."
+            "Children born here call it home, and Earth a story.",
+            "The colonies have learned to live alone, and like it.",
+            "Pirates control the outer lanes, and the inner ones pretend not to notice."
           ],
           "generation": [
             "The colony has its own language now, its own songs and its own grudges.",
             "The first ship in forty years is on its way, and not everyone wants it to land.",
-            "The planet is changing the people, slowly."
+            "The planet is changing the people, slowly.",
+            "Children born on the stations have never seen a sky.",
+            "Earth is a story, and not everyone believes it."
           ]
         },
         "power": [
           "{faction} control the air supply, and everyone knows it.",
           "{faction} run the only working shuttle.",
           "{faction} speak for the colony back home, and lie about how well it is doing.",
-          "{faction} believe the planet is alive, and listen to it."
+          "{faction} believe the planet is alive, and listen to it.",
+          "{faction} control the fuel depots, and with them, everything.",
+          "{faction} run the stations, and the air supply.",
+          "{faction} hold the only working jump gate."
         ],
         "factions": [
           [
@@ -1926,7 +2239,10 @@
           "{town}, a dome settlement built around a crashed ship.",
           "{town}, a mining outpost on the edge of the great canyon.",
           "{town}, a farming station under a purple sky.",
-          "{town}, a trading port carved into an asteroid."
+          "{town}, a trading port carved into an asteroid.",
+          "{town}, a mining station clinging to a rock.",
+          "{town}, a colony ship that never arrived anywhere, and became a city.",
+          "{town}, a trading post at the edge of charted space."
         ],
         "towns": [
           [
@@ -1939,14 +2255,20 @@
           "Something is eating the crops at night.",
           "The ship's computer has started giving orders.",
           "A storm season is coming, and nobody has seen one before.",
-          "The local wildlife is learning."
+          "The local wildlife is learning.",
+          "The air recyclers are failing, one by one.",
+          "Something is following the convoys, just out of sensor range.",
+          "A solar storm is coming, and the shields are old."
         ],
         "meet": [
           "a botanist who talks to the alien plants",
           "a pilot who has crashed three times and walked away",
           "an engineer who keeps the air on with tape and prayer",
           "a colonist born here, now grown, who has never seen Earth and does not want to",
-          "a quiet stranger who arrived on a ship nobody remembers"
+          "a quiet stranger who arrived on a ship nobody remembers",
+          "a pilot who has flown every route and crashed on most of them",
+          "a station doctor who was once a famous surgeon on Earth",
+          "an engineer who talks to the ship, and the ship answers"
         ],
         "people": [
           [
@@ -1959,23 +2281,33 @@
           "A survey team comes back one person short, and one person long.",
           "Someone finds footprints that are not human.",
           "The supply ship's cargo list does not match its cargo.",
-          "The oldest colonist dies and leaves a sealed message for the whole colony."
+          "The oldest colonist dies and leaves a sealed message for the whole colony.",
+          "A derelict ship is found, with dinner still warm.",
+          "A message arrives from Earth, decades late.",
+          "A stowaway claims to be from a colony that was never founded."
         ],
         "how": [
           "It started with a message from home that ended in the middle of a sentence.",
           "It began when the ship's sleep pods opened twenty years too early.",
-          "It began with a shadow on the long-range scans that grew a little every day."
+          "It began with a shadow on the long-range scans that grew a little every day.",
+          "An experiment at the edge of the system went very wrong.",
+          "A war between colonies that nobody won."
         ],
         "life": [
           "Water is counted to the drop, and everyone knows their share.",
           "The colony sings the old songs from Earth, with new words.",
-          "Every child learns to fix an air filter before they learn to ride a bike."
+          "Every child learns to fix an air filter before they learn to ride a bike.",
+          "Shifts, rations and long nights watching the stars.",
+          "Everyone knows everyone, and the walls are thin."
         ],
         "rumours": [
           "The first survey team did not crash; they were brought down.",
           "Something answers when you shout into the canyon.",
           "The colony director has a ship hidden in reserve.",
-          "The planet had visitors before, long ago."
+          "The planet had visitors before, long ago.",
+          "The gates were shut on purpose.",
+          "There is a planet out there where you can breathe the air.",
+          "The ship's computer has been making its own decisions for years."
         ],
         "scene": "warp",
         "keywords": "space planet colony ship starship alien aliens star stars moon orbit"
@@ -1993,29 +2325,40 @@
           "begins": [
             "The mill closes, and half the town loses its job in a single afternoon.",
             "The river bursts its banks, and the high street becomes a canal.",
-            "A famous stranger buys the old manor house."
+            "A famous stranger buys the old manor house.",
+            "A stranger wins the lottery, and moves into the old hotel.",
+            "The bypass opens, and the high street goes very quiet."
           ],
           "month": [
             "Everyone is helping everyone, and everyone is gossiping about it.",
             "The town is split down the middle over what to do next.",
-            "The newspaper has never sold so many copies."
+            "The newspaper has never sold so many copies.",
+            "Every shop window has a sign about it, for or against.",
+            "The local radio has a phone-in every morning, and it is getting heated."
           ],
           "years": [
             "The town has reinvented itself, and the tourists have arrived.",
             "Half the young people have left, and the other half are running things.",
-            "Things are back to normal, mostly, except for the things nobody mentions."
+            "Things are back to normal, mostly, except for the things nobody mentions.",
+            "The town has a festival about it now, with a parade and a pie contest.",
+            "The people who left are starting to come back."
           ],
           "generation": [
             "The town's story has become a legend, and everyone tells it differently.",
             "The children of that year are running for mayor against each other.",
-            "A new mill has opened, owned by someone with a surprising surname."
+            "A new mill has opened, owned by someone with a surprising surname.",
+            "The grandchildren of that year are running the shops.",
+            "Nobody remembers the details, but everyone remembers whose fault it was."
           ]
         },
         "power": [
           "{faction} run the town council, and the town council runs everything.",
           "{faction} own the land, the pub and the newspaper.",
           "{faction} have been here longest, and never let anyone forget it.",
-          "{faction} want to knock it all down and build something new."
+          "{faction} want to knock it all down and build something new.",
+          "{faction} have run the summer fete for forty years, and with it, everything.",
+          "{faction} own the only supermarket, and the only opinion that counts.",
+          "{faction} sponsor the football team, and expect gratitude."
         ],
         "factions": [
           [
@@ -2035,7 +2378,10 @@
           "{town}, where the high street has one of everything.",
           "{town}, across the river, which everyone pretends is a different town.",
           "{town}, an old mill village famous for its bakery.",
-          "{town}, a seaside town with a pier and a secret."
+          "{town}, a seaside town with a pier and a secret.",
+          "{town}, a market town with too many churches and not enough parking.",
+          "{town}, a railway town that lost its railway.",
+          "{town}, a village with one shop, one pub and one terrible secret."
         ],
         "towns": [
           [
@@ -2052,14 +2398,20 @@
           "The bridge is closed, and the town is cut in two.",
           "Someone is stealing from the church roof.",
           "A secret from the night of the fire is about to come out.",
-          "The pub is closing, and nobody can imagine the town without it."
+          "The pub is closing, and nobody can imagine the town without it.",
+          "The school is going to close, unless someone saves it.",
+          "The river is rising, and the defences are old.",
+          "Someone is sending anonymous letters, and they are very accurate."
         ],
         "meet": [
           "a pub owner who knows every secret in town and keeps most of them",
           "a vicar who used to be a jazz drummer",
           "a retired head teacher who still terrifies the mayor",
           "a newcomer who seems to know the town far too well",
-          "a postman who reads every postcard"
+          "a postman who reads every postcard",
+          "a hairdresser who knows everything before it happens",
+          "a farmer who has been suing the council for twenty years",
+          "a teenager running a surprisingly successful protest"
         ],
         "people": [
           [
@@ -2072,23 +2424,33 @@
           "The town wins a contest nobody remembers entering.",
           "An old photograph shows someone who never lived here.",
           "A hiking trail leads somewhere it should not.",
-          "The annual fair is cancelled, and nobody will say why."
+          "The annual fair is cancelled, and nobody will say why.",
+          "The town's oldest resident leaves everything to a stranger.",
+          "A film crew arrives to make a documentary about the town.",
+          "A stretch of the old Roman road turns up under the car park."
         ],
         "how": [
           "It began on an ordinary Tuesday, the way these things do.",
           "It started with a letter to the local paper that nobody signed.",
-          "It began when the oldest family in town sold the house on the hill."
+          "It began when the oldest family in town sold the house on the hill.",
+          "A meeting in the town hall that went very badly.",
+          "A small decision, made by tired people on a Friday."
         ],
         "life": [
           "Everyone knows everyone, and most of their business.",
           "The pub quiz is the closest thing the town has to a parliament.",
-          "There is one bus a day, and it is always late."
+          "There is one bus a day, and it is always late.",
+          "Everyone knows each other's cars, dogs and business.",
+          "The pub quiz is fought like a war."
         ],
         "rumours": [
           "The new owner of the manor has been here before, under another name.",
           "There is a second set of accounts at the town hall.",
           "The old mill is not as empty as it looks.",
-          "Someone has been leaving flowers on a grave with no name."
+          "Someone has been leaving flowers on a grave with no name.",
+          "The mayor is not from here, and has hidden it well.",
+          "There is a tunnel from the church to the pub.",
+          "The famous stranger is here to buy the whole town."
         ],
         "scene": "rivertown",
         "keywords": "town village small modern suburb city ordinary seaside"
@@ -2106,29 +2468,40 @@
           "begins": [
             "A face appears in the window of a house that has been empty for fifty years.",
             "Every clock in the village stops at a quarter past three.",
-            "A séance goes right, which is much worse than going wrong."
+            "A séance goes right, which is much worse than going wrong.",
+            "Every clock in town stops at the same minute.",
+            "The old church bell rings at midnight, and nobody is in the tower."
           ],
           "month": [
             "The village has stopped going out after dark.",
             "Ghost hunters have arrived, and the locals hate them.",
-            "The dead have started leaving notes."
+            "The dead have started leaving notes.",
+            "People have stopped going out after dark.",
+            "The town is full of ghost hunters, and most of them are getting more than they wanted."
           ],
           "years": [
             "The haunting has become part of village life, like the weather.",
             "The ghost has a name now, and a favourite chair.",
-            "Tourists come for the ghost, and the village is doing very nicely out of it."
+            "Tourists come for the ghost, and the village is doing very nicely out of it.",
+            "The town has learned to live with it, and set extra places at the table.",
+            "The hauntings come and go with the seasons."
           ],
           "generation": [
             "Children grow up knowing which rooms not to enter.",
             "The ghost has outlived three priests and two exorcisms.",
-            "Nobody remembers who the ghost was, only that it is still waiting."
+            "Nobody remembers who the ghost was, only that it is still waiting.",
+            "The ghosts are part of the town now, with their own festival.",
+            "Nobody remembers what started it, but everyone knows the rules."
           ]
         },
         "power": [
           "{faction} claim they can keep the dead quiet, for a price.",
           "{faction} own the manor, and never stay there after dark.",
           "{faction} meet in secret, and the haunting seems to like them.",
-          "{faction} want the ghost gone, whatever it takes."
+          "{faction} want the ghost gone, whatever it takes.",
+          "{faction} keep the old rites, and the town lets them.",
+          "{faction} own the big house on the hill, and visit only at night.",
+          "{faction} sell protection, of a kind."
         ],
         "factions": [
           [
@@ -2148,7 +2521,10 @@
           "{town}, a village built around a drowned church.",
           "{town}, a moorland hamlet where the fog never lifts.",
           "{town}, a lighthouse village where the light comes on by itself.",
-          "{town}, an old mining town with a sealed shaft."
+          "{town}, an old mining town with a sealed shaft.",
+          "{town}, where every house has a room nobody uses.",
+          "{town}, a fishing village where the drowned walk home on foggy nights.",
+          "{town}, a mill town with a mill that still turns at night."
         ],
         "towns": [
           [
@@ -2169,14 +2545,20 @@
           "Someone in the village is helping it.",
           "The dead are leaving the graveyard, one at a time.",
           "The haunting has spread to a second house.",
-          "Nobody who sleeps in the manor wakes up quite the same."
+          "Nobody who sleeps in the manor wakes up quite the same.",
+          "The fog is getting thicker, and staying longer.",
+          "The ghosts are getting angrier, and nobody knows why.",
+          "Someone is trying to bring one of them back, properly."
         ],
         "meet": [
           "a medium who is a terrible fraud with one real gift",
           "a gravedigger who chats to the residents",
           "a historian writing a book about the haunting",
           "an old housekeeper who still sets a place for the ghost",
-          "a sceptic who has started to wonder"
+          "a sceptic who has started to wonder",
+          "a medium who is a fraud, except for once",
+          "a gravedigger who knows every name in the churchyard, and some not in it",
+          "a child who sees them all, and is not frightened"
         ],
         "people": [
           [
@@ -2189,23 +2571,33 @@
           "A sealed room is found in the manor, with a fire still burning.",
           "A photograph from a hundred years ago shows someone in the village today.",
           "The bells ring at midnight, though the church has no bells.",
-          "Someone receives a letter from a person who died before they were born."
+          "Someone receives a letter from a person who died before they were born.",
+          "A ghost asks for help with a crime.",
+          "A house is sold, and the ghost does not approve.",
+          "An old photograph shows the town with one more street than it has now."
         ],
         "how": [
           "It began with a knock at the door, at three in the morning, and nobody there.",
           "It started when the old well was opened for the first time in a century.",
-          "It began on the night of a wedding that never finished."
+          "It began on the night of a wedding that never finished.",
+          "A seance at the manor that went very wrong.",
+          "An old grave disturbed by a new road."
         ],
         "life": [
           "Nobody whistles after dark.",
           "Every house leaves a candle in the window on the last night of the month.",
-          "The children play a game whose rules nobody taught them."
+          "The children play a game whose rules nobody taught them.",
+          "Salt on the windowsills and bread on the doorstep.",
+          "Everyone has a story, and tells it only once."
         ],
         "rumours": [
           "The ghost only appears to people who are lying.",
           "The first owner of the manor never left.",
           "There is a room in the inn that is never rented out.",
-          "The ghost is trying to warn the village about something."
+          "The ghost is trying to warn the village about something.",
+          "The vicar is one of them.",
+          "The haunting is a hoax, run by someone who wants the land.",
+          "There is a ghost who is waiting for someone still alive."
         ],
         "scene": "moor",
         "keywords": "haunted ghost ghosts horror manor curse spooky witch gothic"
@@ -2342,7 +2734,12 @@
               "High on the cliffs, in a nest of bones and ship timbers.",
               "In the old forest, where the trees grow too close for horses.",
               "Under the lake, coming up only in fog.",
-              "In the ruins of a castle nobody remembers building."
+              "In the ruins of a castle nobody remembers building.",
+              "A flooded quarry, where the water is warmer than it should be.",
+              "The ruins of a watchtower, among bones picked very clean.",
+              "Under the old bridge, where the locals no longer fish.",
+              "A cave behind a waterfall, reached only at low water.",
+              "Deep woods where the birds stop singing at dusk."
             ]
           ]
         },
@@ -2356,7 +2753,12 @@
               "It follows travellers for miles without ever attacking.",
               "It sings, badly, when the moon is new.",
               "It returns to the same spot every spring, as if waiting for someone.",
-              "It plays with its prey for days."
+              "It plays with its prey for days.",
+              "Hunts only on nights of thick fog.",
+              "Hoards shiny things, and counts them.",
+              "Sleeps for months, then wakes very hungry.",
+              "Follows travellers for miles without ever being seen.",
+              "Sings, badly, when it thinks it is alone."
             ]
           ]
         },
@@ -2370,7 +2772,12 @@
               "Revenge on the hunter who took its eye.",
               "Company, though nobody has worked that out yet.",
               "The land it lived on before the farms came.",
-              "Something buried under the old chapel."
+              "Something buried under the old chapel.",
+              "Something stolen from its nest, long ago.",
+              "To be left alone, and it is running out of patience.",
+              "A mate, and it has been searching for a very long time.",
+              "Revenge on whoever built the road through its valley.",
+              "Warmth; it has been cold for a century."
             ]
           ]
         },
@@ -2384,7 +2791,12 @@
               "It took a whole village’s cattle in one night.",
               "Its bite carries a sleeping sickness that lasts a week.",
               "It once sank a warship, and seemed pleased about it.",
-              "Only dangerous to liars, apparently."
+              "Only dangerous to liars, apparently.",
+              "Harmless, unless you run.",
+              "Deadly in packs, timid alone.",
+              "Its bite is nothing; its breath is everything.",
+              "Clever enough to set traps, and patient enough to wait.",
+              "Slow, until it is not."
             ]
           ]
         },
@@ -2399,7 +2811,11 @@
               "It will stop for anyone who sings its mother’s song.",
               "It is nearly blind in daylight.",
               "It cannot refuse a riddle.",
-              "It is terrified of cats."
+              "It is terrified of cats.",
+              "Silver, salt, or simply being laughed at.",
+              "Bright light blinds it for a few precious seconds.",
+              "It will stop to eat anything sweet.",
+              "It cannot refuse a fair riddle."
             ]
           ]
         },
@@ -2412,7 +2828,11 @@
               "The old songs say it was a person once, cursed for breaking a promise.",
               "Every child in {place} is told it eats those who whistle after dark.",
               "The monks keep a book of everyone it has spared.",
-              "A knight once swore to slay it and instead became its friend."
+              "A knight once swore to slay it and instead became its friend.",
+              "They say it was once a shepherd who broke a promise.",
+              "A song about it is still sung to frighten children into bed.",
+              "The first one was seen the night the old king died.",
+              "Hunters who kill one are said never to sleep soundly again."
             ]
           ]
         },
@@ -2428,7 +2848,11 @@
               "Someone is selling its scales in the market, and they are fresh.",
               "It leaves something on {person}’s doorstep every night.",
               "The hunt sets out at dawn, and someone wants it to fail.",
-              "Its tracks lead straight into the town hall."
+              "Its tracks lead straight into the town hall.",
+              "A farmer pays good money to have it driven off, and lies about why.",
+              "One of them is found wounded on the road.",
+              "A scholar wants one alive, and will not say what for.",
+              "Its tracks lead right up to the town gate, and stop."
             ]
           ]
         }
@@ -2483,7 +2907,11 @@
               "Patchy colours, as if painted by a toddler.",
               "Sleek, elegant and well aware of it.",
               "Scruffy in a way that looks expensive.",
-              "Small, loud and fearless."
+              "Small, loud and fearless.",
+              "Scruffy, lopsided and very pleased with itself.",
+              "Sleek and glossy, and knows it.",
+              "Small enough to fit in a pocket, and tries to.",
+              "Enormous, and convinced it is a lap animal."
             ]
           ]
         },
@@ -2497,7 +2925,12 @@
               "Brave, in the sense of not understanding danger.",
               "Clever enough to open doors, not clever enough to close them.",
               "Dramatic about everything, especially baths.",
-              "Calm, patient and secretly plotting."
+              "Calm, patient and secretly plotting.",
+              "Brave against everything except the broom.",
+              "Friendly to strangers, deeply suspicious of family.",
+              "Moody in the mornings, a delight by noon.",
+              "A thief, and a charming one.",
+              "Gentle with children, ruthless with slippers."
             ]
           ]
         },
@@ -2511,7 +2944,12 @@
               "The postman, for reasons nobody understands.",
               "Cardboard boxes, bigger than seems possible.",
               "Being carried like royalty.",
-              "Socks, preferably someone else’s."
+              "Socks, preferably someone else’s.",
+              "Warm laundry, straight from the line.",
+              "The sound of the kettle.",
+              "Sitting exactly where someone is about to sit.",
+              "Long walks that end in a nap.",
+              "One particular, disgusting toy."
             ]
           ]
         },
@@ -2525,7 +2963,12 @@
               "Sleeps on whoever is busiest.",
               "Brings home presents nobody wanted.",
               "Escapes the garden at least once a week.",
-              "Sits on the keyboard during important emails."
+              "Sits on the keyboard during important emails.",
+              "Steals socks, but only left ones.",
+              "Sulks for a full day after a bath.",
+              "Wakes the house at dawn, every single day.",
+              "Eats things that are not food, then looks offended.",
+              "Barks, or squawks, at its own reflection."
             ]
           ]
         },
@@ -2540,7 +2983,12 @@
               "Talks to the moon, quietly.",
               "Is the leader of every animal in the street.",
               "Hides a hoard of stolen spoons under the shed.",
-              "Watches television with great interest."
+              "Watches television with great interest.",
+              "It can open the larder, and does, nightly.",
+              "It has a second family down the road who also feed it.",
+              "It understands far more words than it lets on.",
+              "It guards the house all night, then pretends to have slept.",
+              "It has been burying treasures in the garden for years."
             ]
           ]
         },
@@ -2555,7 +3003,11 @@
               "Wins a prize at the village show by accident.",
               "Keeps digging in one spot, and there is something there.",
               "Is the only witness to a crime.",
-              "Is invited to a very posh party."
+              "Is invited to a very posh party.",
+              "It brings home something that belongs to a neighbour, and the neighbour is furious.",
+              "It vanishes for three days and comes back well fed.",
+              "It refuses to go into one room of the house, all of a sudden.",
+              "It is entered in a show, against everyone's advice."
             ]
           ]
         }
@@ -2725,7 +3177,12 @@
               "Nobody knows; it was found, not made.",
               "A blind jeweller in {place}, working from a dream.",
               "Monks, over forty years, in total silence.",
-              "A dragon, according to the dragon."
+              "A dragon, according to the dragon.",
+              "A blind smith who worked by touch and song.",
+              "Two rivals, who each made half and never met.",
+              "An apprentice, on the night the master died.",
+              "Nobody; it was found, already old, in older ruins.",
+              "A queen, with her own hands, for a reason she never wrote down."
             ]
           ]
         },
@@ -2739,7 +3196,12 @@
               "It opens any lock, once.",
               "It lets the holder speak to the dead, briefly and unreliably.",
               "It turns away arrows, but not words.",
-              "It shows the way home, wherever home is."
+              "It shows the way home, wherever home is.",
+              "It shows the last thing its holder truly wanted.",
+              "It cannot be lost; it always finds its way back.",
+              "It makes every lie told near it sound like the truth.",
+              "It holds one moment and can play it back, once.",
+              "It turns aside harm, but only for someone else."
             ]
           ]
         },
@@ -2772,7 +3234,12 @@
               "Carried into battle by three generations, and never once drawn.",
               "Thrown into the sea by a grieving queen; washed up a year later at her feet.",
               "Kept in a museum, until the museum burned and it did not.",
-              "Hidden in plain sight as a doorstop for a hundred years."
+              "Hidden in plain sight as a doorstop for a hundred years.",
+              "It was used to sign a peace, and to break it a year later.",
+              "It was buried with a hero, and the grave was found empty.",
+              "It has been stolen eleven times, and returned ten.",
+              "It was won in a wager and lost in a flood.",
+              "It sat on a pawnbroker's shelf for years, unrecognised."
             ]
           ]
         },
@@ -2785,7 +3252,12 @@
               "In a locked vault in {place}, guarded by people who have never seen it.",
               "With {person}, who is beginning to suspect.",
               "For sale, very quietly, to the highest bidder.",
-              "Nobody knows, which worries several powerful people."
+              "Nobody knows, which worries several powerful people.",
+              "In a glass case, with a guard who has started to listen to it.",
+              "Lost at sea, unless the rumours are true.",
+              "In {place}, under the floor of an ordinary house.",
+              "Around the neck of someone who has no idea what it is.",
+              "In pieces, scattered on purpose."
             ]
           ]
         },
@@ -2798,7 +3270,12 @@
               "{person}, who sold it once and regrets it.",
               "A collector who does not take no for an answer.",
               "The maker’s last descendant.",
-              "A thief who has stolen it twice and wants a third time."
+              "A thief who has stolen it twice and wants a third time.",
+              "A collector who has never been refused anything.",
+              "A quiet order that has been looking for it for centuries.",
+              "The maker's last descendant, who wants it destroyed.",
+              "A thief who once held it, and has never been the same.",
+              "A ruler who believes it is theirs by right."
             ]
           ]
         },
@@ -2814,7 +3291,11 @@
               "Someone hires a thief to steal it back for its maker.",
               "It is the only thing that can stop what is coming.",
               "Three people claim to own it, and all have papers.",
-              "It is found in a child’s toy box."
+              "It is found in a child’s toy box.",
+              "A forgery turns up, so good that nobody can tell which is real.",
+              "It is to be auctioned, and someone wants it stolen first.",
+              "Its last owner left a will about it, and the will is very strange.",
+              "It starts to wake up."
             ]
           ]
         }
@@ -2891,7 +3372,12 @@
               "Two feuding families built on opposite banks and eventually met in the middle.",
               "A saint is supposed to have rested here, so pilgrims never stopped coming.",
               "It grew up around a silver mine that ran out long ago.",
-              "It was a fort once; the soldiers married locals and forgot to leave."
+              "It was a fort once; the soldiers married locals and forgot to leave.",
+              "Two families settled on opposite banks, and argued until there was a town.",
+              "A crossroads market that never packed up.",
+              "A shipwreck's survivors stayed where they landed.",
+              "It grew around a well that never once ran dry.",
+              "Miners came for silver and stayed for the beer."
             ]
           ]
         },
@@ -2904,7 +3390,12 @@
               "The guild of merchants, whatever the council thinks.",
               "{person}, whose family has run it for five generations.",
               "A council of the oldest residents, who rarely agree.",
-              "Officially the lord in the castle; really, the innkeeper."
+              "Officially the lord in the castle; really, the innkeeper.",
+              "A council of seven, who agree on nothing but the date of the fair.",
+              "{person}, who was elected by accident and has been re-elected on purpose.",
+              "Whoever owns the mill, as it always has.",
+              "A town meeting held in the pub, and decided by the last one standing.",
+              "An old guild with a long charter and longer memories."
             ]
           ]
         },
@@ -2917,7 +3408,12 @@
               "Market day is Thursday, and nothing else happens on Thursdays.",
               "Everyone walks to the well, even those with pipes.",
               "Work stops at noon for an hour of shouting about politics.",
-              "Night is busier than day, thanks to the docks."
+              "Night is busier than day, thanks to the docks.",
+              "Market day is loud; every other day is very quiet.",
+              "Everyone knows everyone's business, and helps anyway.",
+              "The bells set the day, and nobody owns a clock.",
+              "Half the town works at night, the other half complains about it.",
+              "Feuds are settled at the annual races, for better or worse."
             ]
           ]
         },
@@ -2931,7 +3427,11 @@
               "The old gallows, now a very popular tea garden.",
               "A bridge with houses on it, and a ghost under it.",
               "A statue of a founder nobody can name.",
-              "The town clock, always eleven minutes slow."
+              "The town clock, always eleven minutes slow.",
+              "A bridge with a toll nobody has collected in years.",
+              "A tree where lovers carve their names, and then cross them out.",
+              "A clock tower that is always seven minutes fast.",
+              "The old gaol, now a bakery, still with the bars."
             ]
           ]
         },
@@ -2945,7 +3445,12 @@
               "Someone is stealing lead off the church roof.",
               "Two families are feuding over a wedding that never happened.",
               "The mine is open again, and people are getting sick.",
-              "Strangers keep buying up houses, and never moving in."
+              "Strangers keep buying up houses, and never moving in.",
+              "The well has started to taste of iron.",
+              "Someone is buying up houses through a false name.",
+              "The young people are leaving, and the old ones are digging in.",
+              "A feud between two families is spilling into the streets.",
+              "The road out has been washed away, again."
             ]
           ]
         },
@@ -2977,7 +3482,12 @@
               "{person}, the innkeeper, who hears everything.",
               "{person}, a schoolteacher with a dangerous past.",
               "{person}, who has been mayor three times and arrested twice.",
-              "{person}, the oldest resident, who remembers it differently."
+              "{person}, the oldest resident, who remembers it differently.",
+              "The baker, who hears every rumour before dawn.",
+              "{person}, the oldest resident, who remembers everything except names.",
+              "A newcomer who has opened a shop that sells nothing anyone needs, and is thriving.",
+              "The night watch, all two of them.",
+              "A schoolteacher who knows the town's real history."
             ]
           ]
         },
@@ -2992,7 +3502,11 @@
               "The annual festival is cancelled, and nobody will say who decided.",
               "A body is found in the bell tower.",
               "Everyone receives the same letter, unsigned.",
-              "The town is offered a fortune to change its name."
+              "The town is offered a fortune to change its name.",
+              "The founder's grave is opened for repairs, and it is empty.",
+              "A stranger arrives with a deed to the town square.",
+              "The fair is cancelled for the first time in a hundred years.",
+              "Every dog in town starts barking at the same house."
             ]
           ]
         }
@@ -3070,7 +3584,12 @@
               "Wolves, mostly polite.",
               "Fish as long as a man, at the deepest points.",
               "Herders who move with the seasons, and the odd hermit.",
-              "Things the locals do not name."
+              "Things the locals do not name.",
+              "Wild goats, wilder ponies, and birds that mimic voices.",
+              "Herds that migrate past twice a year, and the hunters who follow.",
+              "Hermits, smugglers and one very stubborn farmer.",
+              "Wolves in winter, midges in summer.",
+              "Things that come out only after rain."
             ]
           ]
         },
@@ -3083,7 +3602,12 @@
               "The herders, by right of being there first.",
               "A monastery on its edge, which taxes travellers.",
               "Nobody, officially, which suits the smugglers.",
-              "{person}, who bought it from a man who did not own it."
+              "{person}, who bought it from a man who did not own it.",
+              "Three lords on paper, nobody in practice.",
+              "The people who were there first, and still are.",
+              "A distant crown that sends a tax collector once a decade.",
+              "A guild of guides, who decide who gets through.",
+              "Whoever is strongest this year."
             ]
           ]
         },
@@ -3096,7 +3620,12 @@
               "Rockfalls in spring, avalanches in winter.",
               "Water that looks drinkable and is not.",
               "Bandits on the only pass.",
-              "Getting lost is easy; getting found is not."
+              "Getting lost is easy; getting found is not.",
+              "Weather that turns in minutes.",
+              "Bogs that look exactly like meadows.",
+              "Paths that loop back on themselves.",
+              "Rockfalls after every thaw.",
+              "Bandits who know the land far better than you do."
             ]
           ]
         },
@@ -3145,7 +3674,12 @@
               "Pay the ferryman in silver, never copper.",
               "Carry salt, and do not ask why.",
               "Follow the cairns, not the paths.",
-              "If someone offers you directions, ask them their name first."
+              "If someone offers you directions, ask them their name first.",
+              "Never camp in a hollow.",
+              "Pay the guides, even if you do not need them.",
+              "Carry twice the water you think.",
+              "If you hear your name called, do not answer.",
+              "Leave something at the old cairn, for luck. Everyone does."
             ]
           ]
         },
@@ -3160,7 +3694,11 @@
               "The herders are leaving, all at once.",
               "Someone has built a tower in the middle of it overnight.",
               "An old treaty says it belongs to a beggar in {place}.",
-              "The weather stops changing."
+              "The weather stops changing.",
+              "A guide goes missing on a well-known path.",
+              "Someone has built a house where nothing should stand.",
+              "A storm uncovers a road nobody knew was there.",
+              "A map is found that marks a place nobody has ever reached."
             ]
           ]
         }
@@ -3214,7 +3752,12 @@
               "Seven towns swore an oath on a stone that still stands in the capital.",
               "It broke away from a crumbling empire and has been nervous ever since.",
               "A queen united the clans, mostly by outliving them.",
-              "Merchants bought the land, then bought the army."
+              "Merchants bought the land, then bought the army.",
+              "A treaty signed on a battlefield, in the rain.",
+              "A rebellion that won by accident, and then had to govern.",
+              "Three cities that merged to stop a war between them.",
+              "A wedding that joined two crowns, and two quarrels.",
+              "Settlers who crossed the sea and wrote a charter on the beach."
             ]
           ]
         },
@@ -3227,7 +3770,12 @@
               "A council of nine, elected for life, which can be short.",
               "Officially the crown; in practice, whoever controls the grain.",
               "{person}, a young ruler with old advisors.",
-              "A parliament that argues for months and then votes in an afternoon."
+              "A parliament that argues for months and then votes in an afternoon.",
+              "An elected council, in theory; three old families, in practice.",
+              "A young ruler, watched closely by older advisers.",
+              "A ruler nobody has seen in public for years.",
+              "Whoever won the last war, and intends to win the next.",
+              "A parliament that argues constantly and somehow works."
             ]
           ]
         },
@@ -3240,7 +3788,12 @@
               "Everyone serves two years in the army or the library, by choice.",
               "Feast days outnumber working days, almost.",
               "The roads are good, the inns are better.",
-              "Everyone has an opinion about the ruler, quietly."
+              "Everyone has an opinion about the ruler, quietly.",
+              "Festivals every month, taxes every week.",
+              "Most people farm, and everyone has opinions about the capital.",
+              "Trains, or caravans, run on time, and people are proud of it.",
+              "Strict by day, loud by night.",
+              "Quiet towns, crowded cities, and a long road between them."
             ]
           ]
         },
@@ -3253,7 +3806,12 @@
               "Nobody may carry a sword in the capital, except the cooks.",
               "Strangers must be fed before they are questioned.",
               "Lying to a judge is a crime; lying to a tax collector is a tradition.",
-              "Every child plants a tree, and is responsible for it for life."
+              "Every child plants a tree, and is responsible for it for life.",
+              "Guests may not be turned away for three nights.",
+              "Every citizen must learn a trade, even the nobles.",
+              "Debts die with the debtor, which keeps lenders cautious.",
+              "Duels are legal, but paperwork is required.",
+              "Nobody may be named after a living ruler."
             ]
           ]
         },
@@ -3266,7 +3824,12 @@
               "Everyone is its friend, as long as the trade flows.",
               "A neighbour it fought for a century; now they share a royal family.",
               "It is at war, technically, though nobody has fought in fifty years.",
-              "Its only friend is the sea."
+              "Its only friend is the sea.",
+              "Friends with the coast, wary of the hills.",
+              "An old alliance that both sides are quietly tired of.",
+              "A border dispute over a single, very good vineyard.",
+              "Trading partners who spy on each other politely.",
+              "A larger neighbour that keeps offering 'protection'."
             ]
           ]
         },
@@ -3280,7 +3843,12 @@
               "The heir is not who everyone thinks.",
               "The army answers to someone other than the crown.",
               "A plague is spreading in the south, and nobody has been told.",
-              "The founding oath was forged."
+              "The founding oath was forged.",
+              "The treasury is emptier than anyone admits.",
+              "The heir is missing, and the palace is pretending otherwise.",
+              "A popular movement wants a new constitution, now.",
+              "The army is loyal to its general, not the crown.",
+              "The harvest failed, and the stores are already sold."
             ]
           ]
         },
@@ -3295,7 +3863,11 @@
               "The crown jewels are stolen, and replaced with better ones.",
               "A border village votes to join the neighbours.",
               "An old law is rediscovered, and it changes everything.",
-              "Two heirs appear, each with a good claim."
+              "Two heirs appear, each with a good claim.",
+              "An ambassador defects, carrying a sealed letter.",
+              "A royal wedding is announced, and nobody approves.",
+              "The border moves in the night; the markers have been shifted.",
+              "A long-dead hero is declared alive, and returning."
             ]
           ]
         }
@@ -3534,7 +4106,12 @@
               "A tumbling lump of rock and ice, longer than a city.",
               "A blue-white point so bright it casts shadows.",
               "Nothing at all, just stars bending around an empty place.",
-              "Swirling bands of cloud the colour of wine."
+              "Swirling bands of cloud the colour of wine.",
+              "A pale disc, ringed like a tree.",
+              "A smear of violet that drifts across the sky in spring.",
+              "Two lights that dance around each other.",
+              "A dark patch where no stars shine.",
+              "A slow blue flicker, like breathing."
             ]
           ]
         },
@@ -3547,7 +4124,12 @@
               "Mostly hydrogen, plus a great deal of trouble.",
               "Rock, dust and the frozen remains of an ocean.",
               "Diamond, if the readings are right, which they rarely are.",
-              "Nobody knows; every sample changes on the way home."
+              "Nobody knows; every sample changes on the way home.",
+              "Ice over a hidden ocean.",
+              "Iron and nickel, worth more than most nations.",
+              "Dust, gas and something that should not be there.",
+              "Glassy rock, smooth as if polished.",
+              "Nobody knows; every probe sent there has gone quiet."
             ]
           ]
         },
@@ -3560,7 +4142,12 @@
               "Nobody, by treaty, which everybody ignores.",
               "An observatory that has been watching it for a century.",
               "{person}, who filed the claim first and has not stopped talking about it.",
-              "Something that was there before us."
+              "Something that was there before us.",
+              "Three corporations, each with a flag planted.",
+              "Astronomers who discovered it, and argue about the name.",
+              "Nobody, by treaty, and everybody, in secret.",
+              "A religion that calls it a sign.",
+              "A mining guild with very good lawyers."
             ]
           ]
         },
@@ -3573,7 +4160,12 @@
               "Gravity that pulls just a little more than expected.",
               "Dust fine enough to get into anything.",
               "Its orbit is wobbling, and getting worse.",
-              "Instruments stop working near it, one by one."
+              "Instruments stop working near it, one by one.",
+              "Radiation that eats through shielding.",
+              "Tidal forces that tear apart anything that lingers.",
+              "Debris fields that shift without warning.",
+              "Storms the size of continents.",
+              "Long silences: radio does not work well there."
             ]
           ]
         },
@@ -3587,7 +4179,12 @@
               "Its surface shows the same pattern from every angle.",
               "It is slowly getting closer.",
               "There is a structure on its far side.",
-              "It was not there in the oldest star charts."
+              "It was not there in the oldest star charts.",
+              "A signal repeats every {num:7-90} hours, from the same spot.",
+              "Its orbit changes, slightly, every year.",
+              "Something on the surface reflects light that is not there.",
+              "Clocks run differently near it.",
+              "It is warmer than it has any right to be."
             ]
           ]
         },
@@ -3602,7 +4199,11 @@
               "It changes colour overnight, visible to everyone.",
               "Someone is selling tickets to it.",
               "An old map shows it, labelled in a language nobody speaks.",
-              "Its orbit points straight at us."
+              "Its orbit points straight at us.",
+              "A probe sends back a photograph of a footprint.",
+              "A claim is sold to a fool, who turns out to be right.",
+              "Its signal changes, for the first time.",
+              "A ship goes to investigate and reports that it is fine, which is not like them."
             ]
           ]
         }
@@ -3742,7 +4343,12 @@
               "Sleek and silver, built for a navy that sold her cheap.",
               "A boxy freighter with far too much engine.",
               "An old luxury liner, gutted and refitted for work.",
-              "Angular, black and quiet as a held breath."
+              "Angular, black and quiet as a held breath.",
+              "Patched in three different colours, and proud of every one.",
+              "Long, low and built for running.",
+              "Brand new, and everybody's suspicious of the money.",
+              "Beautiful once, and still, when the light is right.",
+              "Ugly, enormous and nearly unsinkable."
             ]
           ]
         },
@@ -3755,7 +4361,12 @@
               "A crew of misfits who could each be arrested somewhere.",
               "Run by the engineer, whatever the captain thinks.",
               "Mostly family, which is worse than it sounds.",
-              "A crew that has stayed together twenty years, for reasons none will share."
+              "A crew that has stayed together twenty years, for reasons none will share.",
+              "Twelve strangers, each with a reason to be far from home.",
+              "A family business, with all the arguments that come with it.",
+              "Retired soldiers who never really retired.",
+              "A skeleton crew who do the work of forty.",
+              "Whoever answered the advert, and stayed."
             ]
           ]
         },
@@ -3768,7 +4379,12 @@
               "Carries mail to the outer colonies, slowly.",
               "Searches for wrecks and sells what she finds.",
               "Ferries pilgrims, refugees and the occasional runaway.",
-              "Officially, survey work. Unofficially, much more."
+              "Officially, survey work. Unofficially, much more.",
+              "Carries mail to places nobody else will go.",
+              "Hunts wrecks for salvage, and sometimes finds survivors.",
+              "Runs passengers, and asks no questions.",
+              "Charts unknown waters, or stars.",
+              "Escorts other ships, for a price."
             ]
           ]
         },
@@ -3781,7 +4397,12 @@
               "One corridor is always cold, and nobody walks it alone.",
               "She drifts slightly to the left, always.",
               "The ship’s cat outranks the first mate.",
-              "The navigation computer tells jokes, badly."
+              "The navigation computer tells jokes, badly.",
+              "The engine needs to be sung to.",
+              "One cabin is always locked, and nobody admits to having the key.",
+              "The ship's cat is technically the captain.",
+              "Every captain has carved a name in the mast, or bulkhead.",
+              "She lists slightly to port, as if listening."
             ]
           ]
         },
@@ -3795,7 +4416,12 @@
               "A passenger who is not on the manifest, and never ages.",
               "Stolen star charts that lead somewhere forbidden.",
               "The last seeds of a world that no longer exists.",
-              "A bomb, possibly. Nobody is sure."
+              "A bomb, possibly. Nobody is sure.",
+              "Seeds from a garden that no longer exists.",
+              "A sealed coffin that is very warm.",
+              "Forged papers for a whole village.",
+              "A passenger who is not on any manifest.",
+              "Gold, hidden in the ballast."
             ]
           ]
         },
@@ -3810,7 +4436,11 @@
               "A navy cruiser demands to board her.",
               "Someone on board is a spy, and everyone suspects someone else.",
               "She is offered a job that pays far too well.",
-              "Her original builder wants her back."
+              "Her original builder wants her back.",
+              "The ship receives a distress call from herself.",
+              "An old captain comes aboard and says she was stolen.",
+              "The cargo starts knocking.",
+              "A storm drives her somewhere that is on no chart."
             ]
           ]
         }
@@ -3866,7 +4496,12 @@
               "A secret society hiding in plain sight as a charity.",
               "A company that owns half the city and rents out the other half.",
               "A band of rebels who have, awkwardly, started winning.",
-              "A bank that lends to kings and never forgets a debt."
+              "A bank that lends to kings and never forgets a debt.",
+              "A support group for retired heroes.",
+              "A society that meets to settle old wagers.",
+              "Former rivals who joined forces against a bigger one.",
+              "A club with a secret handshake and a very secret purpose.",
+              "Volunteers, unpaid, and absolutely terrifying."
             ]
           ]
         },
@@ -3879,7 +4514,12 @@
               "A council of masters, elected by a show of rings.",
               "{person}, who nobody voted for and nobody dares remove.",
               "Officially no one; really, the treasurer.",
-              "A leader nobody has seen in ten years, who still sends letters."
+              "A leader nobody has seen in ten years, who still sends letters.",
+              "{person}, who never wanted the job.",
+              "A founder who has been dead for years, by the minutes.",
+              "Whoever holds the old seal this year.",
+              "Two leaders who cannot stand each other.",
+              "A charismatic newcomer the old guard distrusts."
             ]
           ]
         },
@@ -3892,7 +4532,12 @@
               "To control the river trade, from source to sea.",
               "The return of an old king, or at least his crown.",
               "Respect, which they have never had.",
-              "Money, mostly, and then more money."
+              "Money, mostly, and then more money.",
+              "To be left alone, and to keep it that way.",
+              "Money, mostly, and a little respect.",
+              "To undo a mistake they made long ago.",
+              "To find a successor before it is too late.",
+              "To be remembered."
             ]
           ]
         },
@@ -3905,7 +4550,12 @@
               "With contracts that say exactly what they mean, and nothing more.",
               "In cells of five, who never meet the other cells.",
               "Openly, generously and with a great many lawyers.",
-              "By marriage, mostly."
+              "By marriage, mostly.",
+              "Favours, owed and called in.",
+              "Meetings in plain sight, in crowded places.",
+              "Codes in newspaper adverts.",
+              "Very good lawyers.",
+              "Patience; they think in decades."
             ]
           ]
         },
@@ -3918,7 +4568,12 @@
               "The crown, which needs them and resents it.",
               "A splinter group that left over a single word in the charter.",
               "{person}, a former member who knows too much.",
-              "Everyone, apparently."
+              "Everyone, apparently.",
+              "A splinter group that thinks they have gone soft.",
+              "The city watch, who know more than they say.",
+              "An old founder's family, who want it all back.",
+              "A newer group, faster and less careful.",
+              "Each other, mostly."
             ]
           ]
         },
@@ -3932,7 +4587,12 @@
               "They have been bankrupt for a decade and nobody has noticed.",
               "Their sacred relic is a fake, and the real one is lost.",
               "They answer to a foreign power.",
-              "Half their members are spies for the other half."
+              "Half their members are spies for the other half.",
+              "They have been infiltrated, and they know by whom.",
+              "Their founding story is a lie, and a convenient one.",
+              "They are almost out of money.",
+              "Their leader is not who they claim to be.",
+              "They once did something terrible, and voted to forget it."
             ]
           ]
         },
@@ -3947,7 +4607,11 @@
               "A ledger goes missing, and with it, everyone’s secrets.",
               "They split in two overnight.",
               "A recruit turns out to be exactly who they feared.",
-              "They call in a favour from fifty years ago."
+              "They call in a favour from fifty years ago.",
+              "A member is found dead with the group's emblem in their hand.",
+              "They offer membership, and refusing is not really an option.",
+              "Their meeting place burns down.",
+              "A list of members is stolen."
             ]
           ]
         }
@@ -4001,7 +4665,12 @@
               "In a sleeping god who will return when the last bell rings.",
               "That every kindness is remembered by the stars.",
               "In the old gods of field and flood, who must be fed.",
-              "That the dead walk beside the living and must be kept happy."
+              "That the dead walk beside the living and must be kept happy.",
+              "That every kindness is remembered, somewhere.",
+              "That the world is a dream, and the dreamer is waking.",
+              "That the dead watch, and judge, and sometimes help.",
+              "That nothing is owned, only borrowed.",
+              "That the next prophet is already born."
             ]
           ]
         },
@@ -4014,7 +4683,12 @@
               "Bread is broken, salt is shared, and everyone sings badly.",
               "Pilgrims walk barefoot to the coast once in their lives.",
               "Names are written on lanterns and floated downriver.",
-              "Fasting in spring, feasting in autumn, arguing all year."
+              "Fasting in spring, feasting in autumn, arguing all year.",
+              "Bread is broken and shared with a stranger every week.",
+              "Names are written on water and let go.",
+              "A day of silence each season.",
+              "Pilgrims walk barefoot the last mile.",
+              "Weddings are held at dawn and funerals at dusk."
             ]
           ]
         },
@@ -4027,7 +4701,12 @@
               "A cave behind a waterfall, lit by a single flame.",
               "A grove of ancient oaks where nobody may cut a branch.",
               "A cathedral in {place} that took three centuries to build.",
-              "A stone circle that hums at midsummer."
+              "A stone circle that hums at midsummer.",
+              "A spring that runs warm in winter.",
+              "A ruined temple nobody is allowed to rebuild.",
+              "A mountaintop reached by ten thousand steps.",
+              "An ordinary kitchen where a miracle happened.",
+              "A tree so old it is listed in the scriptures."
             ]
           ]
         },
@@ -4040,7 +4719,12 @@
               "Priests who take a vow of song, and only sing.",
               "Monks who keep bees, books and secrets.",
               "Wandering preachers with no temples and no money.",
-              "A high priest chosen by lot every seven years."
+              "A high priest chosen by lot every seven years.",
+              "Wandering priests who own one robe and one book.",
+              "Elected for a year, then never again.",
+              "A hereditary order, increasingly reluctant.",
+              "Anyone may preach, and many do.",
+              "Silent monks who speak once a year."
             ]
           ]
         },
@@ -4052,7 +4736,11 @@
               "Two branches split over whether the god sleeps or is dead.",
               "A reformer wants to sell the temple gold and feed the poor.",
               "A younger sect worships the same god, but backwards.",
-              "An argument about a comma has lasted four hundred years."
+              "An argument about a comma has lasted four hundred years.",
+              "Over whether the founder ever existed.",
+              "Over one word in an old translation.",
+              "Over money, as always, and pride.",
+              "Over a prophecy that failed to happen, on schedule."
             ]
           ]
         },
@@ -4069,7 +4757,11 @@
               "A sect believes the founder had a twin, who wrote half the scriptures.",
               "Some say the faith's god is dead, and the priests are hiding it.",
               "A heresy claims the holy city is in the wrong place.",
-              "An outlawed teaching says every follower is a little bit divine."
+              "An outlawed teaching says every follower is a little bit divine.",
+              "That the gods are dead, and the priests know it.",
+              "That the founder had a twin, and the wrong one was worshipped.",
+              "That the scriptures were rewritten by a king.",
+              "That prayer works best when nobody is watching."
             ]
           ]
         },
@@ -4083,7 +4775,11 @@
               "The holy flame goes out.",
               "A child claims to be the god returned.",
               "A pilgrim arrives carrying the founder’s lost book.",
-              "The temple is sold, by someone who did not own it."
+              "The temple is sold, by someone who did not own it.",
+              "A relic is proved fake, and someone must decide what to tell the faithful.",
+              "A child begins to preach, and draws crowds.",
+              "The holy place starts to crumble.",
+              "A priest asks for help hiding a heretic."
             ]
           ]
         }
@@ -4224,7 +4920,12 @@
               "Slow, patient and maddening to watch.",
               "Rough, physical and proud of it.",
               "Brilliant for an hour, then they forget how.",
-              "Like a family that argues, but wins."
+              "Like a family that argues, but wins.",
+              "All defence, and proud of it.",
+              "Fast, reckless and great to watch.",
+              "Patient, boring and nearly impossible to beat.",
+              "Brilliant in the first half, hopeless in the second.",
+              "Built around one player, which is the problem."
             ]
           ]
         },
@@ -4237,7 +4938,12 @@
               "{person}, a teenager everyone wants to sign.",
               "{person}, a goalkeeper with superstitions about socks.",
               "{person}, the captain, who scores mostly with their head.",
-              "{person}, signed for a fortune and not yet worth it."
+              "{person}, signed for a fortune and not yet worth it.",
+              "A veteran on one last season, who will not admit it.",
+              "A young prodigy who signed for the wrong reasons.",
+              "{person}, who plays like a poet and trains like one too.",
+              "A captain nobody likes and everybody follows.",
+              "A late bloomer who was nearly cut last year."
             ]
           ]
         },
@@ -4250,7 +4956,12 @@
               "Few in number but terrifying in voice.",
               "Three generations to a season ticket.",
               "Known for a banner the size of a house.",
-              "They sing for the opposition when it rains."
+              "They sing for the opposition when it rains.",
+              "Small in number, enormous in volume.",
+              "Third-generation supporters with opinions about everything.",
+              "New fans who arrived with the winning streak.",
+              "A choir, effectively, and a good one.",
+              "Loyal through decades of losing, and slightly suspicious of winning."
             ]
           ]
         },
@@ -4262,7 +4973,11 @@
               "The team across the river, forever.",
               "A rich club from the capital they love to hate.",
               "Their own former manager, now coaching the enemy.",
-              "Everyone, depending on the table."
+              "Everyone, depending on the table.",
+              "The team from across the river, as always.",
+              "A rich newcomer that bought its way up.",
+              "An old club they used to beat easily.",
+              "A team led by their former coach."
             ]
           ]
         },
@@ -4274,7 +4989,11 @@
               "A cup final won in the last minute, with ten players.",
               "Beating the champions in a snowstorm.",
               "A season unbeaten, followed by bankruptcy.",
-              "A goal from the halfway line that is still argued about."
+              "A goal from the halfway line that is still argued about.",
+              "A cup won with ten players and a borrowed keeper.",
+              "An unbeaten season nobody predicted.",
+              "A last-minute goal still replayed in every pub in town.",
+              "Beating the champions in the rain, {num:3-60} years ago."
             ]
           ]
         },
@@ -4292,7 +5011,12 @@
               "The club is secretly bankrupt, and the bank is losing patience.",
               "The team's lucky mascot is stolen before every derby.",
               "An old match result was fixed, and someone kept the proof.",
-              "The manager has never actually played the sport."
+              "The manager has never actually played the sport.",
+              "The coach has already agreed to leave.",
+              "The club is weeks from going broke.",
+              "The star is playing through an injury nobody knows about.",
+              "Two players have not spoken in a year.",
+              "The lucky mascot is a replacement, and the team must never know."
             ]
           ]
         },
@@ -4306,7 +5030,11 @@
               "The star player vanishes before the final.",
               "A curse is blamed for every loss, and someone is making sure.",
               "The old ground is going to be demolished.",
-              "A fan wins a competition to manage the team for one match."
+              "A fan wins a competition to manage the team for one match.",
+              "The trophy is stolen the night before the parade.",
+              "A player disappears before the final.",
+              "An old match is said to have been fixed.",
+              "A billionaire wants to move the team to another city."
             ]
           ]
         }
@@ -4360,7 +5088,12 @@
               "Synths, heartbreak and a drum machine called Gerald.",
               "Like a church choir that found a distortion pedal.",
               "Fast, angry and surprisingly catchy.",
-              "Slow songs that build to a big finish, every time."
+              "Slow songs that build to a big finish, every time.",
+              "Loud, sad and somehow danceable.",
+              "Three chords and a lot of feelings.",
+              "Folk songs played much too fast.",
+              "Lush, slow and made for driving at night.",
+              "Rough on record, astonishing live."
             ]
           ]
         },
@@ -4372,7 +5105,11 @@
               "{person} on vocals, who writes everything; {person2} on drums, who disagrees with everything.",
               "{person}, the frontman, and three friends from school who still cannot believe it.",
               "Two sisters, a cousin and a bassist found through an advert.",
-              "{person}, who plays every instrument and hires people to stand on stage."
+              "{person}, who plays every instrument and hires people to stand on stage.",
+              "Four old friends and a drummer nobody chose.",
+              "A duo who only talk through their songs.",
+              "Siblings, which explains the shouting.",
+              "A rotating cast around one stubborn songwriter."
             ]
           ]
         },
@@ -4384,7 +5121,11 @@
               "A love song written for someone who is now suing them.",
               "A protest song adopted, awkwardly, by a soft drink advert.",
               "A five-minute ballad that topped the charts in one country only.",
-              "A song about a ferry that everyone sings at weddings."
+              "A song about a ferry that everyone sings at weddings.",
+              "A breakup song everyone plays at weddings.",
+              "A chorus that whole stadiums know by heart.",
+              "A slow song written in ten minutes, on a napkin.",
+              "A song they now refuse to play."
             ]
           ]
         },
@@ -4396,7 +5137,11 @@
               "A van that breaks down in every town.",
               "Famous for setting off fire alarms.",
               "Once played a gig to three people and a dog; the dog became their manager.",
-              "Banned from one entire hotel chain."
+              "Banned from one entire hotel chain.",
+              "A van that breaks down in the same town every year.",
+              "Sold-out shows abroad, half-empty ones at home.",
+              "Small venues, on purpose; they hate arenas.",
+              "One last tour, for the third time."
             ]
           ]
         },
@@ -4414,7 +5159,12 @@
               "The singer has lost their voice, and has been miming for a year.",
               "Two members have not spoken since the second album.",
               "Their first manager vanished with the money, and now wants back in.",
-              "The band was put together by a record company, and they hated each other at first."
+              "The band was put together by a record company, and they hated each other at first.",
+              "The famous solo was played by someone not in the band.",
+              "They have not written a new song in years.",
+              "The singer cannot read music.",
+              "Their biggest hit was written about a band member's rival.",
+              "They are already broken up, and finishing the tour for the money."
             ]
           ]
         },
@@ -4428,7 +5178,10 @@
               "An unreleased album turns up at a car boot sale.",
               "A fan claims to have written their biggest hit.",
               "They are booked to play a royal wedding.",
-              "Their old van is found with something still inside."
+              "Their old van is found with something still inside.",
+              "An old demo surfaces, and it changes everything.",
+              "The band's first guitar is stolen.",
+              "They are offered a fortune to reunite, and one member refuses."
             ]
           ]
         }
@@ -4483,7 +5236,12 @@
               "Silver spots on the fingertips.",
               "A strange calm, then sleep that will not end.",
               "Hearing music nobody else can hear.",
-              "A cough that smells faintly of flowers."
+              "A cough that smells faintly of flowers.",
+              "A dry cough and a taste of copper.",
+              "Cold hands, even by the fire.",
+              "A rash shaped like frost on a window.",
+              "Dreams of the same dark room.",
+              "A fever that comes and goes with the tide."
             ]
           ]
         },
@@ -4496,7 +5254,12 @@
               "It slows the victim down, week by week, until they are still.",
               "Most recover, but forget the last year of their lives.",
               "It comes and goes for months, worse each time.",
-              "It turns the skin to bark, slowly, from the feet up."
+              "It turns the skin to bark, slowly, from the feet up.",
+              "Slow at first, then very fast.",
+              "Most recover, but come back changed.",
+              "It skips a generation, as if choosing.",
+              "Mild in the young, cruel in the old.",
+              "It burns out in a month, and returns a year later."
             ]
           ]
         },
@@ -4509,7 +5272,12 @@
               "Bathing in the old spring helps, say the people who sell the water.",
               "The physicians have a cure, and a price nobody can pay.",
               "Nothing works, but garlic is very popular.",
-              "Survivors cannot catch it again, and are suddenly in demand."
+              "Survivors cannot catch it again, and are suddenly in demand.",
+              "A tea of bitter bark, which works sometimes.",
+              "Rest, warmth, and luck.",
+              "A remedy sold by a stranger, at a ruinous price.",
+              "Nothing yet, though a healer swears she is close.",
+              "Fire, in the old stories, which nobody wants to try."
             ]
           ]
         },
@@ -4522,7 +5290,12 @@
               "{person}, who bought every lemon in the kingdom last month.",
               "The undertakers, though they are not enjoying it.",
               "A rival kingdom, watching the borders close.",
-              "The rats, mostly."
+              "The rats, mostly.",
+              "Grave-diggers, apothecaries and the man selling masks.",
+              "A rival city, where it never reached.",
+              "Landlords, buying up empty houses.",
+              "A guild that sells the only working remedy.",
+              "Nobody, which is what worries people."
             ]
           ]
         },
@@ -4536,7 +5309,12 @@
               "It was made, in a laboratory under the university.",
               "It is a curse, laid by someone who was wronged.",
               "It came on a ship that was supposed to be empty.",
-              "It has happened before, every hundred years, exactly."
+              "It has happened before, every hundred years, exactly.",
+              "A shipment of cloth from the far east.",
+              "A well dug too deep.",
+              "A laboratory that officially does not exist.",
+              "An old grave opened in a hurry.",
+              "Rats, as always, or so everyone says."
             ]
           ]
         },
@@ -4550,7 +5328,11 @@
               "Someone is selling a cure that actually works.",
               "The first victim recovers, and remembers something.",
               "The king falls ill, and it is kept quiet.",
-              "A doctor finds a pattern in where it strikes."
+              "A doctor finds a pattern in where it strikes.",
+              "A healer who claims a cure is arrested.",
+              "A town refuses to close its gates.",
+              "Someone is spreading it on purpose.",
+              "A child recovers in a day, and nobody knows why."
             ]
           ]
         }
@@ -4677,7 +5459,12 @@
               "It closes wounds, and leaves a silver scar.",
               "It hides the caster from everyone who loves them.",
               "It wakes the dead for exactly one question.",
-              "It makes plants grow a year in an hour."
+              "It makes plants grow a year in an hour.",
+              "Makes a room forget the last minute.",
+              "Turns a lie into a visible puff of smoke.",
+              "Makes any lock remember being open.",
+              "Gives a voice to something that has none.",
+              "Calls a gentle rain, or a very rude storm."
             ]
           ]
         },
@@ -4690,7 +5477,12 @@
               "A gesture like closing a book, and a held breath.",
               "Sung, not spoken, and always in a minor key.",
               "With a drop of the caster’s blood on cold iron.",
-              "In total silence, which is harder than it sounds."
+              "In total silence, which is harder than it sounds.",
+              "Three words, a breath held, and a snap of the fingers.",
+              "Drawn in chalk, then rubbed out.",
+              "Sung under the breath, in a round.",
+              "Written backwards in the caster's own blood, a single drop.",
+              "Spoken in a whisper, to the left ear of the world."
             ]
           ]
         },
@@ -4703,7 +5495,12 @@
               "The caster’s hands shake for a day.",
               "A year of the caster’s life, some say.",
               "Nothing, the first time. Then more each time.",
-              "One small memory, chosen by the spell."
+              "One small memory, chosen by the spell.",
+              "A memory, chosen at random.",
+              "A night's sleep, every time.",
+              "A grey hair, then two.",
+              "Warmth; the caster shivers for an hour.",
+              "Silence: the caster cannot speak until dawn."
             ]
           ]
         },
@@ -4715,7 +5512,11 @@
               "{person}, a retired mage who charges in stories, not coin.",
               "The academy, under strict supervision.",
               "Nobody; it is learned from a burned book.",
-              "A witch in the woods outside {place}, for a favour."
+              "A witch in the woods outside {place}, for a favour.",
+              "A retired battle-mage who teaches it badly on purpose.",
+              "A book that teaches it to whoever reads past page forty.",
+              "Nobody, any more; the last teacher was the last student.",
+              "A hedge-witch who charges in eggs."
             ]
           ]
         },
@@ -4728,7 +5529,11 @@
               "Cast backwards, it undoes whatever it touches.",
               "Cast on a sleeping person, it steals their dreams.",
               "Cast at the full moon, it can never be undone.",
-              "Cast by two people at once, it opens a door."
+              "Cast by two people at once, it opens a door.",
+              "Never on the sleeping.",
+              "Never twice in one day.",
+              "Never on anyone you love.",
+              "Never at sea."
             ]
           ]
         },
@@ -4740,7 +5545,11 @@
               "It saved a city from fire, and drowned it instead.",
               "{person} used it to win a duel and lost a friend.",
               "It was cast once at a royal wedding, and nobody has forgotten.",
-              "It stopped a war for a day, which was long enough."
+              "It stopped a war for a day, which was long enough.",
+              "It saved a city from fire, and burned down a library doing it.",
+              "It was used to win a royal debate, and nobody noticed.",
+              "A student cast it by accident, and changed the course of a war.",
+              "A queen used it on her own reflection, once."
             ]
           ]
         },
@@ -4754,7 +5563,11 @@
               "The spell starts casting itself.",
               "An apprentice gets it wrong in a spectacular new way.",
               "Someone is using it to commit crimes.",
-              "The only person who can cast it is dying."
+              "The only person who can cast it is dying.",
+              "The spell starts working without anyone casting it.",
+              "A new version appears, with a worse cost.",
+              "Someone is selling it, wrongly, at the market.",
+              "The last person who knows it asks to be forgotten."
             ]
           ]
         }
@@ -4807,7 +5620,12 @@
               "A sticky floor, a long bar and a piano nobody admits to playing.",
               "Neon in the window, smoke in the air, music too loud to think.",
               "Lantern-lit booths, each with its own secrets.",
-              "Spotless, polished and slightly sinister."
+              "Spotless, polished and slightly sinister.",
+              "A crooked doorway, a straight bar and a floor that slopes to the fire.",
+              "Fairy lights, mismatched chairs and a dog who runs the place.",
+              "Dark wood, brass fittings and a mirror that has seen too much.",
+              "A garden out back, and a well that is definitely haunted.",
+              "Bright, busy and smelling of fresh bread."
             ]
           ]
         },
@@ -4820,7 +5638,12 @@
               "Two old rivals who play cards every night and never finish a game.",
               "A poet who pays in verses, which are getting worse.",
               "A quiet stranger who has been \"just passing through\" for a year.",
-              "The local watch, off duty and very much on gossip."
+              "The local watch, off duty and very much on gossip.",
+              "A widow who wins every quiz and lets nobody forget it.",
+              "Two retired thieves who swap stories and lies.",
+              "A singer who performs every Thursday whether invited or not.",
+              "A table of off-duty doctors, oddly cheerful.",
+              "A cat who sits at the bar and expects to be served."
             ]
           ]
         },
@@ -4833,7 +5656,12 @@
               "Pie of the day, every day the same pie.",
               "A cocktail that changes colour when you lie.",
               "Noodles, cheap and fierce.",
-              "Mulled wine strong enough to strip paint."
+              "Mulled wine strong enough to strip paint.",
+              "A pie the size of a cartwheel, served on Sundays.",
+              "A stew nobody is brave enough to ask about.",
+              "A house cider that has ended several friendships.",
+              "Fresh bread, butter and something salty.",
+              "A drink called the Last Mistake, which is popular."
             ]
           ]
         },
@@ -4845,7 +5673,11 @@
               "A debt to the wrong people is due on Friday.",
               "Someone is watering the ale, and the landlord blames the ghost.",
               "A rival has opened across the street, with cheaper beer.",
-              "A famous outlaw drinks here, and everyone pretends not to know."
+              "A famous outlaw drinks here, and everyone pretends not to know.",
+              "The landlord has gambled the deeds away, and not told anyone.",
+              "A brewing rivalry between two regular tables is about to boil over.",
+              "The cellar keeps flooding, and something is in the water.",
+              "A health inspector has taken a room, and is very thorough."
             ]
           ]
         },
@@ -4876,7 +5708,11 @@
               "The landlord is arrested, and asks you to mind the place.",
               "A brawl breaks out over a map.",
               "The old sign is taken down, and there is something written behind it.",
-              "Someone leaves a baby on the bar."
+              "Someone leaves a baby on the bar.",
+              "A traveller pays with a coin from a country that does not exist.",
+              "The quiz night prize turns out to be very real.",
+              "A regular dies, and leaves the tavern a strange bequest.",
+              "The fire goes out for the first time in living memory."
             ]
           ]
         }
@@ -5101,7 +5937,12 @@
               "Bright green and fizzing, with a sharp bite.",
               "Dark as ink, tastes of cherries and woodsmoke.",
               "Clear as water until you add ice, then it glows.",
-              "Cloudy gold, honey and something like pepper."
+              "Cloudy gold, honey and something like pepper.",
+              "Smoky, sweet and with a kick at the end.",
+              "Cold as snow and bitter as gossip.",
+              "Amber, warm and tasting faintly of honey.",
+              "Clear as water, and nothing like it.",
+              "Fizzy, sour and very green."
             ]
           ]
         },
@@ -5113,7 +5954,11 @@
               "A family distillery in the hills, with very fierce dogs.",
               "{person}, a bartender who will not write anything down.",
               "Monks, who claim it is medicinal.",
-              "A huge company that pretends to be a small one."
+              "A huge company that pretends to be a small one.",
+              "An old distillery run by twin sisters who never agree.",
+              "Monks who make it and do not drink it.",
+              "A single farm, by hand, in small batches.",
+              "A factory that pretends it is a single farm."
             ]
           ]
         },
@@ -5126,7 +5971,12 @@
               "Makes everyone at the table agree, briefly.",
               "Gives vivid dreams, mostly pleasant.",
               "Wakes you up like a slap.",
-              "Nobody remembers exactly."
+              "Nobody remembers exactly.",
+              "Loosens tongues, and then knees.",
+              "Makes the drinker sing, terribly.",
+              "Warms you through, even in a blizzard.",
+              "Brings on vivid dreams of home.",
+              "Perfectly ordinary, unless you have three."
             ]
           ]
         },
@@ -5138,7 +5988,11 @@
               "Only in the oldest bar in {place}.",
               "Anywhere with a licence, and a few places without.",
               "At weddings and funerals, never in between.",
-              "In tiny glasses, at the end of very long nights."
+              "In tiny glasses, at the end of very long nights.",
+              "At weddings, funerals, and very little in between.",
+              "In one tavern, and only from the top shelf.",
+              "Everywhere, and nobody admits to liking it.",
+              "In secret, from the back of a baker's shop."
             ]
           ]
         },
@@ -5151,7 +6005,11 @@
               "A herb that grows only on one hillside.",
               "A splash of seawater, which nobody believes.",
               "Something that is technically still alive.",
-              "Nothing special; the secret is the barrel."
+              "Nothing special; the secret is the barrel.",
+              "A pinch of something from the sea.",
+              "Water from a well that has an interesting history.",
+              "Smoke from a fire that has never gone out.",
+              "Nothing at all; it is all in the barrel."
             ]
           ]
         },
@@ -5164,7 +6022,11 @@
               "The last barrel of the original recipe is up for auction.",
               "Everyone who drank it at the party is having the same dream.",
               "A rival claims to have invented it.",
-              "It is banned, and demand triples."
+              "It is banned, and demand triples.",
+              "The last bottle from a famous year turns up at auction.",
+              "A drinker claims it gave them a vision.",
+              "The recipe is stolen, and the new version is better.",
+              "Someone has been watering it down for years."
             ]
           ]
         }
@@ -5218,7 +6080,12 @@
               "A twisted vine with fruit like little lanterns.",
               "A tall stem with one huge, dark red bloom.",
               "Moss that glows faintly green at night.",
-              "A small tree with bark that peels like paper."
+              "A small tree with bark that peels like paper.",
+              "Silver leaves that turn towards voices.",
+              "A thorny vine with flowers like little lanterns.",
+              "Thick and fleshy, with a smell like rain.",
+              "Tiny blue flowers that close when clouds pass.",
+              "Tall, thin and rustling even when there is no wind."
             ]
           ]
         },
@@ -5231,7 +6098,12 @@
               "Its sap heals burns, and stains forever.",
               "Its seeds are ground for a spice worth more than silver.",
               "Woven into baskets that keep bread fresh for weeks.",
-              "A charm against bad dreams, hung over the bed."
+              "A charm against bad dreams, hung over the bed.",
+              "Brewed for calm, and for sleep.",
+              "Burnt to keep insects, and visitors, away.",
+              "Its fibres make the strongest rope in the land.",
+              "A dye that never fades.",
+              "Eaten, carefully, in spring."
             ]
           ]
         },
@@ -5243,7 +6115,11 @@
               "The roots are poisonous; the leaves are not.",
               "Its scent makes people tell the truth.",
               "It spreads into everything if left alone.",
-              "Touch it and you will itch for a week."
+              "Touch it and you will itch for a week.",
+              "Its sap stings for a week.",
+              "Harmless, unless you sleep beside it.",
+              "Its seeds stick to everything and grow anywhere.",
+              "Its scent makes animals, and some people, very bold."
             ]
           ]
         },
@@ -5260,7 +6136,11 @@
               "Every garden that grows it has a ghost.",
               "It flowers on the night someone in the house falls in love.",
               "It was the favourite of a long-dead queen, who was buried with a whole bouquet.",
-              "Sailors carry a sprig of it for luck at sea."
+              "Sailors carry a sprig of it for luck at sea.",
+              "It grows wherever a promise was broken.",
+              "Lovers once swapped its flowers instead of rings.",
+              "It was banned in the capital for a reason nobody remembers.",
+              "Healers say it chooses who it helps."
             ]
           ]
         },
@@ -5273,7 +6153,11 @@
               "Every plant in the region flowers on the same night.",
               "A rare specimen is stolen from the botanical garden.",
               "A cure is found in it, and everyone wants the land it grows on.",
-              "It starts growing in the middle of the town square."
+              "It starts growing in the middle of the town square.",
+              "A rare bloom appears in a city square.",
+              "A farmer's whole crop turns into it overnight.",
+              "A collector pays a fortune for a seed.",
+              "It is found growing on a grave every spring, though nobody plants it."
             ]
           ]
         }
@@ -5377,7 +6261,11 @@
               "The lights went out, then the radios, then the birds stopped singing.",
               "The sky turned red at noon and stayed that way for a week.",
               "The ground shook, the sea pulled back, and everyone ran.",
-              "People simply stopped, mid-step, and did not start again for hours."
+              "People simply stopped, mid-step, and did not start again for hours.",
+              "The bells rang for an hour, and nobody knew who was ringing them.",
+              "It began with a fire, and nobody admits to lighting it.",
+              "The sky went a strange colour, and stayed that way till dusk.",
+              "It was quiet, at first; that was the worst part."
             ]
           ]
         },
@@ -5389,7 +6277,11 @@
               "The cities emptied; the villages filled and closed their gates.",
               "Old skills came back: canning, mending, walking.",
               "New towns grew around clean water and fair leaders.",
-              "The roads belong to whoever is bravest, or most armed."
+              "The roads belong to whoever is bravest, or most armed.",
+              "Nobody agrees on what happened, and the arguments are worse than the event.",
+              "A monument went up, and then came down.",
+              "Everything changed, and then slowly changed back, almost.",
+              "The survivors meet once a year, and fewer come each time."
             ]
           ]
         },
@@ -5401,7 +6293,11 @@
               "Farmers, mostly, and anyone who knew how to fix things.",
               "A school, which locked its doors and became a fortress.",
               "A ship that was at sea, and came home to nothing.",
-              "{person}, who keeps a list of everyone left."
+              "{person}, who keeps a list of everyone left.",
+              "A child, a soldier and a baker, who now share a house.",
+              "Fewer than anyone admits.",
+              "The people who were not supposed to be there.",
+              "Almost everyone, but not the ones who mattered."
             ]
           ]
         },
@@ -5414,7 +6310,11 @@
               "An experiment that worked exactly as intended.",
               "A warning ignored for fifty years.",
               "Something that came from very far away.",
-              "It is not over. This was the first wave."
+              "It is not over. This was the first wave.",
+              "A mistake, small and human.",
+              "Somebody's ambition, and somebody else's silence.",
+              "A warning that was ignored, twice.",
+              "Nobody knows, and somebody is making sure of it."
             ]
           ]
         },
@@ -5428,7 +6328,11 @@
               "Someone claims to know how to undo it.",
               "A sealed bunker opens, and the people inside think it is still before.",
               "Strangers arrive with clean water and no explanation.",
-              "The anniversary is coming, and something is planned."
+              "The anniversary is coming, and something is planned.",
+              "A survivor's diary turns up, and contradicts the official story.",
+              "The anniversary is cancelled without explanation.",
+              "Someone is said to have known it would happen.",
+              "It starts to happen again, in a smaller way."
             ]
           ]
         }
@@ -5484,7 +6388,12 @@
               "Electric cars that are always nearly ready.",
               "Satellites, and the rockets to launch them.",
               "The chips inside everyone else’s devices.",
-              "Robots for warehouses, farms and, soon, homes."
+              "Robots for warehouses, farms and, soon, homes.",
+              "Umbrellas that never turn inside out.",
+              "Software everyone uses and nobody understands.",
+              "Very expensive water.",
+              "Locks, and the keys to them.",
+              "Tools for jobs that do not exist yet."
             ]
           ]
         },
@@ -5497,7 +6406,12 @@
               "{person}, a chief executive brought in to clean up a mess.",
               "{person}, who inherited the company and is learning on the job.",
               "A board of investors who rarely agree, and {person}, who gets the blame.",
-              "{person}, famous for long emails sent at three in the morning."
+              "{person}, famous for long emails sent at three in the morning.",
+              "A founder in her eighties who still opens the post.",
+              "A board who agree on nothing except bonuses.",
+              "{person}, hired to save it, who may be selling it instead.",
+              "Two cousins in a long, polite war.",
+              "A chief executive nobody has met in person."
             ]
           ]
         },
@@ -5510,7 +6424,12 @@
               "A strict dress code, strict hours and an excellent pension.",
               "Everyone is on first-name terms, including the security robots.",
               "Loyal staff, old machines and a canteen famous for its pies.",
-              "Remote work, time zones and a chat channel that never sleeps."
+              "Remote work, time zones and a chat channel that never sleeps.",
+              "Free lunches, long nights and a gong for every sale.",
+              "Silence, suits, and nobody leaving before the boss.",
+              "Family-run, with all the arguments that come with it.",
+              "Young, loud and slightly cultish.",
+              "Everybody is on first-name terms, and nobody is safe."
             ]
           ]
         },
@@ -5522,7 +6441,11 @@
               "A bigger company that copies everything they do, a year later.",
               "A start-up run by their own former engineers.",
               "An old competitor they have been suing for a decade.",
-              "A foreign giant that sells the same thing for half the price."
+              "A foreign giant that sells the same thing for half the price.",
+              "A startup run by their former head of design.",
+              "An older firm they bought, which is somehow still competing.",
+              "A foreign giant that wants to buy them.",
+              "A small family shop that keeps winning awards."
             ]
           ]
         },
@@ -5536,7 +6459,12 @@
               "The founder’s first invention was stolen from a friend.",
               "The accounts do not add up, and one accountant has noticed.",
               "A factory overseas is not what the brochures say.",
-              "Their AI made a decision nobody can explain, and covered it up."
+              "Their AI made a decision nobody can explain, and covered it up.",
+              "The famous recipe was bought, not invented.",
+              "The safety tests were done by the marketing team.",
+              "The founder's story is mostly made up.",
+              "A whole department is doing nothing, and being paid for it.",
+              "The charity foundation funds the founder's yacht."
             ]
           ]
         },
@@ -5551,7 +6479,11 @@
               "A hostile takeover bid arrives on a Friday afternoon.",
               "The founder disappears the day before the shareholders’ meeting.",
               "An old prototype turns up at a car boot sale, and it still works.",
-              "Their servers go down, and half the city stops."
+              "Their servers go down, and half the city stops.",
+              "An employee goes missing with a laptop and a grudge.",
+              "A product recall that nobody will explain.",
+              "A takeover bid arrives from an unexpected place.",
+              "The company's first ever product turns up, and still works."
             ]
           ]
         }
@@ -5635,7 +6567,12 @@
               "Lightning caught in a jar, and a very careful switch.",
               "A lens ground from a fallen star.",
               "Electricity, magnets and one part the inventor refuses to explain.",
-              "Clockwork, mostly, and a hamster wheel in an emergency."
+              "Clockwork, mostly, and a hamster wheel in an emergency.",
+              "A clever arrangement of mirrors, springs and patience.",
+              "Nobody is entirely sure, including the inventor.",
+              "It borrows heat from the air and gives it back as motion.",
+              "A crystal, a coil and a great deal of trial and error.",
+              "Clockwork, mostly, and one very secret part."
             ]
           ]
         },
@@ -5649,7 +6586,12 @@
               "It occasionally works backwards.",
               "It attracts cats from miles around.",
               "Its owner's hair stands on end for a day.",
-              "It must be thanked, politely, or it stops working."
+              "It must be thanked, politely, or it stops working.",
+              "It hums, quietly, all the time.",
+              "Pigeons are drawn to it.",
+              "Milk sours within a hundred yards.",
+              "It works better when nobody is watching.",
+              "It gives its users strange dreams."
             ]
           ]
         },
@@ -5663,7 +6605,12 @@
               "A merchant house that wants a hundred of them by spring.",
               "The church, which thinks it is unholy, and wants it destroyed.",
               "A foreign spy, very politely.",
-              "A museum, for when it inevitably explodes."
+              "A museum, for when it inevitably explodes.",
+              "An army, for obvious reasons.",
+              "A rival inventor, who swears it was their idea.",
+              "A merchant house that wants it buried.",
+              "A collector who wants the prototype, not the thing.",
+              "A government that would rather it never existed."
             ]
           ]
         },
@@ -5676,7 +6623,12 @@
               "It was banned for a year after the incident at the fair.",
               "The inventor died before finishing it; an apprentice finished it, differently.",
               "It was meant to do something else entirely.",
-              "Only three were ever made, and one is missing."
+              "Only three were ever made, and one is missing.",
+              "It was invented by accident, while trying to make something else.",
+              "The first one blew up; the second was sold.",
+              "It was laughed out of the academy, and later given a medal.",
+              "Its inventor died before seeing it work.",
+              "It was built in a shed, by candlelight, in one winter."
             ]
           ]
         },
@@ -5691,7 +6643,11 @@
               "The inventor vanishes, leaving a note: do not switch it off.",
               "A copy turns up in a rival kingdom, with improvements.",
               "It predicts something terrible, and nobody believes it.",
-              "Every one of them stops working at the same moment."
+              "Every one of them stops working at the same moment.",
+              "The inventor's notebook is stolen.",
+              "A copy appears abroad, cheaper and dangerous.",
+              "It is used for the first time in a way nobody intended.",
+              "The original prototype starts working again, by itself."
             ]
           ]
         }
@@ -8780,5 +9736,664 @@
       "If you're here about the thing, I wasn't there.",
       "Pull up a chair. You look like you need one."
     ]
+  },
+  "depth": {
+    "note": "Depth: now and then a box on a sheet gets one more line from these pools (by box key), so the same part of a sheet is sometimes a sentence and sometimes a little story. character: a person; scenario: by world, plus any; sparks: by kind, plus any (a kind's own pool replaces any's for that box). A pair [label, text] adds a row to a box of rows.",
+    "character": {
+      "who": [
+        "People who meet {them} once tend to remember {them} for years.",
+        "There is more to {them} than {they} lets on, and {they} likes it that way.",
+        "{They} is kinder than {they} looks, and tougher than {they} sounds.",
+        "Most people get {them} wrong at first, and {they} rarely corrects them.",
+        "Children and animals trust {them} at once, which says something.",
+        "{They} carries {themselves} like someone who has been through worse.",
+        "{They} is easy to like and hard to know.",
+        "Something in {their} past still sets the way {they} stands in a room.",
+        "{They} notices everything and mentions almost none of it.",
+        "Everyone in the neighbourhood has a story about {them}, and half of them are true."
+      ],
+      "life": [
+        "{They} would not call it a happy life, but {they} would not trade it either.",
+        "{They} is good at the work, and better at the people who come with it.",
+        "There is a routine to it that {they} guards like a treasure.",
+        "Lately, the days have started to feel smaller than {they} is.",
+        "Nobody thanks {them} for it, and {they} would do it anyway.",
+        "Everyone who works alongside {them} learns something, usually the hard way.",
+        "{They} has been offered better, twice, and stayed both times."
+      ],
+      "voice": [
+        "When it matters, the jokes stop and the words get very plain.",
+        "{They} can talk anyone into anything, except {themselves}.",
+        "{Their} silences say more than most people's speeches.",
+        "{They} remembers exactly what people said, years later, word for word.",
+        "Late at night, {they} tells better stories than any bard.",
+        "{They} says sorry too often, and means it every time."
+      ],
+      "wants": [
+        "{They} has never said it out loud.",
+        "It is the first thing {they} thinks of in the morning, and the last at night.",
+        "Getting it would change everything, and {they} is not sure {they} is ready.",
+        "{They} has wanted it so long that {they} has forgotten how to want anything else.",
+        "It started small, and grew into the shape of {their} whole life.",
+        "{They} would give up almost anything for it, and that frightens {them}.",
+        "If {they} gets it, {they} has no idea what comes next.",
+        "{They} tried once before, and the scars have not quite healed.",
+        "Part of {them} hopes it never happens, so {they} can keep wanting it.",
+        "The people around {them} think {they} gave up on it years ago."
+      ],
+      "flaw": [
+        "{They} knows, and has been meaning to work on it for years.",
+        "It has cost {them} a friend already.",
+        "It was useful once; it kept {them} alive. Now it just gets in the way.",
+        "{They} calls it a strength, and sometimes it is.",
+        "Everyone close to {them} has learned to work around it.",
+        "One day it will cost {them} something {they} cannot get back.",
+        "It started the year everything went wrong, and never quite stopped.",
+        "{They} can see it in other people instantly, and never in {themselves}."
+      ],
+      "secret": [
+        "{They} has come very close to telling someone, twice.",
+        "Keeping it has shaped every choice {they} has made since.",
+        "{They} still dreams about it.",
+        "The worst part is that {they} would do it again.",
+        "There is proof, somewhere, and {they} has never found it.",
+        "Some nights, {they} wonders whether anyone would even care.",
+        "{They} tells {themselves} it is to protect someone else.",
+        "It gets harder to hide every year.",
+        "{They} has built a whole life on top of it, and the foundations are shaking.",
+        "Someone has started asking the right questions."
+      ],
+      "arc": [
+        [
+          "Turning point",
+          "Someone from the past turns up and asks for help."
+        ],
+        [
+          "Turning point",
+          "A choice between the easy road and the right one."
+        ],
+        [
+          "Turning point",
+          "{They} loses the thing {they} was holding on to."
+        ],
+        [
+          "Turning point",
+          "A stranger shows {them} what {they} has become."
+        ],
+        [
+          "Turning point",
+          "The old plan fails, badly, in public."
+        ],
+        [
+          "Turning point",
+          "{They} is offered everything, at a price."
+        ],
+        [
+          "Turning point",
+          "A friend needs {them} more than {their} pride does."
+        ],
+        [
+          "Turning point",
+          "{They} finally tells the truth, to the wrong person."
+        ],
+        [
+          "Turning point",
+          "A night where everything goes wrong, and {they} stays."
+        ],
+        [
+          "Turning point",
+          "{They} is forced to work beside an old enemy."
+        ],
+        [
+          "Turning point",
+          "Someone small and brave shames {them} into acting."
+        ],
+        [
+          "Turning point",
+          "The past catches up, on the worst possible day."
+        ]
+      ]
+    },
+    "scenario": {
+      "any": {
+        "now": [
+          "Most people are only just starting to understand what it means.",
+          "Some people are doing very well out of it.",
+          "It is quieter than it should be, and that is worrying.",
+          "Everyone has an opinion, and nobody has a plan."
+        ],
+        "how": [
+          "The official story is tidy; the truth is not.",
+          "There were warnings, and they were ignored.",
+          "A few people saw it coming, and kept quiet.",
+          "The people who caused it are still around."
+        ],
+        "power": [
+          "Their grip is firmer than it looks, and less popular.",
+          "They have made enemies, and kept a list.",
+          "Behind them, someone else is making the real decisions.",
+          "Their power rests on one thing, and somebody has noticed which."
+        ],
+        "place": [
+          "Strangers are welcome, but watched.",
+          "It has survived worse, so far.",
+          "Everyone there has a reason for staying, and most will not say what.",
+          "There is always work there, and always trouble."
+        ],
+        "danger": [
+          "It is closer than anyone admits.",
+          "There may still be time, if someone acts now.",
+          "Those in charge are pretending it is under control.",
+          "It is going to get worse before it gets better."
+        ],
+        "rumour": [
+          "Most people do not believe it; most people are wrong.",
+          "It started somewhere, and someone knows where.",
+          "It is half true, which is the dangerous half."
+        ]
+      }
+    },
+    "sparks": {
+      "any": {
+        "secret": [
+          "Only a handful of people know, and one of them talks in their sleep.",
+          "It has been kept for years, and it is starting to slip.",
+          "Someone has written it down, which was a mistake.",
+          "The truth would change how everyone sees {name}."
+        ],
+        "trouble": [
+          "It has been building for months, and everyone has pretended not to notice.",
+          "Nobody in charge wants to be the one to deal with it.",
+          "It will come to a head before the next full moon.",
+          "Some people are quietly hoping it gets worse."
+        ],
+        "legend": [
+          "Old folk swear it is true; the young swear it is nonsense.",
+          "Every teller adds something, and the story keeps growing.",
+          "There is a grain of truth in it, and someone knows which grain.",
+          "Children still dare each other to test it."
+        ],
+        "rival": [
+          "The feud started over something small, and nobody remembers what.",
+          "Neither side can afford to lose, and both know it.",
+          "Underneath it all, there is a grudging respect.",
+          "It is about to get personal."
+        ],
+        "wants": [
+          "It has wanted it for a very long time.",
+          "Getting it would change the balance of everything around it.",
+          "It is closer to getting it than anyone thinks."
+        ]
+      },
+      "creature": {
+        "looks": [
+          "It moves more quietly than anything that size should.",
+          "Up close, it smells of wet stone and old smoke.",
+          "Its eyes catch the light like a cat's, and hold it.",
+          "No two people describe it the same way."
+        ],
+        "home": [
+          "The ground around it is littered with things it found interesting.",
+          "Nothing else will nest within a mile of it.",
+          "Locals leave offerings at the edge of its territory, just in case.",
+          "It has lived there longer than any map has shown the place."
+        ],
+        "habits": [
+          "It never takes the same path twice.",
+          "It seems to understand speech, though it never answers.",
+          "Its routine is so regular that farmers set their days by it.",
+          "When it changes its habits, something is wrong."
+        ],
+        "danger": [
+          "It is cleverer than it looks, and it looks very clever.",
+          "It has killed before, but only when cornered.",
+          "The real danger is the people who hunt it.",
+          "It remembers faces, and holds grudges."
+        ],
+        "weakness": [
+          "Very few people know this, and most of them are dead.",
+          "It has worked exactly once, and nobody is sure why.",
+          "The creature knows it, too, and plans around it."
+        ]
+      },
+      "pet": {
+        "secret": [
+          "Nobody in the house suspects a thing.",
+          "It has been doing this for years, and it is very good at it.",
+          "The neighbours know, and find it hilarious."
+        ],
+        "looks": [
+          "It has never once looked tidy, and never will.",
+          "Strangers stop in the street to admire it, and it allows this.",
+          "It looks innocent, which is its greatest weapon."
+        ],
+        "personality": [
+          "Underneath it all, it is very loyal.",
+          "It has opinions about every visitor, and makes them known.",
+          "It knows exactly who the soft touch in the house is.",
+          "It is cleverer than anyone gives it credit for."
+        ],
+        "loves": [
+          "It would cross a busy road for it, and has.",
+          "Taking it away results in a sulk of legendary length.",
+          "It guards it like treasure."
+        ],
+        "habits": [
+          "Everyone in the house has given up trying to stop it.",
+          "It does it most when guests are watching.",
+          "It always looks proud afterwards."
+        ]
+      },
+      "artifact": {
+        "looks": [
+          "It is warmer to the touch than it should be.",
+          "In certain light, there are words on it that nobody can read.",
+          "It is lighter than it looks, or much heavier, depending on who holds it.",
+          "Every jeweller who examines it hands it back very quickly."
+        ],
+        "maker": [
+          "The maker's mark is still there, worn almost smooth.",
+          "They never made anything else of note, which is suspicious.",
+          "The workshop where it was made still stands, abandoned."
+        ],
+        "power": [
+          "It does not work for everyone, and it seems to choose.",
+          "It is weaker than the legends say, and stranger.",
+          "Each time it is used, it seems to want to be used again.",
+          "Nobody has ever tested its limits, and that may be wise."
+        ],
+        "price": [
+          "Every holder has paid it, sooner or later.",
+          "Some say the price grows, each time it is paid.",
+          "A few have tried to cheat it. None succeeded twice."
+        ],
+        "story": [
+          "Most of the people in its story came to bad ends.",
+          "Some of the story was invented by a forger, to raise the price.",
+          "The parts nobody tells are the most interesting."
+        ],
+        "now": [
+          "It has not been moved in years, which is about to change.",
+          "Whoever has it now does not realise what they are holding."
+        ],
+        "seekers": [
+          "They are getting close.",
+          "They will stop at nothing, and they have already proved it.",
+          "They are not the only ones looking."
+        ]
+      },
+      "settlement": {
+        "look": [
+          "It looks smaller than it is; the streets go further than you expect.",
+          "Visitors always say it feels older than it is.",
+          "At night, the lights make it look like something out of a story."
+        ],
+        "began": [
+          "The founders' names are on a stone in the square, one of them scratched out.",
+          "The town still celebrates the day, with more enthusiasm than accuracy.",
+          "Not everyone agrees the story is true, and the arguments are part of the fun."
+        ],
+        "runs": [
+          "Not everyone agrees with how it is run, but nobody wants the job.",
+          "Behind them, someone else is pulling the strings.",
+          "They have run it well, so far, and they have enemies for it."
+        ],
+        "life": [
+          "Newcomers are welcomed warmly and watched closely.",
+          "Gossip travels faster than the post here.",
+          "It is the kind of place where people leave, and come back."
+        ],
+        "landmarks": [
+          "Everyone has a story about it, and a few of them are true.",
+          "Visitors photograph it; locals avoid it after dark.",
+          "It was nearly demolished once, and the town rose up."
+        ],
+        "meet": [
+          "They know more than they say, and say more than they should.",
+          "They are the first to welcome newcomers, and the first to suspect them.",
+          "If anything happens in town, they hear about it first."
+        ]
+      },
+      "land": {
+        "sight": [
+          "It looks peaceful, which fools most travellers.",
+          "The light there is strange, and painters travel far to catch it.",
+          "On a clear day, you can see three kingdoms from the highest point."
+        ],
+        "life": [
+          "Some of it is dangerous; most of it just wants to be left alone.",
+          "The locals know which is which, and do not always say.",
+          "There are things living there that no book has named yet."
+        ],
+        "claims": [
+          "Nobody has managed to hold it for long.",
+          "The paperwork says one thing; the people say another.",
+          "Its last ruler left in a hurry, and never explained why."
+        ],
+        "danger": [
+          "Most travellers who die there are the ones who thought they knew better.",
+          "It is worst in late autumn, when the light goes early.",
+          "The guides charge more for a reason."
+        ],
+        "secret": [
+          "Few have found it, and fewer have come back to talk about it.",
+          "It appears on one old map, and nowhere else.",
+          "Finding it once does not mean finding it again."
+        ],
+        "advice": [
+          "Locals will tell you this for free; ignoring it costs extra.",
+          "Old travellers learned it the hard way."
+        ]
+      },
+      "nation": {
+        "founding": [
+          "The official history leaves out a great deal.",
+          "The founders would barely recognise it now.",
+          "Every school child learns the story, and a different version at home."
+        ],
+        "rules": [
+          "Power is less secure than it looks from outside.",
+          "Most people are content, for now.",
+          "The real decisions are made over dinner, not in council."
+        ],
+        "life": [
+          "Visitors find it charming, and a little strict.",
+          "There is a saying for everything, and everyone uses them.",
+          "The cities and the countryside barely understand each other."
+        ],
+        "law": [
+          "It is enforced unevenly, and everybody knows it.",
+          "Foreigners break it constantly, and are forgiven once.",
+          "There is a movement to change it, and a stronger one to keep it."
+        ],
+        "neighbours": [
+          "Peace has held, but only just.",
+          "Old treaties hold it together, and old grudges pull it apart.",
+          "Spies on both sides know each other by name."
+        ],
+        "trouble": [
+          "The people at the top know, and are hoping it goes away.",
+          "It is the kind of trouble that starts revolutions.",
+          "A foreign power is watching closely, and waiting."
+        ]
+      },
+      "celestial": {
+        "sight": [
+          "Most people never notice it, until someone points it out.",
+          "Sailors and pilots steer by it, and swear by it.",
+          "Through a good telescope, it is breathtaking."
+        ],
+        "made": [
+          "Prospectors would give their right arms for a sample.",
+          "Some of it does not match anything in the tables."
+        ],
+        "claims": [
+          "The claims are mostly paper, but paper starts wars.",
+          "Whoever gets there first will decide the rest."
+        ],
+        "hazards": [
+          "Ships that respect it come home; ships that do not, do not.",
+          "The danger is worst when it is most beautiful."
+        ],
+        "anomaly": [
+          "Scientists argue about it in public and worry about it in private.",
+          "Someone has noticed a pattern, and kept it quiet.",
+          "It is getting stronger."
+        ]
+      },
+      "ship": {
+        "look": [
+          "Every scar on her hull has a story, and the crew tell them all.",
+          "She is faster than she looks, which has saved her more than once.",
+          "Old sailors can tell her apart from a mile away."
+        ],
+        "crew": [
+          "They fight like family and defend each other like it, too.",
+          "Not all of them signed on under their real names.",
+          "The newest member has a secret the rest have not guessed."
+        ],
+        "mission": [
+          "It pays badly, and they would not trade it.",
+          "It is not always legal, and not always safe.",
+          "Somebody powerful would like it to stop."
+        ],
+        "quirk": [
+          "Newcomers laugh at it, then start doing it too.",
+          "Nobody remembers how it started.",
+          "Once, it saved all their lives."
+        ],
+        "cargo": [
+          "Only the captain knows, and the captain is nervous.",
+          "It weighs more than the manifest says.",
+          "Somebody is waiting for it at the other end, impatiently."
+        ]
+      },
+      "group": {
+        "what": [
+          "They are bigger than they look, and older than they claim.",
+          "Most members have no idea how far it really goes.",
+          "They started with good intentions, and some of those remain."
+        ],
+        "leads": [
+          "Not everyone in the group is loyal to them.",
+          "Their grip is tighter than it looks, and slipping.",
+          "They are planning for a successor, and nobody likes the choice."
+        ],
+        "wants": [
+          "They are closer to it than anyone outside suspects.",
+          "Getting it would cost them their soul, and some members are fine with that.",
+          "Half the members want something else entirely."
+        ],
+        "how": [
+          "It has worked for years, and it is starting to fail.",
+          "Outsiders never see it happening until it is too late."
+        ]
+      },
+      "faith": {
+        "believe": [
+          "Most followers believe the simple version; the clergy argue about the rest.",
+          "Outsiders find it strange, and then oddly comforting.",
+          "It has changed over the centuries more than anyone admits."
+        ],
+        "rites": [
+          "Children learn it before they can read.",
+          "Missing it is a small scandal; missing it twice, a large one.",
+          "The old form was stricter, and some still keep it."
+        ],
+        "holy": [
+          "Pilgrims leave something small behind, and the pile is enormous.",
+          "It has been destroyed twice and rebuilt each time.",
+          "Something there cannot be explained, and the priests prefer it that way."
+        ],
+        "clergy": [
+          "Most are sincere; a few are very rich.",
+          "They are trusted more than any government.",
+          "Lately, fewer young people are answering the call."
+        ],
+        "split": [
+          "The two sides still share the same holy days, and sit apart.",
+          "Families have broken over it.",
+          "It is healing, slowly, and some people would rather it did not."
+        ],
+        "heresy": [
+          "It is spreading quietly, among people who should know better.",
+          "Punished harshly once; now, mostly ignored.",
+          "Some of the clergy secretly believe it."
+        ]
+      },
+      "team": {
+        "style": [
+          "Rivals study it, and still cannot stop it.",
+          "The fans love it; the coach is not so sure."
+        ],
+        "star": [
+          "The pressure is starting to show.",
+          "Bigger clubs are circling.",
+          "Off the pitch, they are surprisingly shy."
+        ],
+        "fans": [
+          "They have seen worse, and never stopped singing.",
+          "Some of them have been coming for sixty years."
+        ],
+        "glory": [
+          "People still argue about whether it should have counted.",
+          "Every fan remembers where they were."
+        ]
+      },
+      "band": {
+        "sound": [
+          "Critics have never known what to call it, which the band loves.",
+          "It took years to get right, and one night to find."
+        ],
+        "members": [
+          "They nearly split up twice, and know they are better together.",
+          "Each one thinks they are the real heart of the band."
+        ],
+        "hit": [
+          "They are tired of playing it, and play it beautifully anyway.",
+          "Nobody knows who it is really about, and the band will not say."
+        ],
+        "tour": [
+          "Every town has a story they cannot tell in interviews.",
+          "It is the only time they all get along."
+        ]
+      },
+      "plague": {
+        "signs": [
+          "By the time anyone notices, it has usually spread.",
+          "Healers have learned to look for it in the eyes first."
+        ],
+        "course": [
+          "Survivors often say they saw something during the fever.",
+          "It leaves a mark, small and permanent."
+        ],
+        "cure": [
+          "Desperate people will try anything, and some are making money from it.",
+          "The real cure may be hiding in an old book nobody reads."
+        ],
+        "origin": [
+          "The truth is being kept quiet by someone with a lot to lose.",
+          "Nobody wants to admit it started close to home."
+        ]
+      },
+      "spell": {
+        "does": [
+          "It is subtle, which makes it more dangerous than it sounds.",
+          "Cast well, it is beautiful; cast badly, it is a mess for weeks.",
+          "It has uses its creator never imagined."
+        ],
+        "casting": [
+          "Students practise it for years before it works even once.",
+          "There is an older, harder way, which some swear is better."
+        ],
+        "cost": [
+          "Some casters keep a tally; most stop counting.",
+          "The cost is worse for the young."
+        ],
+        "famous": [
+          "The story has grown in the telling, but the scorch marks are real."
+        ]
+      },
+      "tavern": {
+        "look": [
+          "It is warmer inside than it looks from the street.",
+          "Every stain on the bar has a story, and the landlord knows them all.",
+          "It has been rebuilt twice, and kept the same smell each time."
+        ],
+        "regulars": [
+          "Newcomers are tolerated, then adopted.",
+          "They have their own stools, and woe betide anyone who sits on one.",
+          "Between them, they know every secret in town."
+        ],
+        "menu": [
+          "Visitors come from miles around for it, and leave a little worse for wear.",
+          "The recipe has never been written down."
+        ],
+        "back": [
+          "The landlord pretends not to know, and is paid well to.",
+          "The regulars know not to ask."
+        ]
+      },
+      "drink": {
+        "taste": [
+          "The first sip is a surprise; the second is a decision.",
+          "Experts argue about the aftertaste."
+        ],
+        "maker": [
+          "Their family has made it for generations, and fought over it for longer.",
+          "They guard their method closely, and their stills more closely."
+        ],
+        "effect": [
+          "Some people swear it cures colds. It does not.",
+          "It is stronger than it tastes, which is how most stories about it start."
+        ]
+      },
+      "plant": {
+        "looks": [
+          "It is easy to miss, and once seen, impossible to forget.",
+          "Gardeners have tried to grow it, with mixed and sometimes alarming results."
+        ],
+        "uses": [
+          "Herbalists keep it on a high shelf.",
+          "Grandmothers swear by it; doctors are less sure."
+        ],
+        "lore": [
+          "Like most lore, it is half true, and nobody agrees which half."
+        ]
+      },
+      "event": {
+        "day": [
+          "Everyone who was there remembers the smell.",
+          "The official account leaves out the first hour."
+        ],
+        "after": [
+          "The town has never quite been the same.",
+          "Some people still will not talk about it."
+        ],
+        "survivors": [
+          "They do not talk about it much, and when they do, they disagree.",
+          "Each one has kept something from that day."
+        ],
+        "cause": [
+          "The people who know the truth are getting old.",
+          "A report was written, and then lost."
+        ]
+      },
+      "company": {
+        "makes": [
+          "It is not quite as good as the adverts say, and still the best there is.",
+          "They nearly went under making the first one."
+        ],
+        "leads": [
+          "The board is sharpening its knives.",
+          "Employees either adore them or cannot stand them."
+        ],
+        "culture": [
+          "People join for the perks and leave for their sanity.",
+          "It works, somehow, and nobody quite knows why."
+        ],
+        "scandal": [
+          "It is about to come out, and the lawyers are already busy.",
+          "A journalist is closer than they realise."
+        ]
+      },
+      "invention": {
+        "how": [
+          "The inventor has never fully explained it, maybe because they cannot.",
+          "Copies never quite work the same."
+        ],
+        "side": [
+          "Nobody noticed at first, and now it is too late to recall them.",
+          "Some users have come to rely on it."
+        ],
+        "wants": [
+          "Some of them would steal it; one of them already tried.",
+          "They are offering more money than the inventor has ever seen."
+        ],
+        "story": [
+          "It changed the world in small ways first, and then big ones."
+        ]
+      }
+    }
   }
 }
