@@ -1,0 +1,83 @@
+/* Styles for Choose your path (the spellbook after Explore), fetched when it is first needed (ensureStyle, in lazy.js).
+   Type: Cinzel Decorative and EB Garamond (fonts/, SIL Open Font License), loaded by paths.js as "WJ Cinzel" and
+   "WJ Garamond"; without them the app's own serif is used. */
+#paths{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:calc(100svh - 110px);overflow-x:clip}
+#paths[hidden]{display:none}
+#paths h1{margin-bottom:4px}
+.pt-sub{margin:0;color:var(--sub,var(--l-sub))}
+.pt-stage{--pw:min(162px,calc(50vw - 50px));--ph:calc(var(--pw) * 1.75);position:relative;margin:auto 0 0;padding:40px 24px 0;flex:none}
+.pt-float{animation:ptBob 3.2s ease-in-out infinite alternate;will-change:translate}
+.pt-book{position:relative;width:calc(var(--pw) * 2);height:var(--ph);perspective:1700px;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.pt-cover{position:absolute;inset:-22px;border-radius:18px;background:radial-gradient(circle at 20% 15%,color-mix(in srgb,var(--accent,var(--l-accent)) 30%,transparent),transparent 55%),color-mix(in srgb,var(--accent,var(--l-accent)) 20%,var(--surface2,var(--l-surface2)));border:2px solid color-mix(in srgb,var(--accent,var(--l-accent)) 70%,transparent);box-shadow:0 0 70px color-mix(in srgb,var(--accent,var(--l-accent)) 42%,transparent),0 0 26px color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent) inset}
+.pt-cover::before,.pt-cover::after{content:"";position:absolute;pointer-events:none}
+.pt-cover::before{inset:3px;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--accent,var(--l-accent)) 60%,transparent)}
+.pt-cover::after{inset:8px;border-radius:11px;border:1px dashed color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent)}
+/* The pages already read and still to come, with gilded edges. */
+.pt-stack{position:absolute;inset:0;pointer-events:none}
+.pt-stack i{position:absolute;top:calc(var(--k) * 2.2px);width:var(--pw);height:100%;z-index:calc(10 - var(--k));background:color-mix(in srgb,var(--accent,var(--l-accent)) 36%,var(--surface,var(--l-surface)));border:1px solid color-mix(in srgb,var(--accent,var(--l-accent)) 70%,var(--surface,var(--l-surface)));box-sizing:border-box}
+.pt-stack i:nth-child(odd){background:color-mix(in srgb,var(--accent,var(--l-accent)) 58%,var(--surface,var(--l-surface)))}
+.pt-sl i{left:calc(var(--k) * -3px);border-radius:10px 0 0 10px}
+.pt-sr i{left:calc(var(--pw) + var(--k) * 3px);border-radius:0 10px 10px 0}
+.pt-left,.pt-right{position:absolute;top:0;width:var(--pw);height:100%;z-index:20}
+.pt-left{left:0}.pt-right{left:var(--pw)}
+.pt-page{position:absolute;inset:0;overflow:hidden;color:var(--text,var(--l-text))}
+.pt-page.pt-l{border-radius:10px 0 0 10px;background:linear-gradient(90deg,color-mix(in srgb,var(--surface,var(--l-surface)) 90%,var(--accent,var(--l-accent))),var(--surface,var(--l-surface)) 55%,color-mix(in srgb,var(--surface,var(--l-surface)) 80%,#000))}
+.pt-page.pt-r{border-radius:0 10px 10px 0;background:linear-gradient(90deg,color-mix(in srgb,var(--surface,var(--l-surface)) 80%,#000),var(--surface,var(--l-surface)) 45%,color-mix(in srgb,var(--surface,var(--l-surface)) 90%,var(--accent,var(--l-accent))))}
+.pt-cast{position:absolute;inset:0;opacity:0;pointer-events:none;background:linear-gradient(90deg,#000b,#0000 75%)}
+.pt-l .pt-cast{background:linear-gradient(270deg,#000b,#0000 75%)}
+/* The left page: the chapter and its seal. */
+.pt-art{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--pw) * .08)}
+.pt-ch{font-family:"WJ Garamond","Baskervville",Georgia,serif;font-weight:500;font-size:calc(var(--pw) * .074);letter-spacing:.2em;text-transform:uppercase}
+.pt-seal{position:relative;display:grid;place-items:center;width:calc(var(--pw) * .66);aspect-ratio:1;border-radius:50%;color:var(--accent,var(--l-accent));border:1px solid color-mix(in srgb,var(--accent,var(--l-accent)) 40%,transparent);background:radial-gradient(circle,color-mix(in srgb,var(--accent,var(--l-accent)) 22%,transparent),transparent 70%);box-shadow:inset 0 0 34px color-mix(in srgb,var(--accent,var(--l-accent)) 45%,transparent)}
+.pt-seal::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed color-mix(in srgb,var(--accent,var(--l-accent)) 38%,transparent)}
+.pt-seal svg{width:44%;height:44%;filter:drop-shadow(0 0 8px var(--accent,var(--l-accent))) drop-shadow(0 0 22px var(--accent,var(--l-accent)))}
+.pt-orn{color:var(--accent,var(--l-accent));opacity:.85;font-size:calc(var(--pw) * .07);letter-spacing:.3em}
+/* The right page: the part's name, what it is, and the way in. */
+.pt-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:calc(var(--pw) * .05);padding:calc(var(--pw) * .2) calc(var(--pw) * .1) calc(var(--pw) * .13)}
+.pt-name{display:block;margin:0;font:700 calc(var(--pw) * .128)/1.12 "WJ Cinzel","Baskervville",Georgia,serif;letter-spacing:.01em;color:var(--text,var(--l-text));text-shadow:0 0 14px color-mix(in srgb,var(--accent,var(--l-accent)) 55%,transparent)}
+.pt-desc{margin:0;font:500 calc(var(--pw) * .096)/1.3 "WJ Garamond","Baskervville",Georgia,serif;color:color-mix(in srgb,var(--text,var(--l-text)) 88%,var(--sub,var(--l-sub)))}
+.pt-go{margin-top:auto;padding:6px 4px 3px;border:0;border-bottom:1px solid color-mix(in srgb,var(--accent,var(--l-accent)) 55%,transparent);border-radius:0;background:none;color:var(--accent,var(--l-accent));font:700 calc(var(--pw) * .074)/1.2 "WJ Cinzel","Baskervville",Georgia,serif;letter-spacing:.05em;white-space:nowrap;text-shadow:0 0 10px color-mix(in srgb,var(--accent,var(--l-accent)) 60%,transparent);cursor:pointer}
+button.pt-go:focus-visible,.pt-ear:focus-visible,.pt-dots button:focus-visible{outline:2px solid var(--accent,var(--l-accent));outline-offset:3px}
+/* The folded corner (top right) turns the page; a matching fold at the top left turns back. */
+.pt-ear{position:absolute;top:0;right:0;z-index:3;width:46px;height:46px;padding:0;border:0;background:none;cursor:pointer;display:block}
+.pt-ear::before,.pt-ear::after{content:"";position:absolute;top:0;right:0;width:30px;height:30px}
+.pt-ear::before{background:color-mix(in srgb,var(--text,var(--l-text)) 12%,var(--surface,var(--l-surface)));clip-path:polygon(0 0,100% 0,100% 100%);border-top-right-radius:10px}
+.pt-ear::after{background:linear-gradient(45deg,color-mix(in srgb,var(--surface,var(--l-surface)) 70%,#000),color-mix(in srgb,var(--accent,var(--l-accent)) 30%,var(--surface2,var(--l-surface2))) 62%,color-mix(in srgb,var(--accent,var(--l-accent)) 55%,var(--surface,var(--l-surface))));clip-path:polygon(0 0,100% 100%,0 100%)}
+.pt-ear.pt-back{right:auto;left:0;transform:scaleX(-1);opacity:.75}
+.pt-ear.pt-back::before{border-top-right-radius:10px}
+/* The page turning over: strips hinged one to the next (paths.js sets each one's angle). */
+.pt-leaf{position:absolute;top:0;left:var(--pw);width:var(--pw);height:100%;z-index:30;transform-style:preserve-3d;pointer-events:none}
+.pt-leaf[hidden]{display:none}
+.pt-strip{position:absolute;top:0;left:0;height:100%;transform-origin:0 50%;transform-style:preserve-3d}
+.pt-face{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.pt-face.pt-b{transform:rotateY(180deg)}
+.pt-slice{position:absolute;top:0;height:100%}
+.pt-shade{position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+.pt-spine{position:absolute;left:calc(var(--pw) - 1px);top:0;z-index:31;width:2px;height:100%;background:linear-gradient(#0000,color-mix(in srgb,var(--accent,var(--l-accent)) 40%,var(--line,var(--l-line))),#0000);pointer-events:none}
+/* Floating, with its shadow on the table and motes of light drifting up around it. */
+.pt-shadow{display:block;width:70%;height:22px;margin:30px auto 0;border-radius:50%;background:radial-gradient(ellipse,color-mix(in srgb,var(--accent,var(--l-accent)) 45%,var(--text,var(--l-text))),transparent 70%);opacity:.45;animation:ptShadow 3.2s ease-in-out infinite alternate}
+.pt-mote{position:absolute;bottom:40px;width:3px;height:3px;border-radius:50%;background:var(--accent,var(--l-accent));box-shadow:0 0 6px var(--accent,var(--l-accent));opacity:0;pointer-events:none;animation:ptMote 7s linear infinite}
+.pt-mote:nth-of-type(2){left:12%;animation-delay:-1s}.pt-mote:nth-of-type(3){left:26%;animation-delay:-4.2s;width:2px;height:2px}.pt-mote:nth-of-type(4){left:38%;animation-delay:-2.5s}
+.pt-mote:nth-of-type(5){left:50%;animation-delay:-5.6s;width:4px;height:4px}.pt-mote:nth-of-type(6){left:61%;animation-delay:-.4s;width:2px;height:2px}.pt-mote:nth-of-type(7){left:72%;animation-delay:-3.3s}
+.pt-mote:nth-of-type(8){left:84%;animation-delay:-6.1s;width:2px;height:2px}.pt-mote:nth-of-type(9){left:93%;animation-delay:-1.8s}.pt-mote:nth-of-type(10){left:5%;animation-delay:-4.9s}.pt-mote:nth-of-type(11){left:46%;animation-delay:-2.9s;width:2px;height:2px}
+@keyframes ptBob{from{translate:0 -6px}to{translate:0 6px}}
+@keyframes ptShadow{from{transform:scale(.88);opacity:.32}to{transform:scale(1);opacity:.5}}
+@keyframes ptMote{0%{transform:translateY(0);opacity:0}15%{opacity:.75}100%{transform:translateY(calc(var(--ph) * -1.3));opacity:0}}
+.pt-dots{display:flex;justify-content:center;gap:4px;margin-top:14px}
+.pt-dots button{width:30px;height:30px;padding:0;border:0;background:none;display:grid;place-items:center;cursor:pointer}
+.pt-dots button::before{content:"";width:8px;height:8px;border-radius:4px;background:var(--line,var(--l-line-strong));transition:width .3s,background .3s}
+.pt-dots button[aria-current="true"]::before{width:22px;background:var(--accent,var(--l-accent))}
+.pt-hint{margin:2px 0 auto;color:var(--sub,var(--l-sub));font:italic 500 .95rem "WJ Garamond","Baskervville",Georgia,serif}
+/* Arriving from the cover, and going into a part. */
+#paths.arriving .pt-stage{animation:ptRise .9s cubic-bezier(.2,.8,.25,1) .15s both}
+#paths.pt-going .pt-stage{animation:ptGo .4s ease-in forwards}
+@keyframes ptRise{from{opacity:0;transform:translateY(40px) scale(.9)}}
+@keyframes ptGo{to{opacity:0;transform:scale(1.45)}}
+/* Battery saver and Reduce motion: the book rests on the table, with no motes. Pages still turn (in Reduce motion,
+   at once). */
+html[data-saver="on"] .pt-float,html[data-saver="on"] .pt-shadow,html[data-motion="reduce"] .pt-float,html[data-motion="reduce"] .pt-shadow{animation:none}
+html[data-saver="on"] .pt-mote,html[data-motion="reduce"] .pt-mote{display:none}
+html[data-saver="on"] .pt-cover{box-shadow:0 0 30px color-mix(in srgb,var(--accent,var(--l-accent)) 30%,transparent)}
+@media (prefers-reduced-motion:reduce){.pt-float,.pt-shadow{animation:none}.pt-mote{display:none}}
+#paths .pt-name,#paths .pt-go,#paths .pt-ch{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0}
+#paths>h1{padding:0 50px;font-size:min(2.4rem,9.4vw)}
