@@ -1,10 +1,12 @@
 /* The Vault: a cave below the world, with vaults carved down it (styles for the app's vault.js). */
-html[data-page="vault"]{background:#0a0a0f}
-html[data-page="vault"] body{background:radial-gradient(70% 30% at 50% 22%,#2b3a46aa,transparent 70%),radial-gradient(60% 30% at 50% 75%,#2a2438aa,transparent 70%),repeating-radial-gradient(circle at 20% 30%,#ffffff05 0 3px,transparent 3px 11px),linear-gradient(#1a1c24,#101118 50%,#0a0a0f);background-attachment:fixed;min-height:100vh;min-height:100dvh}
-#vault{--vt-text:#f1e6dc;--vt-sub:#c9b8ae;--vt-brass:#d9a85b;--vt-glow:#7ae0d0;--vt-accent:#e2583f;color:var(--vt-text);font-family:"DM Sans",system-ui,sans-serif;position:relative;padding-bottom:110px}
-#vault::before,#vault::after{content:"";position:fixed;top:0;bottom:0;width:30px;z-index:0;pointer-events:none;background:linear-gradient(90deg,#08080c,#1d1b24 70%,#2a2630)}
-#vault::before{left:0;clip-path:polygon(0 0,70% 0,100% 6%,60% 14%,95% 24%,55% 34%,100% 46%,62% 58%,96% 70%,58% 82%,100% 92%,70% 100%,0 100%)}
-#vault::after{right:0;transform:scaleX(-1);clip-path:polygon(0 0,60% 0,95% 10%,55% 20%,100% 32%,60% 44%,96% 56%,58% 68%,100% 80%,64% 90%,70% 100%,0 100%)}
+html[data-page="vault"]{background:#06070a}
+html[data-page="vault"] body{background:radial-gradient(90% 38% at 50% 0%,#24344a99,transparent 70%),radial-gradient(70% 40% at 50% 62%,#2a2640aa,transparent 72%),linear-gradient(104deg,transparent 28%,#7ae0d00a 36%,transparent 44%),linear-gradient(76deg,transparent 56%,#ffd9a008 63%,transparent 70%),linear-gradient(#10131c,#0b0c13 45%,#07080c);background-attachment:fixed;min-height:100vh;min-height:100dvh}
+/* The cavern: far rock and near rock (stalactites above, stalagmites below, walls either side), so it has depth. */
+html[data-page="vault"] body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-repeat:repeat-x,repeat-x,repeat-x,repeat-x;background-position:0 0,0 0,0 100%,0 100%;background-size:640px 190px,420px 120px,640px 170px,420px 110px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 220' preserveAspectRatio='none'%3E%3Cpath d='M0 0H800L800 20L770 70L748 16L700 160L668 14L610 90L580 12L520 200L486 10L430 70L398 14L340 150L306 10L250 60L222 14L160 190L128 12L80 100L52 18L20 70L0 16L0 0Z' fill='%231b2432'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 160' preserveAspectRatio='none'%3E%3Cpath d='M0 0H600L600 10L572 50L548 8L500 130L470 10L410 70L384 6L330 150L296 8L240 50L214 10L150 160L120 8L70 90L44 10L14 60L0 10L0 0Z' fill='%230b0d13'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 200' preserveAspectRatio='none'%3E%3Cpath d='M0 200 H800L800 200L740 110L700 200L630 60L590 200L500 130L460 200L380 20L330 200L240 90L200 200L120 40L70 200L0 200Z' fill='%23161c28'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 140' preserveAspectRatio='none'%3E%3Cpath d='M0 140 H600L600 140L560 90L540 140L470 40L440 140L380 100L350 140L290 20L250 140L180 80L150 140L90 50L60 140L20 100L0 140Z' fill='%2308090d'/%3E%3C/svg%3E")}
+html[data-page="vault"] body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-repeat:no-repeat;background-size:84px 100%,46px 100%,84px 100%,46px 100%;background-position:0 0,0 0,100% 0,100% 0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 1000' preserveAspectRatio='none'%3E%3Cpath d='M0 0L68 0L61 45L60 90L68 136L91 181L63 227L81 272L83 318L71 363L79 409L57 454L57 500L64 545L85 590L74 636L69 681L81 727L75 772L68 818L90 863L86 909L65 954L80 1000L0 1000Z' fill='%23161b27'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 1000' preserveAspectRatio='none'%3E%3Cpath d='M0 0L49 0L39 45L69 90L34 136L62 181L51 227L33 272L60 318L32 363L56 409L34 454L35 500L55 545L79 590L37 636L43 681L67 727L86 772L64 818L53 863L88 909L32 954L81 1000L0 1000Z' fill='%2307080c'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 1000' preserveAspectRatio='none'%3E%3Cpath d='M100 0L24 0L16 45L16 90L39 136L45 181L29 227L33 272L9 318L14 363L18 409L20 454L16 500L39 545L26 590L38 636L5 681L43 727L9 772L42 818L15 863L30 909L27 954L8 1000L100 1000Z' fill='%23161b27'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 1000' preserveAspectRatio='none'%3E%3Cpath d='M100 0L43 0L37 45L15 90L43 136L40 181L35 227L59 272L40 318L33 363L23 409L65 454L52 500L65 545L22 590L29 636L68 681L12 727L13 772L31 818L34 863L61 909L70 954L39 1000L100 1000Z' fill='%2307080c'/%3E%3C/svg%3E");box-shadow:inset 0 0 120px 30px #000c}
+#vault{--vt-text:#f1e6dc;--vt-sub:#c9b8ae;--vt-brass:#d9a85b;--vt-glow:#7ae0d0;--vt-accent:#e2583f;color:var(--vt-text);font-family:"DM Sans",system-ui,sans-serif;position:relative;z-index:1;padding-bottom:110px}
 #vaultRoot{position:relative;z-index:1}
 #vault button{font-family:inherit;color:inherit;cursor:pointer}
 .vt-loading{text-align:center;color:var(--vt-sub);font:italic 500 1.1rem "Cormorant Garamond",Georgia,serif;padding:80px 0}
@@ -24,9 +26,8 @@ html[data-page="vault"] body{background:radial-gradient(70% 30% at 50% 22%,#2b3a
 .vt-hit b{font:700 1rem "DM Sans",system-ui,sans-serif}.vt-hit span{font-size:.8rem;color:var(--vt-sub)}
 .vt-none{padding:12px;color:var(--vt-sub);font-style:italic;list-style:none}
 /* The cave */
-.vt-shaft{position:relative;padding:60px 0 20px;min-height:200px}
+.vt-shaft{position:relative;padding:24px 0 20px;min-height:200px}
 .vt-rope{position:absolute;left:50%;top:0;bottom:30px;width:6px;margin-left:-3px;background:linear-gradient(#caa05a,#6a4a22);box-shadow:0 0 0 1px #0008}
-.vt-lift{position:absolute;left:50%;top:10px;width:96px;margin-left:-48px;padding:9px 0;border-radius:6px;background:linear-gradient(#7a4a33,#3a2218);border:1px solid #9a6a43;box-shadow:0 8px 16px #000a;text-align:center;font:700 .62rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--vt-brass)}
 .vt-depth{display:block;position:relative;text-align:center;margin:6px 0 34px;font:600 .62rem "DM Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--vt-sub);opacity:.6}
 .vt-door{position:relative;display:block;width:min(260px,72%);height:184px;margin:34px 0 18px;padding:0;border:0;background:none;text-align:left}
 .vt-door.vt-l{margin-right:auto;margin-left:6px}.vt-door.vt-r{margin-left:auto;margin-right:6px}
@@ -51,17 +52,15 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 /* Inside a vault */
 .vt-bar{display:flex;justify-content:space-between;gap:10px;margin:2px 0 10px;padding-right:56px}
 .vt-pill{padding:9px 15px;border:1px solid #5a5262;border-radius:999px;background:#1c1a22e6;font:700 .86rem "DM Sans",system-ui,sans-serif}
-.vt-arr{border-color:var(--vt-brass);color:var(--vt-brass)!important}
-.vt-arranging .vt-arr{background:var(--vt-brass);color:#1a1208!important}
 .vt-plate{display:table;margin:4px auto 0;padding:5px 26px;border-radius:999px;background:#241a1c;border:1px solid var(--vt-brass);font:700 1.5rem "WJ Cinzel","Cinzel",Georgia,serif;box-shadow:0 0 18px #d9a85b44;white-space:nowrap}
 .vt-lab{margin:20px 0 10px;text-align:center;font:700 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--vt-brass)}
 .vt-shelf{position:relative;margin:0 2px}
-.vt-arranging .vt-shelf{outline:2px dashed #d9a85bcc;outline-offset:4px;touch-action:none}
 .vt-emptytext{position:relative;margin:0;padding:22px 20px;text-align:center;color:var(--vt-sub);font:italic 500 1rem "WJ Garamond","Cormorant Garamond",Georgia,serif}
 .vt-item{position:relative;border:0;padding:0;background:none;-webkit-tap-highlight-color:transparent}
 .vt-item:focus-visible{outline:2px solid #ffe2a8;outline-offset:3px}
-.vt-grip{position:absolute;font:700 15px "DM Sans",system-ui,sans-serif;color:#fffa;pointer-events:none}
-.vt-lifted{z-index:3;transform:scale(1.06) rotate(-2deg);filter:drop-shadow(0 12px 14px #000d)}
+.vt-lifted{z-index:3;transform:scale(1.07) rotate(-2deg);filter:drop-shadow(0 12px 14px #000d)}
+.vt-moving{outline:2px dashed #d9a85bcc;outline-offset:4px;touch-action:none}
+.vt-item{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 /* Worlds: a round chamber, globes floating over a ring of runes */
 .vt-shelf-w{border-radius:50% 50% 30px 30px/90px 90px 30px 30px;background:radial-gradient(120% 90% at 50% 100%,#232436,#0b0b12 78%);box-shadow:inset 0 0 70px #000,inset 0 0 0 5px #2a2630,0 0 40px #7ae0d022;overflow:hidden;min-height:150px;padding:34px 8px 72px}
 .vt-beam{position:absolute;left:50%;top:0;bottom:40px;width:240px;margin-left:-120px;background:linear-gradient(#7ae0d01c,transparent);clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);pointer-events:none}
@@ -74,30 +73,31 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 .vt-gn{display:block;max-width:100%;margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:italic 700 1rem "WJ Garamond","Cormorant Garamond",Georgia,serif;text-shadow:0 1px 3px #000}
 .vt-gs{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 .68rem "DM Sans",system-ui,sans-serif;color:var(--vt-sub)}
 .vt-slot{width:52px;height:52px;margin:7px 0 30px;border-radius:50%;border:1.5px dashed #7ae0d040}
-.vt-arranging .vt-w .vt-grip{right:2px;top:0}
-/* Characters: books lying in piles, set into the rock */
+/* Characters: books lying in piles, set into the rock. Each is seen from its edge: a rounded leather spine with gilt bands
+   and its title, the cover boards above and below, and the block of pages at the far end. */
 .vt-shelf-c{border-radius:10px 10px 4px 4px;background:linear-gradient(#0e0d14,#07070b);box-shadow:inset 0 0 28px #000,0 0 0 3px #1a1822;padding:18px 16px 0}
-.vt-pile{display:flex;flex-direction:column;gap:3px;min-height:20px}
+.vt-pile{display:flex;flex-direction:column;gap:2px;min-height:20px}
 .vt-pile:empty{display:none}.vt-pile:empty+.vt-plank{display:none}
 .vt-plank{display:block;height:14px;margin:0 -16px 16px;background:linear-gradient(#6a5638,#33261a);box-shadow:0 6px 8px #000a}
 .vt-shelf-c .vt-plank:last-child{margin-bottom:0}
-.vt-c{display:flex;align-items:center;height:44px;padding:0 14px 0 20px;border-radius:4px 8px 8px 4px;background:linear-gradient(180deg,#ffffff26,transparent 35%,#0007),var(--c);box-shadow:inset 0 0 0 1px #0007,0 2px 0 #0009;text-align:left}
-.vt-c::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:3px;border-radius:2px;background:var(--vt-brass);opacity:.85}
-.vt-c b{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 .98rem "WJ Cinzel","Cinzel",Georgia,serif;color:#fbf0dc;text-shadow:0 1px 1px #000a}
-.vt-c small{margin-left:auto;padding-left:10px;flex:none;max-width:42%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 .74rem "DM Sans",system-ui,sans-serif;color:#f1e6dcd9}
-.vt-pile .vt-c:nth-child(2n){margin-left:10px;margin-right:-6px}.vt-pile .vt-c:nth-child(3){margin-left:-4px;margin-right:8px}
-.vt-c:hover{filter:brightness(1.12)}
-.vt-arranging .vt-c{padding-right:36px}.vt-arranging .vt-c .vt-grip{right:12px;top:50%;transform:translateY(-50%)}
+.vt-c{position:relative;display:block;height:56px;border-radius:9px 4px 4px 9px;background:linear-gradient(180deg,#ffffff38 0,#ffffff0c 16%,transparent 42%,#0000008c 100%),repeating-linear-gradient(90deg,transparent 0 5px,#00000010 5px 6px),var(--c);box-shadow:inset 0 0 0 1px #000a,inset 0 2px 0 #ffffff40,0 3px 0 #000c,0 6px 10px #0009;text-align:left;-webkit-user-select:none;user-select:none;touch-action:pan-y}
+.vt-c::before{content:"";position:absolute;right:3px;top:7px;bottom:7px;width:31%;border-radius:1px 3px 3px 1px;background:repeating-linear-gradient(180deg,#f1e7cc 0 2px,#cdbf9a 2px 3px);box-shadow:inset 3px 0 5px #0006,inset 0 0 0 1px #0004}
+.vt-c::after{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;border-radius:9px 0 0 9px;background:linear-gradient(90deg,#0009,transparent)}
+.vt-band{position:absolute;top:0;bottom:0;width:7px;background:linear-gradient(90deg,#8a6a2c,#f1cf7a 45%,#8a6a2c);box-shadow:0 0 0 1px #0007,2px 0 5px #0008;z-index:1}
+.vt-b1{left:15px}.vt-b2{left:calc(69% - 9px)}
+.vt-label{position:absolute;inset:0;display:flex;align-items:center;z-index:2}
+.vt-label b{display:block;box-sizing:border-box;width:69%;min-width:0;padding:0 14px 0 30px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:700 .92rem "WJ Cinzel","Cinzel",Georgia,serif;letter-spacing:.02em;color:#f6dc9a;text-shadow:0 1px 0 #000,0 0 8px #000a}
+.vt-label small{display:block;width:31%;padding:0 6px 0 4px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 .68rem "DM Sans",system-ui,sans-serif;letter-spacing:.04em;color:#4a3b20;mix-blend-mode:multiply}
+.vt-pile .vt-c:nth-child(2n){margin-left:12px;margin-right:-6px}.vt-pile .vt-c:nth-child(3){margin-left:-4px;margin-right:8px}
+.vt-c:hover{filter:brightness(1.1)}
 /* Nations and realms: banners on a pole under a rock overhang */
 .vt-shelf-n{background:linear-gradient(#08080c,#16141c 40%,#0e0d13);clip-path:polygon(0 0,100% 0,100% 92%,92% 100%,70% 96%,50% 100%,28% 95%,8% 100%,0 93%);padding:14px 10px 30px;min-height:120px}
-.vt-arranging .vt-shelf-n{clip-path:none;border-radius:8px}
 .vt-pole{position:absolute;left:18px;right:18px;top:12px;height:5px;border-radius:3px;background:linear-gradient(#8a6a3a,#4a3216)}
 .vt-flags{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 4px}
 .vt-n{display:flex;flex-direction:column;align-items:center;min-width:0}
 .vt-banner{display:grid;place-items:center;width:46px;height:62px;padding-bottom:12px;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%);background:linear-gradient(135deg,#ffffff33,transparent 50%),var(--c);color:#fffc;font-size:17px}
 .vt-fn{display:block;max-width:100%;margin-top:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:italic 700 1rem "WJ Garamond","Cormorant Garamond",Georgia,serif;text-shadow:0 1px 3px #000}
 .vt-fs{display:block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:500 .68rem "DM Sans",system-ui,sans-serif;color:var(--vt-sub)}
-.vt-arranging .vt-n .vt-grip{right:4px;top:4px}
 .vt-pager{display:flex;align-items:center;justify-content:center;gap:12px;margin:24px 0 0;flex-wrap:wrap}
 .vt-pages{color:var(--vt-accent);letter-spacing:.2em;font-size:.8rem}
 /* An opened world, over the Vault */
@@ -123,3 +123,42 @@ html[data-motion="reduce"] .vt-sheet{animation:none}
 .vt-act{padding:9px 14px;border-radius:999px;border:1px solid var(--vt-accent);background:none;color:var(--vt-accent)!important;font:700 .84rem "DM Sans",system-ui,sans-serif}
 .vt-main{background:var(--vt-accent);color:#1a0d0a!important}
 html[data-vault-open] #bottomBar,html[data-vault-open] #barHandle{z-index:70}
+
+/* A vault's name plate (tap it to rename) and the box it turns into */
+button.vt-plate{display:flex;align-items:center;gap:10px;margin:4px auto 0;border:1px solid var(--vt-brass)}
+.vt-pen{font-size:.9rem;color:var(--vt-brass);opacity:.8}
+.vt-rename{display:flex;gap:8px;align-items:center;justify-content:center;margin:4px 0 0;flex-wrap:wrap}
+.vt-rename input{flex:1 1 170px;max-width:260px;height:44px;padding:0 16px!important;border-radius:999px!important;border:1px solid var(--vt-brass)!important;background:#241a1c!important;color:var(--vt-text)!important;font:700 1.15rem "WJ Cinzel","Cinzel",Georgia,serif!important;text-align:center;box-shadow:0 0 18px #d9a85b44!important;outline:0}
+.vt-ok{background:var(--vt-brass);color:#1a1208!important;border-color:var(--vt-brass)}
+/* Moons going round a little world: each rides a tilted track, out to one side and back, in front then behind */
+.vt-orb{position:relative;display:block;width:var(--d);height:var(--d);flex:none}
+.vt-orb .vt-ball{position:relative;z-index:1}
+.vt-track{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--t));animation:vt-z calc(var(--time) * 2) steps(1,end) infinite;animation-delay:calc(var(--delay) - var(--time) / 2)}
+.vt-moon{position:absolute;left:0;top:0;width:var(--s);height:var(--s);margin:calc(var(--s) / -2) 0 0 calc(var(--s) / -2);border-radius:50%;background:radial-gradient(circle at 34% 30%,#ffffff88,transparent 44%),var(--c);box-shadow:inset -3px -2px 5px #000b,0 0 6px #0008;animation:vt-x var(--time) ease-in-out infinite alternate var(--delay),vt-y var(--time) ease-in-out infinite alternate calc(var(--delay) - var(--time) / 2)}
+@keyframes vt-x{from{translate:calc(var(--rx) * -1) 0}to{translate:var(--rx) 0}}
+@keyframes vt-y{from{transform:translateY(calc(var(--ry) * -1))}to{transform:translateY(var(--ry))}}
+@keyframes vt-z{0%{z-index:0}25%{z-index:3}75%{z-index:0}}
+.vt-craft{border-radius:2px;background:linear-gradient(135deg,#dfe6ee,#7f8b99);box-shadow:0 0 6px #cfe8ffaa}
+html[data-motion="reduce"] .vt-moon,html[data-saver="on"] .vt-moon,html[data-motion="reduce"] .vt-track,html[data-saver="on"] .vt-track{animation:none}
+html[data-motion="reduce"] .vt-moon,html[data-saver="on"] .vt-moon{translate:var(--rx) 0}
+/* An opened character, nation or realm: its card and what it says */
+.vt-hero{display:flex;gap:14px;align-items:flex-start;margin:56px 0 4px}
+.vt-card.bp-tarot{flex:none;width:96px;pointer-events:none}
+.vt-who{min-width:0;flex:1}
+.vt-who .vt-name{font-size:1.3rem;line-height:1.15}
+.vt-facts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.vt-facts span{padding:3px 10px;border-radius:999px;border:1px solid #5a5262;font:600 .72rem "DM Sans",system-ui,sans-serif;color:var(--vt-sub)}
+.vt-quote{margin:10px 0 0;color:var(--vt-text);font:italic 500 1.02rem/1.4 "WJ Garamond","Cormorant Garamond",Georgia,serif}
+.vt-rows{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 4px;padding:12px 14px;border-radius:12px;background:#100f15cc;border:1px solid #4a4452;font-size:.9rem}
+.vt-rows dt{color:var(--vt-brass);font:700 .7rem "DM Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;align-self:center}.vt-rows dd{margin:0}
+.vt-box{margin-top:10px;border:1px solid #4a4452;border-radius:12px;background:#100f15cc;overflow:hidden}
+.vt-box-h{display:flex;justify-content:space-between;width:100%;padding:12px 14px;border:0;background:none;text-align:left;font:700 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--vt-brass)}
+.vt-box-h::after{content:"▸"}.vt-box-h[aria-expanded="true"]::after{content:"▾"}
+.vt-box-b{padding:0 14px 12px;font-size:.92rem;line-height:1.5}
+.vt-box-b p{margin:0 0 8px}.vt-box-b ul{margin:0;padding-left:18px}.vt-box-b li{margin:0 0 6px}
+.vt-sec{margin:16px 0 4px;font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vt-brass)}
+.vt-moons{list-style:none;margin:0;padding:0}
+.vt-moons li{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;padding:8px 0;border-bottom:1px solid #ffffff14;align-items:center}
+.vt-moondot{width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff8,transparent 44%),var(--c);box-shadow:inset -3px -2px 4px #000b}
+.vt-moons b{font:600 1rem "DM Sans",system-ui,sans-serif}.vt-moons span{grid-column:2;color:var(--vt-sub);font-size:.8rem}.vt-moons p{grid-column:2;margin:2px 0 0;font-size:.88rem;line-height:1.4}
+.vt-del{border-color:#8a3a3a;color:#e08a7a!important}

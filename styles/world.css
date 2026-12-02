@@ -130,3 +130,6 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-code-msg:empty,.w-code[hidden]{display:none}
 @keyframes wCardUp{from{transform:translateY(16px);opacity:0}}
 @keyframes wSunGlow{50%{filter:drop-shadow(0 0 10px #ffe3a6) drop-shadow(0 0 26px color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 80%,#ffb54a))}}
+
+.w-realm-save{display:block;margin:10px 0 2px;padding:9px 16px;border-radius:999px;border:1px solid var(--accent);background:none;color:var(--accent);font:700 .86rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.w-realm-save[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink,#1a0d0a)}

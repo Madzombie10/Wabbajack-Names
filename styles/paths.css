@@ -8,10 +8,10 @@
 .pt-stage{--pw:min(162px,calc(50vw - 50px));--ph:calc(var(--pw) * 1.75);position:relative;margin:auto 0 0;padding:40px 24px 0;flex:none}
 .pt-float{animation:ptBob 3.2s ease-in-out infinite alternate;will-change:translate}
 .pt-book{position:relative;width:calc(var(--pw) * 2);height:var(--ph);perspective:1700px;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
-.pt-cover{position:absolute;inset:-22px;border-radius:18px;background:radial-gradient(circle at 20% 15%,color-mix(in srgb,var(--accent,var(--l-accent)) 30%,transparent),transparent 55%),color-mix(in srgb,var(--accent,var(--l-accent)) 20%,var(--surface2,var(--l-surface2)));border:2px solid color-mix(in srgb,var(--accent,var(--l-accent)) 70%,transparent);box-shadow:0 0 70px color-mix(in srgb,var(--accent,var(--l-accent)) 42%,transparent),0 0 26px color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent) inset}
+.pt-cover{position:absolute;inset:-9px calc(-9px - var(--cr,0px)) calc(-9px - var(--cb,0px)) calc(-9px - var(--cl,0px));border-radius:12px;background:radial-gradient(circle at 20% 15%,color-mix(in srgb,var(--accent,var(--l-accent)) 30%,transparent),transparent 55%),color-mix(in srgb,var(--accent,var(--l-accent)) 20%,var(--surface2,var(--l-surface2)));border:2px solid color-mix(in srgb,var(--accent,var(--l-accent)) 70%,transparent);box-shadow:0 0 70px color-mix(in srgb,var(--accent,var(--l-accent)) 42%,transparent),0 0 26px color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent) inset}
 .pt-cover::before,.pt-cover::after{content:"";position:absolute;pointer-events:none}
-.pt-cover::before{inset:3px;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--accent,var(--l-accent)) 60%,transparent)}
-.pt-cover::after{inset:8px;border-radius:11px;border:1px dashed color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent)}
+.pt-cover::before{inset:2px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--accent,var(--l-accent)) 60%,transparent)}
+.pt-cover::after{inset:5px;border-radius:8px;border:1px dashed color-mix(in srgb,var(--accent,var(--l-accent)) 35%,transparent)}
 /* The pages already read and still to come, with gilded edges. */
 .pt-stack{position:absolute;inset:0;pointer-events:none}
 .pt-stack i{position:absolute;top:calc(var(--k) * 2.2px);width:var(--pw);height:100%;z-index:calc(10 - var(--k));background:color-mix(in srgb,var(--accent,var(--l-accent)) 36%,var(--surface,var(--l-surface)));border:1px solid color-mix(in srgb,var(--accent,var(--l-accent)) 70%,var(--surface,var(--l-surface)));box-sizing:border-box}
