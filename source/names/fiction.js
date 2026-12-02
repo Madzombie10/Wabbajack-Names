@@ -356,7 +356,6 @@ catalog.Place.Realm.aliases = 'realms kingdom kingdoms domain empire nation';
     radiance: [['Mythology', 'God']],
     feathers: [['Fantasy', 'Angel']],
     arcane: [['Fantasy', 'Wizard'], ['Artifact', 'Enchanted']],
-    faeglade: [['Fantasy', 'Fae']],
     gears: [['Fantasy', 'Goblin'], ['Company', 'Industrial']],
     snow: [['Mythology', 'Norse-Inspired']],
     warp: [['Sci Fi', 'Spacefarer']],

@@ -50,6 +50,7 @@ catalog.Fantasy.Fishfolk.aliases = 'murloc murlocs fish frog amphibian';
 catalog.Fantasy.Gnoll.aliases = 'knoll gnolls hyena';
 catalog.Fantasy.Fae.displayName = 'Fairy and Fae';
 catalog.Fantasy.Fae.aliases = 'fairy fairies faerie fey pixie sprite';
+catalog.Fantasy.Fae.scene = 'faeglade';
 catalog.Fantasy['Incubus and Succubus'].aliases = 'incubi succubi';
 
 // ---------- Mythology ----------
