@@ -187,11 +187,13 @@ a clever lawyer has found a loophole that would make them ruler`, motto: 'Strang
   };
   const W2 = s => s.split('\n').map(x => x.trim()).filter(Boolean);
   FORGE.tales.government = (ctx, key, rawName) => {
-    const type = GOV_TYPE[rawName] || pick(Object.values(GOV_TYPE)), kind = GOV_KIND[rawName] || key, L = loreFor(kind, type);
+    // A country of someone's own (Fable Forge, Custom) passes its capital, motto, type and ruler in FORGE.hint, so the story agrees with its sheet.
+    const hint = FORGE.hint || {};
+    const type = hint.type || GOV_TYPE[rawName] || pick(Object.values(GOV_TYPE)), kind = GOV_KIND[rawName] || key, L = loreFor(kind, type);
     const coined = COINED[type];
     const special = BY_TYPE[type], who = kind === 'Strange' && !coined ? WHO_RULER[(type.match(/\b(Monarchy|Council|Tribunal|Directorate|Assembly|Regency|Triumvirate|Synod|Parliament|Duumvirate|Stewardship|Moot)\b/i) || [])[1]?.replace(/^./, c => c.toUpperCase())] : null;
-    const chosen = rulerOf(kind) || {name: 'Ilsa Varrow', g: 'female'}, ruler = chosen.name, title = titleFor(special ? pick(W(special[0])) : who || pick(W(L.ruler)), chosen.g), capital = (kind === 'Star' ? nameFrom('City', 'Futuristic') : nameFrom('City', ['Coastal', 'Inland'])) || place();
-    const motto = pick(W((kind === 'Strange' && Math.random() < .5 ? STRANGE_LORE : L).motto));
+    const chosen = hint.ruler || rulerOf(kind) || {name: 'Ilsa Varrow', g: 'female'}, ruler = chosen.name, title = titleFor(special ? pick(W(special[0])) : who || pick(W(L.ruler)), chosen.g), capital = hint.capital || (kind === 'Star' ? nameFrom('City', 'Futuristic') : nameFrom('City', ['Coastal', 'Inland'])) || place();
+    const motto = hint.motto || pick(W((kind === 'Strange' && Math.random() < .5 ? STRANGE_LORE : L).motto));
     const council = /^the |Council|Assembly|Consensus|Committee|Moot|Members|Delegates/.test(title);
     const group = council ? 'the ' + title.replace(/^the /i, '') : '';
     const strange = kind === 'Strange' ? STRANGE_LORE : null;

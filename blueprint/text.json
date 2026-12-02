@@ -8089,6 +8089,28 @@
       "Has known {leader} since before everything, and remembers it differently.",
       "Thinks {leader} is the only reason any of them are alive.",
       "Has never once agreed with {leader}, and says so at every meeting."
+    ],
+    "countryMoney": [
+      "crown",
+      "silver crown",
+      "mark",
+      "florin",
+      "ducat",
+      "thaler",
+      "sovereign",
+      "shilling",
+      "talent",
+      "guilder",
+      "dinar",
+      "lira",
+      "penny",
+      "noble",
+      "groat",
+      "tally",
+      "shell",
+      "bead-string",
+      "iron bit",
+      "gold sun"
     ]
   },
   "emblems": {
