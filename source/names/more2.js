@@ -392,7 +392,8 @@ Object.assign(catalog.Company.Megacorp, {displayName: 'Megacorp', aliases: 'mega
 // Redone category backgrounds (scenes6.js, scenes7.js): wherever a category still has one of the older scenes below, it gets the new one.
 {
   const REDONE = {swamp: 'bogmire', giantpass: 'crags', moor: 'haunt', reef: 'coral', shipwreck: 'deepsea', snow: 'fjord', clouddragon: 'skydragon', rift: 'voidrift',
-    neon: 'neonrain', stars: 'nebula', pyre: 'caldera', oasis: 'dunes', harbour: 'tideline', glowshrooms: 'glowcave'};
+    neon: 'neonrain', stars: 'nebula', pyre: 'caldera', oasis: 'dunes', harbour: 'tideline', glowshrooms: 'glowcave',
+    meadow: 'sunmeadow', alpine: 'highpeaks', countryside: 'farmland', farmstead: 'farmland', grove: 'deepwood', frontier: 'dustdusk', savanna: 'goldplain', elements: 'thunderhead', moon: 'lunarscape'};
   for (const section of Object.values(catalog)) for (const entry of Object.values(section)) if (REDONE[entry?.scene]) entry.scene = REDONE[entry.scene];
   catalog.Fantasy.Wolfkin.scene = 'howl';
 }

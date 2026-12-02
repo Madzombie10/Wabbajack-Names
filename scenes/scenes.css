@@ -1044,3 +1044,103 @@ html[data-theme="light"] .scene-tideline{--tl1:#8ab4e8;--tl2:#ffe3c0;--tl-sea:#3
 .scene-tideline .tl-mist{left:0;top:var(--y);width:60vw;height:10vh;border-radius:50%;background:radial-gradient(ellipse,#ffffff44,transparent 70%);filter:blur(10px);animation:s7Cross var(--d) linear var(--dl) infinite}
 .scene-tideline .tl-spray{top:var(--y)!important;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.7}
 @keyframes tlWash{0%,100%{transform:translateY(8vh);opacity:0}30%{opacity:1}55%{transform:translateY(-3vh);opacity:1}80%{opacity:.3}}
+
+/* Batch 4: sunmeadow, highpeaks, farmland, deepwood, dustdusk, goldplain, thunderhead, lunarscape */
+.scene-sunmeadow svg,.scene-highpeaks svg,.scene-farmland svg,.scene-deepwood svg,.scene-dustdusk svg,.scene-goldplain svg,.scene-thunderhead svg,.scene-lunarscape svg{display:block;width:100%;height:100%}
+.scene-sunmeadow>*:not(.piece),.scene-highpeaks>*:not(.piece),.scene-farmland>*:not(.piece),.scene-deepwood>*:not(.piece),.scene-dustdusk>*:not(.piece),.scene-goldplain>*:not(.piece),.scene-thunderhead>*:not(.piece),.scene-lunarscape>*:not(.piece){position:absolute}
+.scene-sunmeadow i,.scene-highpeaks i,.scene-farmland i,.scene-deepwood i,.scene-dustdusk i,.scene-goldplain i,.scene-thunderhead i,.scene-lunarscape i{display:block;position:absolute}
+@keyframes s9Sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes s9Fall{from{transform:translate(0,-6vh) rotate(0)}to{transform:translate(var(--drift),108vh) rotate(var(--spin))}}
+@keyframes s9Rise{0%{transform:translate(0,0);opacity:0}15%{opacity:var(--o)}100%{transform:translate(var(--drift),-108vh);opacity:0}}
+@keyframes s9Snow{from{transform:translate(0,-4vh)}to{transform:translate(-40vw,50vh)}}
+@keyframes s9Rain{from{transform:translate(0,-4vh) rotate(12deg)}to{transform:translate(-22vh,108vh) rotate(12deg)}}
+@keyframes s9Beam{from{opacity:.25}to{opacity:.85}}
+@keyframes s9Fog{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes s9Spin{to{transform:rotate(360deg)}}
+/* sunmeadow */
+.scene-sunmeadow{--sm1:#1c2250;--sm2:#7a6a9a;--sm-far:#26305a;--sm-mid:#1c3048;--sm-near:#2a5a46;--sm-tuft:#1a4a3a;--sm-sun:#e8eaff;--sm-sunglow:#aab4ff66;--sm-cloud:#ffffff22}
+html[data-theme="light"] .scene-sunmeadow{--sm1:#7ec8f2;--sm2:#e6f6ff;--sm-far:#8cc878;--sm-mid:#5eaa58;--sm-near:#3f9a46;--sm-tuft:#4a9a48;--sm-sun:#fff6c0;--sm-sunglow:#fff0a088;--sm-cloud:#ffffffaa}
+.scene-sunmeadow .sm-sky{inset:0;background:linear-gradient(var(--sm1),var(--sm2) 60%)}
+.scene-sunmeadow .sm-sun{right:14%;top:9vh;width:64px;height:64px;border-radius:50%;background:var(--sm-sun);box-shadow:0 0 50px 16px var(--sm-sunglow);animation:s6Breathe 7s ease-in-out infinite alternate}
+.scene-sunmeadow .sm-cloud,.scene-highpeaks .hp-cloud,.scene-farmland .fl-cloud,.scene-goldplain .gp-cloud{left:0;top:var(--y);width:46vw;height:9vh;scale:var(--s);border-radius:50%;background:radial-gradient(ellipse,var(--sm-cloud,#ffffff55),transparent 70%);filter:blur(7px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-sunmeadow .sm-hill{inset:auto 0 0 0}.scene-sunmeadow .sm-hill.far{height:62vh}.scene-sunmeadow .sm-hill.mid{height:54vh}.scene-sunmeadow .sm-hill.far path{fill:var(--sm-far)}.scene-sunmeadow .sm-hill.mid path{fill:var(--sm-mid)}
+.scene-sunmeadow .tuft{fill:none;stroke:var(--sm-tuft);stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 3.4s ease-in-out var(--dl) infinite alternate}
+.scene-sunmeadow .sm-hill.mid path:first-child{fill:var(--sm-mid);stroke:none}
+.scene-sunmeadow .sm-near{inset:auto 0 0 0;height:40vh}
+.scene-sunmeadow .blade{fill:none;stroke:var(--sm-near);stroke-width:2.4;vector-effect:non-scaling-stroke;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 3s ease-in-out var(--dl) infinite alternate}
+.scene-sunmeadow .bloom{transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 3.6s ease-in-out var(--dl) infinite alternate}.scene-sunmeadow .bloom .stem{stroke:var(--sm-near);stroke-width:1.4;vector-effect:non-scaling-stroke;fill:none}
+.scene-sunmeadow .f.c0{fill:#ff7aa8}.scene-sunmeadow .f.c1{fill:#ffe066}.scene-sunmeadow .f.c2{fill:#fff}
+.scene-sunmeadow .sm-petal{top:0;width:9px;height:6px;border-radius:50% 0;background:#ffb8d0;animation:s9Fall var(--d) linear var(--dl) infinite!important}
+.scene-sunmeadow .sm-pollen{top:var(--y)!important;width:3px;height:3px;border-radius:50%;background:#fff8c0;box-shadow:0 0 6px #ffe680}
+/* highpeaks */
+.scene-highpeaks{--hp1:#0c1430;--hp2:#505a9a;--hp-far:#2e3668;--hp-mid:#1e2650;--hp-rock:#0e1228;--hp-pine:#0c2420;--hp-mist:#aab4e844;--hp-sun:#e8eaff;--sm-cloud:#ffffff22}
+html[data-theme="light"] .scene-highpeaks{--hp1:#8ec4f0;--hp2:#eaf5ff;--hp-far:#a8bedc;--hp-mid:#7a98c0;--hp-rock:#4a6488;--hp-pine:#2a5a4a;--hp-mist:#ffffffaa;--hp-sun:#fffbe0;--sm-cloud:#ffffffcc}
+.scene-highpeaks .hp-sky{inset:0;background:linear-gradient(var(--hp1),var(--hp2))}
+.scene-highpeaks .hp-sun{left:20%;top:12vh;width:54px;height:54px;border-radius:50%;background:var(--hp-sun);box-shadow:0 0 44px 12px #ffffff55}
+.scene-highpeaks .hp-range{inset:auto 0 0 0}.scene-highpeaks .hp-range.far{height:80vh}.scene-highpeaks .hp-range.mid{height:66vh}.scene-highpeaks .hp-range.far path{fill:var(--hp-far)}.scene-highpeaks .hp-range.mid path{fill:var(--hp-mid)}
+.scene-highpeaks .hp-mist{left:0;top:var(--y);width:80vw;height:9vh;border-radius:50%;background:radial-gradient(ellipse,var(--hp-mist),transparent 70%);filter:blur(10px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-highpeaks .hp-near{inset:auto 0 0 0;height:34vh}.scene-highpeaks .rock{fill:var(--hp-rock)}.scene-highpeaks .pine{fill:var(--hp-pine);transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 4s ease-in-out var(--dl) infinite alternate}
+.scene-highpeaks .hp-snow{top:0;width:4px;height:4px;border-radius:50%;background:#fff;opacity:.85;animation:s9Snow var(--d) linear var(--dl) infinite!important}
+/* farmland */
+.scene-farmland{--fl1:#141c40;--fl2:#6a74a8;--fl-far:#22382a;--fl-a:#2a4a28;--fl-b:#3a5a2a;--fl-c:#4a5a28;--fl-d:#2a3e30;--fl-river:#3a5a9a;--fl-mill:#0c1018;--sm-cloud:#ffffff22}
+html[data-theme="light"] .scene-farmland{--fl1:#8cd0f4;--fl2:#e6f4ff;--fl-far:#8ab878;--fl-a:#8cb86a;--fl-b:#b8c870;--fl-c:#d8c878;--fl-d:#6aa070;--fl-river:#6ab8e8;--fl-mill:#5a3a2a;--sm-cloud:#ffffffcc}
+.scene-farmland .fl-sky{inset:0;background:linear-gradient(var(--fl1),var(--fl2) 46%)}
+.scene-farmland .fl-fields{inset:auto 0 0 0;height:70vh}.scene-farmland .far{fill:var(--fl-far)}.scene-farmland .fd.a{fill:var(--fl-a)}.scene-farmland .fd.b{fill:var(--fl-b)}.scene-farmland .fd.c{fill:var(--fl-c)}.scene-farmland .fd.d{fill:var(--fl-d)}
+.scene-farmland .fd{animation:s6Breathe 6s ease-in-out infinite alternate;animation-name:s8Glow}.scene-farmland .fd.b{animation-delay:-2s}.scene-farmland .fd.c{animation-delay:-4s}
+.scene-farmland .fl-river{inset:auto 0 0 0;height:70vh}.scene-farmland .fl-river path{fill:var(--fl-river);animation:s6Breathe 4s ease-in-out infinite alternate}
+.scene-farmland .fl-shadow{left:0;top:var(--y);width:50vw;height:9vh;border-radius:50%;background:radial-gradient(ellipse,#00000030,transparent 70%);filter:blur(8px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-farmland .fl-mill{inset:auto 0 0 0;height:40vh}.scene-farmland .tower{fill:var(--fl-mill)}.scene-farmland .sails{transform-box:fill-box;transform-origin:50% 50%;animation:s9Spin 40s linear infinite}.scene-farmland .sails path{stroke:var(--fl-mill);stroke-width:1.2;vector-effect:non-scaling-stroke;fill:none;stroke-linecap:round}
+/* deepwood */
+.scene-deepwood{--dw1:#060e0c;--dw2:#1a3a2a;--dw-t0:#12362a;--dw-t1:#0c2418;--dw-t2:#06140e;--dw-floor:#04100a;--dw-fern:#1a5a34;--dw-beam:#ffe89a55}
+html[data-theme="light"] .scene-deepwood{--dw1:#cfe8b8;--dw2:#f2f8d8;--dw-t0:#7aa070;--dw-t1:#4e7a4c;--dw-t2:#2e5430;--dw-floor:#2a5a30;--dw-fern:#4a9a48;--dw-beam:#fff3a8aa}
+.scene-deepwood .dw-sky{inset:0;background:linear-gradient(var(--dw1),var(--dw2))}
+.scene-deepwood .dw-trees{inset:0}.scene-deepwood .t0 .trunk{fill:var(--dw-t0)}.scene-deepwood .t1 .trunk{fill:var(--dw-t1)}.scene-deepwood .t2 .trunk{fill:var(--dw-t2)}
+.scene-deepwood .dw-beam{left:var(--x);top:0;width:var(--w);height:72vh;background:linear-gradient(var(--dw-beam),transparent);transform:skewX(-14deg);transform-origin:50% 0;animation:s9Beam var(--d) ease-in-out var(--dl) infinite alternate}
+.scene-deepwood .dw-fog{inset:auto 0 12vh 0;height:30vh;width:200%;background:linear-gradient(90deg,transparent,#ffffff22,transparent,#ffffff22,transparent);filter:blur(14px);animation:s9Fog var(--d) linear infinite}
+.scene-deepwood .dw-floor{inset:auto 0 0 0;height:26vh}.scene-deepwood .dw-floor path:first-child{fill:var(--dw-floor)}.scene-deepwood .fern{fill:none;stroke:var(--dw-fern);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 4s ease-in-out var(--dl) infinite alternate}
+.scene-deepwood .dw-leaf{top:0;width:8px;height:11px;border-radius:0 100%;background:#6aa84a;animation:s9Fall var(--d) linear var(--dl) infinite!important}
+.scene-deepwood .dw-mote{top:100vh;width:3px;height:3px;border-radius:50%;background:#fff3b0;box-shadow:0 0 6px #ffe680;animation:s9Rise var(--d) linear var(--dl) infinite!important}
+.scene-deepwood .dw-fly{top:var(--y)!important;width:4px;height:4px;border-radius:50%;background:#d6ff7a;box-shadow:0 0 10px 3px #b8ff4a}
+/* dustdusk */
+.scene-dustdusk{--dd1:#1a0f2a;--dd2:#8a3a3a;--dd3:#e8802a;--dd-sun:#ffb050;--dd-far:#3a1a2a;--dd-near:#180c14;--dd-cactus:#0c0810;--dd-sand:#201210;--dd-dust:#d8a87055}
+html[data-theme="light"] .scene-dustdusk{--dd1:#6aa8e0;--dd2:#ffd2a0;--dd3:#ffa860;--dd-sun:#fff0b0;--dd-far:#c0806a;--dd-near:#8a4a3a;--dd-cactus:#4a2a22;--dd-sand:#d0904e;--dd-dust:#ffe0b088}
+.scene-dustdusk .dd-sky{inset:0;background:linear-gradient(var(--dd1),var(--dd2) 50%,var(--dd3) 70%)}
+html[data-theme="light"] .scene-dustdusk .dd-star{display:none}
+.scene-dustdusk .dd-star{top:var(--y)!important;width:2px;height:2px;border-radius:50%;background:#fff}
+.scene-dustdusk .dd-sun{left:60%;top:50vh;width:90px;height:90px;border-radius:50%;background:var(--dd-sun);box-shadow:0 0 70px 24px #ff9a4a88;animation:s6Breathe 8s ease-in-out infinite alternate}
+.scene-dustdusk .dd-mesa{inset:auto 0 0 0}.scene-dustdusk .dd-mesa.far{height:56vh}.scene-dustdusk .dd-mesa.near{height:46vh}.scene-dustdusk .dd-mesa.far path{fill:var(--dd-far)}.scene-dustdusk .dd-mesa.near path{fill:var(--dd-near)}
+.scene-dustdusk .dd-ground{inset:auto 0 0 0;height:30vh}.scene-dustdusk .sand{fill:var(--dd-sand)}.scene-dustdusk .cactus path{stroke:var(--dd-cactus);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.scene-dustdusk .dd-dust{left:0;top:var(--y);width:60vw;height:6vh;border-radius:50%;background:radial-gradient(ellipse,var(--dd-dust),transparent 70%);filter:blur(8px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-dustdusk .dd-grit{top:var(--y)!important;width:3px;height:2px;background:#e8c898;opacity:.7}
+/* goldplain */
+.scene-goldplain{--gp1:#1a1030;--gp2:#8a3a30;--gp3:#f08a30;--gp-sun:#ffd070;--gp-far:#40201e;--gp-tree:#140a0a;--gp-g1:#4a2a14;--gp-g2:#1c0e08;--gp-haze:#e8903a44;--sm-cloud:#ffb06a33}
+html[data-theme="light"] .scene-goldplain{--gp1:#ffb860;--gp2:#ffe0a0;--gp3:#fff0d0;--gp-sun:#fff4c0;--gp-far:#c88848;--gp-tree:#6a3a1a;--gp-g1:#d8a040;--gp-g2:#b07a22;--gp-haze:#ffd89088;--sm-cloud:#ffffff99}
+.scene-goldplain .gp-sky{inset:0;background:linear-gradient(var(--gp1),var(--gp2) 55%,var(--gp3) 80%)}
+.scene-goldplain .gp-sun{left:50%;top:40vh;width:130px;height:130px;margin-left:-65px;border-radius:50%;background:var(--gp-sun);box-shadow:0 0 90px 30px #ff9a3a88;animation:s6Breathe 9s ease-in-out infinite alternate}
+.scene-goldplain .gp-far{inset:auto 0 0 0;height:50vh}.scene-goldplain .gp-far path{fill:var(--gp-far)}
+.scene-goldplain .gp-trees{inset:auto 0 0 0;height:46vh}.scene-goldplain .acacia ellipse{fill:var(--gp-tree)}.scene-goldplain .acacia .tr{stroke:var(--gp-tree);stroke-width:2;fill:none;vector-effect:non-scaling-stroke}
+.scene-goldplain .gp-grass.far{inset:auto 0 0 0;height:30vh}.scene-goldplain .gp-grass.near{inset:auto 0 0 0;height:38vh}
+.scene-goldplain .gp-grass.far .blade{stroke:var(--gp-g1);stroke-width:1.6}.scene-goldplain .gp-grass.near .blade{stroke:var(--gp-g2);stroke-width:2.6}
+.scene-goldplain .blade{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 100%;animation:s9Sway 2.8s ease-in-out var(--dl) infinite alternate}
+.scene-goldplain .gp-haze{inset:auto 0 0 0;height:40vh;background:linear-gradient(transparent,var(--gp-haze))}
+.scene-goldplain .gp-fluff{top:0;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 6px #fff;opacity:.8;animation:s9Fall var(--d) linear var(--dl) infinite!important}
+/* thunderhead */
+.scene-thunderhead{--th1:#03050a;--th2:#141a2c;--th-bank:#222a42aa;--th-sea:#070a14;--th-rain:#9ab4e077}
+html[data-theme="light"] .scene-thunderhead{--th1:#6a7890;--th2:#b4bece;--th-bank:#4a5670cc;--th-sea:#3a4458;--th-rain:#5a6a8a88}
+.scene-thunderhead .th-sky{inset:0;background:linear-gradient(var(--th1),var(--th2))}
+.scene-thunderhead .th-bank{left:0;top:var(--y);width:90vw;height:24vh;scale:var(--s);border-radius:50%;background:radial-gradient(ellipse,var(--th-bank),transparent 70%);filter:blur(16px);animation:s7Cross var(--d) linear var(--dl) infinite}
+.scene-thunderhead .th-bolts{inset:0}.scene-thunderhead .th-bolts .bolt{position:absolute;inset:0;opacity:0}.scene-thunderhead .bolt path{stroke:#eaf4ff;stroke-width:2.4;fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;filter:drop-shadow(0 0 6px #9ad0ff)}
+.scene-thunderhead .th-flash{inset:0;background:#cfe0ff;opacity:0}
+.scene-thunderhead .th-rain{top:0;width:1.5px;height:18px;background:linear-gradient(transparent,var(--th-rain));animation:s9Rain var(--d) linear var(--dl) infinite!important}
+.scene-thunderhead .th-sea{inset:auto 0 0 0;height:14vh}.scene-thunderhead .th-sea path{fill:var(--th-sea)}
+/* lunarscape */
+.scene-lunarscape{--lu1:#02030a;--lu2:#0e1434;--lu-ridge:#1a1c2a;--lu-plain:#2c2e3c;--lu-crater:#14161f;--lu-star:#fff}
+html[data-theme="light"] .scene-lunarscape{--lu1:#9aa8d0;--lu2:#dce4f8;--lu-ridge:#6a7090;--lu-plain:#9aa0ba;--lu-crater:#7a80a0;--lu-star:#ffffffcc}
+.scene-lunarscape .lu-sky{inset:0;background:linear-gradient(var(--lu1),var(--lu2))}
+.scene-lunarscape .lu-star{top:var(--y)!important;width:var(--sz);height:var(--sz);border-radius:50%;background:var(--lu-star)}
+.scene-lunarscape .lu-planet{right:12%;top:12vh;width:96px;height:96px}.scene-lunarscape .lu-planet .orb{inset:0;border-radius:50%;background:radial-gradient(circle at 34% 30%,#9ad4ff,#2a6ac0 55%,#0a2a6a);box-shadow:0 0 40px 10px #4a8aff55}
+.scene-lunarscape .lu-planet .cloud{height:10px;border-radius:50%;background:#ffffffaa;filter:blur(2px);animation:s9Fog 24s linear infinite alternate}.scene-lunarscape .lu-planet .cloud.a{left:12px;top:30px;width:46px}.scene-lunarscape .lu-planet .cloud.b{left:30px;top:56px;width:40px;animation-delay:-8s}
+.scene-lunarscape .lu-ridge{inset:auto 0 0 0;height:46vh}.scene-lunarscape .lu-ridge path{fill:var(--lu-ridge)}
+.scene-lunarscape .lu-ground{inset:auto 0 0 0;height:22vh}.scene-lunarscape .plain{fill:var(--lu-plain)}.scene-lunarscape .crater{fill:var(--lu-crater)}
+.scene-lunarscape .lu-dust{top:100vh;width:3px;height:3px;border-radius:50%;background:#c8cce0;animation:s9Rise var(--d) linear var(--dl) infinite!important}
+.scene-lunarscape .lu-meteor{width:100px;height:2px;opacity:0;rotate:-29.5deg;transform-origin:0 50%}.scene-lunarscape .lu-meteor .tail{inset:0;background:linear-gradient(90deg,#fff,transparent);box-shadow:0 0 8px #fff}
