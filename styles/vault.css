@@ -174,3 +174,6 @@ html[data-motion="reduce"] .vt-moon,html[data-saver="on"] .vt-moon{translate:var
 .vt-banner.vt-hasflag{display:block;width:auto;height:auto;padding:0;clip-path:none;background:none;margin:4px auto 0}
 .vt-banner.vt-hasflag .vt-flag{--fw:54px}
 html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:none}
+
+.vt-delwrap{display:grid;gap:6px}
+.vt-warn{margin:0;padding:0 4px;font:500 .78rem/1.35 "DM Sans",system-ui,sans-serif;color:#ff9a8a}
