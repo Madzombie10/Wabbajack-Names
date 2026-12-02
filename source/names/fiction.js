@@ -342,13 +342,13 @@ catalog.Place.Realm.aliases = 'realms kingdom kingdoms domain empire nation';
 // Category scenes (see scenes.js): a little animation that plays behind a category while it is open.
 {
   const scenes = {
-    moon: [['Fantasy', 'Werewolf']],
-    blood: [['Fantasy', 'Vampire'], ['Fantasy', 'Dhampir']],
+    howl: [['Fantasy', 'Werewolf']],
+    crypt: [['Fantasy', 'Vampire'], ['Fantasy', 'Dhampir']],
     runes: [['Fantasy', 'Dwarven Names'], ['City', 'Dwarven'], ['Artifact', 'Dwarven']],
-    dragonfire: [['Fantasy', 'Dragon']],
-    warcamp: [['Fantasy', 'Orc'], ['City', 'Orcish'], ['Artifact', 'Orcish']],
+    dragonlair: [['Fantasy', 'Dragon']],
+    orcfort: [['Fantasy', 'Orc'], ['City', 'Orcish'], ['Artifact', 'Orcish']],
     hellfire: [['Fantasy', 'Demon']],
-    cauldron: [['Fantasy', 'Witch']],
+    witchhut: [['Fantasy', 'Witch']],
     leaves: [['Fantasy', 'Ent'], ['City', 'Elven']],
     greentree: [['Fantasy', 'Elf']],
     elftree: [['Fantasy', 'High Elf']],
@@ -356,6 +356,7 @@ catalog.Place.Realm.aliases = 'realms kingdom kingdoms domain empire nation';
     radiance: [['Mythology', 'God']],
     feathers: [['Fantasy', 'Angel']],
     arcane: [['Fantasy', 'Wizard'], ['Artifact', 'Enchanted']],
+    faeglade: [['Fantasy', 'Fae']],
     gears: [['Fantasy', 'Goblin'], ['Company', 'Industrial']],
     snow: [['Mythology', 'Norse-Inspired']],
     warp: [['Sci Fi', 'Spacefarer']],
