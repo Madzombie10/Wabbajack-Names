@@ -83,3 +83,5 @@ html[data-saver="on"] .pt-cover{box-shadow:0 0 30px color-mix(in srgb,var(--acce
 #paths>h1{padding:0 50px;font-size:min(2.4rem,9.4vw)}
 /* The turning page draws the button as a span: give it the live button's box (min-height 44, text centred) so nothing shifts when the turn ends. */
 span.pt-go{box-sizing:border-box;min-height:44px;display:flex;align-items:center;justify-content:center}
+/* The turning strips are lifted onto their own layers before a turn starts, so a swipe begins and ends smoothly. */
+.pt-strip{will-change:transform}
