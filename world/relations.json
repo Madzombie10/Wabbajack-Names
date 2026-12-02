@@ -1,0 +1,124 @@
+{
+  "alive": {
+    "close": [
+      "{name} and {n} talk most days, and neither hides much from the other.",
+      "{n} is the first person {name} goes to with good news or bad.",
+      "There is nothing {name} would not do for {his} {rel}, and {n} knows it.",
+      "{name} and {n} can finish each other's sentences, and often do.",
+      "{n} knows every one of {name}'s worst habits and loves {name} anyway."
+    ],
+    "warm": [
+      "{name} and {n} are fond of each other, and meet whenever life allows.",
+      "{n} sends word often, usually with a joke and a question about meals.",
+      "A little teasing, a lot of affection: that is how {name} and {n} get on.",
+      "{name} is glad of {n}, even if they do not say it out loud.",
+      "{n} is always welcome at {name}'s table."
+    ],
+    "distant": [
+      "{name} and {n} are polite, and rarely more than that.",
+      "They mean to get in touch more often than they do.",
+      "{n} lives a long way off, and the gap between them has grown quietly.",
+      "{name} thinks of {n} fondly, mostly from a distance.",
+      "Letters between {name} and {n} come twice a year, if that."
+    ],
+    "strained": [
+      "{name} and {n} still argue about the same old thing, and neither will give way.",
+      "Every visit from {n} ends with something said that cannot be taken back.",
+      "{n} expects more of {name} than {name} can give.",
+      "There is love there, buried under years of small hurts.",
+      "{name} keeps {n} at arm's length, and {n} knows it."
+    ],
+    "estranged": [
+      "{name} and {n} have not spoken in years, and nobody remembers who stopped first.",
+      "{n} walked out of {name}'s life after one terrible night.",
+      "{name} will not hear {n}'s name spoken at the table.",
+      "A door was closed between them long ago, and neither has knocked."
+    ]
+  },
+  "gone": {
+    "cherished": [
+      "{name} still talks to {n} in quiet moments, and swears {he} can hear the answers.",
+      "{n} is remembered with a smile, and a little salt in the eyes.",
+      "{name} lives by what {n} taught {him}.",
+      "{n}'s things are kept just as they were left."
+    ],
+    "grieving": [
+      "The loss of {n} is still raw, and {name} does not speak of it.",
+      "{name} has never quite stopped waiting for {n} to walk back in.",
+      "Most days {name} carries on. Some days {n}'s absence is too heavy to bear.",
+      "{n}'s name makes {name} go quiet."
+    ],
+    "bitter": [
+      "{name} never forgave {n}, and now there will never be the chance.",
+      "{n} left a great deal unsaid, and a great deal of debt behind.",
+      "{name} mourns {n} and resents {him} in the same breath."
+    ],
+    "unfinished": [
+      "{name} still has a question for {n} that will never be answered.",
+      "{n} made {name} promise something, and the promise is not yet kept.",
+      "There was an apology owed between them, and the time for it has gone."
+    ]
+  },
+  "friend": [
+    "Met {n} years ago, and the friendship has outlasted everything that tried to end it.",
+    "{n} showed up on the worst day of {name}'s life and stayed.",
+    "They keep each other honest, and keep each other laughing.",
+    "{name} and {n} met by accident and have been tangled up ever since.",
+    "{n} would lie for {name}, and has.",
+    "Old friends. They no longer need to say very much.",
+    "{n} is the one person who always tells {name} the truth."
+  ],
+  "rival": [
+    "{n} has been a thorn in {name}'s side for years, and the feeling is mutual.",
+    "They once wanted the same thing. Only one of them got it.",
+    "{n} smiles in public and schemes in private.",
+    "{name} cannot bear how good {n} is at the thing they both do.",
+    "{n} spreads stories about {name} that are almost true.",
+    "Whatever {name} builds, {n} tries to take down or take over."
+  ],
+  "work": [
+    "{n} shares {name}'s work, and the hours, and the grumbling.",
+    "{name} trusts {n} with the tricky parts of the job.",
+    "{n} is good company on a long shift and a poor hand at keeping secrets.",
+    "They cover for each other when the day goes wrong.",
+    "{n} takes credit that is not entirely {his}, and {name} lets it go."
+  ],
+  "leader": [
+    "{name} respects {n}, and sometimes fears {him}.",
+    "{n} gives the orders, and {name} follows them, usually.",
+    "{n} has noticed {name}'s talent, and wants to use it.",
+    "{name} does not always agree with {n}, but has never said so aloud.",
+    "{n} once did {name} a favour that is still owed."
+  ],
+  "pet": [
+    "{n} follows {name} everywhere and has opinions about every guest.",
+    "{n} is the only one who sees {name} on the bad days.",
+    "{n} has taken over the best seat in the house and will not give it up.",
+    "{name} will not hear a word against {n}.",
+    "{n} greets {name} at the door, always, no matter the hour."
+  ],
+  "fantasy": {
+    "jobs": ["a farmer", "a baker", "a weaver", "a blacksmith", "a fisher", "a healer", "a carter", "a scribe", "a brewer", "a hunter", "a potter", "a shepherd", "a miller", "a cook", "a mason", "a peddler", "a guard", "a minstrel"],
+    "pets": [["dog", ["Brindle", "Hob", "Moss", "Tansy", "Bracken", "Pip"]], ["cat", ["Ember", "Soot", "Whisker", "Thistle", "Mog"]], ["raven", ["Quill", "Ash", "Dusk"]], ["horse", ["Barley", "Windfall", "Ironhoof", "Clover"]], ["goat", ["Nettle", "Biscuit"]], ["hawk", ["Fenn", "Skye"]]],
+    "leaders": ["the guildmaster", "the captain", "the village elder", "the steward", "the abbot", "the sergeant", "the warden", "the master of the house"],
+    "coworkers": ["a fellow guard", "an apprentice", "a journeyman", "a stablehand", "a fellow scribe", "a travelling companion", "a cook", "a porter", "a sparring partner"],
+    "friends": ["a traveller", "a childhood friend", "a tavern keeper", "a bard", "a herbalist", "a stablehand", "a fellow wanderer"],
+    "rivals": ["a jealous noble", "a former partner", "a rival trader", "a bitter student", "a guild enforcer", "a long-time enemy"]
+  },
+  "modern": {
+    "jobs": ["a teacher", "a nurse", "a mechanic", "an electrician", "a chef", "a driver", "a cashier", "an accountant", "a carpenter", "a librarian", "a postal worker", "a plumber", "a shop owner", "a social worker", "a retired sailor"],
+    "pets": [["dog", ["Biscuit", "Murphy", "Pepper", "Bear", "Maple", "Otis"]], ["cat", ["Mochi", "Luna", "Pickles", "Smokey", "Nova"]], ["rabbit", ["Clover", "Waffles"]], ["parrot", ["Kiwi", "Mango"]], ["hamster", ["Peanut"]], ["tortoise", ["Gerald", "Shelly"]]],
+    "leaders": ["the manager", "the boss", "the head of the department", "the foreman", "the owner", "the director", "the team lead", "the station chief"],
+    "coworkers": ["a colleague", "a desk neighbour", "the new hire", "a shift partner", "an old hand", "an intern", "a friend from the office"],
+    "friends": ["a neighbour", "a friend from school", "a flatmate", "an old teammate", "a friend from the gym", "someone from the group chat"],
+    "rivals": ["an ex-friend", "a competing colleague", "a landlord", "a neighbour with a grudge", "a former business partner", "an online nemesis"]
+  },
+  "scifi": {
+    "jobs": ["a pilot", "an engineer", "a station medic", "a dock worker", "a hydroponics tech", "a courier", "a navigator", "a comms officer", "a salvage hand", "a teacher", "a cook", "a miner", "a shipwright", "a cargo handler"],
+    "pets": [["cat", ["Static", "Photon", "Widget", "Comet"]], ["dog", ["Rivet", "Orbit", "Sprocket", "Nova"]], ["drone", ["Bit", "Pixel", "Zip"]], ["lizard", ["Ziggy", "Pepper"]], ["owl-bot", ["Hoot", "Sage"]], ["fox", ["Cinder", "Flux"]]],
+    "leaders": ["the captain", "the first officer", "the station chief", "the fleet admiral", "the quartermaster", "the foreman", "the chief engineer", "the director"],
+    "coworkers": ["a crewmate", "a shift partner", "a junior tech", "a cargo hand", "a fellow engineer", "a deck mate", "a systems analyst"],
+    "friends": ["a crewmate", "a station neighbour", "a smuggler", "an old academy friend", "a fellow drifter", "a voice on the comm"],
+    "rivals": ["a rival crew chief", "a corporate fixer", "a bounty hunter", "a former captain", "a rival pilot", "a station official"]
+  }
+}

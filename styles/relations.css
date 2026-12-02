@@ -1,0 +1,28 @@
+/* The Relations screen and the button/tree in a character's People box. Fetched when a character sheet is first shown. */
+.rel-block{margin-top:12px}
+.rel-fam{margin-top:8px;padding-top:10px}
+.rel-open{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:12px 14px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);border-radius:14px;background:color-mix(in srgb,var(--accent) 10%,var(--surface2));color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.rel-open>span:first-child{display:flex;flex-direction:column;gap:2px;flex:1}
+.rel-open strong{font:700 1rem "Baskervville",Georgia,serif;color:var(--accent)}
+.rel-open span span{font-size:.84rem;color:var(--sub)}
+.rel-screen{position:fixed;inset:0;z-index:70;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--bg,#0e0d10);color:var(--text);padding:clamp(18px,5vw,40px) max(clamp(18px,5vw,40px),calc((100vw - 44rem) / 2 + clamp(18px,5vw,40px))) calc(110px + env(safe-area-inset-bottom,0px))}
+.rel-screen h2{margin:14px 0 2px;font:700 1.9rem "Baskervville",Georgia,serif;color:var(--text)}
+.rel-sub{margin:0 0 18px;color:var(--sub)}
+.rel-back{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--text);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.rel-sec{margin:0 0 20px}
+.rel-sec h3{margin:0 0 8px;font:700 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.rel-card{display:flex;gap:12px;align-items:flex-start;padding:12px;margin-bottom:8px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.rel-card.gone{opacity:.82}
+.rel-ic{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 1.05rem "Baskervville",Georgia,serif;color:var(--accent);background:color-mix(in srgb,var(--accent) 16%,var(--surface2));border:1px solid color-mix(in srgb,var(--accent) 45%,transparent)}
+.rel-main{min-width:0;flex:1}
+.rel-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rel-head b{font:700 1.02rem "Baskervville",Georgia,serif;color:var(--text)}
+.rel-role{display:block;margin-top:1px;font-size:.8rem;color:var(--sub)}
+.rel-line{margin:6px 0 0;font:500 .98rem/1.35 "Baskervville",Georgia,serif;color:color-mix(in srgb,var(--text) 90%,var(--sub))}
+.rel-pill{padding:2px 8px;border-radius:999px;font:700 .68rem "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);color:var(--sub)}
+.rel-close,.rel-warm,.rel-cherished{color:#7ac98a;border-color:color-mix(in srgb,#7ac98a 55%,transparent)}
+.rel-distant,.rel-unfinished{color:#8fb0d8;border-color:color-mix(in srgb,#8fb0d8 55%,transparent)}
+.rel-strained,.rel-bitter{color:#e0a45c;border-color:color-mix(in srgb,#e0a45c 55%,transparent)}
+.rel-estranged{color:#e2705f;border-color:color-mix(in srgb,#e2705f 55%,transparent)}
+.rel-grieving{color:#b9a0d8;border-color:color-mix(in srgb,#b9a0d8 55%,transparent)}
+.rel-none{padding:20px 4px;color:var(--sub);font-style:italic}
