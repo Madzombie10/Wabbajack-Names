@@ -19,3 +19,4 @@
 .nt-hbar{height:1px;width:56%;background:var(--line)}
 @media (prefers-reduced-motion:no-preference){html:not([data-motion=reduce]) .nt-node{transition:border-color .2s}}
 .nt-cap{margin:2px 0 4px;font:600 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
+.nt-kid-note{margin:8px 0 0;color:var(--sub);font-size:.8rem;font-style:italic}
