@@ -181,3 +181,18 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 .w-guest-story b{display:block;font:600 .76rem "DM Sans",system-ui,sans-serif;color:var(--sub)}
 .w-guest .w-act{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface2,rgba(255,255,255,.04));color:var(--text);font:600 .92rem "DM Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
 .w-guest .w-act:first-child{border-color:var(--accent);color:var(--accent)}
+
+.w-kin{margin:12px 0 4px}
+.w-kin>h5{margin:14px 0 6px;font:700 .72rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.w-kin-list{margin:0;padding:0 0 0 18px;display:grid;gap:6px;font:.95rem/1.4 "Baskervville",Georgia,serif}
+.w-kin-list .w-chron-place{margin-right:4px}
+/* Wide screens: the globe on the left, as big as the screen allows (world.js fits it), and the lists and cards beside
+   it on the right, so a tapped place opens next to the map. The Workshop's own page stays as it is. */
+@media (min-width:900px) and (min-aspect-ratio:5/4){
+ #world:not(.w-bench):not(.w-fullscreen){display:grid;grid-template-columns:minmax(0,1.2fr) minmax(340px,1fr);column-gap:clamp(20px,3vw,44px);align-items:start}
+ #world:not(.w-bench):not(.w-fullscreen)>*{grid-column:2;min-width:0}
+ #world:not(.w-bench):not(.w-fullscreen)>.w-head{grid-column:1/-1;grid-row:1}
+ #world:not(.w-bench):not(.w-fullscreen)>.w-globe{grid-column:1;grid-row:2/span 40;position:sticky;top:16px;margin:6px 0 24px}
+ #world:not(.w-bench):not(.w-fullscreen)>.w-globe.w-zoomed{width:auto;margin:6px 0 24px}
+ #world:not(.w-bench):not(.w-fullscreen) #wRealm{margin-top:6px}
+}

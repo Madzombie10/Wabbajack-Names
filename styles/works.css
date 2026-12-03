@@ -32,3 +32,26 @@
 .wk-lyric{white-space:pre-line;margin:0}
 .wk-chorus{font-style:italic;color:#e6dcff}
 .wk-box .wk-page p,.wk-box .wk-page span:not(.wk-who):not(.wk-head):not(.wk-pn){color:#2b2119}.wk-box .wk-page .wk-stage{color:#5b4a3a}.wk-box .wk-sheet p{color:#efe9ff}.wk-box .wk-sheet .wk-chorus{color:#e6dcff}
+/* Each Age's paper (works.js adds wk-look-…): a songbook page, a gig poster, a ship's screen. Their own colours, the
+   same in every theme, as paper is. */
+.wk-sheet.wk-look-fantasy{position:relative;background:radial-gradient(ellipse at 30% 15%,#f6ecd4,transparent 65%),#e7d7b5;color:#3b2a1c;border:1px solid #c9ae7c;box-shadow:inset 0 0 36px rgba(160,120,60,.45);font-family:"WJ Garamond",Baskervville,Georgia,serif;font-size:1.05rem}
+.wk-look-fantasy::after{content:"\1D11E";position:absolute;right:14px;top:8px;font-size:2rem;line-height:1;color:rgba(138,90,51,.35);pointer-events:none}
+.wk-look-fantasy .wk-sheet-tag,.wk-look-fantasy .wk-lab{color:#8a5a33}
+.wk-look-fantasy .wk-sheet-title{font-family:"WJ Cinzel",Baskervville,Georgia,serif;font-weight:700;color:#6d2416;padding-right:28px}
+.wk-look-fantasy .wk-sheet-by{color:#7a5a3c;font-style:italic}
+.wk-sheet.wk-look-fantasy p{color:#3b2a1c}
+.wk-sheet.wk-look-fantasy .wk-chorus{color:#5b1f14;border-left:2px solid #b07a4a;padding-left:10px}
+.wk-sheet.wk-look-modern{position:relative;overflow:hidden;background:repeating-linear-gradient(90deg,transparent 0 3px,rgba(255,255,255,.025) 3px 4px),#1b1b1f;color:#f3f0ea;border:1px solid #333;font-family:"DM Sans",system-ui,sans-serif}
+.wk-look-modern::before{content:"";position:absolute;top:-6px;right:26px;width:64px;height:20px;background:rgba(232,217,143,.8);transform:rotate(8deg)}
+.wk-look-modern .wk-sheet-tag,.wk-look-modern .wk-lab{color:#ff5a3c}
+.wk-look-modern .wk-sheet-title{display:inline-block;max-width:100%;margin:8px 0 6px;padding:3px 8px;background:#ff5a3c;color:#fff;font:800 1.45rem/1.05 "DM Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:-.01em;transform:rotate(-1.5deg);overflow-wrap:anywhere}
+.wk-look-modern .wk-sheet-by{color:#bdb6aa;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+.wk-sheet.wk-look-modern p{color:#f3f0ea}
+.wk-sheet.wk-look-modern .wk-chorus{font-style:normal;font-weight:700;color:#fff}
+.wk-sheet.wk-look-scifi{position:relative;background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(0,255,208,.035) 2px 3px),#06141a;color:#9ff5e8;border:1px solid #1f6d6a;box-shadow:inset 0 0 26px rgba(34,211,192,.18);font:400 .9rem/1.6 ui-monospace,"SFMono-Regular",Menlo,Consolas,"Courier New",monospace}
+.wk-look-scifi .wk-sheet-tag,.wk-look-scifi .wk-lab{color:#3fe0c8;font-family:inherit}
+.wk-look-scifi .wk-lab::before{content:"> "}
+.wk-look-scifi .wk-sheet-title{font:700 1.1rem/1.25 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color:#e8fffb;text-shadow:0 0 8px rgba(63,224,200,.55)}
+.wk-look-scifi .wk-sheet-by{color:#5fb3aa;font-family:inherit}
+.wk-sheet.wk-look-scifi p{color:#9ff5e8}
+.wk-sheet.wk-look-scifi .wk-chorus{font-style:normal;color:#e8fffb}

@@ -367,3 +367,8 @@ html[data-theme="light"] #sectionTabs .tab[aria-selected="false"]{color:#7b807d}
 html[data-theme="light"] .nm-spark svg,html[data-theme="light"] .nm-spark-go{color:#a8740f}
 .nm-spark:hover,.nm-spark:focus-visible{outline:2px solid #e0a82e;outline-offset:1px}
 .nm-story .nm-spark{margin-top:12px}
+/* Wide screens: the Index's tabs open beside the rail on the left, not above a bottom bar. */
+@media (min-width:900px) and (min-aspect-ratio:5/4){
+ .book-tabs{left:112px;top:50%;bottom:auto;transform:translateY(-50%)}
+ .book-tabs button{border-left:1px solid var(--line,var(--l-line));border-radius:16px}
+}

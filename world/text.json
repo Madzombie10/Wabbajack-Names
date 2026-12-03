@@ -4649,5 +4649,80 @@
       "Vatican City": "Latin and Italian",
       "Vietnam": "Vietnamese"
     }
+  },
+  "royals": {
+    "fantasy": {
+      "jobs": [
+        "a knight of the realm",
+        "a lady of the court",
+        "a scholar",
+        "a falconer",
+        "a soldier",
+        "a priest",
+        "a merchant prince",
+        "a poet",
+        "an envoy abroad",
+        "a sailor",
+        "a horse breeder",
+        "a healer"
+      ],
+      "rival": [
+        "wants the throne",
+        "plots in the north",
+        "was passed over, and has not forgotten",
+        "has the army’s love"
+      ],
+      "heir": "heir to the throne",
+      "consort": "royal consort",
+      "before": "{title} before {them}"
+    },
+    "modern": {
+      "jobs": [
+        "a lawyer",
+        "a teacher",
+        "a banker",
+        "a doctor",
+        "a journalist",
+        "an architect",
+        "a soldier",
+        "a television presenter",
+        "a farmer",
+        "a diplomat",
+        "a charity worker",
+        "an engineer"
+      ],
+      "rival": [
+        "wants the top job",
+        "runs the opposition",
+        "was passed over, and has not forgotten",
+        "has the newspapers on side"
+      ],
+      "heir": "heir to the throne",
+      "consort": "royal consort",
+      "before": "{title} before {them}"
+    },
+    "alien": {
+      "jobs": [
+        "a hive-tender",
+        "a star-reader",
+        "a nest-guard",
+        "a seed-keeper",
+        "a song-carrier",
+        "a shell-smith",
+        "a pilgrim",
+        "a broodmother’s aide",
+        "a spawn-watcher",
+        "a trader"
+      ],
+      "rival": [
+        "wants the high nest",
+        "sings against them",
+        "was passed over, and has not forgotten",
+        "has the swarms’ love"
+      ],
+      "heir": "heir to the high nest",
+      "consort": "chosen mate",
+      "before": "{title} before {them}"
+    }
   }
 }

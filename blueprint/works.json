@@ -258,7 +258,54 @@
      "The witch who lives in the willow\ngave my mother {thing},\nand my mother gave it back again\nand never told the king.",
      "There’s a rose upon the gatepost\nand a dagger in the wall,\nand a lady in the tower room\nwho will not come to the ball."
     ],
-    "albumWord": "From the songbook"
+    "albumWord": "From the songbook",
+    "moods": {
+     "sea": {
+      "choruses": [
+       "Haul Away|So haul away, me bullies, haul away together,\nhaul away for the shore and the girls and the weather;\nwe’ve a hold full of herring and a hull full of holes,\nso haul away, me bullies, and pray for our souls.",
+       "Roll, Tide, Roll|Roll, tide, roll, and carry me home,\nI’ve been seven years sailing the salt and the foam;\nroll, tide, roll, to the harbour wall,\nwhere my love’s been waiting through it all.",
+       "The Salt Road|Oh, the salt road, the salt road,\nit runs from here to the end of the sea;\nand every man who walks the salt road\nleaves a girl on the shore like me.",
+       "Leave Her, Johnny|Leave her, Johnny, leave her,\nthe voyage is done and the wind blows free;\nleave her, Johnny, leave her,\nit’s time for us to leave her."
+      ],
+      "verses": [
+       "Our captain was a gambler\nand he lost the ship at cards,\nso we sailed her off at midnight\nwith the winner’s seven guards.",
+       "I signed on for a summer\nwhen I was barely grown,\nand I’ve seen every port from here to the ice\nand I’ve never once seen home.",
+       "The cook could boil a boot\nand make it taste of beef,\nand the bosun swore he’d marry her\nif we ever cleared the reef.",
+       "We saw a whale off the starboard bow\nas big as the church at home,\nand it sang to us for a night and a day\nand then dived into the foam.",
+       "The harbour lights of {place}\nare the finest in the land,\nand there’s a girl beneath the third one\nwith my ring upon her hand."
+      ]
+     },
+     "war": {
+      "choruses": [
+       "March On|So march on, march on, with the drum and the banner,\nthe road’s full of mud and the pay’s in arrears;\nmarch on, march on, in our own rough manner,\nwe’ll be home by the harvest, or home in ten years.",
+       "The Drummer’s Song|Rat-a-tat, the drummer’s song,\nwe’ve been walking all day long;\nthe captain rides and the soldiers walk,\nand the sergeant does all the talk.",
+       "Banners in the Morning|There are banners in the morning, there are crows upon the hill,\nthere’s a widow in the valley, and the drums are beating still.",
+       "Swords at Dawn|Swords at dawn and ale at night,\nand a bed of straw if we live through the fight."
+      ],
+      "verses": [
+       "They gave me a coat and a pike\nand a shilling for my name,\nand they marched me off to {place}\nwhere nobody’s ever the same.",
+       "The sergeant had a wooden leg\nand a voice like a falling tree,\nand he said he lost the other one\nin the last war, by the sea.",
+       "We camped beside the river\nwith the enemy across,\nand both sides sang the same old songs\nand both sides counted the cost.",
+       "My mother sewed my name\ninto the lining of my coat,\nso if I fall at {place}\nthey’ll know who wrote her note.",
+       "We took the bridge at sunrise\nand we lost it before noon,\nand the general called it victory\nand promised more of them soon."
+      ]
+     },
+     "lament": {
+      "choruses": [
+       "Lament|Oh, who will sing for the ones who are gone,\nwho will light the lamp when the night comes on;\nthe hearth is cold and the door hangs wide,\nand the songs went out with the ones who died.",
+       "Ashes|Ashes, ashes, all that is left,\nthe roof and the rafters, the warp and the weft;\nI’ll build it again, if you give me the years,\nbut I’ll build it with ashes, and I’ll mix it with tears.",
+       "The Empty Hearth|By the empty hearth I sit alone,\nwith a cup for you and a cup of my own;\nand I pour yours out on the cold grey stone,\nby the empty hearth, alone.",
+       "Mourning Bells|Ring the mourning bells, ring them slow,\nfor everyone we used to know."
+      ],
+      "verses": [
+       "There were forty houses in {place}\nand a mill and a market square,\nand now there’s only the old oak tree\nand the wind that whistles there.",
+       "I went back after the burning\nto look for my mother’s ring,\nand I found the well and the garden wall\nand never another thing.",
+       "The children used to play here\nin the lane behind the inn,\nand now the nettles grow so high\nthat the light can’t get in.",
+       "We buried them by the ford\nwhere the willows bend and weep,\nand every year we bring them bread\nand sing them back to sleep.",
+       "{name} kept the last light burning\nin the window, every night,\nfor anyone still coming home,\nbut nobody came in sight."
+      ]
+     }
+    }
    }
   },
   "modern": {
@@ -485,7 +532,51 @@
      "Static and Rain",
      "The Car Park Tapes",
      "Southbound"
-    ]
+    ],
+    "moods": {
+     "sea": {
+      "choruses": [
+       "Harbour Lights|Oh, the harbour lights are calling,\nand the ferry’s running late;\nI’ll be standing on the pier, love,\nand I’ll wait, and wait, and wait.",
+       "Shore Leave|It’s shore leave, baby, shore leave,\ntwo days and the town is mine;\nI’ll spend it all on you, love,\nand I’ll sail on Monday, fine.",
+       "Low Tide|At low tide, at low tide,\nyou can walk out to the wreck;\nI carved our names in the old ship’s side,\nand the sea took the rest of the deck.",
+       "Sailor’s Prayer|Keep him safe on the water, keep him warm in the cold,\nbring him back to the harbour before we get old."
+      ],
+      "verses": [
+       "My father worked the trawlers\nfrom the harbour in the cold,\nand he smelled of diesel and of fish\nand never once got old.",
+       "We drank in the Anchor Bar\ntill the landlord rang the bell,\nand a sailor sang a song in Greek\nthat he didn’t know too well.",
+       "The ferry to the island\ngoes twice a day in spring,\nand you were on the second one\nwith someone else’s ring.",
+       "There’s a lighthouse on the headland\nthat they turned off years ago,\nbut some nights it still comes on,\nand nobody wants to know."
+      ]
+     },
+     "war": {
+      "choruses": [
+       "Soldier’s Letter|Dear Mum, it’s quiet here tonight,\nthe lads are playing cards;\nI’m doing fine, I’m eating right,\nand I miss the old back yard.",
+       "Marching Orders|We got our marching orders\non a Tuesday after tea,\nand the whole street came to wave us off,\nand nobody waved at me.",
+       "The Front Line|Out on the front line, nobody sleeps,\nwe count the hours and the hours count us;\nout on the front line, nobody keeps\nany promise but the one to the bus.",
+       "Boots on the Bridge|There are boots on the bridge and the sirens are wailing,\nand the news says it’s fine, but the news has been failing."
+      ],
+      "verses": [
+       "My brother joined the army\nfor the money and the boots,\nand he sends us photos from the desert\nin his brand-new combat suits.",
+       "They closed the airport Friday\nand the trains on Saturday,\nand on Sunday all the church bells rang\nand nobody knew what to say.",
+       "I knit a scarf for a soldier\nI will never get to meet,\nand I wonder if he wears it\nwhen he’s sleeping in the street.",
+       "We watched it on the telly\nin the pub on Christmas Eve,\nand the landlord turned the volume down\nand nobody wanted to leave."
+      ]
+     },
+     "lament": {
+      "choruses": [
+       "Empty Rooms|There are empty rooms in this old house,\nand I walk them every night;\nI leave the hall light burning\nin case you’re coming home tonight.",
+       "Ashes|We’re ashes on the high street, we’re dust upon the road,\nwe’re everything that used to be, and nobody was told.",
+       "Lament|Sing a lament for the old home town,\nfor the shops and the school and the factory gone;\nsing it low and sing it down,\nand then sing it on.",
+       "Mourning Light|In the mourning light, I can see it clear,\neverything I lost is still right here."
+      ],
+      "verses": [
+       "The shops are boarded up now\nand the swings have lost their chains,\nand the only thing that’s running\nis the water in the drains.",
+       "I found your old guitar\nin the rubble by the door,\nand it still had one string on it,\nand I played it, and I swore.",
+       "There used to be a market\nwhere the car park is today,\nand my nan sold eggs and flowers there\nbefore it went away.",
+       "The radio still plays\nin the kitchen of the flat,\nthough there’s nobody to hear it now\nexcept the neighbour’s cat."
+      ]
+     }
+    }
    }
   },
   "scifi": {
@@ -616,7 +707,51 @@
      "Signal Lost",
      "Zero-G Waltz",
      "The Belt Sessions"
-    ]
+    ],
+    "moods": {
+     "sea": {
+      "choruses": [
+       "Haul the Cargo|Haul the cargo, haul it home,\nthrough the dark and the solar foam;\nsix months out and six months back,\nhaul the cargo down the track.",
+       "Spacer’s Shanty|Heave, my hearties, heave on the line,\nthe dock’s in sight and the beer is fine;\nwe’ve been out in the black so long,\nwe’ve forgotten every song but this song.",
+       "The Tide|The tide comes in on a world of glass,\nand the moons pull hard as the hours pass;\nride the tide, my love, ride it slow,\nwherever the tide may go.",
+       "Sailor on the Wind|I’m a sailor on the wind of a distant star,\nand I’ll never tell you where you are."
+      ],
+      "verses": [
+       "We came into dock at {place}\nwith the hull all scarred and black,\nand the harbour-master laughed at us\nand said, ‘You made it back.’",
+       "The solar sails were tattered\nand the engines barely ran,\nbut the captain sang the old songs\nlike only a captain can.",
+       "There’s an ocean on the third moon\nthat nobody has swum,\nand the sailors say it’s singing\nand it wants us all to come.",
+       "{name2} works the cargo lift\nand sings the whole shift through,\nand every crate that goes up high\nhas a verse that goes with it too."
+      ]
+     },
+     "war": {
+      "choruses": [
+       "March of the Fleet|March, march, march of the fleet,\nthrough the stars on silver feet;\nwe’ll be back when the war is won,\nor we’ll be dust in the light of the sun.",
+       "Soldier in the Void|I’m a soldier in the void, I’m a long way from my bed,\nwith a rifle and a helmet and a song stuck in my head.",
+       "Battle Hymn|Raise the banners on the hull, raise them high,\nwe were born on the ground, and we’ll die in the sky.",
+       "Drop Troop Drums|Hear the drums, the drop troop drums,\nbrace for the fall when the order comes."
+      ],
+      "verses": [
+       "They woke us up from cold sleep\nwith the war already on,\nand half the friends I trained with\nwere already gone.",
+       "The recruiter came to {place}\nwith a smile and a shiny pin,\nand promised every one of us\na planet if we’d win.",
+       "We dug in on a frozen moon\nwith nothing much to eat,\nand someone found a music box\nand played it on repeat.",
+       "My mother sends me messages\nthat take a year to reach,\nand she always says the garden’s fine\nand she’s planting me a peach."
+      ]
+     },
+     "lament": {
+      "choruses": [
+       "Requiem|Requiem for the ones we lost,\nfor the ring and the dome and the cost;\nwe’ll sing it once for the dark and the cold,\nand once for the stories that never got told.",
+       "Ashes in Orbit|Ashes in orbit, ashes in the sun,\nthe station’s dark and the lights are done;\nbut I still hear the music in the empty halls,\nand I still hear you singing through the walls.",
+       "Lost Colony|Oh, lost colony, where did you go,\nwe sent you the seeds and we sent you the snow;\nwe waited for word for a hundred years,\nand all that came back was the sound of our tears.",
+       "Elegy|Elegy for the habitat, it’s cold and dim and still,\nthe garden’s gone to dust now, and the dust is gone to the hill."
+      ],
+      "verses": [
+       "The docks are empty now\nwhere the freighters used to land,\nand I walk the long dark walkway\nwith a lantern in my hand.",
+       "We buried them in starlight\nas the old ones used to do,\nand we sent them toward the nearest sun\nand we sang the whole night through.",
+       "The garden on Deck Seven\ndied the year the power failed,\nand the only thing still growing\nis the ivy on the rail.",
+       "There’s a message on a loop\nfrom a colony long gone,\nand it says that all is well there,\nand it plays on, and on."
+      ]
+     }
+    }
    }
   }
  }

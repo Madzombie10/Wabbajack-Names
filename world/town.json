@@ -2187,5 +2187,283 @@
     "house"
    ]
   ]
+ },
+ "moods": {
+  "note": {
+   "sea": "A port: the sailors want sea songs.",
+   "war": "The realm is at war, and the marching songs are back.",
+   "lament": "Since the disaster, the songs here are slow ones."
+  },
+  "sea": {
+   "fantasy": [
+    "Haul Away for {town}",
+    "The Sailor’s Farewell",
+    "Whale on the Starboard Bow",
+    "Roll, Tide, Roll",
+    "The Bosun’s Wife",
+    "Anchors Aweigh at Dawn",
+    "The Drowned Sailor",
+    "Shanty of the Salt Road"
+   ],
+   "modern": [
+    "Harbour Lights",
+    "Sailor’s Prayer",
+    "Low Tide in {town}",
+    "Shore Leave",
+    "The Anchor Bar",
+    "Whale Song",
+    "Waves on the Pier"
+   ],
+   "future": [
+    "Haul the Cargo Home",
+    "Dockside at {town}",
+    "Spacer’s Shanty",
+    "Sailor on the Solar Wind",
+    "Tides of {realm}",
+    "The Long Haul Shanty"
+   ],
+   "alien": [
+    "Song of the Tide-Mothers",
+    "The Sailor Who Swam Up",
+    "Shore of Two Moons",
+    "Haul Song of the Deep Ones",
+    "Waves Under {town}"
+   ]
+  },
+  "war": {
+   "fantasy": [
+    "March to {capital}",
+    "The Drummer Boy’s Return",
+    "Banners Over {realm}",
+    "The Soldier’s Kit",
+    "Swords at Dawn",
+    "The Siege Song",
+    "Muster in the Square"
+   ],
+   "modern": [
+    "Soldier’s Letter",
+    "Marching Orders",
+    "Boots on the Bridge",
+    "The Front Line",
+    "Drum and Siren",
+    "War Bonds"
+   ],
+   "future": [
+    "March of the Ninth Fleet",
+    "Soldier in the Void",
+    "Battle Hymn of {realm}",
+    "Drop Troop Drums",
+    "The Front at {capital}"
+   ],
+   "alien": [
+    "War-Drum of the Hives",
+    "March of the Shell-Soldiers",
+    "Battle Chant of {realm}",
+    "The Spear-Mother’s Song"
+   ]
+  },
+  "lament": {
+   "fantasy": [
+    "Lament for {town}",
+    "Ashes of {capital}",
+    "The Empty Hearth",
+    "Mourning Bells",
+    "The Grave by the Ford",
+    "All the Lost of {realm}"
+   ],
+   "modern": [
+    "Ashes on the High Street",
+    "Empty Rooms",
+    "Lament for {town}",
+    "Lost Signal Home",
+    "Dust on the Piano",
+    "Mourning Light"
+   ],
+   "future": [
+    "Requiem for {town}",
+    "Ashes in Orbit",
+    "Lost Colony",
+    "Empty Docks",
+    "Elegy for the Habitat"
+   ],
+   "alien": [
+    "Lament of the Hollow Nests",
+    "Ashes on the Sand",
+    "Mourning-Song for {town}",
+    "The Lost Brood"
+   ]
+  }
+ },
+ "rumours": {
+  "heard": {
+   "fantasy": [
+    "overheard at {tavern}",
+    "says a drunk at {tavern}",
+    "the gossip at the well",
+    "a pedlar’s tale",
+    "whispered in the market"
+   ],
+   "modern": [
+    "overheard at {tavern}",
+    "posted online",
+    "a taxi driver swears it",
+    "the local paper",
+    "a friend of a friend"
+   ],
+   "future": [
+    "overheard at {tavern}",
+    "on the station feeds",
+    "a dock-hand swears it",
+    "an anonymous message",
+    "the night-shift gossip"
+   ],
+   "alien": [
+    "sung at {tavern}",
+    "the hive-murmur",
+    "a trader’s tale",
+    "carried on the wind",
+    "the elders’ whispering"
+   ]
+  },
+  "site": {
+   "fantasy": [
+    "Lights have been seen at {site} again, and the shepherds won’t go near it.",
+    "Someone came back from {site} with gold in their teeth and wouldn’t say how.",
+    "They say {site} isn’t as empty as it looks.",
+    "A child wandered off towards {site} and came back a week later, smiling."
+   ],
+   "modern": [
+    "Somebody’s been camping out at {site}, and nobody knows who.",
+    "There’s a film crew poking around {site}.",
+    "Kids dare each other to spend the night at {site}.",
+    "The council wants to sell off {site}, and someone doesn’t want them to."
+   ],
+   "future": [
+    "The sensors keep pinging something at {site}.",
+    "A salvage crew went to {site} and only half came back.",
+    "There’s a bounty for anyone who can map {site}.",
+    "Somebody’s running a signal out of {site}."
+   ],
+   "alien": [
+    "The ground hums near {site}, the elders say.",
+    "Something hatched at {site}.",
+    "The scouts sent to {site} came back speaking another tongue.",
+    "Pilgrims have started walking to {site}."
+   ]
+  },
+  "town": {
+   "fantasy": [
+    "The baker in {town2} is selling bread that never goes stale.",
+    "There’s a fair coming to {town2}, with a fire-eater and a bear.",
+    "A wedding in {town2} ended in a duel.",
+    "The well in {town2} has gone sweet as wine."
+   ],
+   "modern": [
+    "They’re opening a big new shop in {town2}.",
+    "A famous singer was seen buying chips in {town2}.",
+    "The football team in {town2} might go under.",
+    "House prices in {town2} have gone mad."
+   ],
+   "future": [
+    "{town2} has hired a new security firm, and they don’t smile.",
+    "There’s a black market for real coffee in {town2}.",
+    "The air in {town2} smells of oranges, and nobody knows why.",
+    "{town2} just won the lottery for a new reactor."
+   ],
+   "alien": [
+    "The nests of {town2} are singing a new song.",
+    "{town2} took in strangers from beyond the sky.",
+    "The spawning in {town2} came early this year.",
+    "{town2} has a new oracle, and she is very young."
+   ]
+  },
+  "ruler": {
+   "fantasy": [
+    "The {title} in {capital2} hasn’t been seen in public for a month.",
+    "The {title}’s food taster quit, in {capital2}.",
+    "The {title} in {capital2} is looking for a new champion.",
+    "They say the {title} in {capital2} keeps a second crown under the bed."
+   ],
+   "modern": [
+    "There’s a scandal brewing in {capital2}, and it reaches right to the top.",
+    "The {title} in {capital2} is about to resign, apparently.",
+    "Someone leaked the {title}’s diary in {capital2}.",
+    "The {title} was booed at a match in {capital2}."
+   ],
+   "future": [
+    "The {title} in {capital2} is a clone, some say.",
+    "The {title}’s guards in {capital2} were all replaced overnight.",
+    "{capital2} is hiding the {title}’s illness.",
+    "The {title} in {capital2} has bought a moon."
+   ],
+   "alien": [
+    "The {title} in {capital2} has begun to moult.",
+    "The {title} in {capital2} dreamed of fire.",
+    "The {title} of {capital2} will choose an heir soon.",
+    "No one has heard the {title} in {capital2} sing for a season."
+   ]
+  },
+  "war": {
+   "fantasy": [
+    "Spies from {realm2} were caught near {capital2}.",
+    "{realm2} is gathering ships, and nobody knows where they’ll sail.",
+    "A deserter from {realm2} says their army is starving."
+   ],
+   "modern": [
+    "{realm2} has moved troops to the border.",
+    "There are talks in {capital2}, but nobody believes in them.",
+    "{realm2} has cut off the gas again."
+   ],
+   "future": [
+    "{realm2} has a new warship, and it’s already in orbit.",
+    "Hackers from {realm2} took down the trams in {capital2}.",
+    "{realm2} wants a ceasefire, they say, but only on their terms."
+   ],
+   "alien": [
+    "The swarms of {realm2} are moving.",
+    "{realm2} has broken the old truce.",
+    "The hives of {realm2} are silent, which is worse."
+   ]
+  },
+  "treasure": {
+   "fantasy": [
+    "{treasure} is kept at {holder}, and thieves are already planning.",
+    "A scholar has come all this way just to see {treasure} at {holder}."
+   ],
+   "modern": [
+    "{treasure} is on show in {holder}, and the insurance is enormous.",
+    "Someone has made a copy of {treasure}, and the real one may be in {holder}."
+   ],
+   "future": [
+    "{treasure} at {holder} is worth more than a ship.",
+    "Three crews are racing to steal {treasure} from {holder}."
+   ],
+   "alien": [
+    "{treasure} at {holder} is said to sing at night.",
+    "Whoever holds {treasure} in {holder} will rule, the elders say."
+   ]
+  },
+  "feature": {
+   "fantasy": [
+    "Something big is swimming in {feature}.",
+    "A hermit at {feature} gives good advice, for a price.",
+    "Smugglers use {feature}, and the guard looks the other way."
+   ],
+   "modern": [
+    "They found something odd near {feature}.",
+    "Somebody saw a big cat near {feature}.",
+    "There’s a plan to build right over {feature}."
+   ],
+   "future": [
+    "The survey drones won’t fly over {feature}.",
+    "There are ruins under {feature}, older than anyone.",
+    "Someone is mining near {feature} without a licence."
+   ],
+   "alien": [
+    "{feature} moved in the night, the scouts swear.",
+    "The old ones are buried at {feature}.",
+    "{feature} glows on the longest night."
+   ]
+  }
  }
 }

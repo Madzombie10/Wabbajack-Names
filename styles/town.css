@@ -48,3 +48,8 @@
 .tl-songsheet{margin:6px 0 10px}
 .tl-box .tl-thing{display:inline;min-height:0;padding:2px 0;border:0;background:none;color:var(--accent);font:600 .95rem "Baskervville",Georgia,serif;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .tl-box .tl-star{color:#c58cff;font-weight:700}
+
+.tl-rumours{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px}
+.tl-rumour{padding:8px 10px;border:1px dashed color-mix(in srgb,var(--accent) 45%,var(--line));border-radius:10px;background:color-mix(in srgb,var(--surface2,transparent) 60%,transparent)}
+.tl-rm-text{display:block;font:500 .98rem/1.4 "Baskervville",Georgia,serif}
+.tl-rm-heard{display:block;color:var(--sub);font-size:.78rem;font-style:italic;margin:3px 0 6px}

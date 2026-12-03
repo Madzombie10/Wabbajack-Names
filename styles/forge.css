@@ -124,3 +124,8 @@ html[data-theme="light"][data-forge="overlay"] #blueprint{background:var(--l-bg,
 }
 #world.w-bench .w-count .bp-chip{min-height:36px;padding:0 11px;font-size:.88rem;white-space:nowrap;flex:none}
 html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
+/* Wide screens: a sheet's boxes in two columns, each box whole (as a newspaper lays out its columns). */
+@media (min-width:900px) and (min-aspect-ratio:5/4){
+ #bpBoxes{column-count:2;column-gap:28px}
+ #bpBoxes>.bp-box{break-inside:avoid}
+}
