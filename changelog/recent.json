@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.102",
+  "date": "3 Dec 2026",
+  "title": "Lighter still",
+  "changes": [
+   "About 8,600 characters smaller again: the longer pieces of text in World, the Vault, towns, maps and the paths now arrive with the rest of the words from the names collection, the first time they are needed. Nothing you see has changed."
+  ]
+ },
+ {
   "version": "1.101",
   "date": "3 Dec 2026",
   "title": "A lighter app",
