@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.89",
+  "date": "3 Dec 2026",
+  "title": "Gods, angels and vampires have origins, not families",
+  "changes": [
+   "Characters who are not born the ordinary way no longer get an ordinary family. Gods have an Origin, Demigods, Nephilim and Dhampir have Parents (one of them divine, fae or undead), Angels have a Creator, Demons, Devils, Incubi, Succubi and Wizards have a Master, Vampires have a Sire, Djinn an Origin, Valkyries a Sworn-to, Fae a Court, Werewolves a Pack, Witches a Coven and Dryads a Rooted-in.",
+   "Their wants, secrets, allies and rivals no longer mention mothers, cousins or school friends, and their Relations show no family tree."
+  ]
+ },
+ {
   "version": "1.88",
   "date": "3 Dec 2026",
   "title": "Smoother switching between name pages",

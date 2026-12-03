@@ -1714,7 +1714,193 @@
       "A factory line of identical siblings in make only, and {they} is the one who woke up.",
       "Makers who check {them} every year, and each year look a little more worried.",
       "A lone builder who raised {them} like a child, and kept every log of it."
-    ]
+    ],
+    "origins": {
+      "God": {
+        "label": "Origin",
+        "lines": [
+          "Born when the first dawn stirred, with no parents to name and no one who ever raised {them}.",
+          "Self-made, assembled from the prayers of the first people, and still not sure whether that makes {them} young or old.",
+          "Fell from a dying star, and has never found anything older to ask where {they} came from.",
+          "Born of the dark between worlds, with siblings in name only, who rarely agree to meet.",
+          "Woke at the moment the first altar was built, and has been answering prayers ever since.",
+          "Came from nowhere, and when asked about family says only that the worshippers are enough.",
+          "Named by mortals long before {they} had a name for {themselves}.",
+          "Shaped from the same storm as the mountains, and about as sentimental."
+        ]
+      },
+      "Demigod": {
+        "label": "Parents",
+        "lines": [
+          "A mother who is a goddess and rarely visits, and a mortal father who raised {them} in her silence.",
+          "A divine father who watches from afar and never answers, and a mortal mother who never stopped hoping he would.",
+          "One parent a god, and the other a mortal who refused to be impressed, and was right.",
+          "A god for a father, who sends a sign every birthday and never an explanation, and a mortal mother who runs a small inn.",
+          "A goddess mother who gave {them} one gift and one warning, and a mortal father who gave everything else.",
+          "A divine parent who has not spoken to {them} in years, and a mortal one who talks about nothing else.",
+          "A god for a father, who is ashamed, and a mortal mother, who is not.",
+          "Raised by a mortal parent, and visited once a decade by a divine one, always at the worst moment."
+        ]
+      },
+      "Angel": {
+        "label": "Creator",
+        "lines": [
+          "Made for one purpose, long ago, by a higher power that has not spoken since.",
+          "Shaped from the first light and given a duty, with no parents and no childhood.",
+          "Created alongside a host of others, and the only one who ever asked why.",
+          "Made to guard one soul through every life, and has lost count of the lives.",
+          "Called into being by a single word, and has been listening for the next one ever since.",
+          "Made in the image of a long-dead mortal, who never knew, and whose name {they} carries.",
+          "Woke with a purpose and a name, and has since been given neither a reason nor a rest."
+        ]
+      },
+      "Demon": {
+        "label": "Master",
+        "lines": [
+          "Bound to a master who has not been seen in a century, and still obeyed.",
+          "Born in the pit with a thousand brothers and sisters, none of whom {they} would call kin.",
+          "Spawned of a great fire, and served the same master through every age, out of habit more than loyalty.",
+          "A lord of the pit who sired {them} as a tool, and has never said {their} name aloud.",
+          "Calls the pit home, and its rulers not family, and means both.",
+          "Named by a master, who has since fallen, and {they} still has not worked out what to do with the freedom.",
+          "One of a legion, but the one who started keeping count, and being careful about it."
+        ]
+      },
+      "Devil": {
+        "label": "Master",
+        "lines": [
+          "Holds a contract, not a family, and reads it more carefully than anyone knows.",
+          "Born of a bargain and raised by a patron of the pit, who calls {them} an asset.",
+          "Climbed out of a lower circle, and has since written everyone who helped on the same ledger.",
+          "One of a great house of the pit, where everyone is a rival, and every family dinner is a negotiation.",
+          "Served under the same archduke for three centuries, and has seen the contract's small print grow.",
+          "Made by an infernal lord who counts souls, and treats {them} as one of them.",
+          "Calls an archdevil {their} patron, and prefers it to the word family."
+        ]
+      },
+      "Incubus and Succubus": {
+        "label": "Master",
+        "lines": [
+          "Born of the pit and sent among mortals, with a patron who watches and never calls.",
+          "Part of an infernal court, where everyone is a rival and a patron, and no one a parent.",
+          "Made by a lord of desire who has never once explained why.",
+          "Raised in a court of dreams and shadows, and answers to the one who runs it.",
+          "Came from a bargain made long before {they} was, and has been paying the interest in charm ever since.",
+          "Sired by an older one of the kind, who treats {them} as an experiment in manners."
+        ]
+      },
+      "Nephilim": {
+        "label": "Parents",
+        "lines": [
+          "A mortal mother and a fallen angel for a father, who has never once visited.",
+          "A mortal father, and an angel mother who left the host for love, and regrets nothing.",
+          "One parent a watcher who fell, and the other a mortal who never knew, and still wonders.",
+          "A heavenly father who forgot {they} existed, and a mortal mother who never forgave him.",
+          "Raised by a mortal parent in secret, who kept every sign of the other side hidden.",
+          "An angelic parent who is hunted for what {they} did, and a mortal one who covered for {them}."
+        ]
+      },
+      "Dhampir": {
+        "label": "Parents",
+        "lines": [
+          "A mortal mother and a vampire father who left before {they} was born, and who sends a card every century.",
+          "A vampire mother who raised {them} in the dark, and a mortal father who never knew.",
+          "One parent a vampire, the other a mortal who loved too late, and never forgave itself.",
+          "A vampire father who is proud and a mortal mother who is afraid, and neither of them is wrong.",
+          "Raised by a mortal parent who watches the sun for signs, and a vampire one who watches {them} from the window.",
+          "A vampire parent who has not been seen in years, and a mortal one who has been seen far too often."
+        ]
+      },
+      "Vampire": {
+        "label": "Sire",
+        "lines": [
+          "Turned by a sire who has not been seen in two centuries, and who left no instructions.",
+          "Made by a dying noble who wanted company, and has had it ever since, with no obvious gratitude.",
+          "Sired by a vampire who regretted it within the year, and said so, often.",
+          "Turned in a plague year by a stranger, and has since lost the habit of asking the name.",
+          "The childe of a great house, where the sire is the only family, and everyone calls it a favour.",
+          "Turned by a sire who still checks on {them}, in the way a landlord checks on a tenant.",
+          "Brought over on a dare, and never found the one who dared."
+        ]
+      },
+      "Djinn": {
+        "label": "Origin",
+        "lines": [
+          "Born of smokeless fire in the desert before the first cities, and with no family to speak of.",
+          "Born in the whirlwind with a clan of others who would rather not be called kin.",
+          "Shaped from a candle's last flame, and has been chasing the light ever since.",
+          "Bound to a vessel by an old master, and unsure whether that counts as a family or a prison.",
+          "Born in a wind that never reached the sea, and has since kept moving to be sure.",
+          "Came from a court of the air, and fled it, and has never explained the quarrel."
+        ]
+      },
+      "Valkyrie": {
+        "label": "Sworn to",
+        "lines": [
+          "Chosen by the Allfather in a mortal life now long past, and sworn to him since, with no kin left to answer.",
+          "A shieldmaiden raised to the hall, who left a mortal family behind and has not looked back.",
+          "Sworn to a god of war who asks for little and expects all of it.",
+          "Walks the battlefield on behalf of one who chose {them}, with the rest of the host as sisters.",
+          "Born to a mortal house that sent {them} into war, and taken up by the hall for what {they} did there.",
+          "One of nine, and the only one who still remembers a mortal name."
+        ]
+      },
+      "Fae": {
+        "label": "Court",
+        "lines": [
+          "Belongs to a court older than the forest, where blood matters less than the oath.",
+          "Born under a hill to a house of the fair folk, who count kin by debt rather than by blood.",
+          "Owes a debt to a queen of the court, which counts as a family and is more binding.",
+          "Bound to a house that took {them} in, and has never explained why.",
+          "A changeling, raised by one house and born to another, and loyal to neither.",
+          "Part of a court that changes its mind about family every season."
+        ]
+      },
+      "Werewolf": {
+        "label": "Pack",
+        "lines": [
+          "Runs with a pack who are as close to family as {they} has ever had.",
+          "Bitten, and taken in by a pack who would die for {them}, and would not call it love.",
+          "Born into a line of wolves, who keep the pack close and the old family rules closer.",
+          "Left a pack once, and has been trying to build another since.",
+          "Alone for years, and now running with a pack who ask nothing, and see everything.",
+          "Raised in a hunting pack, where the alpha is everything and the family is the hunt."
+        ]
+      },
+      "Witch": {
+        "label": "Coven",
+        "lines": [
+          "Belongs to a coven who raised {them} in the craft, and a family who think it is a hobby.",
+          "Taught by a coven of three, who are as close as sisters and a good deal more dangerous.",
+          "A coven's youngest, and its most trusted, and still no one will explain the old rules.",
+          "Left a coven that wanted too much, and has kept the book, and its secrets.",
+          "Apprenticed to an old witch in the woods, who was a better mother than the one who gave {them} up.",
+          "Born into a line of witches, with a grandmother who still runs everyone's lives."
+        ]
+      },
+      "Wizard": {
+        "label": "Master",
+        "lines": [
+          "Trained by a master who is now a stranger, and a school that still sends letters.",
+          "Raised in a tower by a mentor who taught {them} everything but how to call it home.",
+          "Apprenticed at nine to a wizard who never once said {they} did well, and who was always watching.",
+          "The student of a great mage who vanished, and the keeper of a half-finished spell.",
+          "Left a school that wanted too much, and kept the master's book, and its warnings.",
+          "Mentored by a hermit of the high places who thought of {them} as a rather unreliable experiment."
+        ]
+      },
+      "Dryad": {
+        "label": "Rooted in",
+        "lines": [
+          "Bound to an old tree that is as much a parent as anything alive, and a good deal quieter.",
+          "Born of a grove that remembers every season, and has no family but the other trees.",
+          "Tied to a single oak that has stood through four kings, and will outlast {them}.",
+          "Came from a seed carried by the wind, and has been rooted in the same place for centuries.",
+          "Part of a grove of sisters, each tied to a tree, who talk only when the wind allows.",
+          "Belongs to a forest that has no need of parents, only of seasons."
+        ]
+      }
+    }
   },
   "scenario": {
     "when": {
