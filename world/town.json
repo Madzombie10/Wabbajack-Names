@@ -1512,5 +1512,271 @@
    "a star-metal blade",
    "the shell of a sky-whale"
   ]
+ },
+ "hunt": {
+  "fantasy": {
+   "who": [
+    "{Sir} {name}",
+    "{name} the Bold",
+    "{name} of {town}",
+    "{Sir} {name} of {town}",
+    "{name}, a monster-hunter",
+    "{name}, a sellsword",
+    "the young knight {name}",
+    "{name} the {Hunter}",
+    "{name} the Lucky"
+   ],
+   "gear": [
+    [
+     "a borrowed spear",
+     1
+    ],
+    [
+     "a hunting bow",
+     2
+    ],
+    [
+     "a pitchfork and a lot of courage",
+     1
+    ],
+    [
+     "a longsword and a shield",
+     3
+    ],
+    [
+     "a crossbow and plate armour",
+     4
+    ],
+    [
+     "a dozen men-at-arms",
+     4
+    ],
+    [
+     "a harpoon and a fast ship",
+     4
+    ],
+    [
+     "an enchanted blade",
+     6
+    ],
+    [
+     "a dragonbone lance",
+     7
+    ],
+    [
+     "the sword of the old kings",
+     8
+    ],
+    [
+     "a war mage and twenty knights",
+     7
+    ],
+    [
+     "a blessed silver spear",
+     6
+    ]
+   ],
+   "won": [
+    "Slew it, and came home a hero.",
+    "Killed it, and the bells rang for a week.",
+    "Brought back its head on a cart."
+   ],
+   "lost": [
+    "Killed.",
+    "Killed, and the {gear2} was never found.",
+    "Eaten, armour and all.",
+    "Never came back."
+   ],
+   "fled": [
+    "Wounded it, and fled.",
+    "Lost an arm, and lived.",
+    "Ran, and was laughed at for the rest of their life."
+   ],
+   "others": [
+    "fishermen",
+    "travellers",
+    "shepherds",
+    "soldiers",
+    "pilgrims",
+    "sheep"
+   ]
+  },
+  "modern": {
+   "who": [
+    "Captain {name}",
+    "Dr. {name}",
+    "{name}, a big-game hunter",
+    "{name}, a TV adventurer",
+    "the explorer {name}",
+    "Commander {name}"
+   ],
+   "gear": [
+    [
+     "a camera and a rowing boat",
+     1
+    ],
+    [
+     "a hunting rifle",
+     2
+    ],
+    [
+     "a harpoon gun",
+     3
+    ],
+    [
+     "a research submarine",
+     3
+    ],
+    [
+     "a trawler and depth charges",
+     5
+    ],
+    [
+     "a navy frigate",
+     6
+    ],
+    [
+     "a special forces team",
+     6
+    ],
+    [
+     "an attack helicopter",
+     7
+    ]
+   ],
+   "won": [
+    "Killed it, and the photos went round the world.",
+    "Brought it down; the body is in a museum."
+   ],
+   "lost": [
+    "Lost with all hands.",
+    "Killed; the footage was never released.",
+    "Never seen again."
+   ],
+   "fled": [
+    "Wounded it, and lost the boat.",
+    "Escaped, and won't talk about it."
+   ],
+   "others": [
+    "swimmers",
+    "sailors",
+    "divers",
+    "tourists",
+    "fishing boats"
+   ]
+  },
+  "future": {
+   "who": [
+    "Captain {name}",
+    "{name}, a bounty hunter",
+    "Agent {name}",
+    "{name}, a xeno-hunter",
+    "the mercenary {name}"
+   ],
+   "gear": [
+    [
+     "a stun rifle",
+     2
+    ],
+    [
+     "a plasma rifle",
+     4
+    ],
+    [
+     "a drone swarm",
+     5
+    ],
+    [
+     "powered armour",
+     5
+    ],
+    [
+     "an orbital strike",
+     8
+    ],
+    [
+     "a gunship",
+     6
+    ],
+    [
+     "a mech",
+     7
+    ]
+   ],
+   "won": [
+    "Killed it; the hunt was streamed live.",
+    "Brought it down, and sold the body to a lab."
+   ],
+   "lost": [
+    "Killed; the suit cam kept recording.",
+    "Lost, with the whole squad.",
+    "Signal lost."
+   ],
+   "fled": [
+    "Wounded it, and pulled out.",
+    "Escaped, with half a ship."
+   ],
+   "others": [
+    "miners",
+    "colonists",
+    "prospectors",
+    "survey drones",
+    "patrols"
+   ]
+  },
+  "alien": {
+   "who": [
+    "{name} the Brave",
+    "{name} of the clans",
+    "the elder {name}",
+    "{name}, a shell-hunter",
+    "{name} the Swift"
+   ],
+   "gear": [
+    [
+     "a shell-spear",
+     2
+    ],
+    [
+     "a sun-lance",
+     4
+    ],
+    [
+     "a war-band of the clans",
+     5
+    ],
+    [
+     "a singing blade",
+     6
+    ],
+    [
+     "the old star-weapon",
+     8
+    ],
+    [
+     "a net of living vines",
+     3
+    ]
+   ],
+   "won": [
+    "Killed it, and the clans sang for three nights.",
+    "Slew it, and wears its tooth still."
+   ],
+   "lost": [
+    "Killed.",
+    "Taken into the deep.",
+    "Never came back."
+   ],
+   "fled": [
+    "Wounded it, and fled.",
+    "Lost a limb, and grew it back."
+   ],
+   "others": [
+    "hunters",
+    "young ones",
+    "travellers",
+    "herd-beasts"
+   ]
+  }
  }
 }

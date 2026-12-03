@@ -26,3 +26,11 @@
 .tl-dots{flex:1;min-width:12px;border-bottom:1px dotted #9a8060;transform:translateY(-3px)}
 .tl-menu .tl-price{flex:none;color:#5b4a3a;font-style:italic;white-space:nowrap}
 .tl-box .tl-set li,.tl-box .tl-list li{display:list-item;margin:0;padding:1px 0;border:0;min-height:0;font:400 .9rem/1.45 "DM Sans",system-ui,sans-serif;color:var(--text);background:none}
+.tl-kills{color:var(--accent);font-weight:700;letter-spacing:.04em;font-size:.95rem}
+.tl-hunts{list-style:none;margin:4px 0;padding:0}
+.tl-box .tl-hunt{display:grid;grid-template-columns:auto 1fr;column-gap:10px;padding:7px 0 7px 10px;border-left:3px solid var(--line);margin:0 0 6px;font:400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.tl-hunt.tl-lost{border-left-color:#b0413e}.tl-hunt.tl-fled{border-left-color:#c9a23a}.tl-hunt.tl-won{border-left-color:#4e9a5a}
+.tl-hy{grid-row:span 3;color:var(--sub);font-size:.76rem;white-space:nowrap;padding-top:2px}
+.tl-hunt b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
+.tl-hg{color:var(--sub);font-size:.8rem}
+.tl-hr{font-style:italic}
