@@ -129,3 +129,21 @@ html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
  #bpBoxes{column-count:2;column-gap:28px}
  #bpBoxes>.bp-box{break-inside:avoid}
 }
+
+/* Waiting for the Forge: the hammer comes down on the anvil and sparks fly */
+.bp-forging{display:flex;flex-direction:column;align-items:center;gap:6px;padding:28px 12px;text-align:center}
+.bp-forging svg{width:132px;height:110px;overflow:visible}
+.bpf-anvil{fill:var(--sub)}
+.bpf-hammer{fill:var(--accent);transform-origin:68px 44px;animation:bpfHit .9s cubic-bezier(.6,0,.9,.4) infinite}
+.bpf-hammer rect:first-child{fill:var(--text)}
+.bpf-sparks{display:none}
+.bp-forging circle{fill:var(--accent);opacity:0;animation:bpfSpark .9s ease-out infinite}
+.bpf-s2{animation-delay:.02s!important}.bpf-s3{animation-delay:.04s!important}.bpf-s4{animation-delay:.01s!important}
+.bpf-name{font:700 1.05rem "Baskervville",Georgia,serif;color:var(--text)}
+.bpf-words{font:500 .88rem "DM Sans",system-ui,sans-serif;color:var(--sub)}
+@keyframes bpfHit{0%{transform:rotate(-38deg)}58%,66%{transform:rotate(8deg)}100%{transform:rotate(-38deg)}}
+@keyframes bpfSpark{0%,56%{opacity:0;transform:translate(0,0)}60%{opacity:1}100%{opacity:0;transform:translate(var(--dx,-26px),-34px)}}
+.bpf-s1{--dx:-30px}.bpf-s2{--dx:-8px}.bpf-s3{--dx:-44px}.bpf-s4{--dx:20px}
+html[data-motion="reduce"] .bpf-hammer,html[data-motion="reduce"] .bp-forging circle{animation:none}
+html[data-motion="reduce"] .bpf-hammer{transform:rotate(-12deg)}
+@media (prefers-reduced-motion:reduce){.bpf-hammer,.bp-forging circle{animation:none}.bpf-hammer{transform:rotate(-12deg)}}

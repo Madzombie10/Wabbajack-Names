@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.112",
+  "date": "3 Dec 2026",
+  "title": "Herald and History together, details in the tab, a forge on the anvil",
+  "changes": [
+   "History and the Herald are now one tab. A switch at the top picks Latest (the newest edition) or All history (every year, newest first, in ages).",
+   "Tap War, Alliance or Outbreak above the tabs and the details open in the tab area: who it is between, how long, and who leads. Several wars list first; tap one to read it.",
+   "Tapping a realm or nation now opens it in the tab area in place of the list, with a Back button. The facts row and tabs stay in view.",
+   "Fixed the realm card's details being squashed into narrow columns.",
+   "Tapping a name in a world now shows an anvil with a hammer and sparks, with words like Heating up the forge, while the Fable Forge loads."
+  ]
+ },
+ {
   "version": "1.111",
   "date": "3 Dec 2026",
   "title": "Pass the years shows its news in the Herald",

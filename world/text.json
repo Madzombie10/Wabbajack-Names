@@ -4733,7 +4733,9 @@
       "edition": "Edition",
       "first": "First edition",
       "back": "Back issues",
-      "quiet": "A quiet season. The crier has nothing to shout about but the weather."
+      "quiet": "A quiet season. The crier has nothing to shout about but the weather.",
+      "latest": "Latest",
+      "history": "All history"
     },
     "modern": {
       "tab": "News",
@@ -4752,7 +4754,8 @@
           "tech": "Tech",
           "health": "Health",
           "disaster": "Disasters",
-          "business": "Business"
+          "business": "Business",
+          "all": "Everything"
         },
         "cats": {
           "politics": "POLITICS",

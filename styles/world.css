@@ -137,7 +137,7 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 /* Moved from the app’s settings.css. */
 #world .w-h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #world.w-busy #wGlobe{opacity:.35;transition:opacity .3s}
-#world.w-card-open .w-realms:not(.w-chron),#world.w-card-open .w-chron>:not(#wYears),#world.w-card-open :is(.w-facts,.w-tabs,.w-chron,.w-herald),#world.w-card-open #wGuest,#world.w-card-open #wRealm>:not(.w-profile-slot){display:none}
+#world.w-card-open .w-realms:not(.w-chron),#world.w-card-open .w-chron>:not(#wYears),#world.w-card-open .w-chron,#world.w-card-open #wGuest,#world.w-card-open #wRealm>:not(.w-profile-slot){display:none}
 
 /* Zoom and full-screen buttons:small and see-through, out of the way of the map. */
 /* Full screen:the map fills the screen above everything, on a deep-space background. */
@@ -197,15 +197,15 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
  #world:not(.w-bench):not(.w-fullscreen) #wRealm{margin-top:6px}
 }
 /* World menu (1.107): quick facts, tabs (Realms, History, Herald), Pass the years floating at the bottom */
-.w-facts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0 0 10px}
-.w-fact{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:58px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);color:var(--text);font:inherit;text-align:center}
-.w-fact b{font:400 1.45rem/1.15 "Baskervville",Georgia,serif;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w-fact span{font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w-fact-wide{grid-column:span 3;align-items:flex-start;text-align:left;cursor:pointer}
-.w-fact-wide b{font-size:1.02rem;order:2}.w-fact-wide:hover{border-color:var(--accent)}
-.w-fact-wide:nth-child(4):last-child{grid-column:span 6}
-.w-fact-war b{color:#e2604c}.w-fact-ally b{color:#4fae86}.w-fact-sick b{color:#b9a43a}
-html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w-fact-ally b{color:#2f7a70}html[data-theme="light"] .w-fact-sick b{color:#8a7410}
+.w-qfacts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0 0 10px}
+.w-qfact{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:58px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);color:var(--text);font:inherit;text-align:center}
+.w-qfact b{font:400 1.45rem/1.15 "Baskervville",Georgia,serif;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.w-qfact span{font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.w-qfact-wide{grid-column:span 3;align-items:flex-start;text-align:left;cursor:pointer}
+.w-qfact-wide b{font-size:1.02rem;order:2}.w-qfact-wide:hover{border-color:var(--accent)}
+.w-qfact-wide:nth-child(4):last-child{grid-column:span 6}
+.w-qfact-war b{color:#e2604c}.w-qfact-ally b{color:#4fae86}.w-qfact-sick b{color:#b9a43a}
+html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .w-qfact-ally b{color:#2f7a70}html[data-theme="light"] .w-qfact-sick b{color:#8a7410}
 .w-tabs{display:flex;gap:4px;padding:4px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
 .w-tab{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:42px;padding:0 6px;border:0;border-radius:10px;background:none;color:var(--sub);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}
 .w-tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
@@ -217,7 +217,7 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .w-yearsbar .w-years-btn{width:100%;margin:0;padding:0 18px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink)}
 .w-yearsbar .w-years-btn svg{color:currentColor}
 /* History: the Chronicle as a timeline */
-.w-tabbed .w-chron-list{position:relative;max-height:min(62vh,38rem);overflow-y:auto;padding-left:34px;border-top:1px solid var(--line2)}
+.w-tabbed .w-chron-list{position:relative;padding-left:34px;margin:0}
 .w-tabbed .w-chron-item{position:relative}
 .w-tabbed .w-chron-item::before{content:"";position:absolute;left:-20px;top:0;bottom:0;width:2px;background:var(--line)}
 .w-tabbed .w-chron-item::after{content:"";position:absolute;left:-25px;top:12px;width:8px;height:8px;border-radius:50%;border:2px solid var(--accent);background:var(--surface)}
@@ -309,4 +309,17 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .w-herald:has(.w-site){padding:6px 0}
 @media (min-width:900px) and (min-aspect-ratio:5/4){.w-site-img{height:190px}.w-site-head{font-size:1.5rem}}
 /* The Workshop's opening screen has no world yet: none of the world menu shows there */
-#world.w-bench :is(.w-facts,.w-tabs,.w-yearsbar){display:none}
+#world.w-bench :is(.w-qfacts,.w-tabs,.w-yearsbar){display:none}
+
+/* 1.112: the realm (or war, alliance, outbreak) takes the panel's place; Herald view switch */
+#world.w-box-open :is(.w-realms,.w-yearsbar){display:none}
+.w-cardback{display:flex;align-items:center;min-height:40px;margin:0 0 4px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 .92rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.w-cardback[hidden]{display:none}
+.w-hview{display:flex;gap:4px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
+.w-hview-b{flex:1;min-height:38px;border:0;border-radius:999px;background:none;color:var(--sub);font:600 .86rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.w-hview-b[aria-pressed="true"]{background:var(--text);color:var(--bg)}
+.w-herald:has(.w-chron-list){padding:12px 0 0;border:0;background:none}
+.w-herald>.w-chron-list{border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
+.w-infolist{margin:8px 0 0}
+.w-info-h{margin:14px 0 4px;font:700 1rem "Baskervville",Georgia,serif;color:var(--accent)}
+.w-info-spark{display:inline-flex;margin-top:8px}
