@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.114",
+  "date": "3 Dec 2026",
+  "title": "No pop at the cover's bottom edge",
+  "changes": [
+   "Falling names on the cover now fall right out of sight before starting again. Before, a long name turned sideways could still poke up from the bottom edge at the moment it restarted at the top, which looked like flicker."
+  ]
+ },
+ {
   "version": "1.113",
   "date": "3 Dec 2026",
   "title": "Calmer cover",
