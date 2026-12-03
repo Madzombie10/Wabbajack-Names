@@ -333,7 +333,10 @@
   "Keep this town in the Vault",
   "Lives here: ",
   "Treasure · carried off",
-  "Treasures · some taken in war"
+  "Treasures · some taken in war",
+  "Rumour board",
+  "What people are saying · {0}",
+  "w-chron-place tl-rm-go"
  ],
  "vault": [
   [
@@ -715,6 +718,10 @@
   "Give it a spark",
   "Want more detail? Send it to the Fable Forge.",
   "Heating the forge…",
+  "Children are not sent to the Fable Forge.",
+  "Give it a spark",
+  "Want more detail? Send it to the Fable Forge.",
+  "{0} is the {1} of {2} {3} of {4}.",
   "The forge could not be lit. Check your connection and try again.",
   "Before power",
   "Came to power",
