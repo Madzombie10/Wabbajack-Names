@@ -4724,5 +4724,52 @@
       "consort": "chosen mate",
       "before": "{title} before {them}"
     }
+  },
+  "herald": {
+    "fantasy": {
+      "tab": "Herald",
+      "mast": "The {world} Crier",
+      "tag": "Cried in every market square",
+      "edition": "Edition",
+      "first": "First edition",
+      "back": "Back issues",
+      "quiet": "A quiet season. The crier has nothing to shout about but the weather."
+    },
+    "modern": {
+      "tab": "News",
+      "mast": "The {world} Times",
+      "tag": "On every doorstep by seven",
+      "edition": "Issue",
+      "first": "First issue",
+      "back": "Past issues",
+      "quiet": "A slow news week. The weather made the front page."
+    },
+    "future": {
+      "tab": "Feed",
+      "mast": "{world} Newsfeed",
+      "tag": "Live on every screen",
+      "edition": "Update",
+      "first": "First broadcast",
+      "back": "Archive",
+      "quiet": "No alerts. The feed is showing the weather."
+    },
+    "alien": {
+      "tab": "Signal",
+      "mast": "{world} Signal",
+      "tag": "Sent out on every band",
+      "edition": "Pulse",
+      "first": "First pulse",
+      "back": "Older pulses",
+      "quiet": "The signal is quiet. Only the hum of the stars."
+    },
+    "ruin": {
+      "tab": "Notices",
+      "mast": "The Last Word",
+      "tag": "Pinned to the shelter doors of {world}",
+      "edition": "Sheet",
+      "first": "First sheet",
+      "back": "Older sheets",
+      "quiet": "Nothing new. Still here. Still waiting."
+    }
   }
 }

@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.107",
+  "date": "3 Dec 2026",
+  "title": "A new World menu",
+  "changes": [
+   "Under the globe there's now a row of quick facts: wars, alliances, outbreaks, the biggest realm and the newest ruler. Tap the last two to open that realm.",
+   "Realms, History and the Herald sit in tabs, so only one list shows at a time. The app remembers which tab you last used.",
+   "History is the Chronicle as a timeline broken into ages (the 1300s, the 1400s…). A slider lets you step back through the years: what hadn't happened yet fades out, and wars and big events are marked on it.",
+   "The Herald prints the latest news as a news sheet in the look of the world's Age: a town crier's sheet in fantasy worlds, a newspaper in modern ones, a news feed in sci-fi worlds, a signal in alien ones and a notice pinned to a shelter door in ruined ones. Every Pass the years prints a new edition, and older ones stay as back issues.",
+   "Pass the years now floats at the bottom of the screen, so you can always reach it.",
+   "Closing a years-passed card no longer leaves an empty box under the map."
+  ]
+ },
+ {
   "version": "1.106",
   "date": "3 Dec 2026",
   "title": "Rumours, royal families and big screens",
