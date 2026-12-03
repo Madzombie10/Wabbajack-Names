@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.100",
+  "date": "3 Dec 2026",
+  "title": "Town maps you can explore",
+  "changes": [
+   "Town maps now match the world: the ground is the land the town stands on (desert, snow, swamp, hills, forest), the sea is on the side the real coast is, and a river that passes the town runs through it, with bridges.",
+   "Each gate faces a real neighbouring town and is named for it, and the streets inside are named for where they lead.",
+   "Every place on a town's card has its own building and symbol on the map: taverns, the music venue, the library, the holy place, schools, and where a treasure is kept. The live view uses the same buildings.",
+   "Pinch or use the buttons to zoom, drag to look around, and tap a place to see what it is. A gate can take you to the next town, and the list under the map finds any place for you.",
+   "A grammar pass: fixed a raw “{realm}” on alien capitals, doubled words in some names, “the” missing or doubled before faiths and towns, and a few awkward lines in the Fable Forge."
+  ]
+ },
+ {
   "version": "1.99",
   "date": "3 Dec 2026",
   "title": "Small fixes",
