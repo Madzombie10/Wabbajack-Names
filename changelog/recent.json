@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.86",
+  "date": "3 Dec 2026",
+  "title": "Androids have makers",
+  "changes": [
+   "Androids and AIs now have Makers in their People box instead of a Family, and their Relations show no family tree.",
+   "The Android, AI and Technology background (code rain and a grid) is lighter, so it should no longer slow the page."
+  ]
+ },
+ {
   "version": "1.85",
   "date": "3 Dec 2026",
   "title": "Smoother backgrounds and fixes",

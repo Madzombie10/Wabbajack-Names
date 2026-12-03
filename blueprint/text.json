@@ -1702,6 +1702,18 @@
         160,
         1000
       ]
+    ],
+    "makers": [
+      "Built by a small team who still check in on {them}, though they never say why.",
+      "Made by a company that would like {them} back for study, and has stopped asking nicely.",
+      "One maker, a quiet engineer, who treats {them} as more than a product.",
+      "A workshop of makers who signed {them} with a tiny mark inside the casing.",
+      "Makers long gone, who left a locked message {they} has not yet dared to open.",
+      "A famous designer who built {them} as a masterpiece, and never explained what for.",
+      "A maker who wrote {them} a letter of apology, and will not say what for.",
+      "A factory line of identical siblings in make only, and {they} is the one who woke up.",
+      "Makers who check {them} every year, and each year look a little more worried.",
+      "A lone builder who raised {them} like a child, and kept every log of it."
     ]
   },
   "scenario": {

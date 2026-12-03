@@ -109,7 +109,7 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'dg-bg');
     sceneEl(box, 'dg-floor');
     const G = '01{}<>/ΣΞ#$%+=▲◆', rand = () => G[Math.floor(Math.random() * G.length)];
-    scenePieces(box, 28, 'fall', piece => { piece.classList.add('dg-code'); piece.innerHTML = Array.from({length: 9}, rand).join('<br>'); }, [5, 11]);
+    scenePieces(box, 12, 'fall', piece => { piece.classList.add('dg-code'); piece.innerHTML = Array.from({length: 7}, rand).join('<br>'); }, [5, 11]);
     let net = '';
     const nodes = Array.from({length: 11}, () => [sceneRand(6, 94), sceneRand(10, 70)]);
     nodes.forEach(([x, y], i) => { const [x2, y2] = nodes[(i + 3) % nodes.length]; net += `<path class="link" style="--dl:${-sceneRand(0, 4).toFixed(1)}s" d="M${x.toFixed(1)} ${y.toFixed(1)}L${x2.toFixed(1)} ${y2.toFixed(1)}"/>`; });
@@ -117,6 +117,6 @@ Object.assign(categoryScenes, {
     sceneLayer(box, 'dg-net', net, '0 0 100 100');
     sceneEl(box, 'dg-scan');
     sceneEl(box, 'dg-ring', '<i class="r0"></i><i class="r1"></i><i class="r2"></i>');
-    scenePieces(box, 24, 'twinkle', piece => piece.classList.add('dg-dot'), [2, 6]);
+    scenePieces(box, 14, 'twinkle', piece => piece.classList.add('dg-dot'), [2, 6]);
   }
 });
