@@ -1,0 +1,6 @@
+/* Keep in the Vault: the small button on a work, a band, a library's rare book, a treasure, a creature and a town. */
+.kp-at{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.kp-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border:1px solid color-mix(in srgb,var(--accent,#c9a24a) 70%,transparent);border-radius:999px;background:color-mix(in srgb,var(--accent,#c9a24a) 12%,transparent);color:var(--text,#f1e6cc);font:600 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer;text-align:left}
+.kp-btn:hover{border-color:var(--accent,#c9a24a)}
+.kp-btn[aria-pressed=true]{background:var(--accent,#c9a24a);border-color:var(--accent,#c9a24a);color:var(--on-accent,#1a1208)}
+.kp-btn[hidden]{display:none}
