@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.87",
+  "date": "3 Dec 2026",
+  "title": "Smoother backgrounds, without stopping",
+  "changes": [
+   "Backgrounds no longer stop while you scroll. Instead, the costly kinds of movement are trimmed: grass, reeds and other parts that sway inside a drawing are kept to a lively few, and big areas that changed colour or slid every moment (like the Android floor grid) now hold still.",
+   "Each background is now drawn apart from the page, so scrolling the names does not make the phone redraw the scene.",
+   "Four backgrounds that had been showing their old versions by mistake now show their new ones: the volcano (Demon, Hell Hound, Phoenix, Fire, Pyromancer, Apocalypse), the moor (Wraith, Folklore Creature, Ruin, Cult, Plague, Undead), the sky dragon (Wyvern, Eastern Dragon) and the mountain pass (Cyclops)."
+  ]
+ },
+ {
   "version": "1.86",
   "date": "3 Dec 2026",
   "title": "Androids have makers",
