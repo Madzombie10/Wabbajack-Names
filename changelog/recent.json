@@ -1,5 +1,23 @@
 [
  {
+  "version": "1.92",
+  "date": "3 Dec 2026",
+  "title": "Towns come to life, and worlds can be wild",
+  "changes": [
+   "Every town, capital and village has an “In town” list: its taverns and their bard or resident act, a music venue and its band, each with tonight’s set list, and a menu of food and drink to suit the world (ruined worlds have no menus).",
+   "Towns also have a library with its treasures and the knowledge kept there, a holy place of the realm’s own faith, a school (and a school of magic where there is magic) and an orphanage.",
+   "Watch a town live: its people go from home to work to the tavern, library or temple and back, by your device’s clock, or sped up to watch a whole day pass.",
+   "Each town has a population, which falls after a disaster and slowly recovers. Notable people can die in their world’s disasters, too.",
+   "After an asteroid strike or a great eruption, a haze of ash covers the globe and thins year by year until the sky is clear.",
+   "Every realm has one thing no other realm in the world has. Capitals, towns and ruins keep treasures, and when an enemy takes the place in a war, its treasure is carried off to their capital.",
+   "Legendary creatures keep a count of their kills and a record of the heroes who hunted them, who win, flee or die depending on what they carried.",
+   "Children appear in family trees with their age, their school (or school of magic) and, if their parents have died, the orphanage they live in. Children are never sent to the Fable Forge.",
+   "Space stations have small research crews, and futuristic worlds have cities in orbit, each with its own “In town” list.",
+   "Choose “None” for realms to make a wild planet with only alien life, or an ocean world with fishfolk or sea aliens and creatures of the deep.",
+   "Characters and notable people can have an illness, with magical ones in worlds of magic."
+  ]
+ },
+ {
   "version": "1.91",
   "date": "3 Dec 2026",
   "title": "Worlds have their own history, writers have their own works, and places have maps",
