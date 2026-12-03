@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.104",
+  "date": "3 Dec 2026",
+  "title": "Matching story hooks",
+  "changes": [
+   "Story hooks, and the other lists on a sheet (like “In this world” on a treasure), now use the same colour and lettering as the rest of the sheet, in the Fable Forge and in the Vault, in every theme."
+  ]
+ },
+ {
   "version": "1.103",
   "date": "3 Dec 2026",
   "title": "Songs in the Vault",

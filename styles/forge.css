@@ -38,7 +38,7 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-box-body{grid-column:1/-1;display:flex;flex-direction:column;gap:6px}
 .bp-line{margin:0;font:1rem/1.45 "Baskervville",Georgia,serif}
 .bp-lead{font:700 .78rem "DM Sans",system-ui,sans-serif;letter-spacing:.06em;color:var(--sub);text-transform:uppercase}
-.bp-hooks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:.92rem;line-height:1.45}
+.bp-hooks{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:1rem;line-height:1.45}
 .bp-hooks li::before{content:"✥ ";color:var(--accent)}
 .bp-loading{display:flex;align-items:center;gap:10px;min-height:28px;color:var(--sub);font-size:.85rem}
 .bp-facedown{min-height:42px;border:1px solid var(--line);border-radius:8px;background:repeating-linear-gradient(45deg,var(--surface) 0 6px,var(--surface2) 6px 12px);color:var(--sub);font:.85rem "DM Sans",system-ui,sans-serif;cursor:pointer}
@@ -46,7 +46,7 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #bpShuffle{border:1px solid var(--line);background:var(--surface);color:var(--text)}
 #bpCopy{width:auto;font-weight:700}
-.bp-hooks li{margin:0;padding:0;border:0;min-height:0;background:none;box-shadow:none;font:.92rem/1.45 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.bp-hooks li{margin:0;padding:0;border:0;min-height:0;background:none;box-shadow:none;font:1rem/1.45 "Baskervville",Georgia,serif;color:var(--l-ink,#495b51)}
 html[data-theme="light"] #bpTitle,html[data-theme="light"] .bp-quote{text-shadow:0 0 10px var(--l-bg,#f7f3e9),0 0 4px var(--l-bg,#f7f3e9)}
 html[data-theme="light"] .bp-facts span{background:#f7f3e9cc}
 .bp-recent{margin-top:18px}
@@ -123,3 +123,4 @@ html[data-theme="light"][data-forge="overlay"] #blueprint{background:var(--l-bg,
 @media (prefers-reduced-motion:no-preference){html:not([data-motion="reduce"])[data-forge="overlay"] #blueprint{animation:bpOverlayIn .22s ease-out}
 }
 #world.w-bench .w-count .bp-chip{min-height:36px;padding:0 11px;font-size:.88rem;white-space:nowrap;flex:none}
+html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
