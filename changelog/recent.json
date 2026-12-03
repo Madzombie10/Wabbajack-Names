@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.96",
+  "date": "3 Dec 2026",
+  "title": "Songs, treasures and a gentler Back",
+  "changes": [
+   "Songs in a band's or bard's set list can be tapped to show the song's words, and kept in the Vault.",
+   "Treasures and artifacts in towns, libraries and sites can be tapped to open their own sheet, written to fit the world they belong to.",
+   "Copy world is gone; Save and Share now sit as plain buttons under New world.",
+   "The live town view now moves in real time: people run errands through the day and passers-by and a night watch walk the streets.",
+   "Back in World now goes one step at a time: from a relative to the person, to the town, then out of the realm, and only then to the main menu.",
+   "Tapping a place on the globe while a card is open no longer throws the page to the bottom."
+  ]
+ },
+ {
   "version": "1.95",
   "date": "3 Dec 2026",
   "title": "Titles clear of the settings cog",

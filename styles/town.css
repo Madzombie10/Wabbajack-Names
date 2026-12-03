@@ -43,3 +43,7 @@
 .tl-feed{list-style:none;margin:2px 0;padding:0}
 .tl-box .tl-feed li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .84rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--text)}
 .tl-feed li:last-child{border-bottom:0}
+.tl-box .tl-song{display:inline;min-height:0;padding:3px 0;border:0;background:none;color:var(--text);font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted color-mix(in srgb,var(--accent) 60%,transparent);text-underline-offset:4px}
+.tl-box .tl-song[aria-expanded=true]{color:var(--accent)}
+.tl-songsheet{margin:6px 0 10px}
+.tl-box .tl-thing{display:inline;min-height:0;padding:2px 0;border:0;background:none;color:var(--accent);font:600 .95rem "Baskervville",Georgia,serif;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
