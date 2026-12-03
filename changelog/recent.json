@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.90",
+  "date": "3 Dec 2026",
+  "title": "Every kind of character and creature sounds like itself, and stays in its own era",
+  "changes": [
+   "Character sheets now know their era. Fantasy, myth, casters, knights and martial heroes never get phones, cars, coffee, hospitals or photographs; sci-fi characters never get spellbooks or dragons; modern characters never get elves or swords. A fantasy kind with a modern calling (a vampire who works nights at a hospital) lives in the modern world.",
+   "Each era brings its own callings, home towns, quirks, story hooks, clothes, secrets, allies, rivals and families, plus its own days, skills and keepsakes for every kind of life.",
+   "All 68 kinds of character (from Amazonians to androids) have their own looks, home towns, quirks, story hooks, secrets, wants, allies and rivals. Giants are never short, naga never wear boots, and a cyclops has one eye.",
+   "All 39 kinds of creature and monster have their own size, look, lair, habits, wants, weakness, legend and story hooks. A dragon is never small enough to hide in a well, a kraken leaves no tracks on the road, and a pegasus has no scales.",
+   "Familiars live with witches, not in houses with fridges and televisions.",
+   "Medieval towns, water and underwater cities, arcologies, and Chinese- and Japanese-inspired towns have stories of their own: no car parks in a walled town, no mayor under the sea."
+  ]
+ },
+ {
   "version": "1.89",
   "date": "3 Dec 2026",
   "title": "Gods, angels and vampires have origins, not families",

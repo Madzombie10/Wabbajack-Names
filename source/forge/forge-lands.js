@@ -303,6 +303,82 @@ a library of clay tablets nobody can yet read`,
 Its rulers were buried with their favourite boats
 Its writing has never been fully read, though scholars are getting close`}
   };
+  // Places whose stories must not borrow modern-day lines (no car parks in a walled town, no mayor under the sea).
+  Object.assign(PLACES, {
+    Medieval: {...PLACES.Medieval, flavour: 'medieval'},
+    Underwater: {kind: 'city', flavour: 'deep', desc: `a city of coral towers under the warm sea
+a domed city on the sea floor, lit by glowing kelp
+a sunken city whose streets are currents
+a city of pearl and shell in a drowned valley
+a city built inside the shell of a long-dead sea giant`,
+      sight: `the great pearl gate, which opens only for the tide
+the kelp gardens, where the fish are herded like sheep
+the drowned palace of the first sea queen
+the singing trench at the city's edge`,
+      custom: `Every child is given a shell on their first swim, and keeps it for life
+Nobody speaks above a whisper when the whales pass over
+The whole city rises to the surface on the night of the full moon`, dish: `kelp bread
+raw sea urchin with lime
+smoked eel
+pearl-oyster stew`},
+    Water: {kind: 'city', flavour: 'medieval', desc: `a city of canals and painted boats
+a city of stilt houses over a wide lake
+a river city where every street is water
+a city of floating markets and rope bridges
+a lagoon city of bell towers and gondolas`,
+      sight: `the floating market at dawn
+the bridge of a hundred lanterns
+the old water-gate, still guarded
+the drowned church whose bell can be heard at low water`,
+      custom: `Every household keeps a boat, and names it after a grandmother
+Weddings are held on rafts in the middle of the lake
+Nobody builds on the water without first throwing a coin in`, dish: `eel pie
+grilled lake fish with herbs
+crayfish stew
+rice cakes sold from boats`},
+    Arcology: {kind: 'city', flavour: 'scifi', desc: `a single tower that holds a whole city
+a sealed arcology under a dome of smart glass
+a mile-high hive of homes, farms and factories
+a city-building where nobody has been outside in a generation`,
+      sight: `the hydroponic farms on the hundredth floor
+the atrium that runs the full height of the tower
+the observation deck where you can see real weather
+the old maintenance shafts, where nobody is supposed to go`,
+      custom: `Each floor votes for its own council, and they all argue
+The air system plays birdsong at dawn
+People are born, live and die without ever touching soil`, dish: `vat-grown noodles
+rooftop tomatoes, at a premium
+protein cakes in six flavours
+algae tea`},
+    'Chinese-Inspired': {kind: 'town', flavour: 'east', founder: () => nameFrom('Real Names', 'China'), desc: `a town of tiled roofs and red lanterns
+a river town of stone bridges and willow trees
+a market town at the foot of a sacred mountain
+a terraced village among tea fields`,
+      sight: `the temple at the top of a thousand steps
+the stone bridge with nine arches
+the tea gardens on the hillside
+the old magistrate's hall`,
+      custom: `Every household hangs red lanterns at the new year
+Elders play board games under the great banyan every afternoon
+The whole town climbs the mountain on the ninth day of the ninth month`, dish: `hand-pulled noodles
+steamed buns
+mooncakes
+green tea from the hillside`},
+    'Japanese-Inspired': {kind: 'town', flavour: 'east', founder: () => nameFrom('Real Names', 'Japan'), desc: `a castle town of narrow streets and wooden houses
+a hot-spring town in the mountains
+a fishing village beneath a red shrine gate
+a post town on the old mountain road`,
+      sight: `the shrine gate standing in the water
+the castle with white walls and black roofs
+the hot springs steaming in the snow
+the cherry trees along the river`,
+      custom: `The whole town turns out to watch the cherry blossom
+Lanterns are floated on the river for the festival of the dead
+Every traveller is offered tea at the town gate`, dish: `grilled river fish on skewers
+rice balls wrapped in seaweed
+buckwheat noodles
+sweet bean cakes`}
+  });
   const FLAVOUR = {
     real: {ago: `three centuries ago\nin the twelfth century\nwithin living memory\nfive hundred years ago\nlong before anyone thought to write it down`, founder: () => nameFrom('Real Names', ['American', 'Irish', 'United Kingdom', 'Australian', 'Italy', 'Germany']),
       why: `followed a dream there
@@ -424,6 +500,85 @@ The silver mine is running dry`,
 forget to pour a little wine for the gods
 argue with a philosopher before breakfast`}
   };
+  Object.assign(FLAVOUR, {
+    medieval: {ago: `three centuries ago\nin the days of the old king\nbefore the abbey was built\nin the year of the great plague\nlong before anyone thought to write it down`,
+      founder: () => nameFrom('Real Names', ['United Kingdom', 'France', 'Germany', 'Italy']),
+      why: `followed a pilgrim road and stopped where it forked
+fled a war elsewhere
+earned the land from the king with service in battle
+built the first mill on the river
+washed up there from a shipwreck and never left
+found a holy spring and built a chapel beside it
+won the land in a game of dice with a lord`,
+      festival: `the midsummer fair
+the harvest festival
+the feast of the town's saint
+the horse fair
+the midwinter market
+the mystery plays in the square`,
+      legend: `the river ran red
+the bells rang on their own
+every dog in town howled at once
+the saint's statue wept
+it snowed in midsummer
+the lord's hounds hunted something nobody could see`,
+      trouble: `Lately, the river has been rising a little higher every spring
+The lord has raised the taxes again, and the market is muttering
+There is a long-running quarrel about where to build the new bridge
+The abbot and the guild master have not spoken in a year, and everyone has taken sides
+A band of outlaws has been robbing travellers on the forest road`,
+      taboo: `whistle on the bridge
+ask about the old lord
+mention the rival town
+sit in the abbot's pew`},
+    deep: {ago: `when the sea was young\nin the age of the first sea queen\nbefore the great flood\nthree hundred years ago`,
+      founder: () => nameFrom('Fantasy', ['Merfolk', 'Fishfolk']),
+      why: `followed the whale-song to the warm deep
+fled the ships above
+found a pearl the size of a fist and built a city around it
+followed a giant turtle there`,
+      festival: `the night of the rising
+the feast of the coral bloom
+the whale migration
+the procession of the tides`,
+      legend: `the sea went still for a day
+a ship sank gently into the main square, with its crew still asleep
+the sea queen's crown was seen glowing in the trench
+the whales sang a song nobody had heard before`,
+      trouble: `Lately, ships above have been dropping nets too close
+The coral on the eastern reef has started to pale
+Something in the trench has started to stir
+The tide-priests and the queen have quarrelled over the old law`,
+      taboo: `swim above the city at noon
+speak the name of the drowned king
+take a pearl from the gate
+call a shark by its name`},
+    east: {ago: `in the reign of a forgotten emperor\nfive hundred years ago\nin the age of the warring states\nwhen the old road was first paved`,
+      founder: () => nameFrom('Real Names', ['China', 'Japan']),
+      why: `came to guard the pass and never left
+found a hot spring and built an inn beside it
+followed a white crane to the valley
+planted the first tea bushes, as a young monk
+fled the capital after a scandal at court`,
+      festival: `the lantern festival
+the dragon boat races
+the cherry blossom viewing
+the autumn moon festival
+the festival of the dead`,
+      legend: `the river ran gold
+a fox spirit married the magistrate's son
+the temple bell rang by itself
+a dragon was seen in the clouds over the mountain
+the old pine on the hill bloomed in winter`,
+      trouble: `Lately, bandits have been seen on the mountain road
+The new magistrate is stricter than the last
+The rice harvest has failed two years running
+The temple and the merchants are quarrelling over the old festival`,
+      taboo: `whistle at night
+point at the moon
+step on the threshold of the temple
+cut the old pine`}
+  });
   FORGE.tales.place = (ctx, section, key) => {
     const p = PLACES[key] || PLACES.Inland, f = FLAVOUR[p.flavour] || FLAVOUR.real;
     const sights = FORGE.lines(p.sight);
