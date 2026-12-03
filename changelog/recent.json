@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.109",
+  "date": "3 Dec 2026",
+  "title": "World Workshop opening screen tidy-up",
+  "changes": [
+   "The quick facts, the Realms / History / Herald tabs and Pass the years no longer show on the World Workshop opening screen, where there is no world yet. They show once a world is built."
+  ]
+ },
+ {
   "version": "1.108",
   "date": "3 Dec 2026",
   "title": "The Herald is a news website in modern worlds",

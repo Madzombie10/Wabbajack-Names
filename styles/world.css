@@ -318,3 +318,5 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .s-business{background:linear-gradient(135deg,#3b5d3a,#8fb05a)}
 .w-herald:has(.w-site){padding:6px 0}
 @media (min-width:900px) and (min-aspect-ratio:5/4){.w-site-img{height:190px}.w-site-head{font-size:1.5rem}}
+/* The Workshop's opening screen has no world yet: none of the world menu shows there */
+#world.w-bench :is(.w-facts,.w-tabs,.w-yearsbar){display:none}
