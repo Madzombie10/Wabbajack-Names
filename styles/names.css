@@ -1,5 +1,196 @@
 /* The Names pages: the main menu, a section’s list and a category’s page, with the name menu and the random-pick cards. Moved here from the app (settings.css); fetched as soon as the app starts. */
 
+/* Moved from the app’s style.css. */
+h1,h2,li,.choice,.compass{font-family:"Baskervville",Georgia,serif}
+.back{border:0;background:none;padding:0 6px;color:var(--l-ink,#3e5b4e)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:10px}
+.choice{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;text-align:left;background:var(--l-surface,#fffdf6);border:1px solid var(--l-line-strong,#adb6a7);color:var(--l-ink,#234537);font-size:1.3rem;padding:13px 16px}
+.choice::after{content:'›';color:#936b36}
+#styles{display:grid;gap:8px;margin:16px 0}
+.controls{display:flex;gap:12px;align-items:flex-end}
+.controls label{flex:1;margin:0}
+.tabs{display:flex;gap:8px;margin:18px 0 12px;border-bottom:1px solid var(--l-line-strong,#adb6a7)}
+.tabs button{flex:1;border:0;border-bottom:3px solid transparent;background:transparent;color:var(--l-ink,#496055);padding:8px;font-weight:650}
+.tabs button[aria-selected="true"]{border-bottom-color:var(--l-accent,#234d42);color:var(--l-text,#173e35)}
+#groups{max-height:65vh;overflow:auto;padding:2px}
+.engine-control{display:flex;align-items:center;gap:9px;margin:12px 0 16px}
+.engine-info{position:relative}
+.info-button{display:grid;place-items:center;width:22px;height:22px;min-height:22px;padding:0;border:1px solid var(--l-sub,#698071);border-radius:50%;background:var(--l-surface,#fffdf7);color:var(--l-ink,#315747);font-size:.8rem;font-weight:700;font-family:Georgia,serif}
+.info-popover{position:absolute;z-index:3;left:50%;bottom:calc(100% + 10px);transform:translateX(-12%);width:min(275px,75vw);padding:11px 13px;border:1px solid var(--l-sub,#8c9c8c);border-radius:7px;background:var(--l-surface,#fffdf7);box-shadow:0 5px 18px #183b3026;color:var(--l-ink,#293e34);font-size:.85rem;font-weight:400}
+.info-popover::after{content:"";position:absolute;left:14px;top:100%;border:7px solid transparent;border-top-color:var(--l-sub,#8c9c8c)}
+.engine-toggle{display:flex;align-items:center;gap:8px;margin:0;font-size:.9rem;font-weight:650}
+.engine-toggle input{width:19px;height:19px;min-height:0;accent-color:var(--l-accent,#234d42)}
+#groups{max-height:none;overflow:visible}
+#generator .controls{padding:12px;background:var(--l-surface2,#eceee2);border:1px solid var(--l-line,#ccd2bf);border-radius:10px;flex-wrap:wrap}
+#generator .controls label{min-width:7rem}
+#generator .controls .primary{flex:1;white-space:nowrap}
+.engine-control{gap:4px;margin:4px 0}
+.engine-toggle{min-height:44px;cursor:pointer}
+.info-button{width:42px;height:44px;border:0;border-radius:6px;background:transparent;font-size:0}
+.info-button::before{content:'i';font-size:13px;line-height:18px;width:18px;border:1px solid var(--l-sub,#698071);border-radius:50%}
+.info-popover{left:0;transform:none;width:min(270px,80vw)}
+#results{margin:10px 0 18px;padding:2px 14px;border:1px solid var(--l-line,#d0d5c4);border-radius:10px;background:var(--l-surface,#fffdf6)}
+#results li{padding:8px 0;overflow-wrap:anywhere}
+#results li:last-child{border:0}
+.realms{display:grid;gap:14px;margin-top:8px}
+.realm{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:20px 18px;border:1px solid var(--l-line-strong,#a9ac92);outline:1px solid var(--l-line-strong,#a9ac92);outline-offset:-6px;border-radius:8px;background:radial-gradient(ellipse at 20% 50%,var(--l-surface,#fffdf6),var(--l-surface2,#ede8d8));color:var(--l-text,#173e35);transition:transform .15s,box-shadow .15s}
+.realm:hover{transform:translateY(-2px);box-shadow:0 6px 18px #183b3022}
+.realm:active{transform:none}
+.realm .sigil{flex:none;display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--l-accent,#234d42);color:var(--l-on,#f1dcb2);font-size:1.7rem;font-family:"Baskervville",Georgia,serif}
+.realm-text{display:grid;gap:2px;flex:1}
+.realm-title{font-family:"Baskervville",Georgia,serif;font-size:clamp(1.45rem,5.5vw,1.9rem);line-height:1.15;letter-spacing:-.02em}
+.realm-sub{font-size:.88rem;color:var(--l-sub,#566a5e)}
+.realm::after{content:'›';font-size:1.8rem;color:#936b36}
+#menuResults{display:grid;gap:8px;margin-top:12px}
+
+/* Moved from the app’s settings.css. */
+html[data-theme="dark"] .back{color:var(--sub)}
+html[data-theme="dark"] .choice{background:var(--surface);border-color:var(--line);color:var(--text)}
+html[data-theme="dark"] .choice::after{color:var(--accent)}
+html[data-theme="dark"] .realm{background:radial-gradient(ellipse at 20% 50%,var(--surface2),var(--surface));border-color:var(--line);outline-color:var(--line);color:var(--text)}
+html[data-theme="dark"] .realm .sigil{background:var(--accent);color:var(--accent-ink)}
+html[data-theme="dark"] .realm-sub{color:var(--sub)}
+html[data-theme="dark"] .realm::after{color:var(--accent)}
+html[data-theme="dark"] .info-button{color:var(--text)}
+html[data-theme="dark"] .info-button::before{border-color:var(--sub)}
+html[data-theme="dark"] .info-popover{background:var(--surface);border-color:var(--line);color:var(--text)}
+html[data-theme="dark"] .info-popover::after{border-top-color:var(--line)}
+html[data-theme="dark"] .engine-toggle input{accent-color:var(--accent)}
+.app-select-native{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;margin:0!important;padding:0!important;border:0!important;opacity:0;pointer-events:none;overflow:hidden}
+.app-select{position:relative;margin-top:4px}
+.app-select-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;text-align:left;padding:8px 10px;border:1px solid var(--l-sub,#89998b);background:var(--l-surface,#fffdf7);color:inherit;font-weight:600}
+html[data-theme="dark"] .app-select-btn{background:var(--surface);border-color:var(--line);color:var(--text)}
+html[data-theme="light"] .app-select-btn{background:var(--surface);border-color:var(--line);color:var(--text)}
+.app-select-btn svg{width:12px;height:8px;flex:none;transition:rotate .15s}
+.app-select-btn[aria-expanded="true"] svg{rotate:180deg}
+.app-select-btn:focus-visible{outline:3px solid var(--accent,#ae662b);outline-offset:3px}
+.app-select-menu{position:absolute;left:0;right:auto;min-width:100%;top:calc(100% + 4px);z-index:20;margin:0;padding:4px;list-style:none;border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:8px;background:var(--surface,var(--l-surface,#fffdf6));box-shadow:0 8px 24px #0006;white-space:nowrap}
+.app-select-menu[hidden]{display:none}
+.app-select-menu.up{top:auto;bottom:calc(100% + 4px)}
+.app-select-menu.app-select-big{position:fixed;z-index:1000;left:50%;top:50%;right:auto;bottom:auto;translate:-50% -50%;width:min(360px,calc(100vw - 32px));min-width:0;max-width:none;max-height:min(520px,calc(100vh - 150px));max-height:min(520px,calc(100dvh - 150px));margin-top:-30px;white-space:normal;box-shadow:0 12px 40px #0008,0 0 0 100vmax rgba(0,0,0,.45)}
+.app-select-big .app-select-head input{min-width:0}
+.app-select-menu{max-height:360px;max-width:calc(100vw - 16px);box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.app-select-menu li.app-select-head{position:sticky;top:-4px;z-index:1;margin:-4px -4px 4px;padding:8px;border-radius:8px 8px 0 0;background:inherit;border-bottom:1px solid var(--line);cursor:default;white-space:normal}
+.app-select-head input{display:block;box-sizing:border-box;width:100%;min-width:200px;min-height:40px;margin:0 0 8px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg,var(--l-surface,#fffdf7));color:var(--text);font:500 .95rem "DM Sans",system-ui,sans-serif}
+.app-select-sorts{display:flex;gap:6px}
+.app-select-sorts button{flex:1;min-height:32px;padding:0 8px;border:1px solid var(--line);border-radius:999px;background:none;color:var(--text);font:600 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.app-select-sorts button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}
+.app-select-menu li.app-select-group{padding:10px 14px 4px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sub,var(--l-sub,#5b6b5f));cursor:default}
+.app-select-menu li.app-select-group:hover,.app-select-menu li.app-select-none:hover{background:none}
+.app-select-menu li.app-select-head:hover{background:inherit}
+.app-select-menu li.app-select-none{color:var(--sub,var(--l-sub,#5b6b5f));font-weight:500;cursor:default}
+.app-select-menu li{position:relative;padding:11px 14px;border-radius:6px;font-size:1rem;font-weight:600;color:var(--text,var(--l-text,#173e35));cursor:pointer}
+.app-select-menu li:hover,.app-select-menu li:focus-visible{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 14%,transparent);outline:none}
+.app-select-menu li[aria-selected="true"]{color:var(--accent,var(--l-ink,#234d42))}
+.app-select-menu li[aria-selected="true"]::before{content:"✓";position:absolute;left:11px;font-weight:700}
+.app-select-menu li{font-family:"DM Sans",Inter,system-ui,sans-serif;font-size:1rem;border-bottom:0;line-height:1.2;min-height:44px;display:flex;align-items:center}
+.forge{border:1px solid var(--l-line,#ccd2bf);border-radius:10px;padding:2px 10px;background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 5%,transparent)}
+html[data-theme="dark"] .forge{border-color:var(--line2)}
+#fable{font-size:.95rem;line-height:1.5}
+@keyframes menuArrive{from{opacity:0;transform:scale(.97)}}
+@keyframes dealCard{0%{opacity:0;transform:translate(115%,-48px) rotate(16deg) scale(1.05)}
+60%{opacity:1;transform:translate(-1.5%,3px) rotate(-1.2deg) scale(1.015)}
+100%{opacity:1;transform:none}}
+@keyframes sigilPop{from{transform:scale(0) rotate(-200deg)}}
+@keyframes cardGlint{to{transform:translateX(120%)}}
+@keyframes dealGlow{0%{opacity:0;transform:scale(.4)}35%{opacity:1}100%{opacity:0;transform:scale(1.2)}}
+.app-select-menu li{padding-left:14px}
+.app-select-menu li[aria-selected="true"]::before{content:none}
+@keyframes nmIn{from{opacity:0;transform:translateY(-6px)}}
+aside.notes h2{margin:0}
+.notes-toggle{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.notes-toggle .chev{width:13px;height:9px;flex:none;margin-left:auto;margin-right:4px;transition:rotate .2s}
+.notes-toggle[aria-expanded="true"] .chev{rotate:180deg}
+aside.notes #note{margin-top:6px}
+/* Every page's title is set like the book's: the same decorative serif, bold, with a soft glow. */
+#paths h1,#menu h1,#browse h1,#generator h1,#blueprint h1,#world .w-h1{font-family:"WJ Cinzel","Cinzel",Baskervville,Georgia,serif;font-weight:700;font-size:clamp(1.9rem,7.4vw,2.9rem);letter-spacing:.01em;line-height:1.12;font-variant-ligatures:none;font-kerning:none;font-feature-settings:"liga" 0,"dlig" 0,"calt" 0;text-shadow:0 0 14px color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 55%,transparent)}
+#menuResults{display:grid;gap:8px}
+.deck-dots{display:flex;justify-content:center;gap:2px}
+.deck-dots .dot{display:grid;place-items:center;width:30px;height:26px;min-height:0;padding:0;border:0;background:none;cursor:pointer}
+.deck-dots .dot::before{content:'';width:8px;height:8px;border-radius:4px;background:var(--line,var(--l-line-strong,#a9ac92));transition:width .3s,background-color .3s}
+.deck-dots .dot[aria-pressed="true"]::before{width:22px;background:var(--accent,var(--l-accent,#234d42))}
+.deck-hint{margin:0 0 6px;text-align:center;font-size:.84rem;color:var(--sub,var(--l-sub,#5a6a60))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;min-height:40px;padding:4px 15px;border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:999px;background:var(--surface,var(--l-surface,#fffdf6));color:var(--text,var(--l-text,#173e35));font:400 1.04rem/1.2 "Baskervville",Georgia,serif;text-align:left;cursor:pointer;transition:background-color .15s,border-color .15s}
+.chip:hover{border-color:var(--accent,var(--l-accent,#234d42));background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 10%,var(--surface,var(--l-surface,#fffdf6)))}
+.chip:active{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 20%,var(--surface,var(--l-surface,#fffdf6)))}
+.tabs{display:flex;gap:8px;margin:0 calc(-1 * clamp(18px,5vw,40px)) 14px;padding:2px clamp(18px,5vw,40px) 12px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line2,var(--l-line,#d4d7c9));scroll-padding-inline:clamp(18px,5vw,40px)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px 0 11px;border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:999px;background:var(--surface,var(--l-surface,#fffdf6));color:var(--text,var(--l-text,#173e35));font-weight:600;font-size:.9rem;white-space:nowrap;cursor:pointer}
+.tab-mark{width:21px;height:21px;fill:currentColor;opacity:.8}
+.tab-count{font-size:.72rem;font-weight:700;opacity:.65}
+.tab:focus-visible{outline:2px solid var(--accent,var(--l-accent,#234d42));outline-offset:2px}
+#styles{display:block;margin:0 0 16px}
+#styles.has-az{padding-right:24px}
+.letter-head{margin:16px 0 8px;font:400 1.6rem/1 "Baskervville",Georgia,serif;color:var(--accent,var(--l-ink,#234d42));scroll-margin-top:14px}
+.letter-head:first-child{margin-top:2px}
+.shelf-head{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--accent,var(--l-ink,#234d42))}
+.shelf-head:first-child{margin-top:2px}
+.az{position:fixed;font:800 .78rem/1 "DM Sans",system-ui,sans-serif;right:max(4px,calc((100vw - 44rem) / 2));top:240px;z-index:27;display:flex;flex-direction:column;justify-content:space-between;height:440px;width:36px;padding:8px 0;box-sizing:border-box;touch-action:none;
+  border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:999px;background:var(--surface,var(--l-surface,#fffdf6));box-shadow:0 6px 18px #0003}
+.az::before{content:'';position:absolute;top:-8px;bottom:-8px;left:-22px;right:0}
+.az button{position:relative;display:grid;place-items:center;flex:1;width:auto;min-height:0;margin:0 4px;padding:0;border:0;border-radius:7px;background:none;color:color-mix(in srgb,var(--text,var(--l-text,#173e35)) 82%,transparent);font:inherit;line-height:1;cursor:pointer}
+.az button.on{background:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-on,#f1dcb2))}
+.az button:focus-visible{outline:3px solid var(--accent,var(--l-accent,#234d42));outline-offset:1px;z-index:1}
+html[data-theme="dark"] .az button:focus-visible{outline-color:#ffd38a}
+#styles.has-az{padding-right:38px}
+html .back{position:relative;display:inline-flex;align-items:center;gap:8px;height:42px;min-height:0;margin:4px 0 0;padding:0 16px 0 22px;border:0;--ear:13px;
+  background:color-mix(in srgb,var(--surface,var(--l-surface,#fffdf6)) 70%,transparent);color:var(--text,var(--l-text,#173e35));font:400 1.05rem/1 "Baskervville",Georgia,serif;letter-spacing:0;
+  border-radius:3px 9px 9px 9px;clip-path:polygon(var(--ear) 0,100% 0,100% 100%,0 100%,0 var(--ear));box-shadow:inset 0 0 0 1px var(--line,var(--l-line-strong,#a9ac92));cursor:pointer;-webkit-tap-highlight-color:transparent}
+html .back::before{content:'';position:absolute;left:0;top:0;width:var(--ear);height:var(--ear);background:linear-gradient(135deg,transparent 50%,var(--surface2,var(--l-surface2,#e4e2d4)) 50%);box-shadow:1px 1px 2px #0003;border-radius:0 0 3px 0}
+html .back::after{content:'';position:absolute;left:0;top:0;width:calc(var(--ear) * 1.42);height:1px;background:var(--line,var(--l-line-strong,#a9ac92));transform-origin:0 0;rotate:135deg;translate:var(--ear) 0}
+html .back svg{flex:none;color:var(--accent,var(--l-ink,#234d42))}
+html .back:hover{background:color-mix(in srgb,var(--surface2,var(--l-surface2,#e4e2d4)) 75%,transparent)}
+html .back:active{translate:0 1px}
+html .back:focus-visible{outline:0;box-shadow:inset 0 0 0 2px var(--accent,var(--l-accent,#234d42)),inset 0 0 0 4px color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 25%,transparent)}
+html[data-theme="dark"] .back:focus-visible{box-shadow:inset 0 0 0 2px #ffd38a,inset 0 0 0 4px #ffd38a44}
+.chip.picked{background:var(--accent,var(--l-accent,#234d42));border-color:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-on,#f1dcb2))}
+@keyframes wmPulse{from{transform:scale(.3);opacity:1}to{transform:scale(1.6);opacity:0}}
+@keyframes bpSpin{to{transform:rotate(360deg)}}
+/* Themes: the swatches, the custom accent (preset colours, a colour slider and a hex box), and the background glow. */
+.theme-pick{padding-bottom:4px}
+.custom-accent{margin:0 0 12px;padding:12px 0 2px;border-top:1px dashed var(--line2,var(--l-line,#d4d7c9))}
+/* A Fable Forge sheet opened from World or a name list sits over that page, which stays as it was underneath. */
+html[data-forge="overlay"]{overflow:hidden}
+/* The bottom bar (and its handle) stay above a Spark sheet opened from World or a list, so Back and the tabs are there. */
+html[data-forge="overlay"] #bottomBar,html[data-forge="overlay"] #barHandle{z-index:65}
+html[data-forge="overlay"] #bookTabs{z-index:64}
+html[data-forge="overlay"] .toast{z-index:68;bottom:28px}
+@keyframes bpOverlayIn{from{opacity:0;transform:translateY(12px)}}
+/* The World Workshop bench: before any world is built. */
+#world:not(.w-bench) #wEra,#world:not(.w-bench) #wCount,#world:not(.w-bench) #wFate,#world.w-bench .w-head,#world.w-bench .w-globe,#world.w-bench #wRealm,#world.w-bench .w-realms:not(.w-saved),#world.w-bench .bp-actions,#world.w-bench #wGuest{display:none}
+.back{display:none!important}
+/* Index: the three parts of Wabbajack as a book's tabs, out from the left edge; the one you are in sticks out furthest. */
+#bookTabs{position:fixed;inset:0;z-index:24}
+#bookTabs[hidden]{display:none}
+.tabs-scrim{position:absolute;inset:0;background:#0009}
+.book-tabs{position:absolute;left:0;bottom:calc(88px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.book-tabs button{display:flex;align-items:center;gap:10px;width:228px;min-height:50px;padding:0 16px 0 18px;border:1px solid var(--line,var(--l-line));border-left:0;border-radius:0 16px 16px 0;background:var(--surface,var(--l-surface));color:var(--text,var(--l-text));font:600 1rem "DM Sans",system-ui,sans-serif;box-shadow:0 6px 20px #0007;cursor:pointer;animation:tabOut .26s cubic-bezier(.2,.8,.3,1) backwards}
+.book-tabs button:nth-child(2){animation-delay:.04s}
+.book-tabs button:nth-child(3){animation-delay:.08s}
+.book-tabs button:nth-child(4){animation-delay:.12s}
+.book-tabs button svg{color:var(--accent,var(--l-accent));flex:none}
+.book-tabs button[aria-current="page"]{width:250px;background:var(--accent,var(--l-accent));border-color:var(--accent,var(--l-accent));color:var(--accent-ink,var(--l-on,#fff))}
+.book-tabs button[aria-current="page"] svg{color:inherit}
+.book-tabs .bar-mark{fill:currentColor}
+@keyframes tabOut{from{transform:translateX(-100%)}}
+/* World and the Fable Forge wait, out of sight, for their own styles (fetched with them; see ensureStyle in lazy.js). */
+#world:not(.styled),#blueprint:not(.styled),#paths:not(.styled),#vault:not(.styled),#settingsPanel:not(.styled),#changelogPanel:not(.styled),#menu:not(.styled),#browse:not(.styled),#generator:not(.styled){visibility:hidden}
+/* Surprise me, shown as a die: in the chips, and in the dropdowns' button and list. */
+.die-chip{display:inline-grid;place-items:center;min-width:52px}
+.die-chip .die-icon,.app-select-menu .die-icon{display:block}
+.app-select-btn .app-select-label .die-icon{display:block;width:22px;height:22px;flex:none;margin:0;color:var(--accent,var(--l-accent))}
+html[data-rel] #bookTabs{z-index:71}
+/* A page title that would run under the settings icon: room is made beside it (on the side the icon is), then the title
+   shrinks, and only at the very end may a long word break. A centred title gets room on both sides so it stays centred.
+   (Written with the page names in front so they win over each page's own title rules.) */
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1:is(.cog-clear,.cog-tight,.cog-tighter,.cog-tiny,.cog-break){padding-inline-end:58px;text-wrap:balance}
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1.cog-mid:is(.cog-clear,.cog-tight,.cog-tighter,.cog-tiny,.cog-break){padding-inline-start:58px}
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1.cog-tight{font-size:clamp(1.6rem,6.2vw,2.4rem)}
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1.cog-tighter{font-size:clamp(1.35rem,5.2vw,2rem)}
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1:is(.cog-tiny,.cog-break){font-size:clamp(1.1rem,4.2vw,1.65rem)}
+:is(#landing,#paths,#menu,#browse,#generator,#blueprint,#world,#vault) h1.cog-break{overflow-wrap:anywhere}
+
 /* Moved from the app’s settings.css. */
 
 html[data-theme="dark"] #generator .controls{background:var(--surface);border-color:var(--line2)}

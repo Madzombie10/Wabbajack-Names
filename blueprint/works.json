@@ -1,0 +1,546 @@
+{
+ "note": "Works: books, poems, plays and songs by characters whose calling is writing or music, each with a short extract. Read by works.js.",
+ "notes": {
+  "novel": [
+   "their best known",
+   "out of print now",
+   "banned in {place}",
+   "written in a single winter",
+   "the one the critics hated",
+   "a slow seller, then a classic",
+   "written for someone they lost",
+   "their first",
+   "unfinished"
+  ],
+  "poems": [
+   "their first collection",
+   "banned in {place}",
+   "written in prison",
+   "read at a royal funeral",
+   "out of print now",
+   "the one everyone quotes"
+  ],
+  "play": [
+   "ran for a hundred nights",
+   "closed after one night",
+   "banned in {place}",
+   "still performed every winter",
+   "the one with the famous storm scene"
+  ],
+  "history": [
+   "the standard history",
+   "nobody else will publish it",
+   "disputed in {place}",
+   "took twenty years"
+  ],
+  "song": [
+   "their biggest hit",
+   "written with a rival",
+   "a B-side, now a favourite",
+   "sung at every wedding",
+   "banned on the radio",
+   "written in a single night"
+  ],
+  "screenplay": [
+   "never made",
+   "made, badly",
+   "won every prize going",
+   "rewritten by six other people"
+  ]
+ },
+ "songNoteFantasy": [
+  "sung in every tavern in {place}",
+  "written for a lost love",
+  "the soldiers sing it on the march",
+  "banned at court",
+  "written in a single night"
+ ],
+ "eras": {
+  "fantasy": {
+   "place": [
+    "Ostervale",
+    "Saltmarsh",
+    "Kingsmouth",
+    "Marrowby",
+    "Highgate",
+    "Greymarch",
+    "Ashby Fen",
+    "Lanternmouth"
+   ],
+   "name": [
+    "Ilsa",
+    "Wren",
+    "Maudlin",
+    "Sela",
+    "Bryony",
+    "Marit"
+   ],
+   "name2": [
+    "Corvan",
+    "Tobias",
+    "Aldric",
+    "Hale",
+    "Osric"
+   ],
+   "thing": [
+    "a stolen crown",
+    "a letter sealed in black wax",
+    "a sword with no name",
+    "a map drawn on skin",
+    "a key to a door nobody had seen",
+    "a ring that would not come off"
+   ],
+   "novel": {
+    "kind": "Novel",
+    "titles": [
+     "The Salt Queen’s Daughter",
+     "The Lantern at {place}",
+     "A Crown for {name}",
+     "The Last Ferry",
+     "Winter at {place}",
+     "The Knight Who Stayed Home",
+     "The Ninth Letter",
+     "The Widow’s Bargain",
+     "{name} and the Red Wolf",
+     "Bread and Iron",
+     "The House Under the Hill",
+     "The Fool’s Road"
+    ],
+    "openers": [
+     "Nobody in {place} remembered the queen’s face, only her hands, which were always white with salt from the pans she would not leave.",
+     "The night {name} came down to the water, the river was running backwards, and nobody but the ferryman thought it strange.",
+     "There were three things in the saddlebag when they found it: a loaf of bread, a lock of red hair, and {thing}.",
+     "It rained in {place} for forty days the year {name} was born, and the midwives said that meant something, though none of them agreed on what.",
+     "The inn at the crossroads had no name, because the last three names had all brought bad luck.",
+     "{name} had been a thief for eleven years and an honest woman for nine days, and she was already tired of it."
+    ],
+    "middles": [
+     "The road out of {place} was long and full of people who wanted to know where you were going.",
+     "{name2} said nothing for a long time. Then {name2} took {thing} out of the fire, where it had not burned at all.",
+     "Somewhere below them the bells began to ring, one tower after another, all the way down to the sea.",
+     "Nobody in the village spoke of the old lord, except to say that the wolves had liked him.",
+     "By morning the snow had covered the tracks, and the tracks had covered something else.",
+     "The letter was three lines long, and the third line was a lie."
+    ],
+    "talk": [
+     "“You’re late,” the old man said. “By about twenty years.”",
+     "“I didn’t steal it,” said {name}. “I only took it somewhere it wasn’t.”",
+     "“Kings are just men with better hats,” said {name2}.",
+     "“If you open that door,” said {name2}, “you will not like what you let in.”",
+     "“Do you know the way?” “No,” said {name}. “But I know the way back, and that will have to do.”"
+    ],
+    "closers": [
+     "Behind them, {place} went dark, one window at a time.",
+     "And that was how it began.",
+     "{name} did not look back. That was the first mistake."
+    ],
+    "head": [
+     "Chapter One",
+     "Chapter Seven",
+     "The Prologue",
+     "Book Two"
+    ]
+   },
+   "poems": {
+    "kind": "Poems",
+    "titles": [
+     "Letters from the Lighthouse",
+     "Songs for a Cold Hall",
+     "The Hawk and the Hour",
+     "Psalms of the Plough",
+     "The {place} Poems",
+     "Small Hours",
+     "A Book of Rain"
+    ],
+    "stanzas": [
+     "The hawk comes down at evening\nto the post by the river gate;\nshe has never once been early\nand she has never once been late.",
+     "I kept your letters in the oak chest\nwith the linen and the knives;\nthere is nothing like a letter\nfor outlasting two lives.",
+     "Plough the field and plough it straight,\nthe crows are counting every row;\nthe king may have his golden plate,\nbut bread is what the furrows grow.",
+     "The lamp is lit in the high window,\nthe sea is loud and grey;\nwhoever she is waiting for\nis very far away.",
+     "Do not mourn the old tower,\nit was never fond of you;\nit stood for nine hundred winters\nand it knew a thing or two.",
+     "The bell rang in {place} at midnight\nand nobody went to see;\nthey said the bell was ringing\nfor someone else, not me.",
+     "I have been a soldier, briefly,\nand a farmer, badly, too;\nbut I have only been a coward\nwhen it came to telling you."
+    ]
+   },
+   "play": {
+    "kind": "Play",
+    "titles": [
+     "The Tragedy of {name}",
+     "The Merry Wives of {place}",
+     "The Storm",
+     "A Tale for Winter",
+     "The Usurper",
+     "The Miser’s Daughter",
+     "Two Kings in {place}"
+    ],
+    "places": [
+     "A hall in the castle at {place}. Night.",
+     "A road outside {place}. Rain.",
+     "The market square of {place}. Morning.",
+     "A ship’s deck, in a storm."
+    ],
+    "lines": [
+     [
+      "Who goes there?",
+      "Nobody worth stopping. Let me pass."
+     ],
+     [
+      "You swore to me, by every god you know.",
+      "I know so very few of them, my lord."
+     ],
+     [
+      "The king is dead.",
+      "Then who is that, still eating at his table?"
+     ],
+     [
+      "Is it the storm, or is it only you?",
+      "Must it be one or the other?"
+     ],
+     [
+      "I’ll wed him at midsummer, or I’ll die.",
+      "Midsummer is a long way off. Try living first."
+     ]
+    ]
+   },
+   "history": {
+    "kind": "History",
+    "titles": [
+     "A History of {place}",
+     "The Chronicle of the Three Kings",
+     "The Wars of the Salt Road",
+     "The Book of Rivers",
+     "Lives of the Queens"
+    ],
+    "paras": [
+     "In the ninth year of the old king, the river at {place} rose higher than any man living could remember, and the bridge was carried away with three carts and a bishop upon it.",
+     "It is said, though I do not believe it, that the founder of {place} was raised by wolves. It is certainly true that the wolves were invited to the wedding.",
+     "Of the battle itself little need be said, except that both sides claimed it, and both sides were wrong.",
+     "The records of those years are few, for the monks who kept them were busy hiding from the people they had written about."
+    ]
+   },
+   "song": {
+    "kind": "Song",
+    "choruses": [
+     "The Rover’s Return|So fill up the cup for the rover’s return,\nhe’s been gone seven years and he’s nothing to learn;\nhe has sailed every sea and he’s danced every dance,\nand he’s back for the girl who once gave him a chance.",
+     "The Lantern Maid|Oh, the lantern maid, the lantern maid,\nshe walks the shore when the light is fading;\nshe’s waiting still for a ship that strayed,\nthe lantern maid, the lantern maid.",
+     "Over the Hills to {place}|Over the hills to {place},\nover the hills we go,\nwith a song in the heart and a sword at the side\nand the road running on through the snow.",
+     "The Miller’s Wife|And it’s round goes the wheel and the water runs free,\nand the miller’s wife smiles, but she’s not smiling at me.",
+     "Drink to the King|Drink to the king, boys, drink to the king,\nhe’s never once paid for the songs that we sing;\nhe sits on his throne and we sit on the floor,\nso drink to the king, boys, and order some more.",
+     "The Wolf in Winter|Hush now, the wolf in winter\nis walking by the door;\nhe only wants a bone, my love,\nand never wanted more.",
+     "Farewell to {place}|So farewell to {place} and the green of its fields,\nand farewell to the girl with the silver-shod heels;\nI’ll come back in the spring, if the spring will have me,\nor I’ll lie with the sailors asleep in the sea."
+    ],
+    "verses": [
+     "I went down to the harbour\nwhere the tall ships lie,\nand I asked a grey old sailor\nwhy the gulls all cry.",
+     "My father was a cooper\nand my mother sold the ale,\nand I was born the night\nthe old king’s guard went to jail.",
+     "There’s a light in the window\nand a key beneath the stone,\nand a fire in the kitchen\nfor a girl who walks alone.",
+     "The captain had a parrot\nand the parrot had a curse,\nand every time it opened its beak\nthe weather got worse.",
+     "I’ve walked from {place} to the mountains\nand back again by sea,\nand nobody in all that way\nhas had a word for me."
+    ],
+    "albumWord": "From the songbook"
+   }
+  },
+  "modern": {
+   "place": [
+    "Port Halvik",
+    "Calder",
+    "Lisbon",
+    "Glasgow",
+    "Marseille",
+    "Leeds",
+    "Brighton",
+    "Duluth"
+   ],
+   "name": [
+    "Mara",
+    "Dee",
+    "Nell",
+    "Ana",
+    "Iris",
+    "Jo"
+   ],
+   "name2": [
+    "Jonah",
+    "Tomasz",
+    "Ricky",
+    "Leon",
+    "Sam"
+   ],
+   "thing": [
+    "a phone that wasn’t hers",
+    "a wedding ring in a sugar bowl",
+    "a parking ticket from a town that didn’t exist",
+    "a photo with one face scratched out",
+    "a key card for the tenth floor",
+    "a box of letters in a stranger’s attic"
+   ],
+   "novel": {
+    "kind": "Novel",
+    "titles": [
+     "The Quiet Floor",
+     "Last Orders at the Anchor",
+     "A Small Town Murder",
+     "What {name} Knew",
+     "The Long Weekend",
+     "Nobody Leaves {place}",
+     "Tidewater",
+     "The Ninth Night",
+     "Paper Houses",
+     "All the Lights in {place}",
+     "The Kindness of Strangers",
+     "Low Season"
+    ],
+    "openers": [
+     "The body in the canal had been there for three days, which was two days longer than anyone in {place} could keep a secret.",
+     "{name} found {thing} on the Tuesday, and by Thursday she had stopped answering her phone.",
+     "My mother always said you could tell everything about a family by its fridge. Ours had a single lemon in it, and a gun.",
+     "It was the kind of heat that made people in {place} do things they would deny in the morning.",
+     "The last bus out of town left at 11.40, and {name} missed it by a minute, which was how everything else started.",
+     "Nobody had lived on the tenth floor for six years, so the light in the window was a problem."
+    ],
+    "middles": [
+     "The police station smelled of instant coffee and other people’s bad days.",
+     "{name2} lit a cigarette, remembered he had quit, and smoked it anyway.",
+     "The house was too quiet. Houses with children in them are never that quiet, unless something is wrong.",
+     "She checked the photo again. The face that had been scratched out was her own.",
+     "Across the street, someone had been watching from the same window for an hour.",
+     "By the time the rain stopped, the story had already changed twice."
+    ],
+    "talk": [
+     "“You don’t look like a detective,” {name2} said. “I don’t feel like one,” said {name}.",
+     "“Who else knows?” “Nobody.” “Then it’s two people too many.”",
+     "“I’m not lying,” said {name}. “I’m just telling it in the wrong order.”",
+     "“Are you going to arrest me?” “Not yet,” said {name2}. “Finish your tea.”",
+     "“It’s a small town,” said {name2}. “Everyone knows everything, and nobody knows anything.”"
+    ],
+    "closers": [
+     "Outside, the sirens went past without stopping.",
+     "And that was the last ordinary day.",
+     "{name} put the phone down and did not pick it up again."
+    ],
+    "head": [
+     "1",
+     "Chapter One",
+     "Part One: Before",
+     "Monday"
+    ]
+   },
+   "poems": {
+    "kind": "Poems",
+    "titles": [
+     "Night Bus",
+     "Small Hours",
+     "The Bakery Poems",
+     "Weather Report",
+     "Things I Left at Yours",
+     "Notes from the Fourth Floor"
+    ],
+    "stanzas": [
+     "The bakery opens at four,\nand I am the only one awake\nwho is not afraid of the dark;\nI am kneading it like dough.",
+     "You left your jumper here,\nthe green one with the hole,\nand I wear it to the corner shop\nlike a flag of a country that lost.",
+     "The night bus smells of chips and rain,\nthe driver hums a hymn;\nwe are all of us going home\nor somewhere close to it.",
+     "My father fixed televisions\nand never watched one;\nhe said the news was always\nsomebody else’s weather.",
+     "Nobody writes letters any more,\nso I write them to the sea;\nit has never written back,\nbut then, neither have you."
+    ]
+   },
+   "play": {
+    "kind": "Play",
+    "titles": [
+     "Last Orders",
+     "The Waiting Room",
+     "Kitchen Sink",
+     "The Interview",
+     "Two Weeks in {place}"
+    ],
+    "places": [
+     "A kitchen in {place}. Late.",
+     "A hospital waiting room. Fluorescent light.",
+     "A pub, after closing.",
+     "A bus shelter in the rain."
+    ],
+    "lines": [
+     [
+      "Are you going to tell him?",
+      "Tell him what? That I’m happy? He’d never believe it."
+     ],
+     [
+      "You said you’d be here at eight.",
+      "I was. I was outside. For an hour."
+     ],
+     [
+      "We should talk.",
+      "We are talking. This is what talking sounds like."
+     ],
+     [
+      "Do you still love me?",
+      "That’s not the question you want to ask."
+     ]
+    ]
+   },
+   "screenplay": {
+    "kind": "Screenplay",
+    "titles": [
+     "Low Tide",
+     "The Night Shift",
+     "Kingdom Come",
+     "Off the Map",
+     "The Long Way Round"
+    ],
+    "slugs": [
+     "EXT. {place} — NIGHT",
+     "INT. POLICE STATION — DAY",
+     "INT. CAR — MOVING — NIGHT",
+     "EXT. MOTORWAY SERVICES — DAWN"
+    ],
+    "action": [
+     "Rain hammers the windscreen. {name} sits in the dark, engine off, watching a door across the street.",
+     "Fluorescent light. A coffee machine that has given up. {name} enters, soaked.",
+     "{name} drives. In the passenger seat, {name2} pretends to sleep."
+    ],
+    "talk": [
+     [
+      "You were never here.",
+      "I was never anywhere. That’s my whole problem."
+     ],
+     [
+      "Where’s the money?",
+      "Where’s the trust?"
+     ],
+     [
+      "We could just keep driving.",
+      "We always say that."
+     ]
+    ]
+   },
+   "song": {
+    "kind": "Song",
+    "choruses": [
+     "Wren on the Wire|Oh, wren on the wire,\ndon’t you sing for me,\nI’ve been leaving this town\nsince I was seventeen.",
+     "Neon and Rain|It’s neon and rain on the high street again,\nand I’m dancing alone with the ghost of my friends;\nturn it up, turn it up, till the windows all shake,\nI’ll be fine in the morning, for everyone’s sake.",
+     "Back Seat Kings|We were back seat kings in a borrowed car,\nwith the radio on and the night so far;\nwe were never gonna stop, we were never gonna stay,\nwe were back seat kings till the break of day.",
+     "Kerosene|Pour me another, kerosene,\nI’ll light up the town like I’ve never been seen;\nyou can call it a fire, you can call it a scene,\nbut tonight I’m the brightest thing you’ve ever seen.",
+     "Last Train to {place}|Last train to {place},\nand I’m not getting on;\nyou can keep the house, the dog, the car,\nI’ll keep the song.",
+     "Paper Hearts|We’ve got paper hearts and a cardboard sky,\nand a rented room where the neighbours cry;\nbut I’d rather be here with my paper heart\nthan anywhere else in the world apart.",
+     "Slow Burn|It’s a slow burn, baby, it’s a slow burn,\nand I’m never gonna learn,\nno, I’m never gonna learn."
+    ],
+    "verses": [
+     "You left the porch light burning\nlike a promise you forgot,\nand I sat out on the steps till dawn\nwith everything I’ve got.",
+     "Mama worked the late shift\nat the hospital in town,\nand Daddy played the jukebox\ntill they shut the jukebox down.",
+     "I’ve got a jacket from a stranger\nand a lighter from a friend,\nand a feeling that this summer\nis the summer it all ends.",
+     "We met outside the chip shop\nin the coldest part of June,\nyou were singing something stupid\nand I knew all of the tune."
+    ],
+    "albumWord": "From the album",
+    "albums": [
+     "Low Country",
+     "Back Roads",
+     "Night Driving",
+     "The Quiet Years",
+     "Motel Prayers",
+     "Kerosene Summer",
+     "Second Hand Sky"
+    ]
+   }
+  },
+  "scifi": {
+   "place": [
+    "Ceres",
+    "New Halvik",
+    "Tycho Station",
+    "Port Vesta",
+    "Europa"
+   ],
+   "name": [
+    "Ama",
+    "Juno",
+    "Sable",
+    "Lio"
+   ],
+   "name2": [
+    "Vex",
+    "Corin",
+    "Teodor",
+    "Hart"
+   ],
+   "thing": [
+    "a data spike with no maker’s mark",
+    "a seed vault key",
+    "the captain’s last log",
+    "a ration card for a dead woman",
+    "an Earth coin",
+    "a message from three hundred years ago"
+   ],
+   "novel": {
+    "kind": "Novel",
+    "titles": [
+     "The Long Dark",
+     "Ninth Generation",
+     "Letters from Earth",
+     "The Garden on Deck Nine",
+     "Salt of Ceres",
+     "The Last Pilot",
+     "Hull Breach",
+     "A Light Beyond {place}"
+    ],
+    "openers": [
+     "Nobody on the ship had seen the sun, but everyone on the ship had an opinion about it.",
+     "The message arrived three hundred years late, and it was addressed to {name}.",
+     "On the morning the gravity failed, {name} was making tea, and the tea went everywhere.",
+     "The garden on Deck Nine was the only place on the ship where you could hear yourself think, which is why {name} hated it."
+    ],
+    "middles": [
+     "The corridor lights flickered once, which on this ship meant somebody had died.",
+     "{name2} held up {thing} as if it might explode. On this ship, it might.",
+     "Out of the viewport the stars did not move. They had not moved for nine generations.",
+     "The ship’s mind said nothing. It had been saying nothing, very loudly, for a week."
+    ],
+    "talk": [
+     "“Are we there yet?” “We’ve been asking that for three hundred years.”",
+     "“I don’t trust the ship,” said {name}. “The ship doesn’t trust you either,” said {name2}.",
+     "“What’s on the other side of the hull?” “Nothing. That’s the problem.”"
+    ],
+    "closers": [
+     "Somewhere aft, an alarm began to sing.",
+     "And the ship went on, as it always had.",
+     "{name} switched off the light, and the dark came in."
+    ],
+    "head": [
+     "Log One",
+     "Chapter One",
+     "Generation Nine",
+     "Year 304"
+    ]
+   },
+   "poems": {
+    "kind": "Poems",
+    "titles": [
+     "Hull Songs",
+     "Poems for the Long Dark",
+     "The Garden Deck",
+     "Earthlight"
+    ],
+    "stanzas": [
+     "My grandmother remembered rain;\nshe said it fell from nowhere,\nand nobody thought to stop it,\nand nobody thought to care.",
+     "The hull is thin as a promise\nand the dark is thick as sleep;\nwe are three thousand candles\ncarried through the deep.",
+     "I grew a tomato on Deck Nine,\nthe only red for a hundred miles;\nthe captain came to see it,\nand for once the captain smiled."
+    ]
+   },
+   "song": {
+    "kind": "Song",
+    "choruses": [
+     "Station Lights|Oh, the station lights are burning\nand the cargo’s on its way,\nand I’ll be home by the next eclipse\nor the one after, anyway.",
+     "Ninth Generation Blues|I’ve got the ninth generation blues,\nnever seen a sky, never worn real shoes;\nmy great-great-grandma left the Earth behind,\nand she never once asked me if I’d mind."
+    ],
+    "verses": [
+     "My father fixed the scrubbers\nand my mother flew the shuttle,\nand I sang in the hydro bay\nwhere the echoes all go subtle.",
+     "There’s a girl on the outer ring\nwho says she’s seen a planet,\nand nobody believes her,\nbut nobody can ban it."
+    ],
+    "albumWord": "From the album",
+    "albums": [
+     "Hull Songs",
+     "Outer Ring",
+     "Earthlight",
+     "Dead Reckoning"
+    ]
+   }
+  }
+ }
+}

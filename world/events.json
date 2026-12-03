@@ -1,0 +1,3405 @@
+{
+ "note": "Emergent events in World: big things that happen to a world, each with a name, its facts and what came after. {slots} are filled by the app (events.js).",
+ "ui": {
+  "tag": "Emergent event",
+  "fall": "The end of the old world",
+  "globe": "Show on the globe →",
+  "where": "Show where it happened →"
+ },
+ "names": {
+  "star": {
+   "fantasy": [
+    "the Weeping Star",
+    "the Red Wanderer",
+    "the Ember Stone",
+    "Vael’s Tear",
+    "the Hammer of the Sky",
+    "the Grey Seed",
+    "the Lantern Star",
+    "the Coal Star",
+    "the Sorrow Stone",
+    "the Burning Wanderer",
+    "the Black Hail",
+    "the Star of Ending",
+    "the Iron Tear",
+    "the Thousand-Year Stone"
+   ],
+   "alien": [
+    "the Drifting Seed",
+    "the Cold Visitor",
+    "the Splinter",
+    "the Hungry Stone",
+    "the Ninth Shard",
+    "the Pale Spore",
+    "the Glass Wanderer"
+   ]
+  },
+  "starA": {
+   "fantasy": [
+    "Kesh",
+    "Vael",
+    "Orun",
+    "Ysra",
+    "Morn",
+    "Hael",
+    "Dravh",
+    "Selu",
+    "Tamar",
+    "Uthe"
+   ],
+   "alien": [
+    "Qe",
+    "Xo",
+    "Ith",
+    "Vrr",
+    "Zha",
+    "Ul"
+   ]
+  },
+  "starB": {
+   "fantasy": [
+    "-Tamar",
+    "-Vey",
+    "-Orun",
+    "’s Fall",
+    "-Ir",
+    "-Kesh",
+    "-Mor"
+   ],
+   "alien": [
+    "-Ith",
+    "-Qal",
+    "-9",
+    "-Shard",
+    "-Vrr"
+   ]
+  },
+  "rockModern": [
+   "Halvoren",
+   "Marisol",
+   "Ondrejka",
+   "Kestrel",
+   "Bellamira",
+   "Ostrova",
+   "Varga",
+   "Liesl",
+   "Tamsin",
+   "Wendeline",
+   "Aurelie",
+   "Brannagh",
+   "Okonkwo",
+   "Saskia"
+  ],
+  "crater": {
+   "fantasy": [
+    "The {rock} Crater",
+    "The Great Crater",
+    "The Scar of {rock}",
+    "The Starfall Bowl",
+    "The Burnt Bowl",
+    "The Sky’s Wound",
+    "The Hollow of {rock}"
+   ],
+   "modern": [
+    "The {rock} Crater",
+    "The {rock} Impact Basin",
+    "The Great Crater",
+    "Ground Zero Basin",
+    "The Scar"
+   ],
+   "alien": [
+    "The {rock} Pit",
+    "The Great Pit",
+    "The Glass Bowl",
+    "The Wound of {rock}",
+    "The Seed Crater"
+   ]
+  },
+  "toll": {
+   "fantasy": [
+    "The fields burned for a hundred miles",
+    "Every window in {realm} broke at once",
+    "The forests around it were flattened like grass",
+    "Ash fell on four realms for a season",
+    "The sky was red for a year"
+   ],
+   "modern": [
+    "A firestorm swept the surrounding countryside",
+    "Windows shattered three hundred kilometres away",
+    "Ash grounded every flight on the continent",
+    "Thousands were evacuated; hundreds died"
+   ],
+   "alien": [
+    "The spore-fields burned for a cycle",
+    "The hives went silent for a season",
+    "The sky turned the colour of rust for a year"
+   ]
+  },
+  "tollLost": {
+   "fantasy": [
+    "{lost} was flattened, and nobody there lived",
+    "{lost} burned to its foundations",
+    "{lost} was buried under the ejecta"
+   ],
+   "modern": [
+    "{lost} was destroyed; there were no survivors",
+    "{lost} was levelled by the blast wave",
+    "{lost} burned for a week"
+   ],
+   "alien": [
+    "{lost} was crushed under the ejecta",
+    "{lost} was glassed in an instant"
+   ]
+  },
+  "ashAbout": {
+   "fantasy": [
+    "flattened when the star came down; nothing grows here yet",
+    "burned to its stones by the falling star"
+   ],
+   "modern": [
+    "destroyed by the impact; the ruins are still radioactive with dust and fenced off",
+    "levelled by the blast; only the foundations are left"
+   ],
+   "alien": [
+    "crushed and glassed when the stone came down"
+   ]
+  },
+  "buriedAbout": {
+   "fantasy": [
+    "buried in ash; the tops of the towers still stick out of it",
+    "under the ash, its people caught where they stood"
+   ],
+   "modern": [
+    "buried under the ash fall; the church spire still shows above it",
+    "abandoned under metres of ash"
+   ],
+   "alien": [
+    "entombed in cooling rock"
+   ]
+  },
+  "volcano": {
+   "fantasy": [
+    "The Burning Mountain",
+    "Mount Cinder"
+   ],
+   "modern": [
+    "Mount Ashfall"
+   ],
+   "alien": [
+    "The Boiling Spire"
+   ]
+  },
+  "comet": {
+   "fantasy": [
+    "the Bearded Star",
+    "the Silver Wanderer",
+    "the Long-Tailed Stranger",
+    "the Harvest Comet",
+    "the Blue Messenger",
+    "the Hundred-Year Visitor",
+    "the Sword in the Sky",
+    "the Widow’s Star"
+   ],
+   "alien": [
+    "the Long Light",
+    "the Tail of the Mother",
+    "the Cold Messenger",
+    "the Seed-Bearer"
+   ]
+  },
+  "fireStart": {
+   "fantasy": [
+    "in a baker’s oven on Pudding Lane",
+    "in the candle-makers’ quarter",
+    "in a hay barn by the east gate",
+    "when a temple brazier tipped over",
+    "in the dyers’ yards",
+    "in a tannery by the river"
+   ],
+   "modern": [
+    "at a chemical plant by the docks",
+    "in a high-rise with faulty wiring",
+    "in a fireworks warehouse",
+    "at a refinery on the edge of the city",
+    "in an old textile mill"
+   ],
+   "alien": [
+    "in a spore-silo",
+    "when a heat-vent burst",
+    "in the egg-galleries"
+   ]
+  },
+  "swarm": {
+   "fantasy": [
+    "locusts",
+    "fire-ants",
+    "sky-moths"
+   ],
+   "modern": [
+    "locusts"
+   ],
+   "alien": [
+    "glass-beetles",
+    "the drifting jelly-swarms",
+    "seed-mites"
+   ]
+  },
+  "crop": {
+   "fantasy": [
+    "the wheat",
+    "the barley",
+    "the vines",
+    "the apple orchards",
+    "the rye"
+   ],
+   "alien": [
+    "the spore-gardens",
+    "the glow-moss",
+    "the nectar-vines"
+   ]
+  },
+  "curseSign": {
+   "fantasy": [
+    "every mirror in town cracks at midnight",
+    "nobody can say the town’s name aloud",
+    "no child born there cries",
+    "the wells taste of salt and tears",
+    "nobody there can sleep",
+    "every shadow points the same way"
+   ]
+  },
+  "curseWhy": {
+   "fantasy": [
+    "for burning her sister as a witch",
+    "because the town would not pay her for a cure",
+    "for a broken promise of marriage",
+    "for cutting down the old oak she lived beneath",
+    "over a debt the old lord never paid"
+   ]
+  },
+  "barrow": {
+   "fantasy": [
+    "The Old Barrow",
+    "The Kings’ Graves",
+    "The Field of Cairns",
+    "The Hollow Hill",
+    "The Quiet Yard",
+    "The Long Barrow"
+   ]
+  },
+  "barrowAbout": {
+   "fantasy": [
+    "An old burial ground that the farmers ploughed around for centuries.",
+    "A hill full of graves older than any realm.",
+    "Graves of a war nobody remembers."
+   ]
+  },
+  "rift": {
+   "fantasy": [
+    "The Burning Gate",
+    "The Weeping Rift",
+    "The Wound in the World",
+    "The Black Door",
+    "The Mage’s Mistake",
+    "The Open Door"
+   ]
+  },
+  "riftAbout": {
+   "fantasy": [
+    "A tear in the air that hums. The grass around it is black.",
+    "A ring of melted stone around a door to nowhere good.",
+    "The ruins of a mage’s tower, and a hole in the sky above it."
+   ]
+  },
+  "wildHow": {
+   "fantasy": [
+    "The Floating Ruins of {town}|torn out of the ground and left hanging in the sky|the town hangs in the air above a crater, and drifts a little with the wind",
+    "The Glass Town of {town}|turned to glass in a single breath, people and all|every house, cart and person is glass now; it rings in the wind",
+    "The Upside-Down Town of {town}|turned upside down, roofs in the earth and cellars to the sky|the town stands on its roofs; the cellars are open to the rain",
+    "The Sleeping Town of {town}|frozen in a single moment, everyone mid-step|nobody has moved in it since; they are still warm"
+   ]
+  },
+  "teaching": {
+   "fantasy": [
+    "that the gods are dead and must be woken",
+    "that the world ends in seven years",
+    "that kings are thieves",
+    "that the dead walk among us in disguise",
+    "that the stars are holes in a great cloak"
+   ],
+   "modern": [
+    "that money is a sin",
+    "that the end of the world is coming, on a date",
+    "that the government hides the truth about the stars",
+    "that the founder is the last prophet"
+   ],
+   "alien": [
+    "that the Mother Hive will return",
+    "that the stars are other hives, waiting",
+    "that silence is holy"
+   ]
+  },
+  "weapon": {
+   "fantasy": [
+    "a poisoned cup",
+    "a crossbow bolt from a tower window",
+    "a knife at a wedding feast",
+    "a poisoned glove",
+    "an adder in the royal bed"
+   ],
+   "modern": [
+    "a sniper’s bullet",
+    "a car bomb",
+    "poison",
+    "a gunman in the crowd"
+   ],
+   "alien": [
+    "a spore-dart",
+    "a sting during the moulting rite"
+   ]
+  },
+  "lostCity": {
+   "fantasy": [
+    "Ombra",
+    "Kesh",
+    "Tal Varesh",
+    "Ur-Ashan"
+   ],
+   "modern": [
+    "the Kethari"
+   ],
+   "alien": [
+    "the First Hive"
+   ]
+  },
+  "lostAbout": {
+   "fantasy": [
+    "Streets of white stone under a jungle of vines; the doors are too tall for people.",
+    "A city older than every realm, half sunk in the earth.",
+    "Towers with no stairs, and a library where the books are made of bronze."
+   ],
+   "modern": [
+    "A city older than any written record, under the jungle canopy.",
+    "Stepped pyramids and plazas, found by satellite before anyone set foot in it."
+   ],
+   "alien": [
+    "A hive older than any living one, its walls carved with stars.",
+    "Empty galleries that still glow faintly."
+   ]
+  },
+  "lostInside": {
+   "fantasy": [
+    "a throne of black glass",
+    "a map of the world as it was before the oceans",
+    "a sealed vault nobody can open",
+    "a thousand statues facing the door"
+   ],
+   "modern": [
+    "a tomb that had never been opened",
+    "carvings of a star that is not in the sky",
+    "a library of clay tablets"
+   ],
+   "alien": [
+    "a sleeping queen",
+    "a map of the stars as they were long ago"
+   ]
+  },
+  "firstWords": {
+   "modern": [
+    "We are sorry about the noise",
+    "Take us to whoever is in charge",
+    "Do not be afraid. We are lost",
+    "We have been listening for a long time"
+   ]
+  },
+  "plant": {
+   "modern": [
+    "The {town} Power Station",
+    "The {town} Nuclear Plant",
+    "{town} Reactor Two"
+   ]
+  },
+  "zoneAbout": {
+   "modern": [
+    "An exclusion zone now: fences, warning signs, and wild horses in the empty streets.",
+    "Nobody lives within the fence. The trees have grown through the car park."
+   ]
+  },
+  "hackers": {
+   "modern": [
+    "a group calling itself Nightjar",
+    "hackers working for a foreign government",
+    "a teenager in a bedroom",
+    "a group nobody had heard of"
+   ]
+  },
+  "hive": {
+   "alien": [
+    "The Waking Mound",
+    "The Black Hive",
+    "The Swarm-Pit",
+    "The Singing Mound"
+   ]
+  },
+  "hiveAbout": {
+   "alien": [
+    "A mound the size of a hill that hums all night.",
+    "A hive that slept for ten thousand cycles and is awake now."
+   ]
+  }
+ },
+ "kinds": {
+  "impact": {
+   "w": 1.1,
+   "fantasy": {
+    "title": [
+     "The Fall",
+     "The Starfall",
+     "The Night of Falling Fire",
+     "The Day the Sky Broke",
+     "The Coming of {rock}",
+     "The Hammerfall"
+    ],
+    "line": [
+     "{rock} fell out of the sky and struck {where}, in {realm}.",
+     "A star came down on {where}, in {realm}: {rock}, the sages called it, and the night turned to day.",
+     "{rock} struck {where} in {realm}, and the ground shook as far as the sea."
+    ],
+    "facts": [
+     [
+      "Impact",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Speed",
+      [
+       "{mps} miles a second, by the astronomers’ reckoning",
+       "faster than sound; {mps} miles a second, the sages said"
+      ]
+     ],
+     [
+      "Size",
+      [
+       "about {sizeFt} feet across, they say"
+      ]
+     ],
+     [
+      "Crater",
+      [
+       "{crater}, {widthMi} miles across"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "{toll}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The Ashen Winter: the sun was dim for three summers, and the harvests failed across {realm}.",
+       "Ash fell for two years after; the poor ate bark and the rich ate the poor’s share."
+      ],
+      "p": 0.7
+     },
+     {
+      "text": [
+       "Smiths found star-iron in the crater, and {realm} went to war with {other} over who owned it.",
+       "Star-iron from {crater} was worth more than gold, and {realm} and {other} came to blows over it."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over the star-iron of {crater}"
+      ]
+     },
+     {
+      "text": [
+       "Pilgrims began to walk to {crater}; a cult, {cult}, built its hall on the rim.",
+       "{cult} began to worship the fallen star, and made the crater their holy ground."
+      ],
+      "p": 0.5,
+      "do": "cult"
+     },
+     {
+      "text": [
+       "Refugees from {realm} crossed into {other}, and the border was closed against them.",
+       "Hungry and homeless, the people of the burned lands went looking for new ones."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Strike",
+     "The Impact",
+     "The Day of the Rock",
+     "Impact Day",
+     "The {rock} Event"
+    ],
+    "line": [
+     "{rock} struck {where}, in {realm}. It was spotted eleven days before it hit.",
+     "{rock} came down on {where}, in {realm}; nobody had seen it coming."
+    ],
+    "facts": [
+     [
+      "Impact",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Speed",
+      [
+       "{kms} km per second ({kmh} km/h)",
+       "{kms} km/s"
+      ]
+     ],
+     [
+      "Size",
+      [
+       "about {size} metres across"
+      ]
+     ],
+     [
+      "Crater",
+      [
+       "{crater}, {width} km wide"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "{toll}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Global temperatures fell by two degrees for three years; food prices doubled.",
+       "An impact winter: two years without a proper summer across the north."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} accused {other} of hiding its early warning data, and the two broke off relations.",
+       "Investigators found {other}’s observatories had seen it first and said nothing; {realm} recalled its ambassador."
+      ],
+      "p": 0.5
+     },
+     {
+      "text": [
+       "The crater became a national park, and a strange new religion, {cult}, set up camp on its rim.",
+       "{cult} began holding vigils on the crater rim."
+      ],
+      "p": 0.4,
+      "do": "cult"
+     },
+     {
+      "text": [
+       "The nations of the world agreed to build a planetary defence network.",
+       "A memorial was built where {town} once stood."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Falling",
+     "The Seedfall",
+     "The Burning Cycle",
+     "The Coming of {rock}"
+    ],
+    "line": [
+     "{rock} fell on {where}, in {realm}, and the hives screamed for a cycle.",
+     "{rock} struck {where} in {realm}; the ground rang like a bell."
+    ],
+    "facts": [
+     [
+      "Impact",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Speed",
+      [
+       "{kms} km a second"
+      ]
+     ],
+     [
+      "Size",
+      [
+       "about {size} metres across"
+      ]
+     ],
+     [
+      "Crater",
+      [
+       "{crater}, {width} km across"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "{toll}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Strange spores grew in the crater; {realm} sealed it off.",
+       "Things began to grow in the crater that had never grown on this world."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} and {other} fought over the crater and what grew in it.",
+       "The hives of {other} wanted what had fallen, and came for it."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over what fell into {crater}"
+      ]
+     }
+    ]
+   }
+  },
+  "seastrike": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Great Wave",
+     "The Drowning",
+     "The Sea’s Fist",
+     "The Day the Sea Stood Up"
+    ],
+    "line": [
+     "{rock} fell into {sea}, and a wall of water struck the coasts of {realm}.",
+     "A star fell into {sea}; the sea drew back for a mile, then came back as a mountain."
+    ],
+    "facts": [
+     [
+      "Impact",
+      [
+       "{sea}, off the coast of {realm}"
+      ]
+     ],
+     [
+      "Speed",
+      [
+       "{mps} miles a second, by the astronomers’ reckoning"
+      ]
+     ],
+     [
+      "Wave",
+      [
+       "{waveFt} feet high when it reached land"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "The harbour of {town} was swept away",
+       "{n} coasts were drowned"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Fishermen said the fish of {sea} never came back.",
+       "The coast of {realm} was moved inland by a mile, and the old harbours were left under the water."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} rebuilt its ports on stilts, and has done so ever since."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Wave",
+     "The Sorrel Sea Event",
+     "The Ocean Strike",
+     "The Tsunami"
+    ],
+    "line": [
+     "{rock} struck {sea} off the coast of {realm}; a tsunami reached {n} coasts within hours.",
+     "{rock} came down in {sea}. The warning gave {realm} forty minutes."
+    ],
+    "facts": [
+     [
+      "Impact",
+      [
+       "{sea}, off {realm}"
+      ]
+     ],
+     [
+      "Speed",
+      [
+       "{kms} km/s"
+      ]
+     ],
+     [
+      "Size",
+      [
+       "about {size} metres across"
+      ]
+     ],
+     [
+      "Wave",
+      [
+       "{wave} metres high at landfall"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "The port of {town} was destroyed",
+       "Coastal towns on {n} coasts were flooded"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{realm} built a sea wall the length of its coast.",
+       "Insurers stopped covering homes within a kilometre of the sea."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "comet": {
+   "w": 0.7,
+   "fantasy": {
+    "title": [
+     "The Year of {comet}",
+     "The Bearded Star",
+     "The Omen",
+     "The Sword in the Sky"
+    ],
+    "line": [
+     "{comet} hung over {realm} for {days} nights, and every priest had a different reason why.",
+     "{comet} blazed in the sky for {days} nights; in {realm} they called it an omen."
+    ],
+    "facts": [
+     [
+      "Seen from",
+      [
+       "every realm, but brightest over {realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} nights"
+      ]
+     ],
+     [
+      "Returns",
+      [
+       "every {every} years, the astronomers say"
+      ]
+     ],
+     [
+      "Taken as",
+      [
+       "an omen of war",
+       "a sign that the old gods were angry",
+       "a promise of a good harvest",
+       "a warning to {ruler}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Taking it for a sign, {realm} went to war with {other}.",
+       "The priests said the star demanded war, and {realm} marched on {other}."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "because a comet was taken for a sign"
+      ]
+     },
+     {
+      "text": [
+       "A prophet in {realm} said the star had spoken to them, and gathered a thousand followers.",
+       "Children born under {comet} were said to be lucky, and some still are."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Great Comet",
+     "The Year of {comet}",
+     "Comet Summer"
+    ],
+    "line": [
+     "{comet} became visible in daylight; for {days} days it was all anyone talked about.",
+     "{comet} passed close enough to see at noon. Some people in {realm} stockpiled food."
+    ],
+    "facts": [
+     [
+      "Seen from",
+      [
+       "everywhere, brightest over {realm}"
+      ]
+     ],
+     [
+      "Visible for",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Returns",
+      [
+       "every {every} years"
+      ]
+     ],
+     [
+      "Taken as",
+      [
+       "a beautiful once-in-a-lifetime sight",
+       "the end of the world, by some",
+       "a reason to sell telescopes"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "A doomsday group in {realm} said the comet was coming to collect them.",
+       "Tour companies sold comet holidays for years afterwards."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Long Light",
+     "The Passing of {comet}"
+    ],
+    "line": [
+     "{comet} crossed the sky for {days} cycles; the hives of {realm} sang to it.",
+     "{comet} hung in the sky, and the hives of {realm} stopped laying until it was gone."
+    ],
+    "facts": [
+     [
+      "Seen from",
+      [
+       "every hive, brightest over {realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} cycles"
+      ]
+     ],
+     [
+      "Taken as",
+      [
+       "the return of the Mother",
+       "a sign to swarm",
+       "a sign of hunger to come"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} swarmed against {other}, following the light.",
+       "Taking the light for a command, {realm} went to war with {other}."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "because the Long Light told them to"
+      ]
+     }
+    ]
+   }
+  },
+  "longnight": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Long Night",
+     "The Black Sun",
+     "The Days Without Dawn",
+     "The Dark"
+    ],
+    "line": [
+     "The sun went black over {realm} and stayed black for {days} days.",
+     "For {days} days there was no dawn over {realm}; the moon hung where the sun should be."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{realm} and the lands around it"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Blamed on",
+      [
+       "the necromancers",
+       "an angry god",
+       "a curse on {ruler}",
+       "nobody knows"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "In the dark the dead rose from the old graves of {realm}, and walked until the sun came back.",
+       "Things came out in the dark that had not been seen in a thousand years."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} blamed the mages of {other}, and went to war with them.",
+       "Someone had to be blamed; {realm} blamed {other}."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "blaming them for the Long Night"
+      ]
+     },
+     {
+      "text": [
+       "When the sun came back, {title} {ruler} gave thanks with a feast that lasted as long as the dark had."
+      ],
+      "p": 0.5
+     }
+    ]
+   }
+  },
+  "solar": {
+   "w": 0.6,
+   "past": false,
+   "modern": {
+    "title": [
+     "The Blackout",
+     "The Dark Week",
+     "The Great Flare",
+     "The Silent Days"
+    ],
+    "line": [
+     "A solar storm knocked out the power grid across {realm} for {days} days.",
+     "A great flare from the sun burned out {n} satellites and blacked out {realm}."
+    ],
+    "facts": [
+     [
+      "Cause",
+      [
+       "a solar storm"
+      ]
+     ],
+     [
+      "Dark for",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Satellites lost",
+      [
+       "{n}"
+      ]
+     ],
+     [
+      "Worst hit",
+      [
+       "{realm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{realm} buried its power lines and built new transformers that could take the next one.",
+       "Phone signal did not come back for a month in parts of {realm}."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The White Burn",
+     "The Burning Days"
+    ],
+    "line": [
+     "The sun flared white, and {realm}’s sky-gardens burned for {days} cycles.",
+     "A flare from the sun killed the surface-hives of {realm}."
+    ],
+    "facts": [
+     [
+      "Cause",
+      [
+       "a flare from the sun"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} cycles"
+      ]
+     ],
+     [
+      "Worst hit",
+      [
+       "{realm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} dug deeper, and do not come up by day any more."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "eruption": {
+   "w": 0.9,
+   "fantasy": {
+    "title": [
+     "The Burning of {volcano}",
+     "The Ashfall",
+     "The Waking of {volcano}",
+     "The Year of Ash"
+    ],
+    "line": [
+     "{volcano} woke in {where}, in {realm}, after a thousand quiet years.",
+     "{volcano} erupted in {where}, in {realm}; the sky was black at noon for {days} days."
+    ],
+    "facts": [
+     [
+      "Volcano",
+      [
+       "{volcano}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Buried",
+      [
+       "{buried}"
+      ]
+     ],
+     [
+      "Ash fell",
+      [
+       "for {days} days",
+       "on {n} realms"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The ash made the fields of {realm} the richest anyone had seen, once it cooled.",
+       "Farmers moved back to the slopes within a generation; the soil was too good to leave."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "Looters dug into the buried town for its treasures.",
+       "Nobody went back to dig out {buried}; it is still there under the ash."
+      ],
+      "p": 0.5,
+      "need": "buried"
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Eruption",
+     "The {volcano} Eruption",
+     "The Ash Cloud"
+    ],
+    "line": [
+     "{volcano} erupted in {where}, in {realm}, grounding flights for {days} days.",
+     "{volcano} erupted without warning; the ash cloud spread across {n} countries."
+    ],
+    "facts": [
+     [
+      "Volcano",
+      [
+       "{volcano}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Buried",
+      [
+       "{buried}"
+      ]
+     ],
+     [
+      "Ash",
+      [
+       "flights grounded for {days} days"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The town of {buried} was never rebuilt; it became a tourist site.",
+       "The evacuated town was left as it was, ash and all."
+      ],
+      "p": 0.5,
+      "need": "buried"
+     },
+     {
+      "text": [
+       "{realm} built a new volcano observatory on the crater rim."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Boiling",
+     "The Waking of {volcano}"
+    ],
+    "line": [
+     "{volcano} burst in {where}, in {realm}, and the rock ran like water.",
+     "{volcano} woke; the hives of {realm} fled the heat."
+    ],
+    "facts": [
+     [
+      "Volcano",
+      [
+       "{volcano}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "Buried",
+      [
+       "{buried}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "New things began to grow in the warm ash."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "quake": {
+   "w": 0.9,
+   "fantasy": {
+    "title": [
+     "The Great Shaking",
+     "The Shaking of {town}",
+     "The Day the Ground Moved",
+     "The Breaking"
+    ],
+    "line": [
+     "The ground shook under {town}, in {realm}, and half its towers fell.",
+     "An earthquake struck {town}, in {realm}; it was felt as far as {other}."
+    ],
+    "facts": [
+     [
+      "Struck",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Felt",
+      [
+       "as far as {other}",
+       "across three realms"
+      ]
+     ],
+     [
+      "Lost",
+      [
+       "half the town walls",
+       "the great temple",
+       "the old bridge and the bell tower"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{title} {ruler} was blamed for angering the gods, and stepped down; {new} took the throne.",
+       "The priests said the shaking was a judgement on {ruler}. {new} rules now."
+      ],
+      "p": 0.4,
+      "do": "heir"
+     },
+     {
+      "text": [
+       "{town} was rebuilt in stone, with walls that bend.",
+       "A new spring burst out of the cracked ground in {town}, and people said it healed."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Great Earthquake",
+     "The {town} Earthquake",
+     "The Quake"
+    ],
+    "line": [
+     "A magnitude {mag} earthquake struck {town}, in {realm}.",
+     "The ground shook for ninety seconds under {town}, in {realm}: magnitude {mag}."
+    ],
+    "facts": [
+     [
+      "Struck",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Magnitude",
+      [
+       "{mag}"
+      ]
+     ],
+     [
+      "Toll",
+      [
+       "{dead} dead",
+       "{dead} dead, many more homeless"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "New building laws came in across {realm}.",
+       "Aid poured in from {other}, and old rivals made friends."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "The government’s slow response brought down {ruler}; {new} took over.",
+       "Protests over the rescue toppled {ruler}. {new} leads {realm} now."
+      ],
+      "p": 0.4,
+      "do": "heir"
+     }
+    ]
+   }
+  },
+  "fire": {
+   "w": 0.7,
+   "fantasy": {
+    "title": [
+     "The Great Fire of {city}",
+     "The Burning",
+     "The Red Week"
+    ],
+    "line": [
+     "A fire started {start}, and burned {part} of {city} to the ground.",
+     "The Great Fire of {city} started {start} and burned for {days} days."
+    ],
+    "facts": [
+     [
+      "Started",
+      [
+       "{start}"
+      ]
+     ],
+     [
+      "Burned for",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Lost",
+      [
+       "{part} of the city",
+       "{part} of the city, and the old cathedral"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{city} was rebuilt in stone, with wide streets fire cannot cross.",
+       "The rebuilt {city} was grander than the old one."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "Rumour said spies from {other} had started it; {realm} went to war.",
+       "Someone said the fire was set by agents of {other}, and {realm} believed it."
+      ],
+      "p": 0.4,
+      "do": "war",
+      "why": [
+       "blaming them for the Great Fire of {city}"
+      ]
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Great Fire of {city}",
+     "The {city} Fire"
+    ],
+    "line": [
+     "A fire started {start} and spread through {part} of {city}.",
+     "The {city} fire started {start} and burned for {days} days."
+    ],
+    "facts": [
+     [
+      "Started",
+      [
+       "{start}"
+      ]
+     ],
+     [
+      "Burned for",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Lost",
+      [
+       "{part} of the old city"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "An inquiry blamed cuts to the fire service, and the minister resigned.",
+       "{city} rebuilt the burned districts as parks."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Burning of {city}"
+    ],
+    "line": [
+     "A fire started {start}, and {part} of {city} burned.",
+     "Fire spread through {city}; it started {start}."
+    ],
+    "facts": [
+     [
+      "Started",
+      [
+       "{start}"
+      ]
+     ],
+     [
+      "Lost",
+      [
+       "{part} of the hive"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hive of {city} grew back in a single cycle, larger."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "drought": {
+   "w": 0.6,
+   "fantasy": {
+    "title": [
+     "The Dry Years",
+     "The Great Drought",
+     "The Year of the Locust",
+     "The Swarm"
+    ],
+    "line": [
+     "No rain fell in {realm} for {years} years, and then came the {swarm}.",
+     "The rivers of {realm} ran dry for {years} years; the {swarm} ate what was left."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{years} years"
+      ]
+     ],
+     [
+      "Then came",
+      [
+       "{swarm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hungry of {realm} crossed into {other} looking for food, and there was war over it.",
+       "{realm} raided {other}’s granaries, and the raids became a war."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over food, in the dry years"
+      ]
+     },
+     {
+      "text": [
+       "When the rain came back, {realm} held a festival that is still kept every year."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Dry Cycles",
+     "The Swarm"
+    ],
+    "line": [
+     "The rains failed over {realm} for {years} cycles; then came {swarm}.",
+     "{swarm} rose over {realm} and ate the gardens bare."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{years} cycles"
+      ]
+     ],
+     [
+      "Then came",
+      [
+       "{swarm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hungry hives of {realm} swarmed into {other}.",
+       "{realm} took {other}’s gardens by force."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over food, in the dry cycles"
+      ]
+     }
+    ]
+   }
+  },
+  "blight": {
+   "w": 0.6,
+   "fantasy": {
+    "title": [
+     "{blight}",
+     "The Rotting",
+     "The Black Harvest"
+    ],
+    "line": [
+     "{blight} struck {crop} of {realm}; it began in the fields outside {town}.",
+     "{crop} of {realm} turned black on the stalk: {blight}."
+    ],
+    "facts": [
+     [
+      "Struck",
+      [
+       "{crop}"
+      ]
+     ],
+     [
+      "Began",
+      [
+       "in the fields outside {town}"
+      ]
+     ],
+     [
+      "Spread to",
+      [
+       "{other}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Bread cost a day’s wage in {realm} for three years.",
+       "Farmers burned every field in {realm} and started again."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} blamed a witch in {town}, and burned her.",
+       "They blamed the elves, and an old friendship ended."
+      ],
+      "p": 0.4
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "{blight}",
+     "The Grey Bloom"
+    ],
+    "line": [
+     "{blight} ate {crop} of {realm}.",
+     "{crop} of {realm} turned grey and dry: {blight}."
+    ],
+    "facts": [
+     [
+      "Struck",
+      [
+       "{crop}"
+      ]
+     ],
+     [
+      "Spread to",
+      [
+       "{other}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} went hungry for a cycle."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "curse": {
+   "w": 0.7,
+   "fantasy": {
+    "title": [
+     "{curse}",
+     "The Cursing of {town}"
+    ],
+    "line": [
+     "{witch} laid {curse} on {town}, in {realm}, {why}.",
+     "{town} was cursed: {curse}, laid by {witch}, {why}."
+    ],
+    "facts": [
+     [
+      "Laid by",
+      [
+       "{witch}"
+      ]
+     ],
+     [
+      "On",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Why",
+      [
+       "{why}"
+      ]
+     ],
+     [
+      "The sign",
+      [
+       "{sign}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "A young hero, {hero}, broke the curse, and nobody in {town} has said a bad word about witches since.",
+       "{hero} found {witch} and talked her into lifting it."
+      ],
+      "p": 0.5
+     },
+     {
+      "text": [
+       "{title} {ruler} offered a fortune to anyone who could lift it. Nobody has."
+      ],
+      "p": 0.5
+     },
+     {
+      "text": [
+       "Half of {town} moved away; the other half got used to it."
+      ],
+      "p": 0.5
+     }
+    ]
+   }
+  },
+  "undead": {
+   "w": 0.8,
+   "fantasy": {
+    "title": [
+     "The Rising",
+     "The Rising at {site}",
+     "The Night the Dead Walked",
+     "The Grey March"
+    ],
+    "line": [
+     "The necromancer {necro} raised the dead at {site}, in {realm}: {host}, {n} of them.",
+     "{host} rose from {site}, in {realm}, at the call of {necro}."
+    ],
+    "facts": [
+     [
+      "Raised by",
+      [
+       "{necro}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{site}, in {realm}"
+      ]
+     ],
+     [
+      "The dead",
+      [
+       "{host}, about {n} of them"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The knights of {realm} marched on {site} and burned the dead; {necro} escaped.",
+       "Priests and soldiers cleansed {site}; {necro} was never found."
+      ],
+      "p": 0.5,
+      "do": "clear"
+     },
+     {
+      "text": [
+       "The dead of {site} came down on {town} in the night, and the town held, barely.",
+       "{host} raided the farms around {town} every winter."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} blamed the necromancers of {other}, and war followed.",
+       "{necro} turned out to have been trained in {other}, and {realm} went to war over it."
+      ],
+      "p": 0.4,
+      "do": "war",
+      "why": [
+       "because the necromancer {necro} was theirs"
+      ]
+     }
+    ]
+   }
+  },
+  "rift": {
+   "w": 0.7,
+   "fantasy": {
+    "title": [
+     "The Opening",
+     "The Opening of {rift}",
+     "The Demon Year",
+     "The Mage’s Folly"
+    ],
+    "line": [
+     "The mage {mage} opened a door to somewhere else in {where}, in {realm}, and {demon} came through.",
+     "A rift opened in {where}, {realm}: {rift}. {demon} came through it, and stayed."
+    ],
+    "facts": [
+     [
+      "Opened by",
+      [
+       "the mage {mage}",
+       "{mage}, trying to summon something smaller"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "What came through",
+      [
+       "{demon}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The mages of {realm} sealed the rift with seven years of work; {demon} was trapped on this side.",
+       "Nobody could close the rift, so {realm} built a wall around it."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{demon} burned {town}, and the people fled.",
+       "{demon} demanded tribute from {town}, and got it."
+      ],
+      "p": 0.5
+     },
+     {
+      "text": [
+       "{mage} was put on trial and hanged; it did not close the rift."
+      ],
+      "p": 0.4
+     }
+    ]
+   }
+  },
+  "wildmagic": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Sundering",
+     "The Wild Hour",
+     "The Strange Day"
+    ],
+    "line": [
+     "A surge of wild magic swept over {town}, in {realm}; it was {what}.",
+     "Nobody knows what set it off, but {town} was {what}."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "What happened",
+      [
+       "it was {what}"
+      ]
+     ],
+     [
+      "It is now",
+      [
+       "{ruin}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Mages from every realm came to study {ruin}; none of them could explain it.",
+       "Pilgrims visit {ruin} now, and leave flowers."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "The College of Mages in {realm} was closed by royal order."
+      ],
+      "p": 0.4
+     }
+    ]
+   }
+  },
+  "fey": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Taking of {village}",
+     "The Fair Folk’s Bargain",
+     "The Vanishing"
+    ],
+    "line": [
+     "The village of {village}, in {realm}, vanished overnight; the fair folk had taken it.",
+     "One midsummer’s eve, {village} was simply gone: houses, people, dogs and all."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{village}, in {realm}"
+      ]
+     ],
+     [
+      "Taken by",
+      [
+       "the fair folk",
+       "the Court Under the Hill"
+      ]
+     ],
+     [
+      "Why",
+      [
+       "a bargain someone broke",
+       "nobody knows",
+       "a song the fair folk liked too much"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{village} came back {years} years later, on the same night; nobody there had aged a day.",
+       "{years} years on, {village} was back, with its people, who said they had been gone an afternoon."
+      ],
+      "p": 0.7,
+      "do": "return"
+     }
+    ]
+   }
+  },
+  "slaying": {
+   "w": 0.8,
+   "fantasy": {
+    "title": [
+     "The Slaying of {creature}",
+     "The Last Fight at {site}",
+     "{hero}’s Great Deed"
+    ],
+    "line": [
+     "{hero} of {realm} went into {site} alone and killed {creature}.",
+     "{creature} is dead: {hero} of {realm} killed it at {site}."
+    ],
+    "facts": [
+     [
+      "Slain",
+      [
+       "{creature}"
+      ]
+     ],
+     [
+      "By",
+      [
+       "{hero} of {realm}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{site}"
+      ]
+     ],
+     [
+      "The hoard",
+      [
+       "carried out in forty carts",
+       "never found",
+       "shared out among the poor of {realm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The people loved {hero} so much they made them ruler of {realm}.",
+       "{hero} was crowned in {capital}."
+      ],
+      "p": 0.4,
+      "do": "crown"
+     },
+     {
+      "text": [
+       "{realm} and {other} went to war over the hoard.",
+       "{other} said half the hoard was theirs, and sent an army to collect it."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over the hoard of {creature}"
+      ]
+     },
+     {
+      "text": [
+       "Songs about {hero} are sung in every tavern in {realm}.",
+       "{hero} retired to a farm and refused to talk about it."
+      ],
+      "p": 0.7
+     }
+    ]
+   }
+  },
+  "kraken": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Drowning of the Fleet",
+     "The Battle of {sea}",
+     "The Black Tide"
+    ],
+    "line": [
+     "{monster} rose out of {sea} and dragged down {n} ships of the {realm} fleet.",
+     "The fleet of {realm} met {monster} in {sea}; {n} ships never came home."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{sea}"
+      ]
+     ],
+     [
+      "Ships lost",
+      [
+       "{n}"
+      ]
+     ],
+     [
+      "Admiral",
+      [
+       "{admiral}, who did not come back",
+       "{admiral}, the only one who swam home"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Nobody from {realm} sails across {sea} any more; they go the long way round.",
+       "{realm} pays the sea a tribute of salt and wine every spring."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "prophet": {
+   "w": 0.7,
+   "fantasy": {
+    "title": [
+     "The Coming of the Prophet",
+     "The Preaching of {prophet}",
+     "The Awakening"
+    ],
+    "line": [
+     "A prophet, {prophet}, began to preach in {town}, in {realm}, teaching {teach}.",
+     "{prophet} came out of the desert into {town} and said {teach}; thousands listened."
+    ],
+    "facts": [
+     [
+      "Prophet",
+      [
+       "{prophet}"
+      ]
+     ],
+     [
+      "Began in",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Taught",
+      [
+       "{teach}"
+      ]
+     ],
+     [
+      "Faith",
+      [
+       "{faith}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{faith} spread to {other}, and became its faith.",
+       "The followers of {prophet} carried {faith} into {other}."
+      ],
+      "p": 0.6,
+      "do": "faith"
+     },
+     {
+      "text": [
+       "{title} {ruler} had {prophet} arrested, which only made more people listen.",
+       "{prophet} was put to death in {capital}, and became a martyr."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Movement",
+     "The Rise of {faith}"
+    ],
+    "line": [
+     "A preacher, {prophet}, founded {faith} in {town}, in {realm}, teaching {teach}.",
+     "{faith} began with a podcast by {prophet} in {town}, teaching {teach}."
+    ],
+    "facts": [
+     [
+      "Founder",
+      [
+       "{prophet}"
+      ]
+     ],
+     [
+      "Began in",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Teaches",
+      [
+       "{teach}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{faith} spread to {other}; it has millions of followers now.",
+       "{faith} opened centres in {other}."
+      ],
+      "p": 0.6,
+      "do": "faith"
+     },
+     {
+      "text": [
+       "{prophet} was arrested for fraud; the followers did not leave."
+      ],
+      "p": 0.4
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Silent Song",
+     "The Coming of {prophet}"
+    ],
+    "line": [
+     "{prophet} began to sing a new song in {town}, in {realm}, teaching {teach}.",
+     "A singer, {prophet}, taught {teach}; the hives of {realm} listened."
+    ],
+    "facts": [
+     [
+      "Singer",
+      [
+       "{prophet}"
+      ]
+     ],
+     [
+      "Began in",
+      [
+       "{town}, in {realm}"
+      ]
+     ],
+     [
+      "Taught",
+      [
+       "{teach}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The song spread to {other}.",
+       "{faith} spread to the hives of {other}."
+      ],
+      "p": 0.6,
+      "do": "faith"
+     }
+    ]
+   }
+  },
+  "assassination": {
+   "w": 0.8,
+   "fantasy": {
+    "title": [
+     "The Murder of {old}",
+     "The Red Wedding of {city}",
+     "The Assassination"
+    ],
+    "line": [
+     "{title} {old} of {realm} was murdered with {weapon}; {new} took the throne.",
+     "{old}, {title} of {realm}, died by {weapon} in {city}. {new} rules now."
+    ],
+    "facts": [
+     [
+      "Killed",
+      [
+       "{title} {old}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{city}"
+      ]
+     ],
+     [
+      "How",
+      [
+       "{weapon}"
+      ]
+     ],
+     [
+      "By",
+      [
+       "{killer}",
+       "{killer}, it was said",
+       "nobody was ever caught"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The killers were traced to {other}, and {realm} declared war.",
+       "{new} swore revenge on {other}, and kept the oath."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "for the murder of {old}"
+      ]
+     },
+     {
+      "text": [
+       "{new} had the whole court questioned; nobody was ever charged."
+      ],
+      "p": 0.5
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Assassination of {old}",
+     "The Shooting"
+    ],
+    "line": [
+     "{title} {old} of {realm} was killed by {weapon} in {city}; {new} was sworn in that night.",
+     "{old}, {title} of {realm}, was assassinated with {weapon}."
+    ],
+    "facts": [
+     [
+      "Killed",
+      [
+       "{title} {old}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{city}"
+      ]
+     ],
+     [
+      "How",
+      [
+       "{weapon}"
+      ]
+     ],
+     [
+      "Blamed on",
+      [
+       "{killer}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Intelligence pointed to {other}; {realm} declared war.",
+       "{realm} said {other} had ordered the killing, and the two went to war."
+      ],
+      "p": 0.4,
+      "do": "war",
+      "why": [
+       "over the assassination of {old}"
+      ]
+     },
+     {
+      "text": [
+       "Conspiracy theories about the killing still sell books."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Stinging of {old}"
+    ],
+    "line": [
+     "{old}, {title} of {realm}, was killed by {weapon}; {new} rules the hive now.",
+     "{title} {old} died by {weapon}. {new} took the throne-chamber."
+    ],
+    "facts": [
+     [
+      "Killed",
+      [
+       "{title} {old}"
+      ]
+     ],
+     [
+      "How",
+      [
+       "{weapon}"
+      ]
+     ],
+     [
+      "By",
+      [
+       "{killer}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{realm} swarmed {other}, blaming them.",
+       "{new} blamed {other}, and the hives went to war."
+      ],
+      "p": 0.5,
+      "do": "war",
+      "why": [
+       "over the death of {old}"
+      ]
+     }
+    ]
+   }
+  },
+  "coup": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Coup",
+     "The Night of Knives",
+     "The Usurping"
+    ],
+    "line": [
+     "General {general} seized {city} in {days} days and threw {old} into a tower; {general} rules {realm} now.",
+     "{old} was overthrown by their own general, {general}, who rules {realm} now."
+    ],
+    "facts": [
+     [
+      "Overthrown",
+      [
+       "{title} {old}"
+      ]
+     ],
+     [
+      "Seized by",
+      [
+       "General {general}"
+      ]
+     ],
+     [
+      "Took",
+      [
+       "{days} days"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{old} escaped the tower and fled abroad, and still writes letters to the old loyalists.",
+       "{old} was never seen again."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Coup",
+     "The Revolution",
+     "The Tanks in {city}"
+    ],
+    "line": [
+     "The army took power in {realm}; General {general} replaced {old}.",
+     "Tanks rolled into {city}, and General {general} took over {realm} from {old}."
+    ],
+    "facts": [
+     [
+      "Overthrown",
+      [
+       "{title} {old}"
+      ]
+     ],
+     [
+      "Seized by",
+      [
+       "General {general}"
+      ]
+     ],
+     [
+      "Took",
+      [
+       "{days} days"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Sanctions followed from abroad; {general} did not seem to care.",
+       "Elections were promised and have been postponed every year since."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "civilwar": {
+   "w": 0.5,
+   "fantasy": {
+    "title": [
+     "The Civil War",
+     "The War of the Two Crowns",
+     "The Rising of {side}"
+    ],
+    "line": [
+     "{side} rose against {ruler} in {town}, and {realm} split in two.",
+     "{realm} fell into civil war: {side} against the crown."
+    ],
+    "facts": [
+     [
+      "Rebels",
+      [
+       "{side}"
+      ]
+     ],
+     [
+      "Against",
+      [
+       "{ruler}"
+      ]
+     ],
+     [
+      "Began in",
+      [
+       "{town}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "After {years} years, the crown won; {side} were hanged at the gates of {capital}.",
+       "The rebels were beaten after {years} years, and their leaders scattered."
+      ],
+      "p": 0.5
+     },
+     {
+      "text": [
+       "The rebels won after {years} years; {ruler} fled and {new} took the throne.",
+       "{side} took {capital} after {years} years, and put {new} on the throne."
+      ],
+      "p": 0.5,
+      "do": "heir"
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Civil War",
+     "The Troubles"
+    ],
+    "line": [
+     "{side} took up arms against the government of {realm} in {town}.",
+     "Fighting broke out in {town}: {side} against {ruler}."
+    ],
+    "facts": [
+     [
+      "Rebels",
+      [
+       "{side}"
+      ]
+     ],
+     [
+      "Against",
+      [
+       "{ruler}"
+      ]
+     ],
+     [
+      "Began in",
+      [
+       "{town}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "A peace deal ended it after {years} years.",
+       "{side} laid down their arms after {years} years, and some of them went into politics."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{side} won after {years} years, and {new} leads {realm} now."
+      ],
+      "p": 0.4,
+      "do": "heir"
+     }
+    ]
+   }
+  },
+  "lostcity": {
+   "w": 0.6,
+   "fantasy": {
+    "title": [
+     "The Finding of {lost}",
+     "The Lost City"
+    ],
+    "line": [
+     "{finder} of {realm} found {lost} in {where}, forgotten for a thousand years.",
+     "{lost} was found in {where} by {finder} of {realm}."
+    ],
+    "facts": [
+     [
+      "Found by",
+      [
+       "{finder}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}"
+      ]
+     ],
+     [
+      "Inside",
+      [
+       "{inside}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{realm} and {other} went to war over who owned it.",
+       "{other} said the lost city was on their side of the border."
+      ],
+      "p": 0.4,
+      "do": "war",
+      "why": [
+       "over {lost}"
+      ]
+     },
+     {
+      "text": [
+       "Treasure hunters came from every realm; most of them did not come back.",
+       "Something woke when they opened the deepest door."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Discovery of {lost}",
+     "The Lost City"
+    ],
+    "line": [
+     "Archaeologists led by {finder} uncovered {lost} in {where}.",
+     "Satellite images led {finder}’s team to {lost}, in {where}."
+    ],
+    "facts": [
+     [
+      "Found by",
+      [
+       "{finder}’s team"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}"
+      ]
+     ],
+     [
+      "Inside",
+      [
+       "{inside}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{lost} became a world heritage site; the tourists came by the bus-load.",
+       "Looters reached parts of it before the archaeologists did."
+      ],
+      "p": 0.6
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Finding of {lost}"
+    ],
+    "line": [
+     "{finder} of {realm} found {lost} in {where}.",
+     "{lost} was dug out of {where} by {finder}."
+    ],
+    "facts": [
+     [
+      "Found by",
+      [
+       "{finder}"
+      ]
+     ],
+     [
+      "Where",
+      [
+       "{where}"
+      ]
+     ],
+     [
+      "Inside",
+      [
+       "{inside}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} and {other} fought over it.",
+       "Something in the old hive is still awake."
+      ],
+      "p": 0.5
+     }
+    ]
+   }
+  },
+  "contact": {
+   "w": 0.4,
+   "past": false,
+   "modern": {
+    "title": [
+     "First Contact",
+     "The Landing",
+     "The Day They Came"
+    ],
+    "line": [
+     "A ship, the {ship}, landed outside {city}, in {realm}. Its first words: “{words}.”",
+     "The {ship} came down outside {city}; the visitors said: “{words}.”"
+    ],
+    "facts": [
+     [
+      "Landed",
+      [
+       "outside {city}, in {realm}"
+      ]
+     ],
+     [
+      "Ship",
+      [
+       "the {ship}"
+      ]
+     ],
+     [
+      "First words",
+      [
+       "“{words}.”"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The visitors left after a year, promising to come back.",
+       "The visitors opened an embassy in {city}; {other} complained it was not in theirs."
+      ],
+      "p": 0.7
+     }
+    ]
+   }
+  },
+  "meltdown": {
+   "w": 0.4,
+   "modern": {
+    "title": [
+     "The Meltdown",
+     "The {plant} Disaster"
+    ],
+    "line": [
+     "Reactor two at {plant}, near {town}, in {realm}, melted down.",
+     "{plant} exploded; {n} people were evacuated from around {town}."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{plant}, near {town}"
+      ]
+     ],
+     [
+      "Evacuated",
+      [
+       "{n} people"
+      ]
+     ],
+     [
+      "Exclusion zone",
+      [
+       "{km} km"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The zone is still closed; wolves and wild horses live there now.",
+       "{realm} closed every nuclear plant it had."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "crash": {
+   "w": 0.4,
+   "modern": {
+    "title": [
+     "The Crash",
+     "Black Monday",
+     "The {company} Collapse"
+    ],
+    "line": [
+     "{company} collapsed overnight, and the markets of {realm} fell {pct}%.",
+     "The fall of {company} took {realm}’s stock market down {pct}% in a day."
+    ],
+    "facts": [
+     [
+      "Began with",
+      [
+       "{company}"
+      ]
+     ],
+     [
+      "Markets fell",
+      [
+       "{pct}%"
+      ]
+     ],
+     [
+      "Recession",
+      [
+       "{years} years"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The recession lasted {years} years; {other} came out of it richer.",
+       "Bankers went to prison. Not many."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "cyber": {
+   "w": 0.4,
+   "past": false,
+   "modern": {
+    "title": [
+     "The Dark Week",
+     "The Great Hack"
+    ],
+    "line": [
+     "A cyberattack shut down banks, trains and hospitals across {realm} for {days} days.",
+     "{realm} went offline for {days} days; {group} were blamed."
+    ],
+    "facts": [
+     [
+      "Down for",
+      [
+       "{days} days"
+      ]
+     ],
+     [
+      "Blamed on",
+      [
+       "{group}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "{realm} blamed {other}; diplomats were expelled.",
+       "Cash came back into fashion in {realm} for a while."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "hive": {
+   "w": 0.6,
+   "alien": {
+    "title": [
+     "The Waking of {hive}",
+     "The Swarm-Rising"
+    ],
+    "line": [
+     "{hive} woke in {where}, in {realm}, and {swarm} poured out.",
+     "{swarm} woke in {hive}, near {town}, and the land around it went silent."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{where}, in {realm}"
+      ]
+     ],
+     [
+      "What woke",
+      [
+       "{swarm}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} sealed {hive} with stone.",
+       "{swarm} took {town}’s gardens, and stayed."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  },
+  "spores": {
+   "w": 0.6,
+   "alien": {
+    "title": [
+     "The {color} Bloom",
+     "The Spore-Rain"
+    ],
+    "line": [
+     "A {color} spore-rain fell over {realm} for {days} cycles; everything it touched grew.",
+     "{color} spores drifted over {realm} for {days} cycles."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} cycles"
+      ]
+     ],
+     [
+      "Colour",
+      [
+       "{color}"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hives of {realm} changed colour, and so did their songs.",
+       "The spores reached {other} the next cycle."
+      ],
+      "p": 0.6
+     }
+    ]
+   }
+  }
+ },
+ "outbreak": {
+  "fantasy": {
+   "jobs": [
+    "a miner",
+    "a sailor",
+    "a gravedigger",
+    "a washerwoman",
+    "a priest",
+    "a tanner",
+    "a beggar",
+    "a soldier home from the wars",
+    "a grave robber"
+   ],
+   "first": [
+    "{who}, {job}"
+   ],
+   "firstLabel": "First sick",
+   "reach": {
+    "one": "{realm} only, so far",
+    "some": "{n} realms",
+    "pandemic": "a pandemic: {n} realms",
+    "over": "{n} realms, over {years} years",
+    "overOne": "{realm} only, over {years} years",
+    "pandemicOver": "a pandemic: {n} realms, over {years} years"
+   },
+   "cause": {
+    "natural": {
+     "w": 4,
+     "origin": [
+      "the copper mines below {town}, in {realm}",
+      "a plague ship in the harbour of {town}",
+      "the rat-filled slums of {capital}",
+      "a marsh village outside {town}",
+      "the cattle market in {town}"
+     ],
+     "line": [
+      "{disease} began in {origin}. Nobody had seen anything like it.",
+      "It started in {origin}: {disease}, a sickness with no cure."
+     ],
+     "what": [
+      "natural; it came out of the earth, or the water, or the rats",
+      "nature’s doing, the healers said"
+     ]
+    },
+    "cursed": {
+     "w": 2,
+     "origin": [
+      "an old tomb opened near {town}, in {realm}",
+      "a cursed well in {town}",
+      "the barrow-field outside {town}"
+     ],
+     "line": [
+      "{disease} came out of {origin}, and everyone knew what that meant.",
+      "Grave robbers broke into {origin}; {disease} came out with the gold."
+     ],
+     "what": [
+      "a curse, laid long ago on whoever opened the tomb",
+      "a witch’s curse"
+     ]
+    },
+    "weapon": {
+     "w": 2,
+     "origin": [
+      "the alchemists’ vaults beneath {capital}",
+      "a necromancer’s tower outside {town}",
+      "the royal laboratories in {capital}"
+     ],
+     "maker": [
+      "the alchemists of {realm}",
+      "the court of {realm}",
+      "the necromancers of {realm}"
+     ],
+     "line": [
+      "{disease} was made as a weapon by {maker}, and got out of {origin}.",
+      "{maker} brewed {disease} to use on {other}; it escaped from {origin} first."
+     ],
+     "what": [
+      "made as a weapon by {maker}, and lost from their vaults",
+      "brewed by {maker} to use on {other}"
+     ]
+    }
+   },
+   "blame": [
+    "{other} blamed {realm} for {disease}, and declared war.",
+    "Knowing where {disease} came from, {other} went to war with {realm}."
+   ],
+   "blameWhy": [
+    "over {disease}, which they say {realm} made",
+    "because {disease} came out of {realm}’s vaults"
+   ]
+  },
+  "modern": {
+   "jobs": [
+    "a lab technician",
+    "a farmer",
+    "a market trader",
+    "a nurse",
+    "a long-distance lorry driver",
+    "a soldier",
+    "a student"
+   ],
+   "first": [
+    "{who}, {job}"
+   ],
+   "firstLabel": "First case",
+   "reach": {
+    "one": "{realm} only, so far",
+    "some": "{n} countries",
+    "pandemic": "a pandemic: {n} countries",
+    "over": "{n} countries, over {years} years",
+    "overOne": "{realm} only, over {years} years",
+    "pandemicOver": "a pandemic: {n} countries, over {years} years"
+   },
+   "cause": {
+    "natural": {
+     "w": 4,
+     "origin": [
+      "a live-animal market in {town}, in {realm}",
+      "a pig farm outside {town}",
+      "a mining camp in the far north of {realm}",
+      "melting permafrost near {town}"
+     ],
+     "line": [
+      "{disease} was first found in {origin}.",
+      "{disease} jumped from animals to people at {origin}."
+     ],
+     "what": [
+      "a natural spillover from animals",
+      "natural, the scientists agree"
+     ]
+    },
+    "lab": {
+     "w": 2.5,
+     "origin": [
+      "{lab}, outside {capital}, in {realm}",
+      "a research institute near {town}, in {realm}"
+     ],
+     "line": [
+      "{disease} escaped from {origin} through a broken seal on a freezer.",
+      "{disease} was being studied at {origin}; a researcher took it home by accident."
+     ],
+     "what": [
+      "escaped from a research lab by accident; the government still says it was natural",
+      "a lab accident, officially denied"
+     ]
+    },
+    "weapon": {
+     "w": 2,
+     "origin": [
+      "a military laboratory outside {town}, in {realm}",
+      "{lab}, a secret military site near {capital}"
+     ],
+     "maker": [
+      "the military of {realm}",
+      "a secret weapons programme in {realm}"
+     ],
+     "line": [
+      "{disease} was engineered as a weapon by {maker}, and leaked from {origin}.",
+      "{disease} was a weapon, built by {maker}; it got out of {origin} before it could be used."
+     ],
+     "what": [
+      "engineered as a weapon by {maker}; released by accident (officially, a natural spillover)",
+      "a bioweapon, made by {maker}"
+     ]
+    }
+   },
+   "blame": [
+    "{other} said {realm} had made {disease}, and went to war.",
+    "Leaked documents showed {disease} came from {realm}’s labs; {other} declared war."
+   ],
+   "blameWhy": [
+    "over {disease}, which came from {realm}’s labs",
+    "because {realm} made {disease}"
+   ]
+  },
+  "alien": {
+   "jobs": [
+    "a spore-tender",
+    "a tunnel-digger",
+    "a hive-nurse",
+    "a drone"
+   ],
+   "first": [
+    "{who}, {job}"
+   ],
+   "firstLabel": "First sick",
+   "reach": {
+    "one": "{realm} only, so far",
+    "some": "{n} hives",
+    "pandemic": "a plague of {n} hives",
+    "over": "{n} hives, over {years} cycles",
+    "overOne": "{realm} only, over {years} cycles",
+    "pandemicOver": "a plague of {n} hives, over {years} cycles"
+   },
+   "cause": {
+    "natural": {
+     "w": 4,
+     "origin": [
+      "the deep tunnels under {town}, in {realm}",
+      "the spore-gardens of {town}"
+     ],
+     "line": [
+      "{disease} came up out of {origin}.",
+      "{disease} began in {origin}."
+     ],
+     "what": [
+      "natural; it was always down there"
+     ]
+    },
+    "weapon": {
+     "w": 2,
+     "origin": [
+      "the brood-pits of {capital}, in {realm}"
+     ],
+     "maker": [
+      "the hive-mind of {realm}"
+     ],
+     "line": [
+      "{disease} was grown as a weapon by {maker}, to use on {other}; it got loose in {origin}."
+     ],
+     "what": [
+      "grown as a weapon by {maker}"
+     ]
+    }
+   },
+   "blame": [
+    "{other} blamed {realm} for {disease}, and swarmed."
+   ],
+   "blameWhy": [
+    "over {disease}, grown in {realm}’s brood-pits"
+   ]
+  }
+ },
+ "fall": {
+  "asteroid": {
+   "title": [
+    "The Fall",
+    "The Last Day",
+    "The Starfall",
+    "The Impact"
+   ],
+   "facts": [
+    [
+     "Asteroid",
+     [
+      "{Rock}"
+     ]
+    ],
+    [
+     "Impact",
+     [
+      "{where}, in {realm}"
+     ]
+    ],
+    [
+     "Speed",
+     [
+      "{kms} km per second ({mps} miles a second)"
+     ]
+    ],
+    [
+     "Size",
+     [
+      "{size} metres across"
+     ]
+    ],
+    [
+     "Crater",
+     [
+      "{crater}, {width} km across"
+     ]
+    ],
+    [
+     "After",
+     [
+      "a winter that lasted a generation",
+      "three years of darkness, and famine"
+     ]
+    ]
+   ]
+  },
+  "pandemic": {
+   "title": [
+    "The Fall",
+    "The Great Dying",
+    "The Emptying",
+    "The Sickness"
+   ],
+   "facts": [
+    [
+     "Disease",
+     [
+      "{disease}"
+     ]
+    ],
+    [
+     "Origin",
+     [
+      "{capital}, in {realm}",
+      "a laboratory outside {capital}, in {realm}",
+      "a port in {realm}"
+     ]
+    ],
+    [
+     "Cause",
+     [
+      "natural, as far as anyone knows",
+      "made as a weapon by {realm}, and let loose by accident",
+      "made as a weapon, and used on {other}; it did not stop there"
+     ]
+    ],
+    [
+     "First sick",
+     [
+      "{who}"
+     ]
+    ],
+    [
+     "Toll",
+     [
+      "nine in ten",
+      "most of the world"
+     ]
+    ]
+   ]
+  },
+  "flares": {
+   "title": [
+    "The Burning",
+    "The White Day",
+    "The Fall"
+   ],
+   "facts": [
+    [
+     "Cause",
+     [
+      "the sun flared"
+     ]
+    ],
+    [
+     "Worst hit",
+     [
+      "everywhere the sun touched; {realm} least"
+     ]
+    ]
+   ]
+  },
+  "zombies": {
+   "title": [
+    "The Rising",
+    "The Fall",
+    "The Night of the Dead"
+   ],
+   "facts": [
+    [
+     "First seen",
+     [
+      "in {capital}, in {realm}",
+      "in {town}, in {realm}"
+     ]
+    ],
+    [
+     "Patient zero",
+     [
+      "{who}"
+     ]
+    ],
+    [
+     "Cause",
+     [
+      "nobody lived long enough to find out",
+      "a sickness out of an old grave",
+      "a weapon gone wrong"
+     ]
+    ]
+   ]
+  },
+  "curse": {
+   "title": [
+    "The Cursing",
+    "The Fall",
+    "The Withering"
+   ],
+   "facts": [
+    [
+     "Laid on",
+     [
+      "the whole world"
+     ]
+    ],
+    [
+     "Laid by",
+     [
+      "a dying god",
+      "a witch with nothing left to lose",
+      "the last king of {realm}"
+     ]
+    ],
+    [
+     "Began in",
+     [
+      "{capital}, in {realm}"
+     ]
+    ]
+   ]
+  },
+  "invasion": {
+   "title": [
+    "The Coming",
+    "The Fall",
+    "The Invasion"
+   ],
+   "facts": [
+    [
+     "Came from",
+     [
+      "the sky",
+      "beyond the stars"
+     ]
+    ],
+    [
+     "First landed",
+     [
+      "outside {capital}, in {realm}"
+     ]
+    ],
+    [
+     "Last to fall",
+     [
+      "{other}"
+     ]
+    ]
+   ]
+  },
+  "nuclear": {
+   "title": [
+    "The Exchange",
+    "The Fall",
+    "The Flash"
+   ],
+   "facts": [
+    [
+     "Began between",
+     [
+      "{realm} and {other}"
+     ]
+    ],
+    [
+     "Lasted",
+     [
+      "{n} hours"
+     ]
+    ],
+    [
+     "First target",
+     [
+      "{capital}"
+     ]
+    ]
+   ]
+  },
+  "machines": {
+   "title": [
+    "The Uprising",
+    "The Fall",
+    "The Switch-Off"
+   ],
+   "facts": [
+    [
+     "Began in",
+     [
+      "a research lab in {capital}, in {realm}",
+      "the war computers of {realm}"
+     ]
+    ]
+   ]
+  },
+  "ice": {
+   "title": [
+    "The Freezing",
+    "The Fall",
+    "The Long Winter"
+   ],
+   "facts": [
+    [
+     "Cause",
+     [
+      "the sun dimmed",
+      "the warm currents stopped"
+     ]
+    ],
+    [
+     "Last warm place",
+     [
+      "{realm}"
+     ]
+    ]
+   ]
+  }
+ }
+}

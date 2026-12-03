@@ -151,3 +151,21 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 #world.w-carded .w-zoom{display:none}
 /* The Workshop fits on one phone screen: compact choices, each on one row. */
 #world.w-bench .w-count{margin:0 0 6px}#world.w-bench .w-count legend{margin-bottom:4px;font-size:.85rem}#world.w-bench .w-count>div{gap:6px;flex-wrap:wrap}
+/* Emergent events: a card in the Chronicle (and on a crater or a landmark), tinted by what kind of event it was. */
+.w-ev{--ev:var(--accent);border:1px solid color-mix(in srgb,var(--ev) 55%,var(--line));background:linear-gradient(160deg,color-mix(in srgb,var(--ev) 14%,transparent),transparent 70%);border-radius:12px;padding:10px 12px;margin:2px 0;font-family:"DM Sans",system-ui,sans-serif}
+.w-ev-sick{--ev:#5f9a52}.w-ev-magic{--ev:#8f6cc8}.w-ev-people{--ev:#b8923e}.w-ev-find{--ev:#3f86a8}.w-ev-land{--ev:#a86a3f}.w-ev-fall{--ev:#b8402a}
+.w-ev-tag{display:inline-block;font:700 .62rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--ev);border-radius:20px;padding:4px 8px;margin-bottom:6px}
+.w-ev-name{margin:0 0 4px;font:400 1.15rem/1.2 Baskervville,Georgia,serif;color:var(--text)}
+.w-ev-line{margin:0 0 6px;font-size:.9rem;line-height:1.45}
+.w-ev-facts{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:6px 0;font-size:.82rem;line-height:1.35}
+.w-ev-facts dt{color:var(--sub)}.w-ev-facts dd{margin:0}
+.w-ev-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.w-ev-go{min-height:30px;padding:3px 10px;border:1px solid color-mix(in srgb,var(--ev) 60%,var(--line));border-radius:999px;background:var(--surface2);color:var(--text);font:600 .78rem/1.2 "DM Sans",system-ui,sans-serif;cursor:pointer}
+.w-ev-go:hover{border-color:var(--ev)}
+.w-ev-thread{list-style:none;margin:8px 0 0;padding:0 0 0 9px;border-left:2px solid color-mix(in srgb,var(--ev) 60%,transparent);display:flex;flex-direction:column;gap:4px;font-size:.82rem;line-height:1.4;color:var(--sub)}
+.w-ev .w-ev-thread li{display:block;padding:0;margin:0;border:0;min-height:0;font:400 .82rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--sub);grid-template-columns:none}.w-ev-ty{font-weight:700;color:var(--ev);margin-right:6px}
+.w-chron-ev{align-items:start}
+.w-profile .w-ev{margin:8px 0}
+.w-turn-list li.w-turn-ev{font-weight:600}
+.w-turn-list li.w-turn-ev::marker{content:"✦ "}
+.sm-open{--ev:var(--accent);display:block;margin:10px 0 4px}

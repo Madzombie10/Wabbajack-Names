@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.91",
+  "date": "3 Dec 2026",
+  "title": "Worlds have their own history, writers have their own works, and places have maps",
+  "changes": [
+   "Worlds now have emergent events: things that happen on their own, in the past and as the years pass. Each one has a name and its own card in the Chronicle, with what happened, where, and what came after.",
+   "Asteroids and comets: the rock is named, with where it struck, how fast it was going and what it destroyed. Its crater is drawn on the globe, and you can fly straight to it.",
+   "Pandemics and plagues say where they began, who fell sick first and how far they spread. Some were made in a laboratory as a weapon, and a neighbour may go to war over it.",
+   "Fantasy worlds have their own events: curses, the dead rising from barrows, rifts that let a demon through, wild magic, the fey stealing children, a dragon slain, prophets, lost cities found, and more. Modern and alien worlds have theirs too, from meltdowns to first contact.",
+   "Events go on: a war over a plague, a new ruler after a coup, a cult growing around a prophet. Each step is added to the event's card.",
+   "A ruined world's great fall is now a named event, and an asteroid's crater shows where it struck.",
+   "Writers, poets, playwrights, historians, singers, songwriters and bards now have Works on their character sheet. Open one to read a page of their book, a poem, a scene of their play, or the verse and chorus of a song.",
+   "Places have maps. Tap Show a map on a cave, a crypt, a ruin, a town, a capital or a village for a small map of it, with pins for who lives there. A ruined town is the same town after its fall; modern towns are street plans, and alien worlds are drawn in scanner colours. Tap a name on the map to open their sheet."
+  ]
+ },
+ {
   "version": "1.90",
   "date": "3 Dec 2026",
   "title": "Every kind of character and creature sounds like itself, and stays in its own era",
