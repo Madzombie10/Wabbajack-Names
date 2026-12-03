@@ -216,20 +216,12 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .w-yearsbar{display:flex;justify-content:stretch;margin:0 0 12px}
 .w-yearsbar .w-years-btn{width:100%;margin:0;padding:0 18px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink)}
 .w-yearsbar .w-years-btn svg{color:currentColor}
-/* History: the slider and the Chronicle as a timeline */
-.w-hist{padding:12px 16px 2px}
-.w-hist-top{display:flex;justify-content:space-between;gap:10px;font-size:.8rem;color:var(--sub)}
-.w-hist-year{color:var(--accent);font-weight:700;white-space:nowrap}
-.w-hist-range{display:block;width:100%;height:30px;margin:4px 0 0;accent-color:var(--accent);cursor:pointer}
-.w-hist-ticks{position:relative;height:8px;margin:0 9px 6px}
-.w-hist-ticks i{position:absolute;top:0;width:2px;height:8px;border-radius:1px;transform:translateX(-1px);background:var(--accent)}
-.w-hist-ticks .w-tick-war{background:#e2604c}
+/* History: the Chronicle as a timeline */
 .w-tabbed .w-chron-list{position:relative;max-height:min(62vh,38rem);overflow-y:auto;padding-left:34px;border-top:1px solid var(--line2)}
 .w-tabbed .w-chron-item{position:relative}
 .w-tabbed .w-chron-item::before{content:"";position:absolute;left:-20px;top:0;bottom:0;width:2px;background:var(--line)}
 .w-tabbed .w-chron-item::after{content:"";position:absolute;left:-25px;top:12px;width:8px;height:8px;border-radius:50%;border:2px solid var(--accent);background:var(--surface)}
 .w-tabbed .w-chron-item{transition:opacity .25s}
-.w-chron-later{opacity:.32}
 .w-chron-age{list-style:none;margin:6px 0 0 -34px;padding:12px 0 4px 34px;border-top:1px dashed var(--line);font:italic 1rem "Baskervville",Georgia,serif;color:var(--sub)}
 .w-chron-age:first-child{border-top:0;margin-top:0}
 /* The Herald: a news sheet in the look of the world's Age */

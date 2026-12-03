@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.111",
+  "date": "3 Dec 2026",
+  "title": "Pass the years shows its news in the Herald",
+  "changes": [
+   "The history slider is gone. History is the Chronicle as a timeline, opening at the newest lines.",
+   "Pass the years no longer opens a card under the map. It opens the Herald at the new edition, so whatever is new is right there. If nothing happened, a short note says so.",
+   "The years card still appears in full-screen map mode, where the Herald is out of sight."
+  ]
+ },
+ {
   "version": "1.110",
   "date": "3 Dec 2026",
   "title": "Pass the years stops covering the news",
