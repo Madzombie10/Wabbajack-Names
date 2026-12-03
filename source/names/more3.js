@@ -402,3 +402,20 @@ if (typeof sectionMarks !== 'undefined') Object.assign(sectionMarks, {
   Alchemy: ['M208 48h96v32h-16v112l120 208c16 28-4 64-36 64H140c-32 0-52-36-36-64l120-208V80h-16z'],
   Language: ['M96 96h320c22 0 40 18 40 40v176c0 22-18 40-40 40H232l-104 88v-88H96c-22 0-40-18-40-40V136c0-22 18-40 40-40z']
 });
+
+{
+  // The last categories on the oldest scenes each get one of the newer scenes that fits them.
+  const MOVED = {
+    Fantasy: {Griffin: 'highpeaks', Elf: 'elvenwood', 'High Elf': 'mooncircle', Angel: 'godrays', Devil: 'emberforge', Demon: 'caldera', Chimera: 'dragonlair', 'Hell Hound': 'caldera',
+      'Dwarven Names': 'emberforge', Wizard: 'velvetmoon'},
+    Artifact: {'Cursed Artifact': 'gravemist', Dwarven: 'emberforge', Enchanted: 'faeglade', Alien: 'voidrift'},
+    Faction: {Treaty: 'castlehill'},
+    City: {Dwarven: 'goldvault', Alien: 'redplanet'},
+    Spell: {Warding: 'thornwall'}, Caster: {Warden: 'castlehill'}, Language: {Language: 'worldglobe'},
+    Pathogen: {Curse: 'gravemist', Virus: 'neonrain'}, Government: {Magical: 'mooncircle', Star: 'nebula'},
+    Building: {'Mage Tower': 'spirecloud'}, Book: {'Magic Book': 'dustbeams'},
+    'Sci Fi': {Spacefarer: 'hyperspace', Alien: 'nebula', Starship: 'hyperspace', 'Solar System': 'nebula', 'Black Hole': 'voidrift', Android: 'datagrid', 'Artificial Intelligence': 'datagrid'},
+    Place: {Spaceport: 'redplanet'}, Town: {Alien: 'redplanet'}, Monster: {Alien: 'nebula'}, Company: {Technology: 'datagrid'}
+  };
+  for (const [section, moves] of Object.entries(MOVED)) for (const [name, scene] of Object.entries(moves)) { const e = catalog[section]?.[name]; if (!e) throw new Error('MOVED: no ' + section + ' > ' + name); e.scene = scene; }
+}

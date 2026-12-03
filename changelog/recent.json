@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.84",
+  "date": "3 Dec 2026",
+  "title": "Clear titles and fresher backgrounds",
+  "changes": [
+   "The settings icon no longer sits over page titles. A title that would run under it now wraps onto a second line or shrinks a little, on every screen.",
+   "The last categories on the oldest backgrounds (Griffin, Elf, High Elf, Angel, Devil, Demon, Dwarven, Wizard, the Alien and Sci Fi groups and more) now use one of the newer animated scenes."
+  ]
+ },
+ {
   "version": "1.83",
   "date": "3 Dec 2026",
   "title": "Always the newest front page",
