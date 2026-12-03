@@ -3432,7 +3432,7 @@
     ],
     "places": {
       "capital": [
-        "The heart of the {realm}, where every decision is made.",
+        "The heart of {realm}, where every decision is made.",
         "Its towers grow a little taller every cycle.",
         "It never sleeps, and never stops humming."
       ],

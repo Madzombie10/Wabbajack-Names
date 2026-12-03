@@ -3729,7 +3729,7 @@
           "The pack leader dies, and every gnoll eyes {them}.",
           "A caravan offers the pack work as guards instead of prey.",
           "The demon the pack worships stops answering.",
-          "A human child is found in the den, and {they} wants to keep it."
+          "A human child is found in the den, and {they} refuses to give the little one up."
         ],
         "secret": [
           "{they} has never actually eaten a person",
@@ -12069,7 +12069,7 @@
               "Officially no one; really, the treasurer.",
               "A leader nobody has seen in ten years, who still sends letters.",
               "{person}, who never wanted the job.",
-              "A founder who has been dead for years, by the minutes.",
+              "A founder who has been dead for years, and is still named in the minutes as leader.",
               "Whoever holds the old seal this year.",
               "Two leaders who cannot stand each other.",
               "A charismatic newcomer the old guard distrusts."
