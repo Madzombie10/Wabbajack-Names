@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.108",
+  "date": "3 Dec 2026",
+  "title": "The Herald is a news website in modern worlds",
+  "changes": [
+   "In a modern world the Herald looks like a news website: a web address for the world, a red BREAKING bar, a lead story with a picture block, and a list of other stories. Stories that name a place have a Show on map link.",
+   "The tabs work: Latest is the edition you are reading, and Politics, Tech, Health, Disasters and Business gather every story of that kind up to that year. A tab with no stories in it is not shown.",
+   "Older editions are in the Archive row at the bottom. Fantasy, sci-fi, alien and ruined worlds keep their own looks."
+  ]
+ },
+ {
   "version": "1.107",
   "date": "3 Dec 2026",
   "title": "A new World menu",

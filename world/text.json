@@ -4742,7 +4742,33 @@
       "edition": "Issue",
       "first": "First issue",
       "back": "Past issues",
-      "quiet": "A slow news week. The weather made the front page."
+      "quiet": "A slow news week. The weather made the front page.",
+      "site": {
+        "url": "{slug}.news",
+        "logo": "Times",
+        "tabs": {
+          "latest": "Latest",
+          "politics": "Politics",
+          "tech": "Tech",
+          "health": "Health",
+          "disaster": "Disasters",
+          "business": "Business"
+        },
+        "cats": {
+          "politics": "POLITICS",
+          "tech": "TECH",
+          "health": "HEALTH",
+          "disaster": "DISASTER",
+          "business": "BUSINESS",
+          "world": "WORLD"
+        },
+        "breaking": "BREAKING",
+        "more": "MORE STORIES",
+        "archive": "ARCHIVE",
+        "map": "Show on map",
+        "none": "No stories yet.",
+        "footer": "© {world} Times · A world of {n} nations"
+      }
     },
     "future": {
       "tab": "Feed",
