@@ -42,7 +42,7 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-row-name{font:1.02rem "Baskervville",Georgia,serif}
 .w-row-type{color:var(--sub);font-size:.78rem}
 .w-count{margin:0 0 12px}
-#wNew{border:1px solid var(--line);background:var(--surface);color:var(--text)}
+#wNew,#wShare{border:1px solid var(--line);background:var(--surface);color:var(--text)}
 .w-zoom{position:absolute;right:max(0px,calc(50% - var(--globe,320px)/2 - 6px));bottom:6px;display:flex;flex-direction:column;gap:6px;z-index:2}
 .w-zoom button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);color:var(--text);font:700 1.25rem/1 "DM Sans",system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 12px #0005}
 .w-zoom button:disabled{opacity:.4;cursor:default}

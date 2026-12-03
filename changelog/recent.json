@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.99",
+  "date": "3 Dec 2026",
+  "title": "Small fixes",
+  "changes": [
+   "The Share world button now matches the New world button instead of showing in the plain default colour.",
+   "Placing the same character in a world a second time moves them to the new realm, rather than making a twin.",
+   "Tapping Draw on the Names page before a category had opened could throw an error; it now waits quietly."
+  ]
+ },
+ {
   "version": "1.98",
   "date": "3 Dec 2026",
   "title": "Characters who live in your world",
