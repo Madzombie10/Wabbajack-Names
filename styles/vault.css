@@ -219,3 +219,7 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-shelf-b .vt-emptytext,.vt-shelf-m .vt-emptytext,.vt-shelf-t .vt-emptytext,.vt-shelf-a .vt-emptytext,.vt-shelf-x .vt-emptytext{margin:0;padding:18px 10px 22px}
 @media (max-width:340px){.vt-title{padding:0 56px;box-sizing:border-box;font-size:min(1em,7vw)}}
 @media (max-width:340px){.vt-top .vt-sub{padding:0 56px;box-sizing:border-box}}
+/* Characters living in a kept world, with their story there. */
+.vt-guest-tie{margin:2px 0;font:400 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--vt-sub)}
+.vt-guest-h{margin:10px 0 4px;font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vt-brass)}
+.vt-guest-story{margin:0;padding-left:18px}.vt-guest-story li{margin:0 0 5px;padding:0;border:0;min-height:0;background:none;display:list-item;font:400 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:inherit}

@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.98",
+  "date": "3 Dec 2026",
+  "title": "Characters who live in your world",
+  "changes": [
+   "A character placed in a World now makes a home there: they live in one of the realm's towns, are listed on that town's card, and walk its streets in the live view, in purple, with their name.",
+   "Tap their name under “Also here” for their own card: where they live and work, the realm's notable people they know (or look up to), how they stand with its faith, and who they answer to.",
+   "“Their story here” is a timeline woven through the realm's own history: when they came, what they lived through, and now and then a rise in the world. It grows as the years pass.",
+   "Opened from their card, their Relations name the realm's real notable people as friend and rival, and its ruler as their leader.",
+   "Their story is kept with the world, so the Vault shows it too; they can also be taken out of a world.",
+   "A character placed in a World before all of their sheet was read now opens whole."
+  ]
+ },
+ {
   "version": "1.97",
   "date": "3 Dec 2026",
   "title": "Home button, better fitting stories",

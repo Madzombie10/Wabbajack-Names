@@ -173,3 +173,11 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 .w-acts #wNew{grid-column:1/-1}
 .w-acts #wSave{grid-column:auto}
 @media (max-width:340px){.w-intro-title{padding:0 56px;box-sizing:border-box;font-size:min(1em,7vw)}}
+/* A character placed in a realm: their ties, then their story there as a timeline. */
+.w-guest-h{margin:14px 0 6px;font:700 .7rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+.w-guest-story{list-style:none;margin:0 0 10px;padding:0 0 0 12px;border-left:2px solid color-mix(in srgb,#c58cff 60%,transparent)}
+.w-guest-story li{position:relative;margin:0 0 8px;padding:0;border:0;min-height:0;font:400 .9rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--text);background:none}
+.w-guest-story li::before{content:'';position:absolute;left:-18px;top:.45em;width:9px;height:9px;border-radius:50%;background:#c58cff;box-shadow:0 0 0 2px var(--surface,#111)}
+.w-guest-story b{display:block;font:600 .76rem "DM Sans",system-ui,sans-serif;color:var(--sub)}
+.w-guest .w-act{min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface2,rgba(255,255,255,.04));color:var(--text);font:600 .92rem "DM Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
+.w-guest .w-act:first-child{border-color:var(--accent);color:var(--accent)}
