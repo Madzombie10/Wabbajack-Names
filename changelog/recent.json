@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.110",
+  "date": "3 Dec 2026",
+  "title": "Pass the years stops covering the news",
+  "changes": [
+   "Pass the years now sits below the Realms, History or Herald tab instead of floating over it, so it never hides any of the list.",
+   "Scrolling a tab's list down to its end now carries on scrolling the page, instead of stopping."
+  ]
+ },
+ {
   "version": "1.109",
   "date": "3 Dec 2026",
   "title": "World Workshop opening screen tidy-up",

@@ -213,8 +213,8 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .w-tab-new::after{content:"";position:absolute;top:7px;right:9px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .w-tabbed .w-list-toggle{display:none}
 .w-tabbed .w-realms .w-list{border-top:0}
-.w-yearsbar{position:sticky;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:4;display:flex;justify-content:flex-end;margin:0 0 12px;pointer-events:none}
-.w-yearsbar .w-years-btn{width:auto;margin:0;padding:0 18px;border:0;border-radius:999px;background:var(--accent);color:var(--accent-ink);box-shadow:0 6px 18px rgb(0 0 0/.45);pointer-events:auto}
+.w-yearsbar{display:flex;justify-content:stretch;margin:0 0 12px}
+.w-yearsbar .w-years-btn{width:100%;margin:0;padding:0 18px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink)}
 .w-yearsbar .w-years-btn svg{color:currentColor}
 /* History: the slider and the Chronicle as a timeline */
 .w-hist{padding:12px 16px 2px}
@@ -224,7 +224,7 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .w-hist-ticks{position:relative;height:8px;margin:0 9px 6px}
 .w-hist-ticks i{position:absolute;top:0;width:2px;height:8px;border-radius:1px;transform:translateX(-1px);background:var(--accent)}
 .w-hist-ticks .w-tick-war{background:#e2604c}
-.w-tabbed .w-chron-list{position:relative;max-height:min(62vh,38rem);overflow-y:auto;overscroll-behavior:contain;padding-left:34px;border-top:1px solid var(--line2)}
+.w-tabbed .w-chron-list{position:relative;max-height:min(62vh,38rem);overflow-y:auto;padding-left:34px;border-top:1px solid var(--line2)}
 .w-tabbed .w-chron-item{position:relative}
 .w-tabbed .w-chron-item::before{content:"";position:absolute;left:-20px;top:0;bottom:0;width:2px;background:var(--line)}
 .w-tabbed .w-chron-item::after{content:"";position:absolute;left:-25px;top:12px;width:8px;height:8px;border-radius:50%;border:2px solid var(--accent);background:var(--surface)}
@@ -263,8 +263,6 @@ html[data-theme="light"] .w-fact-war b{color:#b8402a}html[data-theme="light"] .w
 .h-ruin .w-herald-mast{font:700 1.35rem "Courier New",monospace;letter-spacing:.05em;border-bottom:2px solid #1d1b18}
 .h-ruin .w-herald-head{font-family:"Courier New",monospace;text-decoration:underline 3px #b3261e;text-underline-offset:4px}
 @media (max-width:360px){.w-herald-cols{columns:1}}
-@media (min-width:900px) and (min-aspect-ratio:5/4){.w-yearsbar{bottom:16px}}
-#world.w-card-open .w-yearsbar{position:static}
 #world .w-herald-sheet :is(p,b,span){color:inherit}
 /* A modern world's Herald: a news website */
 .w-site{background:#fff;color:#16181d;border-radius:10px;overflow:hidden;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 8px 22px rgb(0 0 0/.4)}
