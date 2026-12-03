@@ -1857,5 +1857,129 @@
    "Home to the rich, the brave and those who cannot afford the trip back down.",
    "Its gardens feed half a million people, and its sunsets come every ninety minutes."
   ]
+ },
+ "fauna": {
+  "land": [
+   [
+    "grazers",
+    "Great slow herds that strip the plains bare, then move on."
+   ],
+   [
+    "stalkers",
+    "Six-legged hunters that wait, perfectly still, for days."
+   ],
+   [
+    "burrowers",
+    "Blind diggers whose tunnels collapse under anything heavy."
+   ],
+   [
+    "shell-crawlers",
+    "Armoured, patient, and older than anyone would guess."
+   ],
+   [
+    "glass-backs",
+    "Their backs are crystal; at dawn the herds blaze with light."
+   ],
+   [
+    "hoppers",
+    "Small, quick and everywhere, and the food of everything else."
+   ],
+   [
+    "walking trees",
+    "Tall plant-beasts that drift a few feet a day toward the sun."
+   ],
+   [
+    "pack-howlers",
+    "Hunters in packs of twenty, calling to each other in chords."
+   ]
+  ],
+  "sky": [
+   [
+    "kite-wings",
+    "Wide, thin fliers that ride the warm air and never land."
+   ],
+   [
+    "swarmers",
+    "Clouds of tiny fliers that turn the sky dark for an hour."
+   ],
+   [
+    "gas-floaters",
+    "Living balloons, drifting with the wind and dangling long feelers."
+   ]
+  ],
+  "sea": [
+   [
+    "drift-jellies",
+    "Glowing bells the size of houses, drifting with the currents."
+   ],
+   [
+    "reef-builders",
+    "Tiny creatures that build reefs a thousand miles long."
+   ],
+   [
+    "leviathans",
+    "Vast and slow, they surface once a year to breathe."
+   ],
+   [
+    "shoal-darts",
+    "Silver shoals so large they show from orbit."
+   ],
+   [
+    "tide-crabs",
+    "Giant crabs that walk the sea floor in long lines."
+   ]
+  ],
+  "deep": [
+   [
+    "lantern-eels",
+    "Long, luminous hunters of the black depths."
+   ],
+   [
+    "vent-worms",
+    "Red worms in their millions around the hot vents of the sea floor."
+   ],
+   [
+    "abyss-mouths",
+    "Something with a mouth a mile wide. It has never been seen whole."
+   ],
+   [
+    "pressure-spiders",
+    "Long-legged crawlers on the deepest plains of mud."
+   ]
+  ],
+  "peoples": {
+   "fishfolk": [
+    [
+     "shoal",
+     "Fishfolk who live in coral towns and farm kelp forests."
+    ],
+    [
+     "reef-clan",
+     "Fishfolk who sing to each other across miles of water."
+    ],
+    [
+     "deep-tribe",
+     "Pale fishfolk of the deep trenches, who have never seen the sun."
+    ]
+   ],
+   "alien": [
+    [
+     "hive",
+     "Soft-bodied sea aliens who think together, as one mind."
+    ],
+    [
+     "drifters",
+     "Floating aliens who live in great rafts of woven weed."
+    ],
+    [
+     "glowers",
+     "Aliens who talk in flashes of coloured light."
+    ]
+   ]
+  },
+  "lines": {
+   "land": "No one rules {world}. Its life is wild:",
+   "ocean": "{world} is ocean from pole to pole, with only a scatter of islands. Its life is under the waves:"
+  }
  }
 }
