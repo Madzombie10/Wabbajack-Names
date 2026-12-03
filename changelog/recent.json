@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.95",
+  "date": "3 Dec 2026",
+  "title": "Titles clear of the settings cog",
+  "changes": [
+   "On the narrowest phones, the World Workshop and Vault titles no longer touch the settings cog."
+  ]
+ },
+ {
   "version": "1.94",
   "date": "3 Dec 2026",
   "title": "Tidier World buttons",

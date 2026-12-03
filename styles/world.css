@@ -174,3 +174,5 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 .w-fold{margin:12px 0 0;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent);overflow:hidden}
 .w-fold .w-share-box{padding:0 12px 12px}
 .w-fold .w-share-box[hidden]{display:none}
+/* On the narrowest phones the title keeps clear of the settings cog. */
+@media (max-width:340px){.w-intro-title{padding:0 56px;box-sizing:border-box;font-size:min(1em,7vw)}}
