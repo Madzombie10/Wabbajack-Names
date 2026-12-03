@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.83",
+  "date": "3 Dec 2026",
+  "title": "Always the newest front page",
+  "changes": [
+   "When the app opens it now checks that it has the newest release, and if your phone kept an older copy of the first page it reloads once to get the new one. From this update on, a new release should no longer open on the old front page."
+  ]
+ },
+ {
   "version": "1.82",
   "date": "3 Dec 2026",
   "title": "Fresh front page, and real languages",
