@@ -924,6 +924,215 @@ Every bar in the lower city serves it, and every one says theirs is the original
       end: `Regulars say it tastes better when it is raining
 The first one is cheap; after that, the price goes up every round
 Nobody has ever finished three and remembered the night`},
+    Army: {
+      start: `{lead} was raised {ago} to defend {city} from {foe}
+{lead} began {ago} as a few hundred volunteers with borrowed spears
+{lead} has marched under the same banner for {years} generations
+{lead} was founded by {who}, a general who never lost a battle and never wanted to fight one`,
+      core: `Its soldiers swear their oath on the banner, and keep it
+Every recruit spends a winter in the mountains before they may carry the banner
+It is famous for its discipline, and for its terrible marching songs
+Its cavalry are the best in the land, and its cooks the worst`,
+      mark: `Its banner is a {colour} {emblem} on a field of grey
+Its battle cry is “{motto}”
+Every soldier wears a {colour} sash, and would rather die than lose it`,
+      trouble: `It has not been paid in a year, and the soldiers have noticed
+Its last general vanished the night before a battle, and it won anyway
+It lost the colours once, {ago}, and has spent every year since trying to win them back`,
+      end: `It has never broken, not once, in {count} battles
+Old soldiers from it still meet every year in a tavern in {city}
+Children in {city} still play at being its soldiers
+Its veterans say the hardest battle it ever fought was the peace afterwards`},
+    Treaty: {
+      start: `{lead} was signed {ago}, after a war that nobody won
+{lead} was agreed in a tent by a river, by two rulers who refused to look at each other
+{lead} ended {count} years of war in a single afternoon
+{lead} was drawn up by {who}, who locked both sides in a room until they agreed`,
+      core: `It set the border along the river, and both sides still argue about which bank
+It promised peace for a hundred years, and so far it has kept its word
+It was signed in ink mixed with {t.noun}, to make it binding
+It returned every prisoner, and every stolen bell, to where it belonged`,
+      mark: `The original is kept in a {colour} chest in {city}, and taken out once a year
+Its last line reads “{motto}”
+Its seal is a {colour} {emblem}, pressed into the wax by both rulers at once`,
+      trouble: `One clause has never been translated the same way twice
+There are whispers that a secret page was torn out before the signing
+Neither side has ever quite forgiven {who} for writing it`,
+      end: `Every year on the day it was signed, both sides share a meal at the border
+It has been broken twice, and mended twice
+Scholars still argue about what it actually means
+It is the oldest peace in the land, and the most fragile`},
+    'Post-Apocalyptic Nation': {
+      start: `{lead} rose from the ruins of the old world, {ago}
+{lead} began as a single walled camp around a working water pump
+{lead} was founded by {who}, who walked out of the dust with a map and a plan
+{lead} grew from a handful of survivors who refused to give up`,
+      core: `Its people trade in clean water, salvage and stories
+Everyone works the fields, the walls or the workshops, and everyone eats
+Its laws are painted on the old dam for everyone to read
+Its capital is built inside the shell of an old stadium`,
+      mark: `Its flag is a {colour} {emblem} on salvaged canvas
+Its motto, painted over every gate, is “{motto}”
+Its scouts wear {colour} scarves, so they can be seen across the wastes`,
+      trouble: `Raiders test its walls every summer
+Its water is running low, and the council will not say how low
+A rival settlement claims the same ruins, and both sides are getting ready`,
+      end: `Its children have never seen the old world, and do not miss it
+Every year, it sends a caravan out to find other survivors
+It keeps a library of the old world's books, and guards it with its life
+Some say it is the start of a new world, not the end of the old one`},
+    Book: {
+      start: `{lead} is a novel about {bookAbout}
+{lead} was written by {who}, {ago}, and has never been out of print
+{lead} began as a story told to a sick friend, and grew into a novel
+{lead} is a quiet book about {bookAbout}`,
+      core: `Readers say it is best read in one sitting, on a rainy day
+Its last chapter has made more people cry than any other in the language
+It was turned down by eleven publishers before the twelfth said yes
+It is set in {city}, and the city has never quite got over it`,
+      mark: `Its first line, “{motto}”, is printed on mugs and tote bags all over {city}
+Its cover is a plain {colour}, with a small {emblem} in the corner
+Its famous last line is “{motto}”`,
+      trouble: `Nobody agrees what really happens in chapter nine
+Its author refused every prize it was offered
+A rival author claimed it was stolen, and lost in court`,
+      end: `Book clubs still argue about the ending
+It is the most borrowed book in the {city} library
+Second-hand copies are full of other readers' notes in the margins
+Most readers say it changed their lives a little, which is the right amount`},
+    'Magic Book': {
+      start: `{lead} is a spellbook written by {who}, {ago}
+{lead} was copied out by hand, one page a year, over {years} lifetimes
+{lead} is the textbook every apprentice dreads
+{lead} was found in the ruins of a wizard's tower outside {city}`,
+      core: `Its pages are made of {t.noun}, and they turn themselves
+Its spells rearrange themselves for each new reader
+Its index lists one more spell than the book contains
+It can only be read by candlelight, and the candle must be lit by magic`,
+      mark: `Its cover is {colour} leather, stamped with a silver {emblem}
+Its first page reads “{motto}”
+It is chained shut with a {colour} clasp that only opens for the worthy`,
+      trouble: `One of its spells has never been cast successfully, and several people have tried
+It has been stolen from the College of Magic three times
+It sometimes adds spells of its own, and nobody knows where it learns them`,
+      end: `It is kept in the library of {city}, under very close watch
+Every great wizard of the age learned their first spell from it
+It has never been copied, because the copies refuse to work
+It is said that it {t.power}`},
+    'Holy Book': {
+      start: `{lead} is the sacred book of a faith that began {ago}
+{lead} was written down by the followers of a prophet who {spark2}
+{lead} is read aloud, a page a day, in every temple of the faith
+{lead} was carried across the desert by pilgrims who memorised every word`,
+      core: `It teaches that {belief}
+It is made of three parts: songs, sayings and stories
+Its oldest copy is kept in a temple in {city}, on a stand of {t.noun}
+The faithful learn it by heart, and argue about it lovingly`,
+      mark: `Its most famous line is “{motto}”
+Its cover always bears a {colour} {emblem}
+Its readers {rite} before they open it`,
+      trouble: `Two branches of the faith have argued for a century over one word in it
+A lost chapter is said to be hidden somewhere in {city}
+Some of its prophecies have come true, which worries people`,
+      end: `It has been translated into every language in the land
+Pilgrims travel for months to see the oldest copy
+Even those who do not believe it quote it
+Its final page is left blank, for the faithful to fill`},
+    'Cursed Book': {
+      start: `{lead} is a book that nobody should read, written {ago} by {who}
+{lead} turned up on a bookshelf in {city}, and nobody remembers buying it
+{lead} was buried with its author, and dug up again by someone who should have known better
+{lead} is a cursed book that changes hands every few years, always for free`,
+      core: `Anyone who reads it to the end hears a knock at the door that night
+Its pages are made of {t.noun}, and they are always cold
+The words move when you are not looking at them
+It always opens to the page you least want to read`,
+      mark: `Its cover is a deep {colour}, with a {emblem} burned into it
+Its first page reads only “{motto}”
+It is bound with a {colour} cord that keeps coming untied`,
+      trouble: `It has been burned three times, and come back three times
+Its last owner left a note that simply said: do not finish it
+A library in {city} refuses to keep it, and it keeps turning up in their returns box anyway`,
+      end: `Nobody has ever read the last page and talked about it afterwards
+It is said that it {t.power}, but only for a price
+Collectors would pay a fortune for it, and every one of them regrets it
+It is kept in a locked box, and the key is kept somewhere else, and that is wise`},
+    Potion: {
+      start: `{lead} is a potion first brewed by {who}, {ago}
+{lead} is a famous brew from the alchemists of {city}
+{lead} was invented by accident, by an apprentice who knocked over the wrong jar
+{lead} is a potion so old that nobody remembers who first made it`,
+      core: `It is brewed over {count} nights, with {ingredient} and a pinch of {t.noun}
+It tastes of {potionTaste}, and its effects last until sunrise
+It must be stirred clockwise, always, or it turns to soup
+One sip and the drinker {t.power}`,
+      mark: `It shimmers a soft {colour} in the bottle
+Every bottle is sealed with a {colour} wax {emblem}
+Alchemists write “{motto}” on every label`,
+      trouble: `Too much of it, and the drinker hiccups bubbles for a week
+Counterfeit bottles turn up in every market, and they taste of feet
+The guild of alchemists has been trying to ban it for years`,
+      end: `It costs a fortune, and it is worth it
+Adventurers never leave town without a bottle
+Its recipe is kept in a locked book in {city}
+It is said that a single drop once saved a whole city`},
+    Poison: {
+      start: `{lead} is a poison first brewed by {who}, {ago}
+{lead} is a deadly draught, whispered about in every royal court
+{lead} comes from a rare plant that grows only near {city}
+{lead} is a poison so subtle that nobody can taste it, they say`,
+      core: `It is made from {ingredient}, and almost nothing else
+It is colourless, and smells faintly of {potionTaste}
+A single drop is enough, and two is showing off
+It works slowly, which is exactly the point`,
+      mark: `Poisoners mark their bottles with a tiny {colour} {emblem}
+The old poisoners' guild called it by a single word: “{motto}”
+It leaves a faint {colour} tint on silver, which is how the clever ones find it`,
+      trouble: `Its cure is known to only one apothecary in {city}, who is very old
+It brought down a dynasty, {ago}
+Every royal food-taster in the land has learned to fear it`,
+      end: `Its recipe has been lost and found more times than anyone can count
+Healers keep a little of it locked away, because in tiny amounts it cures
+Most stories about it are made up, and the true ones are worse
+Nobody has ever proved it was used, which is how it is supposed to work`},
+    'Alchemy Ingredient': {
+      start: `{lead} is a rare ingredient prized by every alchemist
+{lead} is gathered {gathered}, at great risk and expense
+{lead} has been traded in the markets of {city} for {years} generations
+{lead} is the one ingredient no great potion can do without`,
+      core: `It glitters faintly in the dark
+It must be gathered by hand, and never on a Tuesday
+Ground to a powder, it {t.power}
+It keeps for a hundred years in a sealed jar, and an hour in an open one`,
+      mark: `It is a deep {colour}, and stains everything it touches
+Alchemists measure it with a tiny {colour} spoon
+Every jar of it is sealed with a {emblem}`,
+      trouble: `It is worth more than gold, so there are a great many fakes
+Gathering it has become very dangerous since the last war
+The guild of alchemists controls every ounce of it, and the price`,
+      end: `Every alchemist keeps a little in their pocket for luck
+A single pinch can turn a failed potion into a masterpiece
+Nobody has ever managed to grow it in a garden
+Apprentices are not allowed to touch it until their third year`},
+    Language: {
+      start: `{lead} is a language spoken {spoken}
+{lead} is an old tongue, first written down {ago}
+{lead} is the language of {langPeople}
+{lead} has been spoken for {years} generations, and hardly changed`,
+      core: `It has eleven words for rain, and none for hurry
+It is written in curling letters that read from right to left
+Its grammar is famously hard, and its poetry famously beautiful
+It has no word for goodbye, only one for until next time`,
+      mark: `Its most famous proverb is “{motto}”
+Its alphabet is said to have been taught by {t.noun}
+Scholars in {city} have spent lifetimes trying to finish its dictionary`,
+      trouble: `Fewer people speak it every year, and the old ones worry
+Two scholars have been arguing about one of its verbs for forty years
+Its oldest texts use a dozen letters nobody can read any more`,
+      end: `Its songs are still sung, even by people who do not speak it
+Children who learn it say it feels like singing
+Every traveller learns three words of it: hello, thank you, and sorry
+It is said that it {t.power} when spoken aloud`},
     Apocalypse: {
       start: `{name} began on an ordinary Tuesday, with a strange light low in the sky
 {name} came slowly, then all at once
@@ -939,7 +1148,23 @@ Nobody agrees on how it ended, only that one morning the sun came up as it shoul
 Children are still told stories about it, so that the world remembers`}
   };
   const GROUP_WORDS = {
-    who: () => nameFrom('Real Names', ['American', 'Irish', 'Australian', 'Italy', 'Germany', 'France', 'Spain']),
+    // Real World names are fetched only for some sections' stories, so a founder can also be one of these.
+    who: () => nameFrom('Real Names', ['American', 'Irish', 'Australian', 'Italy', 'Germany', 'France', 'Spain']) || pick(FORGE.lines(`Ada Marsh
+Tobias Wren
+Elena Castell
+Marcus Hale
+Ingrid Holm
+Samuel Okafor
+Clara Brandt
+Rosa Delgado
+Felix Moreau
+Agnes Whitlock
+Hugo Lindqvist
+Nora Calloway
+Matteo Rossi
+Iris Fairweather
+Oscar Penhallow
+Leonie Graf`)),
     foe: `a tyrant king\nthe corporations\nthe old council\nthe iron governor\nan empire from over the sea`,
     spark: `the grain riots\nthe closing of the mines\na single unjust verdict\nthe burning of the old library\nthe new tax on bread`,
     belief: `every soul returns as a star\nthe world is a dream of a sleeping god\nkindness is the only true prayer\nthe sea remembers everything\nevery debt must be repaid, in this life or the next\nthe gods are listening, and they are mostly amused`,
@@ -955,6 +1180,12 @@ Children are still told stories about it, so that the world remembers`}
     motto: `Nothing wasted, nothing rushed\nBy hand and by heart\nWe remember\nWork well or not at all\nEver onward\nQuietly, then all at once\nTogether, or not at all\nThe work speaks\nNo master but the truth\nSlow is smooth, smooth is fast`,
     count2: `three\nfive\nseven\nnine\ntwelve`,
     ago: `a hundred years ago\nin the days of the old kings\nthree generations ago\nfifty years ago\nbefore the war`,
+    bookAbout: `two sisters who inherit a lighthouse\na village that loses its river\nan old clockmaker and the apprentice who outgrows him\na summer that changed a family forever\na letter delivered fifty years late\nfriendship, grief and a very bad dog`,
+    ingredient: `moonwort and river salt\na phoenix feather and three drops of dew\nnightshade and powdered silver\nmandrake root and something best not asked about\nhoney, ash and a single dragon scale`,
+    potionTaste: `burnt sugar\nlightning and peppermint\nwet stone\nviolets\nsomething nobody can quite name`,
+    gathered: `on mountain tops at midnight\nfrom the bottom of the sea\nin the ruins of old battlefields\nfrom creatures that do not like to share\nat the very edge of the desert`,
+    spoken: `in the mountain villages beyond {city}\nby traders all along the great river\nonly in the old court, and only on feast days\nby the sea folk of the western isles\nby scholars, poets and almost nobody else`,
+    langPeople: `the river traders\nthe mountain clans\nan empire that fell long ago\nthe old priests, and nobody else\npoets and smugglers`,
     relic: () => { const r = nameFrom('Artifact', 'Relic') || 'a holy relic'; return /^(the|a|an) /i.test(r) ? r.replace(/^The /, 'the ') : 'the ' + r; }
   };
   // Faiths named for their people ("Followers of the Seven Tide") speak of them as many.

@@ -159,6 +159,34 @@
   "Pegasus": {
    "file": "lists/fantasy/pegasus.json",
    "names": 104
+  },
+  "Amazonian": {
+   "file": "lists/fantasy/amazonian.json",
+   "names": 44
+  },
+  "Barbarian": {
+   "file": "lists/fantasy/barbarian.json",
+   "names": 268
+  },
+  "Dark Elf": {
+   "file": "lists/fantasy/dark-elf.json",
+   "names": 180
+  },
+  "Ghoul": {
+   "file": "lists/fantasy/ghoul.json",
+   "names": 192
+  },
+  "Gorgon": {
+   "file": "lists/fantasy/gorgon.json",
+   "names": 92
+  },
+  "Lamia": {
+   "file": "lists/fantasy/lamia.json",
+   "names": 84
+  },
+  "Nephilim": {
+   "file": "lists/fantasy/nephilim.json",
+   "names": 97
   }
  },
  "Sci Fi": {
@@ -221,6 +249,18 @@
   "Satellite": {
    "file": "lists/sci-fi/satellite.json",
    "names": 248
+  },
+  "Mecha": {
+   "file": "lists/sci-fi/mecha.json",
+   "names": 340
+  },
+  "Rocket": {
+   "file": "lists/sci-fi/rocket.json",
+   "names": 170
+  },
+  "Void": {
+   "file": "lists/sci-fi/void.json",
+   "names": 140
   }
  },
  "Mythology": {
@@ -331,6 +371,14 @@
   "Folklore Creature": {
    "file": "lists/mythology/folklore-creature.json",
    "names": 270
+  },
+  "Valkyrie": {
+   "file": "lists/mythology/valkyrie.json",
+   "names": 42
+  },
+  "Loch Monster": {
+   "file": "lists/mythology/loch-monster.json",
+   "names": 117
   }
  },
  "Place": {
@@ -437,6 +485,74 @@
   "Spaceport": {
    "file": "lists/place/spaceport.json",
    "names": 57
+  },
+  "Beach": {
+   "file": "lists/place/beach.json",
+   "names": 114
+  },
+  "Cliff": {
+   "file": "lists/place/cliff.json",
+   "names": 162
+  },
+  "Fjord": {
+   "file": "lists/place/fjord.json",
+   "names": 112
+  },
+  "Coral Reef": {
+   "file": "lists/place/coral-reef.json",
+   "names": 119
+  },
+  "Wasteland": {
+   "file": "lists/place/wasteland.json",
+   "names": 117
+  },
+  "Jungle": {
+   "file": "lists/place/jungle.json",
+   "names": 113
+  },
+  "Pond": {
+   "file": "lists/place/pond.json",
+   "names": 104
+  },
+  "Oasis": {
+   "file": "lists/place/oasis.json",
+   "names": 138
+  },
+  "Mountain Pass": {
+   "file": "lists/place/mountain-pass.json",
+   "names": 146
+  },
+  "Graveyard": {
+   "file": "lists/place/graveyard.json",
+   "names": 92
+  },
+  "Harbour": {
+   "file": "lists/place/harbour.json",
+   "names": 102
+  },
+  "Dock": {
+   "file": "lists/place/dock.json",
+   "names": 134
+  },
+  "Dungeon": {
+   "file": "lists/place/dungeon.json",
+   "names": 140
+  },
+  "Castle": {
+   "file": "lists/place/castle.json",
+   "names": 165
+  },
+  "Bridge": {
+   "file": "lists/place/bridge.json",
+   "names": 109
+  },
+  "Farm": {
+   "file": "lists/place/farm.json",
+   "names": 208
+  },
+  "Camp": {
+   "file": "lists/place/camp.json",
+   "names": 70
   }
  },
  "City": {
@@ -505,6 +621,14 @@
   "Alliance": {
    "file": "lists/faction/alliance.json",
    "names": 476
+  },
+  "Army": {
+   "file": "lists/faction/army.json",
+   "names": 164
+  },
+  "Treaty": {
+   "file": "lists/faction/treaty.json",
+   "names": 104
   }
  },
  "Religion": {
@@ -585,6 +709,14 @@
   "Alien": {
    "file": "lists/artifact/alien.json",
    "names": 185
+  },
+  "Holy Artifact": {
+   "file": "lists/artifact/holy-artifact.json",
+   "names": 168
+  },
+  "Cursed Artifact": {
+   "file": "lists/artifact/cursed-artifact.json",
+   "names": 167
   }
  },
  "Pet": {
@@ -623,6 +755,14 @@
   "Lizard": {
    "file": "lists/pet/lizard.json",
    "names": 72
+  },
+  "Fish": {
+   "file": "lists/pet/fish.json",
+   "names": 37
+  },
+  "Familiar": {
+   "file": "lists/pet/familiar.json",
+   "names": 35
   }
  },
  "Band": {
@@ -734,7 +874,7 @@
   },
   "Curse": {
    "file": "lists/pathogen/curse.json",
-   "names": 164
+   "names": 237
   },
   "Parasite": {
    "file": "lists/pathogen/parasite.json",
@@ -781,6 +921,18 @@
   "Cyberpunk Restaurant": {
    "file": "lists/tavern/cyberpunk-restaurant.json",
    "names": 194
+  },
+  "Cafe": {
+   "file": "lists/tavern/cafe.json",
+   "names": 192
+  },
+  "Brewery": {
+   "file": "lists/tavern/brewery.json",
+   "names": 119
+  },
+  "Casino": {
+   "file": "lists/tavern/casino.json",
+   "names": 152
   }
  },
  "Spell": {
@@ -823,6 +975,14 @@
   "Nature": {
    "file": "lists/spell/nature.json",
    "names": 169
+  },
+  "Blessing": {
+   "file": "lists/spell/blessing.json",
+   "names": 120
+  },
+  "Enchantment": {
+   "file": "lists/spell/enchantment.json",
+   "names": 88
   }
  },
  "Monster": {
@@ -989,6 +1149,14 @@
   "Medieval Knight": {
    "file": "lists/hero/medieval-knight.json",
    "names": 63
+  },
+  "Wuxia": {
+   "file": "lists/hero/wuxia.json",
+   "names": 71
+  },
+  "Xianxia": {
+   "file": "lists/hero/xianxia.json",
+   "names": 64
   }
  },
  "Drink": {
@@ -1005,6 +1173,86 @@
   "Apocalypse": {
    "file": "lists/apocalypse/apocalypse.json",
    "names": 141
+  },
+  "Post-Apocalyptic Nation": {
+   "file": "lists/apocalypse/post-apocalyptic-nation.json",
+   "names": 206
+  }
+ },
+ "Building": {
+  "Blacksmith": {
+   "file": "lists/building/blacksmith.json",
+   "names": 104
+  },
+  "Bookstore": {
+   "file": "lists/building/bookstore.json",
+   "names": 154
+  },
+  "Laboratory": {
+   "file": "lists/building/laboratory.json",
+   "names": 132
+  },
+  "Library": {
+   "file": "lists/building/library.json",
+   "names": 108
+  },
+  "Lighthouse": {
+   "file": "lists/building/lighthouse.json",
+   "names": 67
+  },
+  "Mage Tower": {
+   "file": "lists/building/mage-tower.json",
+   "names": 108
+  },
+  "Magic School": {
+   "file": "lists/building/magic-school.json",
+   "names": 108
+  },
+  "Magic Shop": {
+   "file": "lists/building/magic-shop.json",
+   "names": 137
+  },
+  "School": {
+   "file": "lists/building/school.json",
+   "names": 134
+  }
+ },
+ "Book": {
+  "Book": {
+   "file": "lists/book/book.json",
+   "names": 108
+  },
+  "Magic Book": {
+   "file": "lists/book/magic-book.json",
+   "names": 128
+  },
+  "Holy Book": {
+   "file": "lists/book/holy-book.json",
+   "names": 88
+  },
+  "Cursed Book": {
+   "file": "lists/book/cursed-book.json",
+   "names": 68
+  }
+ },
+ "Alchemy": {
+  "Potion": {
+   "file": "lists/alchemy/potion.json",
+   "names": 104
+  },
+  "Poison": {
+   "file": "lists/alchemy/poison.json",
+   "names": 152
+  },
+  "Alchemy Ingredient": {
+   "file": "lists/alchemy/alchemy-ingredient.json",
+   "names": 356
+  }
+ },
+ "Language": {
+  "Language": {
+   "file": "lists/language/language.json",
+   "names": 299
   }
  }
 }

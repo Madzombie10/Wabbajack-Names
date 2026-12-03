@@ -28,17 +28,26 @@ const FableForge = (() => {
     'Fantasy Inn': 'fire sweet', 'Village Pub': 'nature sweet', 'Pirate Tavern': 'sea', 'Dwarven Alehouse': 'stone fire', 'Western Saloon': 'sand', 'Spaceport Bar': 'clockwork star',
     Fire: 'fire', Frost: 'frost', Storm: 'storm', Healing: 'light', Shadow: 'shadow', Illusion: 'dream arcane', Divination: 'star arcane', Warding: 'arcane stone', Necromancy: 'death', Nature: 'nature',
     Pyromancer: 'fire', Cryomancer: 'frost', Stormcaller: 'storm', Healer: 'light', Shadowmancer: 'shadow', Illusionist: 'dream arcane', Seer: 'star arcane', Warden: 'arcane stone', Necromancer: 'death', Druid: 'nature',
-    Swamp: 'venom', Cave: 'stone shadow', Forest: 'nature beast', Sea: 'sea', Mountain: 'frost stone', Undead: 'death', Eldritch: 'arcane dream shadow', Desert: 'sand', Sky: 'storm'
+    Swamp: 'venom', Cave: 'stone shadow', Forest: 'nature beast', Sea: 'sea', Mountain: 'frost stone', Undead: 'death', Eldritch: 'arcane dream shadow', Desert: 'sand', Sky: 'storm',
+    Amazonian: 'war beast', Barbarian: 'war frost beast', 'Dark Elf': 'shadow arcane', Ghoul: 'death', Gorgon: 'stone venom', Lamia: 'venom sand', Nephilim: 'light war',
+    Valkyrie: 'war storm', 'Loch Monster': 'sea', Wuxia: 'war storm', Xianxia: 'arcane star dream', Mecha: 'clockwork war', Rocket: 'star fire', Void: 'star shadow',
+    'Space Station': 'star clockwork', Satellite: 'star clockwork', Fish: 'sea', Familiar: 'arcane',
+    Beach: 'sea sweet', Cliff: 'stone storm', Fjord: 'frost sea', 'Coral Reef': 'sea', Wasteland: 'sand death', Jungle: 'nature beast', Pond: 'nature', Oasis: 'sand',
+    'Mountain Pass': 'frost stone', Graveyard: 'death', Harbour: 'sea wealth', Dock: 'sea', Dungeon: 'shadow death', Castle: 'stone war', Bridge: 'stone', Farm: 'nature sweet', Camp: 'nature fire',
+    Blacksmith: 'fire', Bookstore: 'dream time', Laboratory: 'clockwork', Library: 'time arcane', Lighthouse: 'sea light', 'Mage Tower': 'arcane star', 'Magic School': 'arcane', 'Magic Shop': 'arcane dream', School: 'time',
+    Cafe: 'sweet', Brewery: 'sweet', Casino: 'wealth', 'Holy Artifact': 'light', 'Cursed Artifact': 'shadow death',
+    Book: 'dream time', 'Magic Book': 'arcane', 'Holy Book': 'light', 'Cursed Book': 'shadow', Potion: 'arcane', Poison: 'venom', 'Alchemy Ingredient': 'nature arcane',
+    Blessing: 'light', Enchantment: 'arcane', Army: 'war', Treaty: 'time', Language: 'song time', 'Post-Apocalyptic Nation': 'death fire'
   };
   // How the name sits in a sentence: "the Amber Compass", "the Archduchy of Silverfell", "the Iron Smiths", but "Emberfang", "Wolfvald" and "Serenism".
   const sayName = (name, section, key) => {
     if (/^the /i.test(name)) return 'the ' + name.slice(4);
-    if (['Real Names', 'Fantasy', 'Mythology', 'Pet', 'Company', 'Bank', 'Band', 'Sport', 'Plant', 'Tavern', 'Caster', 'Hero', 'Drink'].includes(section)) return name;
+    if (['Real Names', 'Fantasy', 'Mythology', 'Pet', 'Company', 'Bank', 'Band', 'Sport', 'Plant', 'Tavern', 'Caster', 'Hero', 'Drink', 'Book', 'Language'].includes(section) || key === 'Alchemy Ingredient') return name;
     const words = name.split(' ').length;
     if (section === 'Artifact') return words > 1 && !name.includes(',') ? 'the ' + name : name;
     if (section === 'Pathogen') return words > 1 && (key === 'Plague' || key === 'Blight' || (key === 'Virus' && themesIn(name).includes('zombie'))) ? 'the ' + name : name;
     if (section === 'Sci Fi') return key === 'Starship' || (key === 'Solar System' && /\b(Expanse|Reach|Cluster|Belt|Drift|Nebula|Rim|Void|Veil|Spiral|Gate|Deep|Run|Arm|Expanse|Cloud|Ring|Chain|Crown|Knot|Field)$/.test(name)) ? 'the ' + name : name;
-    if (['Place', 'City', 'Town'].includes(section)) return / of /.test(name) ? 'the ' + name : name;
+    if (['Place', 'City', 'Town', 'Building'].includes(section) || key === 'Post-Apocalyptic Nation') return / of /.test(name) ? 'the ' + name : name;
     if (section === 'Religion' && key === 'Religion') return /ism$/.test(name) || !/(Creed|Church|Rite|Covenant|Doctrine|Way|Faith|Path|Order|Temple|Circle)$/.test(name) ? name : 'the ' + name;
     return 'the ' + name;
   };
@@ -66,7 +75,9 @@ const FableForge = (() => {
     Dhampir: [20, 250, 'dhampir'], Witch: [20, 220, 'witch'], Wizard: [30, 300, 'wizard'], Demigod: [18, 400, 'demigod'], Siren: [80, 900, 'siren'], Djinn: [900, 5000, 'djinn'],
     Kraken: [500, 8000, 'kraken'], Dryad: [50, 1000, 'dryad'], Centaur: [18, 150, 'centaur'], Minotaur: [20, 200, 'minotaur'], Cyclops: [60, 900, 'cyclops'], Naga: [40, 500, 'naga'],
     Cyberpunk: [18, 58], Spacefarer: [20, 72], Cyborg: [22, 80], Alien: [30, 400, 'their kind'],
-    Wyvern: [40, 300, 'wyvern'], Superhero: [19, 70], Villain: [24, 80], 'Medieval Knight': [18, 62]
+    Wyvern: [40, 300, 'wyvern'], Superhero: [19, 70], Villain: [24, 80], 'Medieval Knight': [18, 62],
+    Amazonian: [18, 70], Barbarian: [18, 65], 'Dark Elf': [90, 700, 'dark elf'], Ghoul: [50, 600, 'ghoul'], Gorgon: [200, 3000, 'gorgon'], Lamia: [100, 1000, 'lamia'],
+    Nephilim: [40, 900, 'one of the nephilim'], Valkyrie: [300, 3000, 'valkyrie'], 'Loch Monster': [300, 4000, 'loch monster'], Wuxia: [18, 80], Xianxia: [20, 1200, 'cultivator']
   };
   const CASTER_SPAN = [24, 180, 'mage'];
   const rint = (a, b) => Math.round(a + Math.random() * (b - a));
@@ -137,7 +148,8 @@ const FableForge = (() => {
     if (section === 'Pet') return tales.pet(ctx, key);
     if (section === 'Place' && window.LANDFORMS?.includes(key)) return tales.landform(ctx, key);
     if (['Place', 'City', 'Town'].includes(section)) return tales.place(ctx, section, key);
-    if (['Faction', 'Religion', 'Company', 'Bank', 'Band', 'Sport', 'Drink', 'Apocalypse'].includes(section)) return tales.group(ctx, key);
+    if (section === 'Building') return tales.landform(ctx, key);
+    if (['Faction', 'Religion', 'Company', 'Bank', 'Band', 'Sport', 'Drink', 'Apocalypse', 'Book', 'Alchemy', 'Language'].includes(section)) return tales.group(ctx, key);
     if (section === 'Plant') return tales.plant(ctx, key);
     if (section === 'Government') return tales.government(ctx, key, name);
     if (section === 'Tavern') return tales.tavern(ctx, key);

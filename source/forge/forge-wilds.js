@@ -42,6 +42,111 @@ Whoever starts the fight pays for the window`,
 the cellar door that opens onto somewhere else on full-moon nights
 the ghost who still waits for a table by the fire
 the wager that won the inn from its first owner`},
+    Cafe: {
+      known: `its cinnamon buns\nits mismatched armchairs\nits enormous teapots\nits window seat in the rain`,
+      desc: `a cosy corner cafe with steamy windows
+a tiny cafe with three tables and a very big coffee machine
+a sunny cafe full of plants and second-hand books
+a little cafe by the canal where the regulars have their own mugs
+an old-fashioned tea room with lace curtains and very strong opinions about scones`,
+      keeper: () => nameFrom('Real Names', ['Italy', 'France', 'United Kingdom', 'Irish']),
+      keeperIs: `a former opera singer who still hums while frothing the milk
+a retired sea captain who bakes the best scones in town
+a quiet young barista who remembers everyone's order
+a cheerful woman who has not had a day off in twenty years
+an ex-detective who notices far too much`,
+      drink: `the house blend, black as midnight
+a hot chocolate with a mountain of cream
+a pot of smoky breakfast tea
+an iced coffee with honey
+a chai that is mostly cinnamon`,
+      food: `cinnamon buns, warm from the oven
+cheese scones with salted butter
+a slice of lemon cake the size of a brick
+cheese on toast, done properly
+a bowl of soup that changes every day`,
+      regular: `a novelist who has been writing the same book for nine years
+two old friends who play chess every morning
+a student asleep on a pile of textbooks
+a dog who comes in alone and is given a biscuit`,
+      rule: `One cake per customer, unless you ask nicely
+No laptops on Saturdays
+Be kind to the barista
+Return your mug to the counter
+The window seat is first come, first served`,
+      legend: `the morning a famous poet wrote their best poem on a napkin here
+the cake that won the county fair three years running
+the proposal that happened over the last cinnamon bun
+the cat who turned up one winter and now runs the place`},
+    Brewery: {
+      known: `its dark stout\nits tasting room\nits barrel-aged ales\nits beer festival every autumn`,
+      desc: `a family brewery in an old red-brick mill
+a busy craft brewery with a long tasting bar
+an old monastery brewery where monks still brew by hand
+a small brewery in a converted barn, smelling of hops and malt
+a riverside brewery whose copper vats you can see from the street`,
+      keeper: () => nameFrom('Real Names', ['Germany', 'Belgium', 'Czechia', 'Irish', 'United Kingdom']) || nameFrom('Real Names', ['Irish', 'American']),
+      keeperIs: `a fourth-generation brewer with a beard full of hops
+a former chemist who brews with terrifying precision
+a retired monk who never quite left the brewery
+a cheerful giant of a man who tests every batch personally
+a woman who won the national brewing cup twice and lost it once on purpose`,
+      drink: `the house stout, black and smooth
+a crisp golden lager
+a cloudy wheat beer with a slice of orange
+a barrel-aged ale strong enough to make you sing
+a seasonal cider pressed from the orchard next door`,
+      food: `soft pretzels with mustard
+a ploughman's lunch with a very big pickle
+sausages cooked in the house ale
+a bowl of salted nuts, refilled forever`,
+      regular: `a retired brewer who disapproves of everything, cheerfully
+a local band that plays every Friday
+a pair of farmers who supply the barley and expect free pints
+a beer critic who pretends not to be one`,
+      rule: `Tours at noon, tastings after
+Never touch the vats
+Every new brew is named by the staff, so please stop suggesting names
+Designated drivers drink free lemonade
+The last barrel of the year is shared, not sold`,
+      legend: `the year the river flooded and the whole town was saved by floating on empty barrels
+the brew that was so good it was mentioned in a king's will
+the lost recipe found inside an old copper vat
+the brewery cat who has tasted every batch for fifteen years`},
+    Casino: {
+      known: `its golden roulette wheel\nits glittering chandeliers\nits midnight card games\nits famous lucky table`,
+      desc: `a glittering casino of marble, mirrors and chandeliers
+a riverboat casino with a paddle wheel and a brass band
+a smoky little gambling den behind a perfectly respectable door
+a grand casino on the seafront, all gold and velvet
+a neon-lit casino that never closes and never seems to have clocks`,
+      keeper: () => nameFrom('Real Names', ['France', 'Italy', 'American', 'Spain']),
+      keeperIs: `a silver-haired owner who never plays and never loses
+a former card sharp who knows every trick in the book
+a charming host with a very good memory for debts
+a retired magician who still does tricks with the chips
+a quiet woman who owns the building and half the street`,
+      drink: `a champagne cocktail with a gold leaf on top
+the Lucky Seven, which is mostly gin
+a very old brandy, served in a very big glass
+the house martini, shaken by a man in white gloves`,
+      food: `tiny sandwiches with the crusts cut off
+oysters on ice
+a midnight steak for the big winners
+chocolates wrapped in gold foil, like coins`,
+      regular: `an old countess who has played the same number for forty years
+a quiet man in a grey suit who always wins, but never much
+a nervous student trying a system that cannot fail
+a famous actor who pretends not to be famous`,
+      rule: `Smart dress only
+No phones at the tables
+The house always wins, eventually
+Cash your chips before sunrise
+No counting cards, and they will know`,
+      legend: `the night someone broke the bank and walked out with a bag of gold
+the lucky table that has paid out more than any other in the world
+the chandelier that fell on the night a duke lost his estate
+the dealer who never once dealt the same hand twice`},
     'Village Pub': {
       known: `its Sunday roast\nits fiercely fought quiz night\nits beer garden by the river\nits famously grumpy cat`,
       desc: `a thatched village pub on the green
@@ -382,6 +487,16 @@ The tavern is famous for {legend}`}
 
   // ---- Spells ----
   const SPELLS = {
+    Blessing: {school: 'holy magic', effect: `a warm golden light that settles over a house and keeps it safe for a year
+fair winds and a calm sea for a single voyage
+a full harvest, even in a dry summer
+a quiet night's sleep with no bad dreams
+good luck on a long road, as long as the traveller is kind`},
+    Enchantment: {school: 'enchantment', effect: `a lasting charm laid on a blade, so that it never dulls
+a glow sewn into a cloak, so the wearer is never cold
+a rune carved on a door that only opens for friends
+a lamp that never goes out, however hard the wind blows
+a pair of boots that always find the way home`},
     Fire: {school: 'fire magic', effect: `a lance of white-hot flame that leaps from the caster's palm
 a ring of fire that spreads from the caster's feet
 a single spark that becomes a roaring blaze
@@ -463,11 +578,13 @@ A famous duel was won with it, and the loser has never forgiven anyone
 It works best on rainy days, for reasons nobody understands`
   };
   const CASTER_FOR = {Fire: 'Pyromancer', Frost: 'Cryomancer', Storm: 'Stormcaller', Healing: 'Healer', Shadow: 'Shadowmancer', Illusion: 'Illusionist', Divination: 'Seer', Warding: 'Warden', Necromancy: 'Necromancer', Nature: 'Druid'};
+  // Spells that are not a school of their own, with the caster who works them (kept apart, so SCHOOL_OF stays one school per caster).
+  const ALSO_CAST_BY = {Blessing: 'Healer', Enchantment: 'Warden'};
   const SCHOOL_OF = Object.fromEntries(Object.entries(CASTER_FOR).map(([school, caster]) => [caster, school]));
   FORGE.tales.spell = (ctx, key) => {
     const S = SPELLS[key] || SPELLS.Fire;
     // Spells are credited to a caster of their own school, from the Spell Casters category: necromancy to a necromancer.
-    const casterKey = CASTER_FOR[key], caster = nameFrom('Caster', casterKey) || nameFrom('Fantasy', 'Wizard') || 'a forgotten archmage';
+    const casterKey = CASTER_FOR[key] || ALSO_CAST_BY[key], caster = nameFrom('Caster', casterKey) || nameFrom('Fantasy', 'Wizard') || 'a forgotten archmage';
     const inventor = casterKey && chance(.5) ? `the ${casterKey.toLowerCase()} ${caster}` : caster;
     Object.assign(ctx, SPELL_WORDS, S, {inventor, holder: 'the caster', power: [...lines(S.effect), ...ctx.t.power.map(p => 'magic that ' + p)]});
     ctx.notes = [

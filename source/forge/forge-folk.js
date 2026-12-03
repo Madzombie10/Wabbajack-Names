@@ -175,6 +175,77 @@ in a camp of hide tents by the dry river`,
       look: `tall, spotted and laughing
 lean and hunched, with a mane of bristling fur
 huge-jawed and sharp-eared, always sniffing the air`},
+    Amazonian: {role: `a warrior of the Amazon queens
+a horse-archer who has never missed at a gallop
+a captain of the queen's guard
+a hunter who tracks lions for sport
+a scout who rides the far borders alone`, home: `from the banks of the Thermodon
+from the island of the warrior queens
+on the wide grass plains by the Black Sea
+of the queen's own city`,
+      look: `tall and sun-browned, with a bow across her back
+broad-shouldered and scarred, with a crescent shield
+quick and watchful, with her hair bound in a warrior's braid`},
+    Barbarian: {role: `a barbarian chieftain
+a berserker who fights without armour
+a wandering sellsword from the frozen north
+a raider turned reluctant hero
+a champion of the clan who has never lost a wrestling match`, home: `from the frozen wastes beyond the mountains
+of the Wolf clan
+in a longhall at the edge of the world
+from the tribes of the high steppe`,
+      look: `huge and fur-clad, with an axe bigger than most people
+scarred, tattooed and grinning
+wild-haired and broad as a door, with a laugh like a rockslide`},
+    'Dark Elf': {role: `a spy of the underground courts
+a shadow-mage of a noble house
+an exile who came up to the surface and stayed
+a blade-dancer of the deep cities
+a mushroom-farmer, which surprises everyone`, home: `from the glittering caverns beneath the mountains
+of a noble house in the deep city
+in a city lit by glowing fungi
+from the lightless roads far below`,
+      look: `slender and dark-skinned, with silver-white hair
+tall and pale-eyed, squinting at the sun
+graceful and still, with a smile that never reaches the eyes`},
+    Ghoul: {creature: true, role: `a ghoul
+a graveyard ghoul who keeps very odd hours
+a ghoul who haunts the crossroads
+an old ghoul who is mostly interested in conversation`, home: `in the old crypts beneath the churchyard
+among the tombs on the hill
+at the edge of the desert, by the ruined caravanserai`,
+      look: `grey and gaunt, with long fingers and very good night vision
+hunched and grinning, smelling faintly of earth
+pale as candle wax, with eyes that shine in the dark`},
+    Gorgon: {creature: true, role: `a gorgon
+a gorgon who guards a forgotten temple
+a gorgon who collects statues, so to speak
+a lonely gorgon who only wants a quiet life`, home: `on a rocky island at the edge of the world
+in a temple garden full of very lifelike statues
+in a cave by the sea where no ship stops twice`,
+      look: `crowned with hissing serpents, with a gaze best not met
+bronze-scaled and golden-winged, their snakes always restless
+beautiful and terrible, wearing a veil for everyone's sake`},
+    Lamia: {creature: true, role: `a lamia
+a serpent-queen of the desert ruins
+a lamia who sings travellers off the road
+a lamia who runs a very exclusive oasis`, home: `in the ruins of an old desert city
+among the reeds of a hidden oasis
+in a palace of sand and silk`,
+      look: `human above and a great golden serpent below
+coiled and jewelled, with eyes like a cat's
+graceful and dangerous, scales shimmering green and gold`},
+    Nephilim: {role: `a giant descended from the Watchers
+a gentle giant who builds walls for the villages
+a fallen angel's child who is trying to be good
+a warrior taller than any door
+a scholar of the old heavenly script`, home: `from the high mountains where the Watchers came down
+of the old giant-kin
+in a stone hall built for someone twice the size of anyone else
+from the cedar forests of the east`,
+      look: `enormous and gentle, with a faint light in their eyes
+towering and golden-skinned, with the ghost of wings on their shoulders
+tall as two people, with a voice like distant thunder`},
     Unicorn: {creature: true, role: `a unicorn
 the last white unicorn of the north
 a unicorn with a famously bad temper
@@ -681,6 +752,46 @@ from an island that is not on any map`,
 gaunt and grinning, with static crackling at their fingertips
 immaculately dressed, with one mechanical eye
 cloaked in grey smoke that never quite clears`},
+    Valkyrie: {role: `a valkyrie who chooses the slain
+a shield-maiden of Odin's hall
+a valkyrie who rides the storm clouds
+a valkyrie who has stopped choosing, and started questioning`, home: `from Valhalla
+of the halls of Asgard
+in a mountain hall ringed with fire`,
+      look: `armoured in grey mail, with a spear that glitters like ice
+tall and pale, riding a winged horse
+helmeted and calm, with eyes that measure everyone's courage`},
+    'Loch Monster': {creature: true, role: `a loch monster
+a shy water-beast that the locals are oddly fond of
+a kelpie, a water-horse of the Highlands
+an enormous creature that surfaces once a decade`, home: `in the peat-dark water of a Highland loch
+beneath the ruined castle on the shore
+in the deepest part of the loch, where the cold never lifts`,
+      look: `long-necked and humped, the colour of wet slate
+like a great black horse with weed in its mane
+mostly unseen, apart from a ripple and a very large shadow`},
+    Wuxia: {role: `a wandering swordsman of the rivers and lakes
+a martial artist famed for the Iron Palm
+a righter of wrongs who never stays in one town long
+the head of a famous martial arts school
+a retired hero running a teahouse, mostly`, home: `from the mountain schools of the south
+of the river and lake world
+in a teahouse by the crossroads
+from a monastery high in the mist`,
+      look: `lean and quiet, with a sword wrapped in plain cloth
+dressed in travel-worn robes, light on their feet
+calm and unhurried, with the stillness of a master`},
+    Xianxia: {role: `a cultivator seeking immortality
+an elder of a mountain sect
+a sword-immortal who rides a flying blade
+a young genius of the outer sect
+an alchemist who refines pills of immortality`, home: `from a sect above the clouds
+of the Azure Cloud Peak
+in a cave-dwelling high on a sacred mountain
+from a hidden valley where the qi runs thick`,
+      look: `serene and ageless, in robes the colour of mist
+graceful and cold, with qi shimmering around them
+quiet and bright-eyed, with a jade pendant at the waist`},
     'Medieval Knight': {role: `a knight sworn to the king
 a knight errant who wanders from tourney to tourney
 a knight who guards the mountain pass

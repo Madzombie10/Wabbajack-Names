@@ -415,6 +415,140 @@ Under the command of {cap}, it {deed}`,
         `It is due for retirement, and its crew are fighting it
 There is a waiting list of a thousand names to serve aboard it
 It has a reputation as a lucky ship, and it intends to keep it`]},
+    Mecha: {
+      class: `heavy assault frame
+fast scout walker
+siege mech
+defence frame built to guard a city
+prototype that should never have left the lab
+salvaged war machine patched with three others`,
+      yard: `the orbital foundries of Mars
+a hidden hangar beneath {city}
+the {corp} proving grounds
+an old shipyard on the Moon`,
+      deed: `held a bridge alone against a whole armoured column
+carried four hundred civilians out of a burning city on its shoulders
+fought a duel in the rain that is still shown at every pilot academy
+walked through a reactor fire to shut it down by hand`,
+      quirk: `Its pilots swear it has a temper
+It refuses to start for anyone it has not met
+Its cockpit still smells of its first pilot's coffee
+Its left arm is from a different machine and moves half a second late`,
+      plan: c => [`{name} is a {class}, built in {yard}
+{name} is a {class} that rolled out of {yard} {years} years ago
+Built in {yard}, {name} is a {class} with a long record`,
+        `Piloted by {cap}, it {deed}
+Under {cap}, it once {deed}`,
+        {p: .7, s: `{quirk}`},
+        `It stands as tall as a cathedral, and walks more gently than you would think
+Its pilots train for years just to sit in its cockpit
+It is due for decommissioning, and its crew are refusing`]},
+    Rocket: {
+      class: `heavy-lift rocket
+crew rocket
+small, cheerful cargo rocket
+deep-space launcher
+reusable booster`,
+      yard: `the launch pads above {city}
+an island spaceport on the equator
+the desert range outside {city}
+a floating platform far out at sea`,
+      deed: `carried the first crew to the outer moons
+put a whole new space station into orbit in a single launch
+launched through a thunderstorm when nobody else dared
+brought back a stranded crew with seconds of fuel to spare`,
+      quirk: `Its crews paint a small star on it for every flight
+It always launches a few seconds late, and nobody knows why
+Its engines sound like a choir from the viewing stands
+A lucky coin is welded inside its nose cone`,
+      plan: c => [`{name} is a {class} that flies from {yard}
+{name} is a {class}, first launched from {yard} {years} years ago
+From {yard}, {name} has flown more missions than any {class} before it`,
+        `Under {cap}, it {deed}
+Its most famous flight, under {cap}, {deed}`,
+        {p: .7, s: `{quirk}`},
+        `Crowds still gather to watch every launch
+Children all over {city} have its picture on their walls
+Its next mission is a secret, and everyone is guessing`]},
+    Void: {
+      class: `stretch of empty space between two spiral arms
+starless gulf at the edge of the known map
+dark region where even radio signals seem to fade
+silent gap that every trade route goes around`,
+      yard: `three systems
+a year of travel
+nine light-years
+a whole sector`,
+      deed: `swallowed a survey fleet without a trace
+returned a ship forty years after it vanished, with its crew no older
+hides a single drifting beacon that has been calling for help for a century
+is crossed by one pilot, every year, for a bet`,
+      quirk: `Navigators say the stars on its far side are in slightly the wrong places
+Ships that cross it come out with their clocks a few minutes wrong
+Pilots hear a faint, slow heartbeat over the radio when they cross it
+Nothing lives there, and yet sensors keep picking up something moving`,
+      plan: c => [`{name} is a {class}, {yard} across
+{name} is a {class}, stretching for {yard}
+Between the stars lies {name}, a {class} {yard} across`,
+        `They say it {deed}
+Pilots will tell you it {deed}`,
+        {p: .7, s: `{quirk}`},
+        `Every navigator plots around it, and every captain is glad they did
+Its true size has never been measured
+The few who have crossed it never talk about the middle`]},
+    'Space Station': {
+      class: `orbital trading hub
+research station
+refuelling stop at the edge of the system
+military listening post
+ring-shaped city in orbit`,
+      yard: `above Mars
+in orbit round a gas giant
+above {city}
+at the gateway to the outer system
+far beyond the last colony`,
+      deed: `took in ten thousand refugees after the war
+was the meeting place for the first peace talks between two worlds
+was hit by a meteor storm and kept every light on
+became home to the first family born in deep space`,
+      quirk: `Its corridors are painted a different colour on every deck
+It has a garden ring where real rain falls
+Its oldest bar was there before the station was finished
+Everyone aboard swears the station has favourites`,
+      plan: c => [`{name} is a {class} {yard}
+{name} is a {class}, built {years} years ago {yard}
+Hanging in orbit {yard}, {name} is a {class}`,
+        `Under {cap}, it {deed}
+Its proudest day was when it {deed}`,
+        {p: .7, s: `{quirk}`},
+        `Every ship that passes stops in for supplies and gossip
+It is home to traders, scientists and a few people who never left
+Its lights can be seen from the ground on a clear night`]},
+    Satellite: {
+      class: `weather satellite
+deep-space probe
+communications satellite
+telescope satellite
+old navigation satellite still somehow working`,
+      yard: `the launch pads above {city}
+an island spaceport
+the {corp} works`,
+      deed: `sent back the first clear picture of a distant world
+warned the whole planet of a solar storm in time
+has relayed every message between two colonies for half a century
+spotted a comet nobody else had seen`,
+      quirk: `It still sends a short greeting every morning, as programmed
+It has outlived three of the companies that owned it
+Engineers say it has been drifting towards something, on purpose
+It once sent a picture nobody has been able to explain`,
+      plan: c => [`{name} is a {class}, launched from {yard} {years} years ago
+{name} is a {class} built at {yard}`,
+        `In its time, it {deed}
+It once {deed}`,
+        {p: .7, s: `{quirk}`},
+        `It is still working, long after anyone expected
+Amateur stargazers wave at it as it passes over
+One day it will fall and burn up, and a lot of people will miss it`]},
     'Solar System': {
       star: `dim red dwarf
 young blue-white star
@@ -637,6 +771,34 @@ chasing a ribbon at midnight`, hate: `closed doors
 being picked up
 the dog next door
 the vet's carrier`},
+    Fish: {habit: `swims to the front of the tank whenever someone walks in
+blows bubbles at the cat through the glass
+rearranges the gravel every single night
+hides in the little castle when there are visitors
+follows a finger along the glass
+does a little dance at feeding time`,
+      love: `feeding time, all of it
+the little plastic castle
+a particular leafy plant
+watching the telly from the tank
+the light coming on in the morning`, hate: `tapping on the glass
+the net
+water changes
+the cat, who stares`},
+    Familiar: {habit: `sits on their witch's shoulder and gives bad advice
+fetches herbs from the garden, mostly the right ones
+hisses at anyone who tells a lie
+sleeps on the spellbook to keep it warm
+watches the cauldron and shouts when it boils over
+follows its witch everywhere, even into dreams`,
+      love: `moonlit nights
+a warm spot by the cauldron
+being thanked properly
+shiny things, especially rings
+scaring visitors a tiny bit`, hate: `being called a pet
+holy water
+the vicar
+being left out of the spell-work`},
     Companion: {habit: `follows their person from room to room
 knows when someone is sad and comes to sit with them
 has a routine and sticks to it

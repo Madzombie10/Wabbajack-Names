@@ -242,6 +242,50 @@ Three schools of magic claim it, and none of them has it
 It has been sold at auction {count} times, and has never stayed with its buyer for long
 Every attempt to copy it has ended in a small explosion
 The witches of {home} still leave it offerings of milk and salt, just in case`},
+    'Holy Artifact': {maker: () => (nameFrom('Fantasy', 'Angel') || '').split(', ')[0] || nameFrom('Mythology', 'Arthurian Legend'), home: () => nameFrom('City', ['Inland', 'Coastal']) || 'the old capital',
+      owner: () => pick(['the pilgrim ', 'the abbess ', 'the hermit ', 'the healer ', 'the holy knight ']) + nameFrom('Mythology', ['Arthurian Legend', 'Greek-Inspired', 'Norse-Inspired']),
+      made: `{name} was blessed by {maker} at the high altar of {home}, {t.when}
+{name} was carried down from {t.origin} by {maker}, and set in the great temple of {home}
+The priests of {home} say {name} was made by {maker} from {material}, and blessed in a single night of prayer
+{name} has been kept in the sanctuary of {home} since {maker} first laid it there
+{name} was found by a shepherd in a field of white flowers, and the priests of {home} have guarded it ever since`,
+      material: `pure gold, untouched by any other hand
+silver from a mountain spring
+white stone that is warm to the touch
+gold beaten thin as a leaf
+crystal clear as rainwater`,
+      decor: `set with seven small pearls
+engraved with the prayers of a hundred pilgrims
+ringed with tiny gold stars
+marked with the sign of {home}
+wrapped in a cloth that is never dusty`,
+      fate: `Pilgrims walk for months just to stand near it
+Its light is said to grow brighter when a kind deed is done nearby
+The sick who touch it are said to sleep well for the first time in years
+It is brought out once a year, and the whole city falls silent
+No thief has ever managed to carry it further than the temple steps`},
+    'Cursed Artifact': {maker: () => (nameFrom('Fantasy', ['Witch', 'Demon']) || '').split(', ')[0] || nameFrom('Fantasy', 'Wizard'), home: () => placeMid(nameFrom('Place', 'Realm')),
+      owner: () => pick(['the duke ', 'the collector ', 'the widow ', 'the thief ', 'the heir ']) + nameFrom('Real Names', ['United Kingdom', 'France', 'Italy']),
+      made: `{name} was cursed by {maker}, {t.when}, and has brought grief to every owner since
+{maker} made {name} as revenge on the rulers of {home}, and it worked far too well
+{name} was dug up in the ruins of {home}, and the diggers' luck turned that same night
+{name} was a perfectly ordinary heirloom until {maker} laid a curse on it
+Nobody knows who made {name}, only that {maker} was the first to regret owning it`,
+      material: `black iron that is always cold
+tarnished silver that will not polish
+bone, very old and very smooth
+dark glass that shows the wrong reflection
+gold with a faint smell of smoke`,
+      decor: `scratched with a warning in a language nobody reads
+set with a single red stone like an eye
+wrapped in a ribbon that keeps retying itself
+marked with the crest of a family that no longer exists
+engraved with the names of every owner, and there is room for one more`,
+      fate: `Every owner has tried to throw it away, and every time it came back
+It is said to whisper at night to whoever owns it
+Its last owner sealed it in a wall, and the wall cracked
+It cannot be sold, only given, and nobody wants it
+It is kept in a locked box in a museum basement, and the guards will not go near it`},
     Relic: {maker: () => nameFrom('Mythology', ['Arthurian Legend', 'Greek-Inspired', 'Norse-Inspired']), home: () => placeMid(nameFrom('Place', 'Realm')),
       owner: () => pick(['the pilgrim ', 'the knight ', 'the hermit ', 'the healer ', 'the wandering saint ']) + nameFrom('Mythology', ['Arthurian Legend', 'Greek-Inspired', 'Norse-Inspired']),
       made: `Pilgrims carried {name} out of {t.origin}, and say it once belonged to {maker}
