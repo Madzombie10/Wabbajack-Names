@@ -214,3 +214,4 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-kp{margin:4px 0;font:400 .92rem/1.5 "DM Sans",system-ui,sans-serif;color:#e0d7c4}
 .vt-klist{margin:4px 0;padding-left:22px;font:400 .9rem/1.5 "DM Sans",system-ui,sans-serif;color:#e0d7c4}
 .vt-klist li::marker{color:#c9a24a;font-weight:700}
+.vt-shelf-b .vt-emptytext,.vt-shelf-m .vt-emptytext,.vt-shelf-t .vt-emptytext,.vt-shelf-a .vt-emptytext,.vt-shelf-x .vt-emptytext{margin:0;padding:18px 10px 22px}

@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.93",
+  "date": "3 Dec 2026",
+  "title": "Calmer World, rarer dragon slayers",
+  "changes": [
+   "Opening a card in World no longer throws the page to the bottom: if its top is already on screen nothing moves.",
+   "Killing a dragon or another legendary creature is now rare: only a hunter with an artifact weapon has a real chance.",
+   "Every vault now shows a section for Books, Music, Towns, Artifacts and Creatures under Nations & Realms, each with its own shelf, even before anything is kept."
+  ]
+ },
+ {
   "version": "1.92",
   "date": "3 Dec 2026",
   "title": "Towns come to life, and worlds can be wild",
