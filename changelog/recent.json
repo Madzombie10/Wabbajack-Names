@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.101",
+  "date": "3 Dec 2026",
+  "title": "A lighter app",
+  "changes": [
+   "The app is about 29,000 characters smaller: the Fable Forge now refers to its phrase lists more compactly. Stories read exactly as before.",
+   "Removed two duplicate Forge entries for technology and industrial companies that were never used."
+  ]
+ },
+ {
   "version": "1.100",
   "date": "3 Dec 2026",
   "title": "Town maps you can explore",

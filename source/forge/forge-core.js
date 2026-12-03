@@ -4,50 +4,16 @@
 const FableForge = (() => {
   const {THEMES, themesIn, pick, chance, firstName, shortName, lore, cap} = FORGE;
   // When a name gives no clue, the category does: a Dwarven artifact leans to stone and fire, a siren to the sea and song.
-  const DEFAULT_THEMES = {
-    Dwarven: 'stone fire', 'Dwarven Names': 'stone fire', Elven: 'nature moon star', 'High Elf': 'star moon light', Elf: 'nature moon', Orcish: 'war blood', Orc: 'war blood',
-    Enchanted: 'arcane dream', Relic: 'light time', Plague: 'death venom', Virus: 'venom', Blight: 'venom nature', Curse: 'shadow death', Parasite: 'venom',
-    Witch: 'venom arcane', Wizard: 'arcane star', Vampire: 'blood shadow', Werewolf: 'moon beast', Dhampir: 'blood shadow', Dragon: 'fire wealth', Angel: 'light',
-    Demon: 'fire shadow', Devil: 'fire wealth', Fae: 'dream nature', Wraith: 'death', 'Incubus and Succubus': 'dream shadow', Goblin: 'clockwork wealth', Ent: 'nature',
-    Lizardmen: 'venom sand', Fishfolk: 'sea', Gnoll: 'beast sand', Unicorn: 'light moon', Gargoyle: 'stone shadow', Giant: 'stone storm', Elemental: 'fire frost storm sea stone',
-    God: 'light storm star', Demigod: 'war light', Siren: 'sea song', Kitsune: 'arcane moon', Djinn: 'fire sand', Phoenix: 'fire light', Kraken: 'sea', Banshee: 'death song',
-    Dryad: 'nature', 'Greek-Inspired': 'sea war', 'Norse-Inspired': 'frost war sea', 'Arthurian Legend': 'light war', Centaur: 'star beast', Minotaur: 'stone beast',
-    Cyclops: 'fire stone', Naga: 'venom sea', 'Eastern Dragon': 'storm sea',
-    Cyberpunk: 'clockwork shadow', Spacefarer: 'star', Android: 'clockwork', 'Artificial Intelligence': 'clockwork', Cyborg: 'clockwork', Alien: 'star', Starship: 'star', 'Solar System': 'star', Star: 'star',
-    Coastal: 'sea', Inland: 'nature', Futuristic: 'clockwork', 'Ancient Greek': 'light sea', Western: 'sand', Medieval: 'stone', Fantasy: 'arcane dream', 'Sci Fi': 'clockwork star',
-    Rural: 'nature sweet', Mountainous: 'frost stone', World: 'star', Dimension: 'dream arcane',
-    Guild: 'fire stone', Rebel: 'fire war', Order: 'light war', Religion: 'light star', Faith: 'light dream', Monastic: 'song time', Industrial: 'clockwork fire', Technology: 'clockwork',
-    Commercial: 'wealth', Cooperative: 'nature sweet', Rock: 'storm fire', Punk: 'fire war', Pop: 'sweet star', Alternative: 'dream moon',
-    Synthwave: 'star dream', Metal: 'storm death', Viking: 'sea war frost', Shieldmaiden: 'war frost',
-    Soccer: 'war', 'American Football': 'war storm', Basketball: 'storm', Baseball: 'nature sweet', 'Ice Hockey': 'frost war', Rugby: 'war stone',
-    Superhero: 'light storm', Villain: 'shadow venom', 'Medieval Knight': 'light war', Wyvern: 'venom storm', 'Eldritch Being': 'dream shadow sea', Ocean: 'sea',
-    'Medieval Kingdom': 'stone war', 'Ancient Civilisation': 'sand time', 'Ancient Artifact': 'time sand', 'Ancient Religion': 'light time', Cult: 'shadow dream',
-    Bar: 'sweet', 'Cyberpunk Bar': 'clockwork shadow', Restaurant: 'sweet nature', 'Cyberpunk Restaurant': 'clockwork', Drink: 'sweet fire', 'Cyberpunk Drink': 'clockwork',
-    Apocalypse: 'death fire storm', Moon: 'moon', Asteroid: 'stone star', Comet: 'star', 'Black Hole': 'star shadow',
-    Herb: 'nature', Flower: 'nature sweet', Tree: 'nature time', Fungus: 'death dream', Vine: 'nature venom',
-    'Fantasy Inn': 'fire sweet', 'Village Pub': 'nature sweet', 'Pirate Tavern': 'sea', 'Dwarven Alehouse': 'stone fire', 'Western Saloon': 'sand', 'Spaceport Bar': 'clockwork star',
-    Fire: 'fire', Frost: 'frost', Storm: 'storm', Healing: 'light', Shadow: 'shadow', Illusion: 'dream arcane', Divination: 'star arcane', Warding: 'arcane stone', Necromancy: 'death', Nature: 'nature',
-    Pyromancer: 'fire', Cryomancer: 'frost', Stormcaller: 'storm', Healer: 'light', Shadowmancer: 'shadow', Illusionist: 'dream arcane', Seer: 'star arcane', Warden: 'arcane stone', Necromancer: 'death', Druid: 'nature',
-    Swamp: 'venom', Cave: 'stone shadow', Forest: 'nature beast', Sea: 'sea', Mountain: 'frost stone', Undead: 'death', Eldritch: 'arcane dream shadow', Desert: 'sand', Sky: 'storm',
-    Amazonian: 'war beast', Barbarian: 'war frost beast', 'Dark Elf': 'shadow arcane', Ghoul: 'death', Gorgon: 'stone venom', Lamia: 'venom sand', Nephilim: 'light war',
-    Valkyrie: 'war storm', 'Loch Monster': 'sea', Wuxia: 'war storm', Xianxia: 'arcane star dream', Mecha: 'clockwork war', Rocket: 'star fire', Void: 'star shadow',
-    'Space Station': 'star clockwork', Satellite: 'star clockwork', Fish: 'sea', Familiar: 'arcane',
-    Beach: 'sea sweet', Cliff: 'stone storm', Fjord: 'frost sea', 'Coral Reef': 'sea', Wasteland: 'sand death', Jungle: 'nature beast', Pond: 'nature', Oasis: 'sand',
-    'Mountain Pass': 'frost stone', Graveyard: 'death', Harbour: 'sea wealth', Dock: 'sea', Dungeon: 'shadow death', Castle: 'stone war', Bridge: 'stone', Farm: 'nature sweet', Camp: 'nature fire',
-    Blacksmith: 'fire', Bookstore: 'dream time', Laboratory: 'clockwork', Library: 'time arcane', Lighthouse: 'sea light', 'Mage Tower': 'arcane star', 'Magic School': 'arcane', 'Magic Shop': 'arcane dream', School: 'time',
-    Cafe: 'sweet', Brewery: 'sweet', Casino: 'wealth', 'Holy Artifact': 'light', 'Cursed Artifact': 'shadow death',
-    Book: 'dream time', 'Magic Book': 'arcane', 'Holy Book': 'light', 'Cursed Book': 'shadow', Potion: 'arcane', Poison: 'venom', 'Alchemy Ingredient': 'nature arcane',
-    Blessing: 'light', Enchantment: 'arcane', Army: 'war', Treaty: 'time', Language: 'song time', 'Post-Apocalyptic Nation': 'death fire'
-  };
+  const DEFAULT_THEMES = {"Dwarven":"stone fire","Dwarven Names":"stone fire","Elven":"nature moon star","High Elf":"star moon light","Elf":"nature moon","Orcish":"war blood","Orc":"war blood","Enchanted":"arcane dream","Relic":"light time","Plague":"death venom","Virus":"venom","Blight":"venom nature","Curse":"shadow death","Parasite":"venom","Witch":"venom arcane","Wizard":"arcane star","Vampire":"blood shadow","Werewolf":"moon beast","Dhampir":"blood shadow","Dragon":"fire wealth","Angel":"light","Demon":"fire shadow","Devil":"fire wealth","Fae":"dream nature","Wraith":"death","Incubus and Succubus":"dream shadow","Goblin":"clockwork wealth","Ent":"nature","Lizardmen":"venom sand","Fishfolk":"sea","Gnoll":"beast sand","Unicorn":"light moon","Gargoyle":"stone shadow","Giant":"stone storm","Elemental":"fire frost storm sea stone","God":"light storm star","Demigod":"war light","Siren":"sea song","Kitsune":"arcane moon","Djinn":"fire sand","Phoenix":"fire light","Kraken":"sea","Banshee":"death song","Dryad":"nature","Greek-Inspired":"sea war","Norse-Inspired":"frost war sea","Arthurian Legend":"light war","Centaur":"star beast","Minotaur":"stone beast","Cyclops":"fire stone","Naga":"venom sea","Eastern Dragon":"storm sea","Cyberpunk":"clockwork shadow","Spacefarer":"star","Android":"clockwork","Artificial Intelligence":"clockwork","Cyborg":"clockwork","Alien":"star","Starship":"star","Solar System":"star","Star":"star","Coastal":"sea","Inland":"nature","Futuristic":"clockwork","Ancient Greek":"light sea","Western":"sand","Medieval":"stone","Fantasy":"arcane dream","Sci Fi":"clockwork star","Rural":"nature sweet","Mountainous":"frost stone","World":"star","Dimension":"dream arcane","Guild":"fire stone","Rebel":"fire war","Order":"light war","Religion":"light star","Faith":"light dream","Monastic":"song time","Industrial":"clockwork fire","Technology":"clockwork","Commercial":"wealth","Cooperative":"nature sweet","Rock":"storm fire","Punk":"fire war","Pop":"sweet star","Alternative":"dream moon","Synthwave":"star dream","Metal":"storm death","Viking":"sea war frost","Shieldmaiden":"war frost","Soccer":"war","American Football":"war storm","Basketball":"storm","Baseball":"nature sweet","Ice Hockey":"frost war","Rugby":"war stone","Superhero":"light storm","Villain":"shadow venom","Medieval Knight":"light war","Wyvern":"venom storm","Eldritch Being":"dream shadow sea","Ocean":"sea","Medieval Kingdom":"stone war","Ancient Civilisation":"sand time","Ancient Artifact":"time sand","Ancient Religion":"light time","Cult":"shadow dream","Bar":"sweet","Cyberpunk Bar":"clockwork shadow","Restaurant":"sweet nature","Cyberpunk Restaurant":"clockwork","Drink":"sweet fire","Cyberpunk Drink":"clockwork","Apocalypse":"death fire storm","Moon":"moon","Asteroid":"stone star","Comet":"star","Black Hole":"star shadow","Herb":"nature","Flower":"nature sweet","Tree":"nature time","Fungus":"death dream","Vine":"nature venom","Fantasy Inn":"fire sweet","Village Pub":"nature sweet","Pirate Tavern":"sea","Dwarven Alehouse":"stone fire","Western Saloon":"sand","Spaceport Bar":"clockwork star","Fire":"fire","Frost":"frost","Storm":"storm","Healing":"light","Shadow":"shadow","Illusion":"dream arcane","Divination":"star arcane","Warding":"arcane stone","Necromancy":"death","Nature":"nature","Pyromancer":"fire","Cryomancer":"frost","Stormcaller":"storm","Healer":"light","Shadowmancer":"shadow","Illusionist":"dream arcane","Seer":"star arcane","Warden":"arcane stone","Necromancer":"death","Druid":"nature","Swamp":"venom","Cave":"stone shadow","Forest":"nature beast","Sea":"sea","Mountain":"frost stone","Undead":"death","Eldritch":"arcane dream shadow","Desert":"sand","Sky":"storm","Amazonian":"war beast","Barbarian":"war frost beast","Dark Elf":"shadow arcane","Ghoul":"death","Gorgon":"stone venom","Lamia":"venom sand","Nephilim":"light war","Valkyrie":"war storm","Loch Monster":"sea","Wuxia":"war storm","Xianxia":"arcane star dream","Mecha":"clockwork war","Rocket":"star fire","Void":"star shadow","Space Station":"star clockwork","Satellite":"star clockwork","Fish":"sea","Familiar":"arcane","Beach":"sea sweet","Cliff":"stone storm","Fjord":"frost sea","Coral Reef":"sea","Wasteland":"sand death","Jungle":"nature beast","Pond":"nature","Oasis":"sand","Mountain Pass":"frost stone","Graveyard":"death","Harbour":"sea wealth","Dock":"sea","Dungeon":"shadow death","Castle":"stone war","Bridge":"stone","Farm":"nature sweet","Camp":"nature fire","Blacksmith":"fire","Bookstore":"dream time","Laboratory":"clockwork","Library":"time arcane","Lighthouse":"sea light","Mage Tower":"arcane star","Magic School":"arcane","Magic Shop":"arcane dream","School":"time","Cafe":"sweet","Brewery":"sweet","Casino":"wealth","Holy Artifact":"light","Cursed Artifact":"shadow death","Book":"dream time","Magic Book":"arcane","Holy Book":"light","Cursed Book":"shadow","Potion":"arcane","Poison":"venom","Alchemy Ingredient":"nature arcane","Blessing":"light","Enchantment":"arcane","Army":"war","Treaty":"time","Language":"song time","Post-Apocalyptic Nation":"death fire"};
   // How the name sits in a sentence: "the Amber Compass", "the Archduchy of Silverfell", "the Iron Smiths", but "Emberfang", "Wolfvald" and "Serenism".
   const sayName = (name, section, key) => {
     if (/^the /i.test(name)) return 'the ' + name.slice(4);
-    if (['Real Names', 'Fantasy', 'Mythology', 'Pet', 'Company', 'Bank', 'Band', 'Sport', 'Plant', 'Tavern', 'Caster', 'Hero', 'Drink', 'Book', 'Language'].includes(section) || key === 'Alchemy Ingredient') return name;
+    if (["Real Names","Fantasy","Mythology","Pet","Company","Bank","Band","Sport","Plant","Tavern","Caster","Hero","Drink","Book","Language"].includes(section) || key === 'Alchemy Ingredient') return name;
     const words = name.split(' ').length;
     if (section === 'Artifact') return words > 1 && !name.includes(',') ? 'the ' + name : name;
     if (section === 'Pathogen') return words > 1 && (key === 'Plague' || key === 'Blight' || (key === 'Virus' && themesIn(name).includes('zombie'))) ? 'the ' + name : name;
     if (section === 'Sci Fi') return key === 'Starship' || (key === 'Solar System' && /\b(Expanse|Reach|Cluster|Belt|Drift|Nebula|Rim|Void|Veil|Spiral|Gate|Deep|Run|Arm|Expanse|Cloud|Ring|Chain|Crown|Knot|Field)$/.test(name)) ? 'the ' + name : name;
-    if (['Place', 'City', 'Town', 'Building'].includes(section) || key === 'Post-Apocalyptic Nation') return / of /.test(name) ? 'the ' + name : name;
+    if (["Place","City","Town","Building"].includes(section) || key === 'Post-Apocalyptic Nation') return / of /.test(name) ? 'the ' + name : name;
     if (section === 'Religion' && key === 'Religion') return /ism$/.test(name) || !/(Creed|Church|Rite|Covenant|Doctrine|Way|Faith|Path|Order|Temple|Circle)$/.test(name) ? name : 'the ' + name;
     return 'the ' + name;
   };
@@ -87,21 +53,21 @@ const FableForge = (() => {
   const an = w => /^(their|one of|the) /.test(w) ? w : (/^[aeiou]/i.test(w) && !/^(uni|use|eu)/i.test(w) ? 'an ' : 'a ') + w;
   // Ages that are not just a number.
   const SPECIAL_AGE = {
-    'Eldritch Being': () => ({value: 'Older than the stars', note: pick(['it remembers the dark before the first light', 'it counts in aeons, when it counts at all', 'asking makes the lights flicker'])}),
+    'Eldritch Being': () => ({value: 'Older than the stars', note: pick(["it remembers the dark before the first light","it counts in aeons, when it counts at all","asking makes the lights flicker"])}),
     Vampire: () => ({value: 'Looks ' + rint(22, 38), note: 'born ' + num(rint(120, 900)) + ' years ago'}),
-    Angel: () => ({value: 'Ageless', note: pick(['older than most mountains', 'was there when the stars were lit', 'counts time in prayers, not years'])}),
-    Demon: () => ({value: 'Ageless', note: pick(['remembers the first fire', 'older than any name for it', 'has lost count, and does not care'])}),
-    Devil: () => ({value: 'Ageless', note: pick(['remembers the first bargain', 'older than the contract it carries', 'will not say, and it is in the small print'])}),
-    Fae: () => ({value: 'Unknown', note: pick(['asking is considered very rude', 'time runs differently under the hill', 'gives a different answer every time'])}),
+    Angel: () => ({value: 'Ageless', note: pick(["older than most mountains","was there when the stars were lit","counts time in prayers, not years"])}),
+    Demon: () => ({value: 'Ageless', note: pick(["remembers the first fire","older than any name for it","has lost count, and does not care"])}),
+    Devil: () => ({value: 'Ageless', note: pick(["remembers the first bargain","older than the contract it carries","will not say, and it is in the small print"])}),
+    Fae: () => ({value: 'Unknown', note: pick(["asking is considered very rude","time runs differently under the hill","gives a different answer every time"])}),
     'Incubus and Succubus': () => ({value: 'Ageless', note: 'looks exactly as old as you like'}),
     Wraith: () => ({value: 'Dead ' + num(rint(40, 900)) + ' years', note: 'died at ' + rint(20, 70)}),
     Banshee: () => ({value: 'Dead ' + num(rint(60, 1200)) + ' years', note: 'died at ' + rint(20, 60)}),
-    Elemental: () => ({value: rint(2, 40) + ' centuries', note: pick(['as old as the river that made them', 'born in the first storm of the age', 'older than the mountain they woke in'])}),
-    God: () => ({value: 'Older than the world', note: pick(['or so the priests insist', 'give or take an age', 'and does not look a day over forever'])}),
+    Elemental: () => ({value: rint(2, 40) + ' centuries', note: pick(["as old as the river that made them","born in the first storm of the age","older than the mountain they woke in"])}),
+    God: () => ({value: 'Older than the world', note: pick(["or so the priests insist","give or take an age","and does not look a day over forever"])}),
     Kitsune: () => { const tails = rint(1, 9); return {value: num(tails * 100 + rint(0, 99)), note: tails + (tails === 1 ? ' tail' : ' tails') + (tails === 9 ? ', the most there are' : ' so far')}; },
     Phoenix: () => ({value: rint(18, 90) + ' this time', note: 'reborn ' + rint(4, 60) + ' times'}),
-    Android: () => ({value: 'Built ' + rint(18, 60) + ' years ago', note: pick(['looks about thirty', 'last serviced in spring', 'still under warranty, just'])}),
-    'Artificial Intelligence': () => ({value: 'Online ' + rint(18, 60) + ' years', note: pick(['which is several lifetimes, to it', 'first woke during a thunderstorm', 'has been rebooted twice'])})
+    Android: () => ({value: 'Built ' + rint(18, 60) + ' years ago', note: pick(["looks about thirty","last serviced in spring","still under warranty, just"])}),
+    'Artificial Intelligence': () => ({value: 'Online ' + rint(18, 60) + ' years', note: pick(["which is several lifetimes, to it","first woke during a thunderstorm","has been rebooted twice"])})
   };
   const ageFor = (section, key) => {
     if (SPECIAL_AGE[key]) return SPECIAL_AGE[key]();
@@ -111,7 +77,7 @@ const FableForge = (() => {
       // People: plain ages, with a note now and then.
       if (chance(.06)) return {value: 'Claims ' + Math.max(18, age - rint(8, 20)), note: 'which nobody believes'};
       const fits = [age >= 25 && age <= 50 && 'in their prime', age >= 30 && 'old enough to know better', age >= 35 && 'though they look younger', age >= 60 && age <= 78 && 'and wiser for it'].filter(Boolean);
-      const note = age < 23 ? pick(['just starting out', 'young, and in a hurry', '']) : age > 78 ? pick(['still sharp as a tack', 'and not slowing down', 'with stories to prove it']) : chance(.25) && fits.length ? pick(fits) : '';
+      const note = age < 23 ? pick(["just starting out","young, and in a hurry",""]) : age > 78 ? pick(["still sharp as a tack","and not slowing down","with stories to prove it"]) : chance(.25) && fits.length ? pick(fits) : '';
       return {value: String(age), note};
     }
     const note = f < .15 ? 'young for ' + an(kind) : f < .55 ? 'in their prime' : f < .85 ? 'getting on, for ' + an(kind) : 'ancient, even for ' + an(kind);
@@ -126,14 +92,14 @@ const FableForge = (() => {
     const value = m && m[1].split(' ').length <= 4 ? m[1] : r, note = m && m[1].split(' ').length <= 4 ? m[2].trim() : '';
     return {value: cap(value.replace(/,\s*$/, '')), note};
   };
-  const PEOPLE_SECTIONS = ['Fantasy', 'Mythology', 'Caster', 'Real Names', 'Sci Fi', 'Hero'];
+  const PEOPLE_SECTIONS = ["Fantasy","Mythology","Caster","Real Names","Sci Fi","Hero"];
   // Every age is 18 or over (Kindroid does not allow characters under 18), whatever the tables above say.
   const ADULT = 18;
   const adult = fact => /centur|^Dead /.test(fact.value) ? fact : ({...fact, value: String(fact.value).replace(/\d[\d,]*/, n => { const v = +n.replace(/,/g, ''); return v < ADULT ? String(ADULT) : n; })});
   function factsFor(ctx, section, key) {
     if (section === 'Government') return ctx.govFacts || null;
     if (!PEOPLE_SECTIONS.includes(section)) return null;
-    if (section === 'Sci Fi' && !['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien', 'Artificial Intelligence'].includes(key)) return null;
+    if (section === 'Sci Fi' && !["Cyberpunk","Spacefarer","Android","Cyborg","Alien","Artificial Intelligence"].includes(key)) return null;
     const facts = [{label: 'Age', ...adult(ageFor(section, key))}];
     if (ctx.calling) facts.push({label: 'Calling', ...callingOf(ctx.calling)});
     return facts;
@@ -150,7 +116,7 @@ const FableForge = (() => {
     if (section === 'Place' && window.LANDFORMS?.includes(key)) return tales.landform(ctx, key);
     if (['Place', 'City', 'Town'].includes(section)) return tales.place(ctx, section, key);
     if (section === 'Building') return tales.landform(ctx, key);
-    if (['Faction', 'Religion', 'Company', 'Bank', 'Band', 'Sport', 'Drink', 'Apocalypse', 'Book', 'Alchemy', 'Language'].includes(section)) return tales.group(ctx, key);
+    if (["Faction","Religion","Company","Bank","Band","Sport","Drink","Apocalypse","Book","Alchemy","Language"].includes(section)) return tales.group(ctx, key);
     if (section === 'Plant') return tales.plant(ctx, key);
     if (section === 'Government') return tales.government(ctx, key, name);
     if (section === 'Tavern') return tales.tavern(ctx, key);

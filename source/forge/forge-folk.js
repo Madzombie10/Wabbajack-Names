@@ -938,7 +938,8 @@ someone worth trusting`
     return /^(in|on|at|beneath|above|deep|beyond|under|among|beside)\b/.test(h) ? 'who lives ' + h : h;
   };
   FORGE.tales.person = (ctx, section, key) => {
-    const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country\nfrom the old lands`, look: `hard to describe, and harder to forget`};
+    const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country
+from the old lands`, look: 'hard to describe, and harder to forget'};
     const beast = !!bank.creature;
     // "a wandering hunter who lives in a cabin", but "a changeling who never quite fitted in, and who lives beneath a hollow hill".
     const role = FORGE.fill(pick(lines(bank.role)), ctx), home = homeFor(bank)(), clause = /^who /.test(home);

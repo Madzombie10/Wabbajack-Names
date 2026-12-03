@@ -178,7 +178,7 @@ In spare hours, {first} loves {hobby}
 Ask {first} about {hobby}, and you will be there for hours`,
       {p: .5, s: `{first} once {anecdote}
 Friends still tease {first} about the time they {anecdote}`},
-      {p: .45, s: `Nothing makes {first} happier than {food}`},
+      {p: .45, s: 'Nothing makes {first} happier than {food}'},
       `Friends say {first} {quirk}
 {first} dreams of one day being able to {dream}
 One day, {first} hopes to {dream}
@@ -876,7 +876,18 @@ being handled after a meal`}
   FORGE.tales.pet = (ctx, key) => {
     const s = SPECIES[key] || SPECIES.Companion;
     Object.assign(ctx, PETS, s, {species: {'Guinea Pig': 'guinea pig', Companion: 'companion'}[key] || key.toLowerCase(),
-      petAdj: `small\ncheerful\nsleepy\nbossy\nyoung\nelderly\nvery round\nscruffy\nsleek\nlittle\nnosy\nhandsome`});
+      petAdj: `small
+cheerful
+sleepy
+bossy
+young
+elderly
+very round
+scruffy
+sleek
+little
+nosy
+handsome`});
     return compose(ctx, [
       `{first} {personality}
 {first} is a {petAdj} {species} who {personality}

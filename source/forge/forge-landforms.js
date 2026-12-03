@@ -3,94 +3,786 @@
   // ---- Fable Forge: the story of a wild place ----
   const {pick, compose} = FORGE;
   const S = {
-    Forest: {desc: `an ancient forest of oak and fern\na dark, tangled forest where the paths never stay put\na great green forest older than any kingdom\na quiet woodland of silver birches`, sight: `a ring of standing stones swallowed by roots\nan oak so old its trunk is hollow enough to live in\na clearing where the moonlight falls like water\na woodcutter's cottage that nobody admits to living in`,
-      life: `deer, boars and owls the size of cats\nwolves that are rarely seen and often heard\nfoxes, badgers and a great many opinionated crows\ncharcoal-burners, hermits and the occasional outlaw`, legend: `the trees move when nobody is looking\na stag with silver antlers guides lost travellers home\nan old king sleeps beneath the roots with his whole army\nthe forest remembers everyone who ever cut it`, warning: `never stray from the path after dark\ndo not answer if a voice calls your name\nleave a little bread at the edge of the trees\nnever light a fire under the old oaks`},
-    Mountain: {desc: `a jagged range of grey peaks\na lone mountain that can be seen from three kingdoms\na wall of snow-capped mountains at the edge of the world\na great mountain wrapped in cloud for most of the year`, sight: `a monastery clinging to the cliffs\nthe ruins of a dwarven gate\na frozen waterfall taller than a cathedral\na pass so narrow only one cart can cross at a time`,
-      life: `mountain goats, eagles and snow leopards\ngoatherds, miners and stubborn monks\nwild ponies and very loud marmots\ntrolls, if you believe the goatherds`, legend: `a dragon sleeps inside the mountain, and its breathing warms the springs\nthe peak has never been climbed, because it grows a little each night\nthe first dwarves were carved from its stone\nthe wind on the summit carries the voices of lost climbers`, warning: `start down before the afternoon storms\nnever shout on the snowfields\nhire a guide, and pay them well\nturn back if the ravens start following you`},
-    Hills: {desc: `a stretch of soft green hills\nrolling hills dotted with sheep and stone walls\nlow, windy hills covered in heather\na line of round hills like sleeping giants`, sight: `an old beacon tower on the highest hill\nburial mounds older than anyone can say\na white horse cut into the chalk\na ring of hawthorn trees that nobody planted`,
-      life: `sheep, hares and skylarks\nshepherds, their dogs and their many opinions\nwild ponies and a great many rabbits\nfairies, according to every grandmother in the valley`, legend: `the hills open on midsummer night\na giant lies buried under the biggest hill\nthe beacon lights itself when an enemy is coming\nanyone who sleeps on the barrow wakes up a poet, or mad`, warning: `close every gate behind you\nnever dig into the mounds\nkeep to the paths on misty days\ndo not eat the berries from the hawthorn ring`},
-    Valley: {desc: `a hidden valley between steep green hills\na long, sunlit valley full of orchards\na misty glen where the river bends\na deep, quiet valley that the maps often forget`, sight: `an old stone bridge that has never been repaired, and never needs it\na watermill that turns even when the river is low\na waterfall that freezes into a ladder every winter\nthe ruins of a summer palace`,
-      life: `farmers, beekeepers and orchard-keepers\nherons, otters and trout\ndeer that come down to drink at dawn\nan unusual number of retired adventurers`, legend: `the valley cannot be found by anyone who is looking for it\nan old queen hid her crown somewhere in the orchards\nthe river once ran uphill to save the village\nthe mist is the breath of something sleeping`, warning: `the weather turns quickly\nthe locals are friendly, but do not trust their directions\ndo not pick the apples without asking\nleave before the mist comes down`},
-    Canyon: {desc: `a vast red canyon carved by an ancient river\na narrow gorge where the walls almost touch overhead\na great rift that splits the land in two\na painted canyon of red, gold and violet stone`, sight: `a rope bridge that sways in the wind\ncliff-dwellings carved into the rock\nan arch of stone big enough to fly a dragon through\nthe skeleton of something huge in the canyon wall`,
-      life: `hawks, lizards and wild goats\nhermits who live in the old cliff-houses\nbighorn sheep and the occasional eagle\nbats, by the million, at dusk`, legend: `a giant's axe made the canyon in a single blow\nthe echoes repeat things that were said a hundred years ago\na lost city waits at the bottom, where the sun never reaches\nthe river that made it still runs, deep underground`, warning: `never camp at the bottom when it rains\ncarry twice the water you think you need\ndo not shout, unless you want an answer\nmind the edges, they crumble`},
-    River: {desc: `a wide, slow river that winds through farmland\na swift, cold river that comes down from the mountains\na great river that every city in the land is built beside\na dark river that runs through the old forest`, sight: `a ferry run by the same family for nine generations\nwaterwheels and mills along every bend\nan island in the middle with a single tree\na bridge of a hundred arches`,
-      life: `otters, herons and kingfishers\nbargemen, fishers and ferry folk\nsalmon that leap the falls every autumn\nwater-sprites, say the bargemen, and they should know`, legend: `the river has a spirit that must be paid at every crossing\nan old king's crown lies somewhere in the mud\nthe river sang to the first settlers and told them where to build\nanyone who drinks from its source will never be lost`, warning: `the currents are stronger than they look\nalways pay the ferryman, and tip well\ndo not swim near the mill\nnever whistle on the water`},
-    Lake: {desc: `a still, deep lake in the hills\na lake so clear you can see the bottom, nearly\na dark lake surrounded by pines\na long mountain lake that changes colour with the weather`, sight: `a ruined tower on a tiny island\nthe church spire of a drowned village, poking out in dry summers\nan old boathouse full of beautiful boats nobody uses\nmist that rises from the water like smoke`,
-      life: `trout, pike and very large eels\nswans, grebes and loons\nfishers who know every inch of it\nsomething large, which nobody has ever managed to paint clearly`, legend: `a village lies at the bottom, and its bells ring on stormy nights\na lady of the lake keeps a sword for a worthy hand\nsomething very big lives in the deepest part\nthe lake was once a giant's tear`, warning: `the water is colder than any lake has a right to be\nnever row out alone at dusk\ndo not drop anything in, it will not be given back\nkeep to the shallows`},
-    Sea: {desc: `a wide, grey sea with long, rolling waves\na deep blue ocean between two continents\na stormy sea famous for its shipwrecks\na warm, glassy sea dotted with islands`, sight: `a lighthouse on a rock in the middle of nowhere\nwhirlpools that open and close with the tide\nthe masts of a sunken fleet in the shallows\nwhales passing by in their thousands every spring`,
-      life: `whales, dolphins and great shoals of silver fish\nsailors, pirates and pearl-divers\nsea serpents, if the sailors are to be believed\nseabirds that follow every ship`, legend: `a drowned kingdom lies on the seabed\nsea serpents guard a treasure from an older age\nthe tide turns when the moon tells it a secret\nthe storms are an old sea god losing their temper`, warning: `never sail without paying respects to the sea\nwatch the sky in the evening\ndo not follow lights on the water at night\nkeep your bargains with sailors`},
-    Coast: {desc: `a rugged coast of tall white cliffs\na long, golden shore of dunes and rock pools\na wild, windy coast of coves and caves\na black-sand coast below a sleeping volcano`, sight: `a lighthouse that has never once gone dark\nsea caves full of smugglers' graffiti\nthe ribs of an old shipwreck on the sand\nseals basking on the rocks below the cliffs`,
-      life: `gulls, puffins and seals\nfisherfolk, lifeboat crews and the odd smuggler\ncrabs, starfish and very small octopuses\nwreckers, in the old days, and some say still`, legend: `smugglers hid a fortune in the caves, and never came back for it\nlights are seen out at sea on nights when no ship sails\nthe cliffs were once a giant's wall\na mermaid once married a fisherman here`, warning: `the tide comes in faster than you can run\nkeep away from the cliff edges in the wind\nnever trust a light on the rocks\nask the locals before exploring the caves`},
-    Island: {desc: `a small green island far out at sea\na rocky island crowned with ruins\na warm island of palm trees and white sand\na misty island that only appears on some maps`, sight: `a ruined lighthouse\na lagoon as clear as glass\nthe wreck of a pirate ship on the reef\na volcano that smokes but never erupts`,
-      life: `seabirds by the thousand\nturtles, crabs and colourful fish\na few hardy islanders and their goats\nnobody, officially`, legend: `pirate treasure is buried somewhere under the sand\nthe island floats, and drifts a little every year\na castaway lived here for twenty years and left a book of maps\nthe island is the back of something enormous and asleep`, warning: `do not miss the last boat\nwatch for the reef at low tide\nnever take anything from the old shrine\nkeep a fire lit at night`},
-    Swamp: {desc: `a wide, misty marsh of reeds and black water\na stinking swamp of drowned trees\na fen of shifting paths and hidden pools\na humid bayou thick with moss and fireflies`, sight: `a witch's hut on stilts\nthe stump of a giant tree, older than the kingdom\nwill-o'-the-wisps drifting over the water at night\nthe ruins of a sunken temple`,
-      life: `frogs, herons and dragonflies\ncrocodiles, or something like them\neel-catchers, herb-gatherers and one very old witch\nmosquitoes, in staggering numbers`, legend: `the lights over the water lead travellers to treasure, or to drowning\nan old witch can grant one wish, for a price\na lost army still marches through the reeds\nthe swamp was once a great lake, until a curse drank it`, warning: `follow the stakes and never leave them\ndo not follow the lights\nwear tall boots and keep your mouth shut\nnever take anything from the witch for free`},
-    Desert: {desc: `an endless sea of red dunes\na cracked salt desert as flat as a table\na scorching desert of rocks and wind\na golden desert that sings when the wind blows`, sight: `an oasis of date palms and cool water\nthe half-buried ruins of a forgotten city\nstone pillars carved with warnings nobody can read\na mirage of a palace that appears every evening`,
-      life: `camels, scorpions and desert foxes\nnomads, caravans and treasure hunters\nvultures, always circling\nlizards that seem to be listening`, legend: `a lost city of gold lies under the dunes\nthe sands sing the names of those they have taken\nthe sun kings sleep in tombs no one has found\na djinn grants wishes to whoever finds the last well`, warning: `travel at night and rest in the day\nnever follow a mirage\ncarry water, then carry more\nhire a guide who has crossed it twice`},
-    Plains: {desc: `a sea of golden grass that stretches to the horizon\nwide, windswept plains under an enormous sky\nrolling grasslands crossed by wild horses\na flat green plain of rivers and wildflowers`, sight: `a single ancient tree that every traveller stops beside\nstone circles standing alone in the grass\nherds of wild horses running together\nthe tracks of an old road nobody uses any more`,
-      life: `wild horses, bison and hawks\nherders, riders and travelling traders\nlarks, hares and the occasional wolf pack\nfarmers on the edges and nomads in the middle`, legend: `a great battle was fought here, and the grass still grows red in places\nthe wind carries messages from one side to the other\na herd of white horses appears before every storm\nthe plain was once the floor of an ancient sea`, warning: `there is nowhere to shelter from a storm\ndo not set fires in the dry season\nkeep the mountains in sight to find your way\nnever chase the white horses`},
-    Glacier: {desc: `a vast river of blue ice moving slowly down the mountains\nan endless white icefield under a pale sky\na frozen waste where the wind never stops\nan ancient glacier, cracked and groaning`, sight: `caves of glowing blue ice\nthe mast of a lost expedition's ship, frozen in place\ncrevasses so deep they hum\nthe northern lights dancing above the ice`,
-      life: `white foxes, snow hares and great white bears\nhardy hunters and lost explorers\nseals and seabirds where the ice meets the sea\nnothing at all, for days at a time`, legend: `something enormous is frozen inside the ice\nthe glacier hums before a death in the family\nthe lost expedition is still walking, somewhere\nthe ice remembers the first winter of the world`, warning: `never cross without a rope and a partner\nturn back if the ice starts to sing\nkeep moving in a blizzard\nnever sleep in the open`},
-    Volcano: {desc: `a smoking volcano that towers over the land\na sleeping volcano with a lake in its crater\nan angry volcano that rumbles every few years\na black mountain of ash and fire`, sight: `rivers of glowing lava, on a good night\nhot springs where travellers bathe\na crater lake of the strangest green\ntemples built by people who worship the fire`,
-      life: `fire-beetles, salamanders and hardy goats\npriests of the mountain and very brave farmers\nphoenixes, if the stories are true\nnothing on the upper slopes, and everything on the rich soil below`, legend: `a fire god lives inside and must be kept happy\nthe mountain erupts whenever a liar climbs it\na dragon forged its scales in the crater\nthe lava hides the forge of the first smith`, warning: `leave at once if the birds go quiet\nnever climb to the rim without a guide\ndo not throw anything into the crater\nkeep away from the yellow smoke`},
-    Cave: {desc: `a network of caves deep under the hills\na glittering cavern full of crystals\na vast cave system nobody has ever finished mapping\na sea cave that floods at high tide`, sight: `an underground lake as still as glass\nwalls painted by people who lived here long ago\nglowworms that look like a sky full of stars\na cavern big enough to hold a cathedral`,
-      life: `bats, blind fish and pale crickets\nminers, mushroom-gatherers and a hermit or two\nglowing fungi and things that eat them\nsomething that nobody has seen, but everyone has heard`, legend: `a sleeping king waits in the deepest hall for the day he is needed\nthe crystals sing when the moon is full\nthe caves reach all the way to the other side of the world\na dragon's hoard lies in a chamber with no way in`, warning: `always carry three lights\nmark your way out\ndo not go further than the painted walls\nleave before the tide comes in`},
-    Ocean: {desc: `a vast blue ocean between continents\na cold, grey ocean of endless swells\na warm ocean scattered with a thousand islands\na deep, dark ocean that no ship has ever crossed`, sight: `a ring of coral islands far from any shore\nwaves taller than a cathedral in the winter storms\nthe great whale road, where whales gather every spring\na trench so deep the sunlight never reaches the bottom`,
-      life: `whales, sharks and great shoals of silver fish\nfishing fleets, explorers and the odd pirate\nsea serpents, if the sailors are to be believed\nalbatrosses that follow ships for weeks`, legend: `a lost continent lies somewhere beneath it\nthe first sailors to cross it were guided by singing whales\na ghost ship still sails it, looking for a harbour that sank long ago\nits deepest trench is the doorway to another world`, warning: `never sail without fresh water and a spare sail\ndo not whistle on deck, or the wind will answer\ntrust the stars, not the compass, in the middle waters\nturn back if the sea goes perfectly calm`},
-    Ruin: {desc: `a crumbling castle that the world forgot\na broken-walled city nobody remembers\na roofless abbey, swallowed by ivy\na field of toppled columns, all that is left of an ancient temple\na ruined fortress on a lonely hill`, sight: `a staircase that climbs to nowhere\na great arch still standing, though everything around it has fallen\na mosaic floor, perfectly kept under the moss\na statue whose face has been carefully chiselled away\na well so deep that a dropped stone never seems to land`,
-      life: `ravens, foxes and the odd hermit\ntreasure hunters, scholars and grave robbers\nbats in the cellars, and something larger below them\nwildflowers growing from every crack\nshepherds who shelter there in storms, and never at night`, legend: `the last ruler sealed the gates from the inside and was never seen again\ntreasure lies under the throne room, guarded by its old soldiers\nthe ruins rebuild themselves on the longest night of the year\nwhoever sleeps within the walls dreams of the day it fell\nit fell in a single night, and nobody knows why`, warning: `never go below the ground floor\ndo not take anything away, not even a stone\nleave before the bells start ringing\nthe floors are weaker than they look\nif someone inside calls your name, do not answer`},
-    Beach: {desc: `a long white beach between two headlands\na pebble beach that rattles with every wave\na hidden cove of soft golden sand\na wide, windswept strand where the tide goes out for miles`, sight: `rock pools full of crabs and anemones\nthe ribs of an old shipwreck half buried in the sand\na row of brightly painted beach huts\na sea arch that sings when the wind blows through it`,
-      life: `gulls, oystercatchers and sandpipers\nbeachcombers, surfers and dog-walkers\nseals that haul out on the sandbars\nturtles that come ashore to nest on summer nights`, legend: `a mermaid left a comb on the rocks, and it is still there at low tide\npirate gold is buried under the third dune\nthe sand is made of the bones of an ancient sea-dragon\nwhatever you lose here, the sea brings back within a year`, warning: `check the tide times before you walk round the point\nnever swim near the rocks when the flag is red\ndo not take the shells from the hermit's beach\nwatch for quicksand where the stream meets the sea`},
-    Cliff: {desc: `a wall of white chalk cliffs above a grey sea\na sheer black cliff where the land simply stops\na line of red sandstone cliffs carved into stacks and arches\na towering headland that sailors can see for fifty miles`, sight: `a ruined chapel right on the edge\nseabird colonies so loud you can hear them from the village\na stone stair cut into the cliff face\na single crooked tree that leans out over the drop`,
-      life: `puffins, gannets and peregrine falcons\nwild goats that walk where nobody else dares\nclimbers, egg-collectors and lighthouse keepers\nravens that have nested here for a thousand years`, legend: `a giant built the cliffs to keep the sea out\na lady in grey walks the edge before storms\nsmugglers' tunnels run right through the rock\nthe cliff speaks once a century, and everyone stops to listen`, warning: `stay well back from the edge in the wind\nthe paths crumble after rain\nnever climb down after dusk\nif you hear singing from the rocks below, walk away`},
-    Fjord: {desc: `a long, narrow arm of the sea between towering mountains\na deep green fjord walled by waterfalls\na winding fjord where the cliffs drop straight into dark water\na quiet fjord, still as glass, mirroring the peaks`, sight: `waterfalls that fall a thousand feet into the sea\na turf-roofed farm on a ledge that only a boat can reach\nthe old longship sheds at the head of the water\nthe northern lights reflected on the still water`,
-      life: `seals, porpoises and white-tailed eagles\nfisherfolk, ferry crews and stubborn farmers\nsalmon running upstream every summer\nwhales that come in to feed in winter`, legend: `a sea-serpent sleeps at the bottom, curled around the fjord's roots\nthe first longships were built here by giants\nthe waterfalls are seven sisters who refused to marry a troll\nthe fjord was cut by a god's sword in a single stroke`, warning: `the weather changes in minutes\nthe water is colder than it looks, and deeper\nnever row out when the mist sits on the water\nrespect the old farms; their families have long memories`},
-    'Coral Reef': {desc: `a bright reef in warm, shallow water\na vast reef that stretches for hundreds of miles\na ring of coral around a turquoise lagoon\na deep reef where the colours fade into blue`, sight: `coral towers like an underwater city\na sunken ship wrapped in coral and sea fans\na cave full of glowing fish\na drop-off where the reef falls into the deep ocean`,
-      life: `parrotfish, clownfish and turtles\nreef sharks, rays and the occasional octopus\npearl divers and very patient scientists\nmore colours than any painter has ever managed`, legend: `the reef is the garden of a sea goddess\na mermaid city lies hidden on its far side\nthe coral grows in the shape of the stories sailors tell\nthe reef sings at the full moon, and the fish all listen`, warning: `never touch the coral\nwatch for the currents at the edge of the reef\nleave the pearls where they lie\ndo not dive alone`},
-    Wasteland: {desc: `a grey wasteland of ash and broken stone\na cracked, empty plain where nothing grows\nbadlands of twisted rock and dry riverbeds\na scorched waste that was once a great kingdom`, sight: `the shell of a city half buried in dust\na road that runs straight to the horizon and stops\nthe bones of something enormous\na single green tree, impossibly alive`,
-      life: `vultures, scorpions and very tough lizards\nscavengers, nomads and people who want to be left alone\nwild dogs that hunt in silent packs\nvery little, most of the time`, legend: `it was green once, until a war burned it\nthe dust remembers the names of the dead\na hidden spring lies somewhere at its heart\nthe last king still rides out across it at night`, warning: `carry water for twice the journey\nnever travel in the dust storms\ndo not drink from the coloured pools\ntrust nobody who seems to be going nowhere`},
-    Jungle: {desc: `a steaming jungle of vines and giant trees\na vast green rainforest that nobody has fully mapped\na tangled jungle where the canopy blots out the sun\na wet, roaring jungle full of rivers and waterfalls`, sight: `a stepped temple swallowed by roots\na waterfall that falls into a bottomless green pool\nflowers as big as cartwheels\na rope bridge high in the canopy`,
-      life: `jaguars, monkeys and parrots\nfrogs in every colour of the rainbow\nhunters, healers and lost explorers\nbutterflies by the million`, legend: `a lost city of gold lies in its heart\nthe trees talk to each other at night\nthe first people were born from a giant flower\nwhoever drinks from the temple pool will live forever, or never leave`, warning: `never walk alone off the trails\nshake out your boots every morning\ndo not eat anything bright\nfollow the river and you will find your way out`},
-    Pond: {town: true, desc: `a small, quiet pond fringed with reeds\na lily pond in the middle of the village green\na deep, dark pool in the woods\na mossy old mill pond, full of frogs`, sight: `a little wooden jetty, perfect for sitting on\nwater lilies that open all at once at dawn\nan island just big enough for one duck house\na stone in the middle that nobody remembers putting there`,
-      life: `ducks, moorhens and very loud frogs\ndragonflies, newts and water boatmen\nchildren with fishing nets and grandparents with bread\nan enormous old carp that everyone has named`, legend: `a coin thrown in grants a small wish, never a big one\na frog here was once a prince, and still sulks about it\nthe pond is much deeper than it looks, and nobody has found the bottom\na lady of the pond keeps a key that opens every door in the village`, warning: `do not feed the ducks bread, they have opinions\nthe ice is never as thick as it looks\nkeep away from the deep end after dark\nleave the old carp alone`},
-    Oasis: {desc: `a green oasis of palms in the middle of the desert\na spring-fed pool surrounded by date palms\na hidden oasis in a ring of red rock\na busy oasis where every caravan stops`, sight: `a pool of water so clear it looks like air\nthe tents of a hundred caravans\nan ancient well with steps going down into the cool\ngardens of figs and pomegranates`,
-      life: `camels, gazelles and desert foxes\ntraders, travellers and the keepers of the well\nbirds that fly in from the whole desert\nfrogs that somehow sing every night`, legend: `the spring was a gift from a djinn who lost a bet\nthe oasis moves a little every year\na traveller who drinks first at dawn will never be lost\nthe palms were planted by a queen who crossed the desert alone`, warning: `never foul the water\nthe keepers of the well must be paid, and thanked\ndo not leave at noon\nnot every oasis on the horizon is real`},
-    'Mountain Pass': {desc: `a narrow pass between two great peaks\na high, windswept saddle that is snowed in half the year\na winding pass of hairpin bends and sheer drops\nthe only road over the mountains for a hundred miles`, sight: `a fortress gate that still guards the road\na shrine where travellers leave a stone for luck\nthe wreck of a carriage that never made it over\na view across three kingdoms from the top`,
-      life: `eagles, ibex and marmots\nmuleteers, monks and border guards\nsmugglers who know every hidden path\npilgrims, merchants and the occasional army`, legend: `a lost army is frozen under the snow at the top\nthe pass was opened by a giant who pushed the mountains apart\nthe monks' dogs can find anyone buried in the snow\nthe wind at the top carries messages from the other side`, warning: `cross before the first snows\nnever stop at the top for long\nleave a stone at the shrine\nlisten to the monks when they say turn back`},
-    Graveyard: {town: true, desc: `an old churchyard of leaning headstones\na vast cemetery of marble angels and iron gates\na quiet burial ground on a hill above the town\na crowded graveyard where the yews have grown into the walls`, sight: `a family tomb with a door that is always slightly open\nan ancient yew older than the church\nheadstones so old the names have worn away\na stone angel whose face changes with the light`,
-      life: `crows, robins and very tame foxes\ngravediggers, mourners and the odd historian\nowls in the bell tower\nwildflowers on graves nobody visits`, legend: `the dead walk on one night a year, and are very polite about it\nthe angel weeps real tears before a death in the town\na highwayman is buried with his treasure under the yew\nthe church bell rings by itself for anyone it is fond of`, warning: `never step on a grave\nleave before the gates are locked\ndo not take flowers from any grave\nif you hear digging at night, go home`},
-    Harbour: {town: true, desc: `a busy harbour full of masts and gulls\na snug little harbour tucked behind a stone breakwater\na great trading port where ships from every nation dock\na sleepy fishing harbour of brightly painted boats`, sight: `a lighthouse at the end of the long stone pier\nthe fish market at dawn, loud and glittering\nwarehouses full of spices and silk\nthe harbourmaster's tower, with its great brass bell`,
-      life: `gulls, seals and harbour cats\nsailors, dockers and fishwives\nmerchants from a dozen countries\npickpockets who prey on the careless`, legend: `a ghost ship drops anchor here every hundred years\nthe harbour wall was built in one night by sea-folk\nthe old bell rings by itself when a lost ship comes home\na sunken galleon lies right under the moorings`, warning: `pay your harbour fees on time\ndo not drink with sailors on payday\nmind the ropes on the quay\nnever whistle on the pier`},
-    Dock: {town: true, desc: `a long wooden dock stretching into the river\na grimy row of wharves and warehouses\na busy dockyard of cranes and shouting\nan old stone quay where the barges tie up`, sight: `great cranes that swing cargo through the air\na dry dock with a half-built ship in it\nstacks of crates from far-off lands\nthe old customs house with its clock that is always five minutes slow`,
-      life: `dockers, sailors and shipwrights\ngulls, rats and the cats who chase them\nsmugglers who work the night shift\nmerchants checking every crate twice`, legend: `a crate arrived once with nothing inside but a key, and nobody has ever claimed it\nthe dock was built over a sunken village\na drowned sailor still checks the ropes at night\nevery ship that leaves on a Friday comes back changed`, warning: `keep clear of the cranes\nnever ask what is in the crates\nmind the gaps between the boards\ndo not linger after the lamps go out`},
-    Dungeon: {desc: `a maze of cells and tunnels beneath an old castle\na damp, dark dungeon that goes down further than anyone has dared\na prison of iron doors and dripping stone\nan underworld of halls, traps and forgotten vaults`, sight: `a door with seven locks and no keyhole\nchains still hanging from the walls\na stair that seems to go down forever\nscratches on a cell wall counting a very long time`,
-      life: `rats, bats and pale crawling things\nshort-lived adventurers\na gaoler who has not seen daylight in decades\nsomething that eats torches`, legend: `a mad king is still locked in the deepest cell\nthe dungeon rearranges itself every full moon\nevery prisoner who escaped left a map, and none of the maps agree\nthe treasure of the castle lies at the bottom, under guard`, warning: `bring rope, and more light than you think\nnever open the door with the seven locks\nmark your way back\nif the torches go out, stand still`},
-    Castle: {town: true, desc: `a grey stone castle on a crag above the town\na fairytale castle of towers and pennants\na grim fortress that has never fallen to a siege\na half-ruined castle still lived in by a proud old family`, sight: `the great hall with its fireplace big enough to stand in\na tower that leans, but has never fallen\na moat full of very old, very large fish\nbattlements with a view across the whole county`,
-      life: `knights, servants and a great many dogs\nravens in the towers and swallows under the eaves\nbored guards and a very busy cook\nghosts that only the staff have seen`, legend: `a lady in white walks the battlements before every war\nthe castle has one more room than anyone can find\nthe first lord made a pact with the rock itself\nthere is a tunnel from the cellars to the sea`, warning: `do not wander the east wing at night\nbow to the portraits in the long gallery\nnever ask the lord about the north tower\nmind the stairs, they were built for fighting, not for climbing`},
-    Bridge: {town: true, desc: `an old stone bridge of many arches\na swaying rope bridge across a deep gorge\na great iron bridge over a busy river\na narrow, humpbacked bridge in the middle of the countryside`, sight: `a toll-house with a very grumpy keeper\na shrine to the saint of travellers at its centre\nlocks left by lovers on every railing\nthe stone face carved under the middle arch`,
-      life: `pigeons, anglers and street sellers\ncarts, travellers and the occasional troll\nswallows that nest under the arches\nbuskers, beggars and painters`, legend: `the builder made a deal with the devil to finish it in a night\na troll lives underneath and only charges a riddle\nanyone who crosses holding hands will marry within the year\nthe bridge has never been crossed by an enemy army`, warning: `always pay the toll\nnever stop in the middle on a windy day\ndo not look over the edge at the stone face\nanswer the troll's riddle honestly`},
-    Farm: {town: true, desc: `a family farm of green fields and stone barns\na sprawling ranch under a huge sky\na little hill farm with more sheep than sense\nan old farmstead of orchards and haystacks`, sight: `a red barn older than anyone in the family\nan orchard heavy with apples in autumn\na duck pond with a very bossy goose\nfields of sunflowers taller than a person`,
-      life: `cows, sheep, hens and a very old dog\nthe farmer, the farmer's family and several cats\nswallows in the barn and owls in the hayloft\nseasonal pickers and a lot of very muddy boots`, legend: `the scarecrow in the top field walks on harvest night\nthe farm has been in the same family for twelve generations\nthe well never runs dry, not even in the great drought\nthe old ox could talk, once, and gave very good advice`, warning: `close every gate behind you\nnever stand behind the horses\nthe goose is in charge\nhelp with the harvest if you want supper`},
-    Camp: {town: true, desc: `a busy camp of tents and campfires by a lake\nan army encampment of banners and wagons\na summer camp in the pine woods\na wanderers' camp that moves with the seasons`, sight: `the great campfire where everyone gathers at night\na flagpole flying a very faded flag\ncanoes pulled up on the shore\nthe commander's tent, bigger than a house`,
-      life: `campers, counsellors and a cook with a whistle\nsoldiers, horses and camp followers\nmosquitoes, owls and the odd curious bear\nwanderers, storytellers and musicians`, legend: `a ghost story told at the fire one year came true\nthe camp has never once been rained out on its last night\nsomeone buried a time capsule here, and nobody can remember where\nthe lake has a monster, and every camper has seen it`, warning: `never leave food in your tent\nbe back before the bugle\nnever go out on the lake alone\nkeep the fire small`},
-    Blacksmith: {town: true, where: `on the busiest street of the market town\nat the edge of the village, where the noise bothers nobody\nby the crossroads, where every traveller passes\nbeneath the castle walls`, desc: `a smoky smithy with its doors always open\nan old forge where the anvil rings from dawn to dusk\na sooty workshop full of half-finished horseshoes\na famous forge where knights wait weeks for a sword`, sight: `an anvil that has been in use for three hundred years\na wall of tools, each with a name\na sword in a glass case that is never for sale\nthe great bellows, worked by a very patient horse`,
-      life: `the smith, the apprentices and a dog who loves the warmth\nfarmers waiting for ploughs and knights waiting for blades\ncrows that steal anything shiny\na cat who sleeps on the warm bricks`, legend: `the fire has never once gone out\nthe first smith here shod a dragon's horse\na sword made here once cut a curse in two\nevery blade made here knows its owner`, warning: `keep your fingers away from the anvil\npay before you leave, not after\nnever touch the sword in the case\nask before you warm your hands`},
-    Bookstore: {town: true, where: `down a narrow lane in the old town\non a corner of the market square\nat the end of a crooked street by the river\nin a building that leans against its neighbours`, desc: `a cosy bookshop crammed from floor to ceiling\na crooked shop of second-hand books and armchairs\na quiet bookshop that smells of paper and tea\na rambling bookshop of tiny rooms and secret staircases`, sight: `a ladder on wheels that runs all the way round\na reading nook by a window full of plants\nshelves so high they have their own weather\na locked cabinet of very rare books`,
-      life: `readers, browsers and a very old shop cat\nstudents who stay all day and buy one book\nan owner who knows roughly where everything is\nspiders that are allowed to stay`, legend: `the shop has a room that only appears to people who need it\nbooks reshelve themselves overnight\nthe shop cat once chose the next mayor\nsomewhere on the shelves is a book about whoever is reading it`, warning: `never dog-ear the pages\ndo not wake the cat\nif a book falls off the shelf at your feet, buy it\nmind the third step, it creaks`},
-    Laboratory: {town: true, where: `on the edge of the city behind a high fence\nhidden under a hill outside town\nat the top of a glass tower in the science district\nin a converted warehouse by the river`, desc: `a gleaming research laboratory full of humming machines\na secret lab that does not appear on any map\na cluttered workshop of bubbling flasks and blinking lights\na high-security research facility with very polite guards`, sight: `a sealed door marked do not open\na machine that nobody is quite sure what it does\nrows of tanks glowing a soft blue\na whiteboard covered in an equation nobody has finished`,
-      life: `scientists, interns and a very tired caretaker\nlab mice who are cleverer than they let on\nsecurity guards and their coffee machine\ngovernment visitors who never give their names`, legend: `an experiment escaped once and lives in the vents\nthe basement goes down further than the blueprints say\nthe founder's brain is kept in a jar in the vault\nthe clocks run a few seconds behind the rest of the world`, warning: `do not press the red button\nwear your badge at all times\nnever eat anything in the fridge\ndo not feed the specimens`},
-    Library: {town: true, where: `at the heart of the old university\non the great square, opposite the cathedral\nhigh on the hill above the city\nin the oldest building in town`, desc: `a grand library of marble halls and endless shelves\na quiet old library full of dust and sunlight\nan ancient archive of scrolls and chained books\na library so large that nobody has ever read the whole catalogue`, sight: `a spiral staircase climbing through seven floors of books\na reading room under a great glass dome\nbooks chained to the desks so they cannot escape\na map of the world painted across the ceiling`,
-      life: `scholars, students and very strict librarians\nreaders who have been coming for fifty years\nbookworms, the real kind, and the cats who keep them in check\nghosts of old librarians who still shush people`, legend: `there is a book here that contains every book\nthe librarians can find any book in the dark\na secret door behind the history section leads to a hidden library\nthe library has never lost a book, only misplaced a few for a century or two`, warning: `whisper\nnever take a book from the locked stacks\nreturn everything on time, or else\ndo not read aloud from the black-bound books`},
-    Lighthouse: {town: true, where: `on a rock beyond the harbour mouth\nat the very end of the headland\non a lonely island far out at sea\nat the tip of a long, crumbling pier`, desc: `a tall white lighthouse striped in red\nan old stone lighthouse battered by the waves\na lonely light on a rock in the sea\na small lighthouse with a keeper's cottage tucked against it`, sight: `the great glass lens that turns all night\na spiral staircase of a hundred and twelve steps\nthe keeper's logbook going back two hundred years\nthe view of the whole coast from the gallery`,
-      life: `the keeper, the keeper's cat and a great many gulls\nseals that sun themselves on the rocks below\npuffins in spring and storms in winter\nvisitors who come for the view and leave for the stairs`, legend: `the light has never once gone out, not even in the great storm\na drowned keeper still climbs the stairs every night\nthe lamp was lit from a star that fell into the sea\nsailors who see a green flash from the light will have a safe voyage`, warning: `never climb the stairs during a storm\ndo not touch the lens\ncheck the tide before you walk out\nsign the keeper's book`},
-    'Mage Tower': {town: true, where: `on a lonely hill above the town\nat the edge of the old forest\non an island in the middle of a lake\nright in the middle of the city, which annoys everyone`, desc: `a tall, crooked tower of dark stone\na slender white tower that seems to touch the clouds\nan old wizard's tower with far too many windows\na tower that is much bigger on the inside`, sight: `an observatory at the very top, open to the stars\nstaircases that go in directions that should not be possible\na library of spellbooks that rustle by themselves\na garden of plants that glow at night`,
-      life: `the mage, the apprentices and a very sarcastic familiar\nowls, ravens and the occasional summoned thing\nanxious visitors seeking advice\nbooks that have been known to bite`, legend: `the tower grows a floor every time a new spell is invented\nthe first mage is still at the top, and very busy\nthe tower was built in a single night of thunder\nanyone who reaches the top without help may ask one question`, warning: `knock three times and wait\nnever touch the books\ndo not count the stairs\nif the door opens by itself, you are expected`},
-    'Magic School': {town: true, where: `in a valley hidden from ordinary maps\non a cliff above a misty lake\nbehind the walls of an old castle\nin the oldest quarter of the city`, desc: `a rambling school of towers, cloisters and courtyards\nan ancient academy of magic with a great many rules\na college of spellcraft famous across the land\na school for grown witches and wizards, most of them sensible`, sight: `a great hall lit by floating candles\nlecture rooms where the blackboards write by themselves\na library of books that must be asked politely\nthe practice yard, scorched in several places`,
-      life: `students, professors and a very tired caretaker\nfamiliars of every shape and temper\nghosts who still turn up for lectures\npotted plants that should not be fed after dark`, legend: `the school chooses its own students\nthere is a classroom nobody has ever found\nthe founder hid a final lesson somewhere in the walls\nthe clock tower runs on the dreams of sleeping students`, warning: `never go into the forbidden wing\ndo not borrow a spell without asking\nrespect the caretaker, who knows everything\nnever summon anything you cannot send back`},
-    'Magic Shop': {town: true, where: `down a lane that is only there some of the time\non the busy high street, between a baker and a tailor\nin a crooked old building by the canal\nbehind a door painted with stars`, desc: `a crowded little shop of charms and curiosities\na dusty emporium of wands, potions and peculiar things\na narrow shop full of jars, candles and things that tick\na tiny shop that seems to have a different window every day`, sight: `shelves of potions that glow in the dark\na stuffed crocodile hanging from the ceiling\na crystal ball that shows the weather tomorrow\na bell that rings before customers arrive`,
-      life: `a shopkeeper who is older than they look\nwitches, wizards and very curious tourists\na raven who gives change\nthings in jars that are still awake`, legend: `the shop sells exactly what you need, whether you want it or not\nthe shopkeeper once sold a cursed mirror and spent ten years buying it back\nthere is a back room that leads to another city\nnothing stolen from the shop stays stolen`, warning: `do not touch the jars on the top shelf\nread the label, then read it again\nall sales are final\nnever haggle with the raven`},
-    School: {town: true, where: `at the top of the hill above the town\non the edge of the village, by the playing fields\nin a red-brick building on a busy street\nin a grand old house with a long drive`, desc: `a busy college of brick corridors and green playing fields\na small village school with a bell in the roof\nan old school with ivy on the walls\na big modern campus full of glass and noise`, sight: `a bell tower that has rung every morning for a century\nthe great hall with the names of famous old students on the walls\nplaying fields that turn to mud every winter\na clock in the hall that is always three minutes fast`,
-      life: `students, teachers and a very patient caretaker\nthe much-loved school dog\ndinner ladies, cleaners and the head's terrifying secretary\nsparrows that eat every dropped crisp`, legend: `a former headmaster still walks the corridors\nthe school was a palace once, and the king's treasure is under the hall\nthe old oak in the field grants a wish to anyone who sits under it on the last day of term\nthe bell rang by itself the night the school burned down, and saved everyone`, warning: `no running in the corridors\nnever go into the old wing\ndo not be late for assembly\nbe kind to the caretaker, who has keys to everything`},
+    Forest: {desc: `an ancient forest of oak and fern
+a dark, tangled forest where the paths never stay put
+a great green forest older than any kingdom
+a quiet woodland of silver birches`, sight: `a ring of standing stones swallowed by roots
+an oak so old its trunk is hollow enough to live in
+a clearing where the moonlight falls like water
+a woodcutter's cottage that nobody admits to living in`,
+      life: `deer, boars and owls the size of cats
+wolves that are rarely seen and often heard
+foxes, badgers and a great many opinionated crows
+charcoal-burners, hermits and the occasional outlaw`, legend: `the trees move when nobody is looking
+a stag with silver antlers guides lost travellers home
+an old king sleeps beneath the roots with his whole army
+the forest remembers everyone who ever cut it`, warning: `never stray from the path after dark
+do not answer if a voice calls your name
+leave a little bread at the edge of the trees
+never light a fire under the old oaks`},
+    Mountain: {desc: `a jagged range of grey peaks
+a lone mountain that can be seen from three kingdoms
+a wall of snow-capped mountains at the edge of the world
+a great mountain wrapped in cloud for most of the year`, sight: `a monastery clinging to the cliffs
+the ruins of a dwarven gate
+a frozen waterfall taller than a cathedral
+a pass so narrow only one cart can cross at a time`,
+      life: `mountain goats, eagles and snow leopards
+goatherds, miners and stubborn monks
+wild ponies and very loud marmots
+trolls, if you believe the goatherds`, legend: `a dragon sleeps inside the mountain, and its breathing warms the springs
+the peak has never been climbed, because it grows a little each night
+the first dwarves were carved from its stone
+the wind on the summit carries the voices of lost climbers`, warning: `start down before the afternoon storms
+never shout on the snowfields
+hire a guide, and pay them well
+turn back if the ravens start following you`},
+    Hills: {desc: `a stretch of soft green hills
+rolling hills dotted with sheep and stone walls
+low, windy hills covered in heather
+a line of round hills like sleeping giants`, sight: `an old beacon tower on the highest hill
+burial mounds older than anyone can say
+a white horse cut into the chalk
+a ring of hawthorn trees that nobody planted`,
+      life: `sheep, hares and skylarks
+shepherds, their dogs and their many opinions
+wild ponies and a great many rabbits
+fairies, according to every grandmother in the valley`, legend: `the hills open on midsummer night
+a giant lies buried under the biggest hill
+the beacon lights itself when an enemy is coming
+anyone who sleeps on the barrow wakes up a poet, or mad`, warning: `close every gate behind you
+never dig into the mounds
+keep to the paths on misty days
+do not eat the berries from the hawthorn ring`},
+    Valley: {desc: `a hidden valley between steep green hills
+a long, sunlit valley full of orchards
+a misty glen where the river bends
+a deep, quiet valley that the maps often forget`, sight: `an old stone bridge that has never been repaired, and never needs it
+a watermill that turns even when the river is low
+a waterfall that freezes into a ladder every winter
+the ruins of a summer palace`,
+      life: `farmers, beekeepers and orchard-keepers
+herons, otters and trout
+deer that come down to drink at dawn
+an unusual number of retired adventurers`, legend: `the valley cannot be found by anyone who is looking for it
+an old queen hid her crown somewhere in the orchards
+the river once ran uphill to save the village
+the mist is the breath of something sleeping`, warning: `the weather turns quickly
+the locals are friendly, but do not trust their directions
+do not pick the apples without asking
+leave before the mist comes down`},
+    Canyon: {desc: `a vast red canyon carved by an ancient river
+a narrow gorge where the walls almost touch overhead
+a great rift that splits the land in two
+a painted canyon of red, gold and violet stone`, sight: `a rope bridge that sways in the wind
+cliff-dwellings carved into the rock
+an arch of stone big enough to fly a dragon through
+the skeleton of something huge in the canyon wall`,
+      life: `hawks, lizards and wild goats
+hermits who live in the old cliff-houses
+bighorn sheep and the occasional eagle
+bats, by the million, at dusk`, legend: `a giant's axe made the canyon in a single blow
+the echoes repeat things that were said a hundred years ago
+a lost city waits at the bottom, where the sun never reaches
+the river that made it still runs, deep underground`, warning: `never camp at the bottom when it rains
+carry twice the water you think you need
+do not shout, unless you want an answer
+mind the edges, they crumble`},
+    River: {desc: `a wide, slow river that winds through farmland
+a swift, cold river that comes down from the mountains
+a great river that every city in the land is built beside
+a dark river that runs through the old forest`, sight: `a ferry run by the same family for nine generations
+waterwheels and mills along every bend
+an island in the middle with a single tree
+a bridge of a hundred arches`,
+      life: `otters, herons and kingfishers
+bargemen, fishers and ferry folk
+salmon that leap the falls every autumn
+water-sprites, say the bargemen, and they should know`, legend: `the river has a spirit that must be paid at every crossing
+an old king's crown lies somewhere in the mud
+the river sang to the first settlers and told them where to build
+anyone who drinks from its source will never be lost`, warning: `the currents are stronger than they look
+always pay the ferryman, and tip well
+do not swim near the mill
+never whistle on the water`},
+    Lake: {desc: `a still, deep lake in the hills
+a lake so clear you can see the bottom, nearly
+a dark lake surrounded by pines
+a long mountain lake that changes colour with the weather`, sight: `a ruined tower on a tiny island
+the church spire of a drowned village, poking out in dry summers
+an old boathouse full of beautiful boats nobody uses
+mist that rises from the water like smoke`,
+      life: `trout, pike and very large eels
+swans, grebes and loons
+fishers who know every inch of it
+something large, which nobody has ever managed to paint clearly`, legend: `a village lies at the bottom, and its bells ring on stormy nights
+a lady of the lake keeps a sword for a worthy hand
+something very big lives in the deepest part
+the lake was once a giant's tear`, warning: `the water is colder than any lake has a right to be
+never row out alone at dusk
+do not drop anything in, it will not be given back
+keep to the shallows`},
+    Sea: {desc: `a wide, grey sea with long, rolling waves
+a deep blue ocean between two continents
+a stormy sea famous for its shipwrecks
+a warm, glassy sea dotted with islands`, sight: `a lighthouse on a rock in the middle of nowhere
+whirlpools that open and close with the tide
+the masts of a sunken fleet in the shallows
+whales passing by in their thousands every spring`,
+      life: `whales, dolphins and great shoals of silver fish
+sailors, pirates and pearl-divers
+sea serpents, if the sailors are to be believed
+seabirds that follow every ship`, legend: `a drowned kingdom lies on the seabed
+sea serpents guard a treasure from an older age
+the tide turns when the moon tells it a secret
+the storms are an old sea god losing their temper`, warning: `never sail without paying respects to the sea
+watch the sky in the evening
+do not follow lights on the water at night
+keep your bargains with sailors`},
+    Coast: {desc: `a rugged coast of tall white cliffs
+a long, golden shore of dunes and rock pools
+a wild, windy coast of coves and caves
+a black-sand coast below a sleeping volcano`, sight: `a lighthouse that has never once gone dark
+sea caves full of smugglers' graffiti
+the ribs of an old shipwreck on the sand
+seals basking on the rocks below the cliffs`,
+      life: `gulls, puffins and seals
+fisherfolk, lifeboat crews and the odd smuggler
+crabs, starfish and very small octopuses
+wreckers, in the old days, and some say still`, legend: `smugglers hid a fortune in the caves, and never came back for it
+lights are seen out at sea on nights when no ship sails
+the cliffs were once a giant's wall
+a mermaid once married a fisherman here`, warning: `the tide comes in faster than you can run
+keep away from the cliff edges in the wind
+never trust a light on the rocks
+ask the locals before exploring the caves`},
+    Island: {desc: `a small green island far out at sea
+a rocky island crowned with ruins
+a warm island of palm trees and white sand
+a misty island that only appears on some maps`, sight: `a ruined lighthouse
+a lagoon as clear as glass
+the wreck of a pirate ship on the reef
+a volcano that smokes but never erupts`,
+      life: `seabirds by the thousand
+turtles, crabs and colourful fish
+a few hardy islanders and their goats
+nobody, officially`, legend: `pirate treasure is buried somewhere under the sand
+the island floats, and drifts a little every year
+a castaway lived here for twenty years and left a book of maps
+the island is the back of something enormous and asleep`, warning: `do not miss the last boat
+watch for the reef at low tide
+never take anything from the old shrine
+keep a fire lit at night`},
+    Swamp: {desc: `a wide, misty marsh of reeds and black water
+a stinking swamp of drowned trees
+a fen of shifting paths and hidden pools
+a humid bayou thick with moss and fireflies`, sight: `a witch's hut on stilts
+the stump of a giant tree, older than the kingdom
+will-o'-the-wisps drifting over the water at night
+the ruins of a sunken temple`,
+      life: `frogs, herons and dragonflies
+crocodiles, or something like them
+eel-catchers, herb-gatherers and one very old witch
+mosquitoes, in staggering numbers`, legend: `the lights over the water lead travellers to treasure, or to drowning
+an old witch can grant one wish, for a price
+a lost army still marches through the reeds
+the swamp was once a great lake, until a curse drank it`, warning: `follow the stakes and never leave them
+do not follow the lights
+wear tall boots and keep your mouth shut
+never take anything from the witch for free`},
+    Desert: {desc: `an endless sea of red dunes
+a cracked salt desert as flat as a table
+a scorching desert of rocks and wind
+a golden desert that sings when the wind blows`, sight: `an oasis of date palms and cool water
+the half-buried ruins of a forgotten city
+stone pillars carved with warnings nobody can read
+a mirage of a palace that appears every evening`,
+      life: `camels, scorpions and desert foxes
+nomads, caravans and treasure hunters
+vultures, always circling
+lizards that seem to be listening`, legend: `a lost city of gold lies under the dunes
+the sands sing the names of those they have taken
+the sun kings sleep in tombs no one has found
+a djinn grants wishes to whoever finds the last well`, warning: `travel at night and rest in the day
+never follow a mirage
+carry water, then carry more
+hire a guide who has crossed it twice`},
+    Plains: {desc: `a sea of golden grass that stretches to the horizon
+wide, windswept plains under an enormous sky
+rolling grasslands crossed by wild horses
+a flat green plain of rivers and wildflowers`, sight: `a single ancient tree that every traveller stops beside
+stone circles standing alone in the grass
+herds of wild horses running together
+the tracks of an old road nobody uses any more`,
+      life: `wild horses, bison and hawks
+herders, riders and travelling traders
+larks, hares and the occasional wolf pack
+farmers on the edges and nomads in the middle`, legend: `a great battle was fought here, and the grass still grows red in places
+the wind carries messages from one side to the other
+a herd of white horses appears before every storm
+the plain was once the floor of an ancient sea`, warning: `there is nowhere to shelter from a storm
+do not set fires in the dry season
+keep the mountains in sight to find your way
+never chase the white horses`},
+    Glacier: {desc: `a vast river of blue ice moving slowly down the mountains
+an endless white icefield under a pale sky
+a frozen waste where the wind never stops
+an ancient glacier, cracked and groaning`, sight: `caves of glowing blue ice
+the mast of a lost expedition's ship, frozen in place
+crevasses so deep they hum
+the northern lights dancing above the ice`,
+      life: `white foxes, snow hares and great white bears
+hardy hunters and lost explorers
+seals and seabirds where the ice meets the sea
+nothing at all, for days at a time`, legend: `something enormous is frozen inside the ice
+the glacier hums before a death in the family
+the lost expedition is still walking, somewhere
+the ice remembers the first winter of the world`, warning: `never cross without a rope and a partner
+turn back if the ice starts to sing
+keep moving in a blizzard
+never sleep in the open`},
+    Volcano: {desc: `a smoking volcano that towers over the land
+a sleeping volcano with a lake in its crater
+an angry volcano that rumbles every few years
+a black mountain of ash and fire`, sight: `rivers of glowing lava, on a good night
+hot springs where travellers bathe
+a crater lake of the strangest green
+temples built by people who worship the fire`,
+      life: `fire-beetles, salamanders and hardy goats
+priests of the mountain and very brave farmers
+phoenixes, if the stories are true
+nothing on the upper slopes, and everything on the rich soil below`, legend: `a fire god lives inside and must be kept happy
+the mountain erupts whenever a liar climbs it
+a dragon forged its scales in the crater
+the lava hides the forge of the first smith`, warning: `leave at once if the birds go quiet
+never climb to the rim without a guide
+do not throw anything into the crater
+keep away from the yellow smoke`},
+    Cave: {desc: `a network of caves deep under the hills
+a glittering cavern full of crystals
+a vast cave system nobody has ever finished mapping
+a sea cave that floods at high tide`, sight: `an underground lake as still as glass
+walls painted by people who lived here long ago
+glowworms that look like a sky full of stars
+a cavern big enough to hold a cathedral`,
+      life: `bats, blind fish and pale crickets
+miners, mushroom-gatherers and a hermit or two
+glowing fungi and things that eat them
+something that nobody has seen, but everyone has heard`, legend: `a sleeping king waits in the deepest hall for the day he is needed
+the crystals sing when the moon is full
+the caves reach all the way to the other side of the world
+a dragon's hoard lies in a chamber with no way in`, warning: `always carry three lights
+mark your way out
+do not go further than the painted walls
+leave before the tide comes in`},
+    Ocean: {desc: `a vast blue ocean between continents
+a cold, grey ocean of endless swells
+a warm ocean scattered with a thousand islands
+a deep, dark ocean that no ship has ever crossed`, sight: `a ring of coral islands far from any shore
+waves taller than a cathedral in the winter storms
+the great whale road, where whales gather every spring
+a trench so deep the sunlight never reaches the bottom`,
+      life: `whales, sharks and great shoals of silver fish
+fishing fleets, explorers and the odd pirate
+sea serpents, if the sailors are to be believed
+albatrosses that follow ships for weeks`, legend: `a lost continent lies somewhere beneath it
+the first sailors to cross it were guided by singing whales
+a ghost ship still sails it, looking for a harbour that sank long ago
+its deepest trench is the doorway to another world`, warning: `never sail without fresh water and a spare sail
+do not whistle on deck, or the wind will answer
+trust the stars, not the compass, in the middle waters
+turn back if the sea goes perfectly calm`},
+    Ruin: {desc: `a crumbling castle that the world forgot
+a broken-walled city nobody remembers
+a roofless abbey, swallowed by ivy
+a field of toppled columns, all that is left of an ancient temple
+a ruined fortress on a lonely hill`, sight: `a staircase that climbs to nowhere
+a great arch still standing, though everything around it has fallen
+a mosaic floor, perfectly kept under the moss
+a statue whose face has been carefully chiselled away
+a well so deep that a dropped stone never seems to land`,
+      life: `ravens, foxes and the odd hermit
+treasure hunters, scholars and grave robbers
+bats in the cellars, and something larger below them
+wildflowers growing from every crack
+shepherds who shelter there in storms, and never at night`, legend: `the last ruler sealed the gates from the inside and was never seen again
+treasure lies under the throne room, guarded by its old soldiers
+the ruins rebuild themselves on the longest night of the year
+whoever sleeps within the walls dreams of the day it fell
+it fell in a single night, and nobody knows why`, warning: `never go below the ground floor
+do not take anything away, not even a stone
+leave before the bells start ringing
+the floors are weaker than they look
+if someone inside calls your name, do not answer`},
+    Beach: {desc: `a long white beach between two headlands
+a pebble beach that rattles with every wave
+a hidden cove of soft golden sand
+a wide, windswept strand where the tide goes out for miles`, sight: `rock pools full of crabs and anemones
+the ribs of an old shipwreck half buried in the sand
+a row of brightly painted beach huts
+a sea arch that sings when the wind blows through it`,
+      life: `gulls, oystercatchers and sandpipers
+beachcombers, surfers and dog-walkers
+seals that haul out on the sandbars
+turtles that come ashore to nest on summer nights`, legend: `a mermaid left a comb on the rocks, and it is still there at low tide
+pirate gold is buried under the third dune
+the sand is made of the bones of an ancient sea-dragon
+whatever you lose here, the sea brings back within a year`, warning: `check the tide times before you walk round the point
+never swim near the rocks when the flag is red
+do not take the shells from the hermit's beach
+watch for quicksand where the stream meets the sea`},
+    Cliff: {desc: `a wall of white chalk cliffs above a grey sea
+a sheer black cliff where the land simply stops
+a line of red sandstone cliffs carved into stacks and arches
+a towering headland that sailors can see for fifty miles`, sight: `a ruined chapel right on the edge
+seabird colonies so loud you can hear them from the village
+a stone stair cut into the cliff face
+a single crooked tree that leans out over the drop`,
+      life: `puffins, gannets and peregrine falcons
+wild goats that walk where nobody else dares
+climbers, egg-collectors and lighthouse keepers
+ravens that have nested here for a thousand years`, legend: `a giant built the cliffs to keep the sea out
+a lady in grey walks the edge before storms
+smugglers' tunnels run right through the rock
+the cliff speaks once a century, and everyone stops to listen`, warning: `stay well back from the edge in the wind
+the paths crumble after rain
+never climb down after dusk
+if you hear singing from the rocks below, walk away`},
+    Fjord: {desc: `a long, narrow arm of the sea between towering mountains
+a deep green fjord walled by waterfalls
+a winding fjord where the cliffs drop straight into dark water
+a quiet fjord, still as glass, mirroring the peaks`, sight: `waterfalls that fall a thousand feet into the sea
+a turf-roofed farm on a ledge that only a boat can reach
+the old longship sheds at the head of the water
+the northern lights reflected on the still water`,
+      life: `seals, porpoises and white-tailed eagles
+fisherfolk, ferry crews and stubborn farmers
+salmon running upstream every summer
+whales that come in to feed in winter`, legend: `a sea-serpent sleeps at the bottom, curled around the fjord's roots
+the first longships were built here by giants
+the waterfalls are seven sisters who refused to marry a troll
+the fjord was cut by a god's sword in a single stroke`, warning: `the weather changes in minutes
+the water is colder than it looks, and deeper
+never row out when the mist sits on the water
+respect the old farms; their families have long memories`},
+    'Coral Reef': {desc: `a bright reef in warm, shallow water
+a vast reef that stretches for hundreds of miles
+a ring of coral around a turquoise lagoon
+a deep reef where the colours fade into blue`, sight: `coral towers like an underwater city
+a sunken ship wrapped in coral and sea fans
+a cave full of glowing fish
+a drop-off where the reef falls into the deep ocean`,
+      life: `parrotfish, clownfish and turtles
+reef sharks, rays and the occasional octopus
+pearl divers and very patient scientists
+more colours than any painter has ever managed`, legend: `the reef is the garden of a sea goddess
+a mermaid city lies hidden on its far side
+the coral grows in the shape of the stories sailors tell
+the reef sings at the full moon, and the fish all listen`, warning: `never touch the coral
+watch for the currents at the edge of the reef
+leave the pearls where they lie
+do not dive alone`},
+    Wasteland: {desc: `a grey wasteland of ash and broken stone
+a cracked, empty plain where nothing grows
+badlands of twisted rock and dry riverbeds
+a scorched waste that was once a great kingdom`, sight: `the shell of a city half buried in dust
+a road that runs straight to the horizon and stops
+the bones of something enormous
+a single green tree, impossibly alive`,
+      life: `vultures, scorpions and very tough lizards
+scavengers, nomads and people who want to be left alone
+wild dogs that hunt in silent packs
+very little, most of the time`, legend: `it was green once, until a war burned it
+the dust remembers the names of the dead
+a hidden spring lies somewhere at its heart
+the last king still rides out across it at night`, warning: `carry water for twice the journey
+never travel in the dust storms
+do not drink from the coloured pools
+trust nobody who seems to be going nowhere`},
+    Jungle: {desc: `a steaming jungle of vines and giant trees
+a vast green rainforest that nobody has fully mapped
+a tangled jungle where the canopy blots out the sun
+a wet, roaring jungle full of rivers and waterfalls`, sight: `a stepped temple swallowed by roots
+a waterfall that falls into a bottomless green pool
+flowers as big as cartwheels
+a rope bridge high in the canopy`,
+      life: `jaguars, monkeys and parrots
+frogs in every colour of the rainbow
+hunters, healers and lost explorers
+butterflies by the million`, legend: `a lost city of gold lies in its heart
+the trees talk to each other at night
+the first people were born from a giant flower
+whoever drinks from the temple pool will live forever, or never leave`, warning: `never walk alone off the trails
+shake out your boots every morning
+do not eat anything bright
+follow the river and you will find your way out`},
+    Pond: {town: true, desc: `a small, quiet pond fringed with reeds
+a lily pond in the middle of the village green
+a deep, dark pool in the woods
+a mossy old mill pond, full of frogs`, sight: `a little wooden jetty, perfect for sitting on
+water lilies that open all at once at dawn
+an island just big enough for one duck house
+a stone in the middle that nobody remembers putting there`,
+      life: `ducks, moorhens and very loud frogs
+dragonflies, newts and water boatmen
+children with fishing nets and grandparents with bread
+an enormous old carp that everyone has named`, legend: `a coin thrown in grants a small wish, never a big one
+a frog here was once a prince, and still sulks about it
+the pond is much deeper than it looks, and nobody has found the bottom
+a lady of the pond keeps a key that opens every door in the village`, warning: `do not feed the ducks bread, they have opinions
+the ice is never as thick as it looks
+keep away from the deep end after dark
+leave the old carp alone`},
+    Oasis: {desc: `a green oasis of palms in the middle of the desert
+a spring-fed pool surrounded by date palms
+a hidden oasis in a ring of red rock
+a busy oasis where every caravan stops`, sight: `a pool of water so clear it looks like air
+the tents of a hundred caravans
+an ancient well with steps going down into the cool
+gardens of figs and pomegranates`,
+      life: `camels, gazelles and desert foxes
+traders, travellers and the keepers of the well
+birds that fly in from the whole desert
+frogs that somehow sing every night`, legend: `the spring was a gift from a djinn who lost a bet
+the oasis moves a little every year
+a traveller who drinks first at dawn will never be lost
+the palms were planted by a queen who crossed the desert alone`, warning: `never foul the water
+the keepers of the well must be paid, and thanked
+do not leave at noon
+not every oasis on the horizon is real`},
+    'Mountain Pass': {desc: `a narrow pass between two great peaks
+a high, windswept saddle that is snowed in half the year
+a winding pass of hairpin bends and sheer drops
+the only road over the mountains for a hundred miles`, sight: `a fortress gate that still guards the road
+a shrine where travellers leave a stone for luck
+the wreck of a carriage that never made it over
+a view across three kingdoms from the top`,
+      life: `eagles, ibex and marmots
+muleteers, monks and border guards
+smugglers who know every hidden path
+pilgrims, merchants and the occasional army`, legend: `a lost army is frozen under the snow at the top
+the pass was opened by a giant who pushed the mountains apart
+the monks' dogs can find anyone buried in the snow
+the wind at the top carries messages from the other side`, warning: `cross before the first snows
+never stop at the top for long
+leave a stone at the shrine
+listen to the monks when they say turn back`},
+    Graveyard: {town: true, desc: `an old churchyard of leaning headstones
+a vast cemetery of marble angels and iron gates
+a quiet burial ground on a hill above the town
+a crowded graveyard where the yews have grown into the walls`, sight: `a family tomb with a door that is always slightly open
+an ancient yew older than the church
+headstones so old the names have worn away
+a stone angel whose face changes with the light`,
+      life: `crows, robins and very tame foxes
+gravediggers, mourners and the odd historian
+owls in the bell tower
+wildflowers on graves nobody visits`, legend: `the dead walk on one night a year, and are very polite about it
+the angel weeps real tears before a death in the town
+a highwayman is buried with his treasure under the yew
+the church bell rings by itself for anyone it is fond of`, warning: `never step on a grave
+leave before the gates are locked
+do not take flowers from any grave
+if you hear digging at night, go home`},
+    Harbour: {town: true, desc: `a busy harbour full of masts and gulls
+a snug little harbour tucked behind a stone breakwater
+a great trading port where ships from every nation dock
+a sleepy fishing harbour of brightly painted boats`, sight: `a lighthouse at the end of the long stone pier
+the fish market at dawn, loud and glittering
+warehouses full of spices and silk
+the harbourmaster's tower, with its great brass bell`,
+      life: `gulls, seals and harbour cats
+sailors, dockers and fishwives
+merchants from a dozen countries
+pickpockets who prey on the careless`, legend: `a ghost ship drops anchor here every hundred years
+the harbour wall was built in one night by sea-folk
+the old bell rings by itself when a lost ship comes home
+a sunken galleon lies right under the moorings`, warning: `pay your harbour fees on time
+do not drink with sailors on payday
+mind the ropes on the quay
+never whistle on the pier`},
+    Dock: {town: true, desc: `a long wooden dock stretching into the river
+a grimy row of wharves and warehouses
+a busy dockyard of cranes and shouting
+an old stone quay where the barges tie up`, sight: `great cranes that swing cargo through the air
+a dry dock with a half-built ship in it
+stacks of crates from far-off lands
+the old customs house with its clock that is always five minutes slow`,
+      life: `dockers, sailors and shipwrights
+gulls, rats and the cats who chase them
+smugglers who work the night shift
+merchants checking every crate twice`, legend: `a crate arrived once with nothing inside but a key, and nobody has ever claimed it
+the dock was built over a sunken village
+a drowned sailor still checks the ropes at night
+every ship that leaves on a Friday comes back changed`, warning: `keep clear of the cranes
+never ask what is in the crates
+mind the gaps between the boards
+do not linger after the lamps go out`},
+    Dungeon: {desc: `a maze of cells and tunnels beneath an old castle
+a damp, dark dungeon that goes down further than anyone has dared
+a prison of iron doors and dripping stone
+an underworld of halls, traps and forgotten vaults`, sight: `a door with seven locks and no keyhole
+chains still hanging from the walls
+a stair that seems to go down forever
+scratches on a cell wall counting a very long time`,
+      life: `rats, bats and pale crawling things
+short-lived adventurers
+a gaoler who has not seen daylight in decades
+something that eats torches`, legend: `a mad king is still locked in the deepest cell
+the dungeon rearranges itself every full moon
+every prisoner who escaped left a map, and none of the maps agree
+the treasure of the castle lies at the bottom, under guard`, warning: `bring rope, and more light than you think
+never open the door with the seven locks
+mark your way back
+if the torches go out, stand still`},
+    Castle: {town: true, desc: `a grey stone castle on a crag above the town
+a fairytale castle of towers and pennants
+a grim fortress that has never fallen to a siege
+a half-ruined castle still lived in by a proud old family`, sight: `the great hall with its fireplace big enough to stand in
+a tower that leans, but has never fallen
+a moat full of very old, very large fish
+battlements with a view across the whole county`,
+      life: `knights, servants and a great many dogs
+ravens in the towers and swallows under the eaves
+bored guards and a very busy cook
+ghosts that only the staff have seen`, legend: `a lady in white walks the battlements before every war
+the castle has one more room than anyone can find
+the first lord made a pact with the rock itself
+there is a tunnel from the cellars to the sea`, warning: `do not wander the east wing at night
+bow to the portraits in the long gallery
+never ask the lord about the north tower
+mind the stairs, they were built for fighting, not for climbing`},
+    Bridge: {town: true, desc: `an old stone bridge of many arches
+a swaying rope bridge across a deep gorge
+a great iron bridge over a busy river
+a narrow, humpbacked bridge in the middle of the countryside`, sight: `a toll-house with a very grumpy keeper
+a shrine to the saint of travellers at its centre
+locks left by lovers on every railing
+the stone face carved under the middle arch`,
+      life: `pigeons, anglers and street sellers
+carts, travellers and the occasional troll
+swallows that nest under the arches
+buskers, beggars and painters`, legend: `the builder made a deal with the devil to finish it in a night
+a troll lives underneath and only charges a riddle
+anyone who crosses holding hands will marry within the year
+the bridge has never been crossed by an enemy army`, warning: `always pay the toll
+never stop in the middle on a windy day
+do not look over the edge at the stone face
+answer the troll's riddle honestly`},
+    Farm: {town: true, desc: `a family farm of green fields and stone barns
+a sprawling ranch under a huge sky
+a little hill farm with more sheep than sense
+an old farmstead of orchards and haystacks`, sight: `a red barn older than anyone in the family
+an orchard heavy with apples in autumn
+a duck pond with a very bossy goose
+fields of sunflowers taller than a person`,
+      life: `cows, sheep, hens and a very old dog
+the farmer, the farmer's family and several cats
+swallows in the barn and owls in the hayloft
+seasonal pickers and a lot of very muddy boots`, legend: `the scarecrow in the top field walks on harvest night
+the farm has been in the same family for twelve generations
+the well never runs dry, not even in the great drought
+the old ox could talk, once, and gave very good advice`, warning: `close every gate behind you
+never stand behind the horses
+the goose is in charge
+help with the harvest if you want supper`},
+    Camp: {town: true, desc: `a busy camp of tents and campfires by a lake
+an army encampment of banners and wagons
+a summer camp in the pine woods
+a wanderers' camp that moves with the seasons`, sight: `the great campfire where everyone gathers at night
+a flagpole flying a very faded flag
+canoes pulled up on the shore
+the commander's tent, bigger than a house`,
+      life: `campers, counsellors and a cook with a whistle
+soldiers, horses and camp followers
+mosquitoes, owls and the odd curious bear
+wanderers, storytellers and musicians`, legend: `a ghost story told at the fire one year came true
+the camp has never once been rained out on its last night
+someone buried a time capsule here, and nobody can remember where
+the lake has a monster, and every camper has seen it`, warning: `never leave food in your tent
+be back before the bugle
+never go out on the lake alone
+keep the fire small`},
+    Blacksmith: {town: true, where: `on the busiest street of the market town
+at the edge of the village, where the noise bothers nobody
+by the crossroads, where every traveller passes
+beneath the castle walls`, desc: `a smoky smithy with its doors always open
+an old forge where the anvil rings from dawn to dusk
+a sooty workshop full of half-finished horseshoes
+a famous forge where knights wait weeks for a sword`, sight: `an anvil that has been in use for three hundred years
+a wall of tools, each with a name
+a sword in a glass case that is never for sale
+the great bellows, worked by a very patient horse`,
+      life: `the smith, the apprentices and a dog who loves the warmth
+farmers waiting for ploughs and knights waiting for blades
+crows that steal anything shiny
+a cat who sleeps on the warm bricks`, legend: `the fire has never once gone out
+the first smith here shod a dragon's horse
+a sword made here once cut a curse in two
+every blade made here knows its owner`, warning: `keep your fingers away from the anvil
+pay before you leave, not after
+never touch the sword in the case
+ask before you warm your hands`},
+    Bookstore: {town: true, where: `down a narrow lane in the old town
+on a corner of the market square
+at the end of a crooked street by the river
+in a building that leans against its neighbours`, desc: `a cosy bookshop crammed from floor to ceiling
+a crooked shop of second-hand books and armchairs
+a quiet bookshop that smells of paper and tea
+a rambling bookshop of tiny rooms and secret staircases`, sight: `a ladder on wheels that runs all the way round
+a reading nook by a window full of plants
+shelves so high they have their own weather
+a locked cabinet of very rare books`,
+      life: `readers, browsers and a very old shop cat
+students who stay all day and buy one book
+an owner who knows roughly where everything is
+spiders that are allowed to stay`, legend: `the shop has a room that only appears to people who need it
+books reshelve themselves overnight
+the shop cat once chose the next mayor
+somewhere on the shelves is a book about whoever is reading it`, warning: `never dog-ear the pages
+do not wake the cat
+if a book falls off the shelf at your feet, buy it
+mind the third step, it creaks`},
+    Laboratory: {town: true, where: `on the edge of the city behind a high fence
+hidden under a hill outside town
+at the top of a glass tower in the science district
+in a converted warehouse by the river`, desc: `a gleaming research laboratory full of humming machines
+a secret lab that does not appear on any map
+a cluttered workshop of bubbling flasks and blinking lights
+a high-security research facility with very polite guards`, sight: `a sealed door marked do not open
+a machine that nobody is quite sure what it does
+rows of tanks glowing a soft blue
+a whiteboard covered in an equation nobody has finished`,
+      life: `scientists, interns and a very tired caretaker
+lab mice who are cleverer than they let on
+security guards and their coffee machine
+government visitors who never give their names`, legend: `an experiment escaped once and lives in the vents
+the basement goes down further than the blueprints say
+the founder's brain is kept in a jar in the vault
+the clocks run a few seconds behind the rest of the world`, warning: `do not press the red button
+wear your badge at all times
+never eat anything in the fridge
+do not feed the specimens`},
+    Library: {town: true, where: `at the heart of the old university
+on the great square, opposite the cathedral
+high on the hill above the city
+in the oldest building in town`, desc: `a grand library of marble halls and endless shelves
+a quiet old library full of dust and sunlight
+an ancient archive of scrolls and chained books
+a library so large that nobody has ever read the whole catalogue`, sight: `a spiral staircase climbing through seven floors of books
+a reading room under a great glass dome
+books chained to the desks so they cannot escape
+a map of the world painted across the ceiling`,
+      life: `scholars, students and very strict librarians
+readers who have been coming for fifty years
+bookworms, the real kind, and the cats who keep them in check
+ghosts of old librarians who still shush people`, legend: `there is a book here that contains every book
+the librarians can find any book in the dark
+a secret door behind the history section leads to a hidden library
+the library has never lost a book, only misplaced a few for a century or two`, warning: `whisper
+never take a book from the locked stacks
+return everything on time, or else
+do not read aloud from the black-bound books`},
+    Lighthouse: {town: true, where: `on a rock beyond the harbour mouth
+at the very end of the headland
+on a lonely island far out at sea
+at the tip of a long, crumbling pier`, desc: `a tall white lighthouse striped in red
+an old stone lighthouse battered by the waves
+a lonely light on a rock in the sea
+a small lighthouse with a keeper's cottage tucked against it`, sight: `the great glass lens that turns all night
+a spiral staircase of a hundred and twelve steps
+the keeper's logbook going back two hundred years
+the view of the whole coast from the gallery`,
+      life: `the keeper, the keeper's cat and a great many gulls
+seals that sun themselves on the rocks below
+puffins in spring and storms in winter
+visitors who come for the view and leave for the stairs`, legend: `the light has never once gone out, not even in the great storm
+a drowned keeper still climbs the stairs every night
+the lamp was lit from a star that fell into the sea
+sailors who see a green flash from the light will have a safe voyage`, warning: `never climb the stairs during a storm
+do not touch the lens
+check the tide before you walk out
+sign the keeper's book`},
+    'Mage Tower': {town: true, where: `on a lonely hill above the town
+at the edge of the old forest
+on an island in the middle of a lake
+right in the middle of the city, which annoys everyone`, desc: `a tall, crooked tower of dark stone
+a slender white tower that seems to touch the clouds
+an old wizard's tower with far too many windows
+a tower that is much bigger on the inside`, sight: `an observatory at the very top, open to the stars
+staircases that go in directions that should not be possible
+a library of spellbooks that rustle by themselves
+a garden of plants that glow at night`,
+      life: `the mage, the apprentices and a very sarcastic familiar
+owls, ravens and the occasional summoned thing
+anxious visitors seeking advice
+books that have been known to bite`, legend: `the tower grows a floor every time a new spell is invented
+the first mage is still at the top, and very busy
+the tower was built in a single night of thunder
+anyone who reaches the top without help may ask one question`, warning: `knock three times and wait
+never touch the books
+do not count the stairs
+if the door opens by itself, you are expected`},
+    'Magic School': {town: true, where: `in a valley hidden from ordinary maps
+on a cliff above a misty lake
+behind the walls of an old castle
+in the oldest quarter of the city`, desc: `a rambling school of towers, cloisters and courtyards
+an ancient academy of magic with a great many rules
+a college of spellcraft famous across the land
+a school for grown witches and wizards, most of them sensible`, sight: `a great hall lit by floating candles
+lecture rooms where the blackboards write by themselves
+a library of books that must be asked politely
+the practice yard, scorched in several places`,
+      life: `students, professors and a very tired caretaker
+familiars of every shape and temper
+ghosts who still turn up for lectures
+potted plants that should not be fed after dark`, legend: `the school chooses its own students
+there is a classroom nobody has ever found
+the founder hid a final lesson somewhere in the walls
+the clock tower runs on the dreams of sleeping students`, warning: `never go into the forbidden wing
+do not borrow a spell without asking
+respect the caretaker, who knows everything
+never summon anything you cannot send back`},
+    'Magic Shop': {town: true, where: `down a lane that is only there some of the time
+on the busy high street, between a baker and a tailor
+in a crooked old building by the canal
+behind a door painted with stars`, desc: `a crowded little shop of charms and curiosities
+a dusty emporium of wands, potions and peculiar things
+a narrow shop full of jars, candles and things that tick
+a tiny shop that seems to have a different window every day`, sight: `shelves of potions that glow in the dark
+a stuffed crocodile hanging from the ceiling
+a crystal ball that shows the weather tomorrow
+a bell that rings before customers arrive`,
+      life: `a shopkeeper who is older than they look
+witches, wizards and very curious tourists
+a raven who gives change
+things in jars that are still awake`, legend: `the shop sells exactly what you need, whether you want it or not
+the shopkeeper once sold a cursed mirror and spent ten years buying it back
+there is a back room that leads to another city
+nothing stolen from the shop stays stolen`, warning: `do not touch the jars on the top shelf
+read the label, then read it again
+all sales are final
+never haggle with the raven`},
+    School: {town: true, where: `at the top of the hill above the town
+on the edge of the village, by the playing fields
+in a red-brick building on a busy street
+in a grand old house with a long drive`, desc: `a busy college of brick corridors and green playing fields
+a small village school with a bell in the roof
+an old school with ivy on the walls
+a big modern campus full of glass and noise`, sight: `a bell tower that has rung every morning for a century
+the great hall with the names of famous old students on the walls
+playing fields that turn to mud every winter
+a clock in the hall that is always three minutes fast`,
+      life: `students, teachers and a very patient caretaker
+the much-loved school dog
+dinner ladies, cleaners and the head's terrifying secretary
+sparrows that eat every dropped crisp`, legend: `a former headmaster still walks the corridors
+the school was a palace once, and the king's treasure is under the hall
+the old oak in the field grants a wish to anyone who sits under it on the last day of term
+the bell rang by itself the night the school burned down, and saved everyone`, warning: `no running in the corridors
+never go into the old wing
+do not be late for assembly
+be kind to the caretaker, who has keys to everything`},
   };
   const lines = s => s.split('\n').map(x => x.trim()).filter(Boolean);
   FORGE.tales.landform = (ctx, key) => {
