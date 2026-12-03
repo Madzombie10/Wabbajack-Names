@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.97",
+  "date": "3 Dec 2026",
+  "title": "Home button, better fitting stories",
+  "changes": [
+   "The bar's middle button is now Home, back to Choose your path; on that page it becomes Cover.",
+   "The bar now sits over the A–Z strip, and slips away on name lists as it should.",
+   "Real World name pages have their live world map behind them again.",
+   "Megacorps now read as cyberpunk megacorporations, with their own fables and sheets; books, banks, sci-fi and alien towns, alien artifacts and cyberpunk drinks have their own lines too, and sci-fi bars are no longer called taverns.",
+   "A faith's heresy now goes against what that faith believes, and says how harshly it is treated.",
+   "Secrets are weighed: an embarrassing one never ends in blood, and each says how serious it is. Kinds with their own secrets mostly keep to them.",
+   "Vampires, dhampirs and other undying folk no longer fall ill. Languages no longer have secrets.",
+   "Co-workers in Relations share the character's own trade.",
+   "An artifact sheet saved to the Vault goes on the Artifacts shelf; Story hooks in the Vault are the same size as the rest; holding a planet moves it along its shelf."
+  ]
+ },
+ {
   "version": "1.96",
   "date": "3 Dec 2026",
   "title": "Songs, treasures and a gentler Back",

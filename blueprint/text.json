@@ -6052,7 +6052,59 @@
           "a fleet captain who wants {them} in a cell"
         ]
       }
-    }
+    },
+    "ifoutTiers": {
+      "light": [
+        "If it came out, {they} would never live it down.",
+        "If it came out, {they} would be teased about it for years, and then forgiven.",
+        "If it came out, {their} pride would take a beating, and not much else.",
+        "If it came out, a few people would look at {them} a little differently.",
+        "If it came out, the whole town would talk for a week, then find something else.",
+        "If it came out, {they} would blush, and probably laugh."
+      ],
+      "mid": [
+        "If it came out, a family would fall apart.",
+        "If it came out, nobody would look at {them} the same way.",
+        "If it came out, {they} might finally be free.",
+        "If it came out, {their} rival would win.",
+        "If it came out, {their} best friend would never speak to {them} again.",
+        "If it came out, {they} would lose the one thing {they} is proud of.",
+        "If it came out, an old friendship would end.",
+        "If it came out, {their} whole reputation would turn inside out.",
+        "If it came out, {they} would have to leave and start again somewhere new."
+      ],
+      "grave": [
+        "If it came out, {they} would lose everything {they} built.",
+        "If it came out, an old crime would be solved, and {they} would pay for it.",
+        "If it came out, someone powerful would be ruined, and would come for {them}.",
+        "If it came out, an innocent person would finally go free.",
+        "If it came out, everything {they} has would belong to someone else.",
+        "If it came out, {they} would have to run that night.",
+        "If it came out, someone powerful would come looking.",
+        "If it came out, a court case would open again.",
+        "If it came out, {they} would be hunted.",
+        "If it came out, there would be blood."
+      ]
+    },
+    "secretWeight": {
+      "light": "How serious: embarrassing, nothing worse.",
+      "mid": "How serious: it would cost {them} dearly.",
+      "grave": "How serious: ruinous, perhaps deadly."
+    },
+    "secretNeeds": [
+      [
+        "night run",
+        "courier|post|carrier|driver|rider|messenger|smuggl|deliver|pilot|trucker|sailor|ferry"
+      ],
+      [
+        "family recipe",
+        "cook|chef|baker|innkeep|tavern|brew|kitchen|caterer|confection|butcher|food|restaur"
+      ],
+      [
+        "credit for someone else's discovery",
+        "scholar|scientist|researcher|professor|alchemist|inventor|doctor|engineer|astronomer|sage|archivist|explorer|scribe"
+      ]
+    ]
   },
   "scenario": {
     "when": {
@@ -10231,7 +10283,170 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Book": {
+          "labels": {
+            "maker": "Who wrote it",
+            "power": "What it holds",
+            "price": "Why it matters"
+          },
+          "only": [
+            "looks",
+            "maker",
+            "story",
+            "now",
+            "seekers",
+            "hooks",
+            "power",
+            "price"
+          ],
+          "looks": [
+            "Bound in faded green cloth, its spine cracked from rereading.",
+            "A thick volume with gold edges, worn away at the corners.",
+            "A slim book with a hand-sewn binding.",
+            "Its pages are foxed and full of someone else’s notes in pencil."
+          ],
+          "maker": [
+            "{person}, who wrote it in a single winter and never wrote another.",
+            "{person}, a clerk who published it under a false name.",
+            "{person}, who left it unfinished; someone else wrote the ending."
+          ],
+          "power": [
+            "A history that its city would rather forget.",
+            "Letters between two people who should never have met.",
+            "A family’s recipes, and its secrets.",
+            "The only first-hand account of a famous shipwreck."
+          ],
+          "price": [
+            "It changed the law when it was published.",
+            "Every copy but three was burned.",
+            "Its author’s descendants still argue about who owns it."
+          ],
+          "story": [
+            "Out of print for a century, then a bestseller again overnight.",
+            "Banned twice, praised once, and read by everyone who was told not to."
+          ],
+          "now": [
+            "On a high shelf in a second-hand bookshop, priced far too low.",
+            "In a library’s locked room, with a waiting list."
+          ],
+          "seekers": [
+            "A collector who wants every edition.",
+            "A historian who thinks one page is forged."
+          ],
+          "hooks": [
+            "A copy turns up with a dedication from the author to someone famous.",
+            "A missing chapter is found inside an old bookbinding."
+          ]
+        },
+        "Magic Book": {
+          "labels": {
+            "maker": "Who wrote it"
+          },
+          "looks": [
+            "Bound in dragon-hide, with a clasp that bites.",
+            "Its pages turn themselves to the spell you need.",
+            "The ink moves when nobody is watching."
+          ],
+          "maker": [
+            "{person}, an archmage who wrote it in their own blood.",
+            "A coven of seven, each writing one chapter."
+          ]
+        },
+        "Holy Book": {
+          "labels": {
+            "maker": "Who wrote it",
+            "power": "What it teaches",
+            "price": "Why it matters"
+          },
+          "only": [
+            "hooks",
+            "looks",
+            "maker",
+            "now",
+            "power",
+            "price",
+            "seekers",
+            "story"
+          ],
+          "looks": [
+            "Bound in white leather, its edges gilded and its ribbon worn thin.",
+            "A small book carried in pockets, its verses underlined by generations.",
+            "A great volume chained to a lectern, opened only on feast days."
+          ],
+          "maker": [
+            "Its first verses were spoken by a prophet and written down by a pupil.",
+            "Many hands over many centuries; the faithful say one voice."
+          ],
+          "power": [
+            "Mercy to strangers, and a fast on the longest night.",
+            "That the world is a song still being sung.",
+            "That every soul is weighed, and every kindness counts."
+          ],
+          "price": [
+            "Wars have been fought over a single verse of it.",
+            "It is read aloud at every birth and every burial.",
+            "Its first copy is kept behind glass and guarded day and night."
+          ],
+          "story": [
+            "Hidden in a cave during a persecution and found again by a shepherd.",
+            "Translated once against the elders’ wishes, and the faith split in two.",
+            "Copied by hand in a monastery for three hundred years without a single error."
+          ],
+          "now": [
+            "On the altar of the great temple, opened at dawn.",
+            "In every home of the faithful, on the highest shelf.",
+            "Its oldest copy is in a vault; its newest in a child’s satchel."
+          ],
+          "seekers": [
+            "Scholars who think one book is hidden inside another.",
+            "A sect that says the true ending was cut out."
+          ],
+          "hooks": [
+            "A lost verse is found, and it changes a commandment.",
+            "Two temples each claim to hold the first copy.",
+            "A child recites a chapter nobody has ever read to them."
+          ],
+          "looks2": [
+            "Its margins are crowded with prayers in a dozen hands.",
+            "It smells of incense and old candle smoke.",
+            "A pressed flower marks the most-read page."
+          ],
+          "avoid": "cold|weaker than the legends|bearer|wield"
+        },
+        "Cursed Book": {
+          "labels": {
+            "maker": "Who wrote it"
+          },
+          "maker": [
+            "{person}, who finished it the night they vanished.",
+            "Nobody knows; the name on the spine changes."
+          ]
+        },
+        "Alien": {
+          "only": [
+            "maker",
+            "story",
+            "looks"
+          ],
+          "looks": [
+            "A smooth shape that is warm on one side and freezing on the other.",
+            "A cluster of crystal threads that hum when touched.",
+            "It has no edges, only curves, and too many of them."
+          ],
+          "maker": [
+            "Hands that were not hands, on a world that is no longer there.",
+            "A hive, working together for a season.",
+            "Nobody: it seems to have grown."
+          ],
+          "story": [
+            "Found in a crater, still warm.",
+            "Traded across three star systems before anyone dared open it.",
+            "Dug out of a comet, wrapped in ice older than the sun."
+          ]
+        }
+      }
     },
     "settlement": {
       "noun": "Town",
@@ -10442,7 +10657,329 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Futuristic": {
+          "only": [
+            "look",
+            "began",
+            "runs",
+            "life",
+            "landmarks",
+            "trouble",
+            "legend",
+            "meet",
+            "hooks"
+          ],
+          "look": [
+            "Towers of glass and light, linked by sky-bridges and humming with traffic.",
+            "A grid of domes and walkways under a hard, bright sky.",
+            "Stacked habitat blocks, each window a different colour of screen-light.",
+            "Mag-rail lines threading between towers like silver thread."
+          ],
+          "began": [
+            "A colony ship landed here and never took off again.",
+            "A mining outpost that grew until the mine was the smallest part of it.",
+            "Built in a single year by construction drones, before anyone moved in.",
+            "A research station whose scientists simply stayed."
+          ],
+          "runs": [
+            "A city AI that schedules everything, including the elections.",
+            "A council elected by the hour, on everyone’s wrist.",
+            "The corporation that built it, which never quite left.",
+            "An old colony charter, argued over every week."
+          ],
+          "life": [
+            "Work shifts by the station clock, meals from the printer, games in the dome park.",
+            "Everyone rides the mag-rail; nobody has seen a car in a century.",
+            "Drones bring the groceries; people still go to the market for the gossip."
+          ],
+          "landmarks": [
+            "The first landing pad, kept as it was, with the scorch marks.",
+            "A garden dome where real soil costs more than gold.",
+            "The Spire, which broadcasts the city’s heartbeat.",
+            "The old hull of the colony ship, now a museum and a bar."
+          ],
+          "trouble": [
+            "The life-support is older than anyone admits.",
+            "The AI has started asking questions.",
+            "A quarantine nobody explains.",
+            "The supply ships are late, and getting later."
+          ],
+          "legend": [
+            "A whole level of the city was sealed off and taken off the maps.",
+            "The founder’s mind still runs the traffic lights.",
+            "A ship is said to be buried under the landing pad, still powered."
+          ],
+          "meet": [
+            "{person}, a fixer who can get anything past customs.",
+            "{person}, a mechanic who keeps half the city’s drones flying.",
+            "{person}, who runs a noodle bar and hears every secret.",
+            "{person}, the night-shift engineer who knows where the bodies are, literally."
+          ],
+          "hooks": [
+            "The city AI sends you a message by name.",
+            "A sealed level opens its doors for the first time in fifty years.",
+            "A courier crash leaves a crate in the street, ticking.",
+            "Every screen in the city shows the same face for one minute."
+          ]
+        },
+        "Arcology": {
+          "only": [
+            "look",
+            "began",
+            "runs",
+            "life",
+            "landmarks",
+            "trouble",
+            "legend",
+            "meet",
+            "hooks"
+          ],
+          "look": [
+            "Towers of glass and light, linked by sky-bridges and humming with traffic.",
+            "A grid of domes and walkways under a hard, bright sky.",
+            "Stacked habitat blocks, each window a different colour of screen-light.",
+            "Mag-rail lines threading between towers like silver thread."
+          ],
+          "began": [
+            "A colony ship landed here and never took off again.",
+            "A mining outpost that grew until the mine was the smallest part of it.",
+            "Built in a single year by construction drones, before anyone moved in.",
+            "A research station whose scientists simply stayed."
+          ],
+          "runs": [
+            "A city AI that schedules everything, including the elections.",
+            "A council elected by the hour, on everyone’s wrist.",
+            "The corporation that built it, which never quite left.",
+            "An old colony charter, argued over every week."
+          ],
+          "life": [
+            "Work shifts by the station clock, meals from the printer, games in the dome park.",
+            "Everyone rides the mag-rail; nobody has seen a car in a century.",
+            "Drones bring the groceries; people still go to the market for the gossip."
+          ],
+          "landmarks": [
+            "The first landing pad, kept as it was, with the scorch marks.",
+            "A garden dome where real soil costs more than gold.",
+            "The Spire, which broadcasts the city’s heartbeat.",
+            "The old hull of the colony ship, now a museum and a bar."
+          ],
+          "trouble": [
+            "The life-support is older than anyone admits.",
+            "The AI has started asking questions.",
+            "A quarantine nobody explains.",
+            "The supply ships are late, and getting later."
+          ],
+          "legend": [
+            "A whole level of the city was sealed off and taken off the maps.",
+            "The founder’s mind still runs the traffic lights.",
+            "A ship is said to be buried under the landing pad, still powered."
+          ],
+          "meet": [
+            "{person}, a fixer who can get anything past customs.",
+            "{person}, a mechanic who keeps half the city’s drones flying.",
+            "{person}, who runs a noodle bar and hears every secret.",
+            "{person}, the night-shift engineer who knows where the bodies are, literally."
+          ],
+          "hooks": [
+            "The city AI sends you a message by name.",
+            "A sealed level opens its doors for the first time in fifty years.",
+            "A courier crash leaves a crate in the street, ticking.",
+            "Every screen in the city shows the same face for one minute."
+          ]
+        },
+        "Sci Fi": {
+          "only": [
+            "look",
+            "began",
+            "runs",
+            "life",
+            "landmarks",
+            "trouble",
+            "legend",
+            "meet",
+            "hooks"
+          ],
+          "look": [
+            "Towers of glass and light, linked by sky-bridges and humming with traffic.",
+            "A grid of domes and walkways under a hard, bright sky.",
+            "Stacked habitat blocks, each window a different colour of screen-light.",
+            "Mag-rail lines threading between towers like silver thread."
+          ],
+          "began": [
+            "A colony ship landed here and never took off again.",
+            "A mining outpost that grew until the mine was the smallest part of it.",
+            "Built in a single year by construction drones, before anyone moved in.",
+            "A research station whose scientists simply stayed."
+          ],
+          "runs": [
+            "A city AI that schedules everything, including the elections.",
+            "A council elected by the hour, on everyone’s wrist.",
+            "The corporation that built it, which never quite left.",
+            "An old colony charter, argued over every week."
+          ],
+          "life": [
+            "Work shifts by the station clock, meals from the printer, games in the dome park.",
+            "Everyone rides the mag-rail; nobody has seen a car in a century.",
+            "Drones bring the groceries; people still go to the market for the gossip."
+          ],
+          "landmarks": [
+            "The first landing pad, kept as it was, with the scorch marks.",
+            "A garden dome where real soil costs more than gold.",
+            "The Spire, which broadcasts the city’s heartbeat.",
+            "The old hull of the colony ship, now a museum and a bar."
+          ],
+          "trouble": [
+            "The life-support is older than anyone admits.",
+            "The AI has started asking questions.",
+            "A quarantine nobody explains.",
+            "The supply ships are late, and getting later."
+          ],
+          "legend": [
+            "A whole level of the city was sealed off and taken off the maps.",
+            "The founder’s mind still runs the traffic lights.",
+            "A ship is said to be buried under the landing pad, still powered."
+          ],
+          "meet": [
+            "{person}, a fixer who can get anything past customs.",
+            "{person}, a mechanic who keeps half the city’s drones flying.",
+            "{person}, who runs a noodle bar and hears every secret.",
+            "{person}, the night-shift engineer who knows where the bodies are, literally."
+          ],
+          "hooks": [
+            "The city AI sends you a message by name.",
+            "A sealed level opens its doors for the first time in fifty years.",
+            "A courier crash leaves a crate in the street, ticking.",
+            "Every screen in the city shows the same face for one minute."
+          ]
+        },
+        "Underwater": {
+          "only": [
+            "look",
+            "began",
+            "life",
+            "landmarks",
+            "trouble"
+          ],
+          "look": [
+            "Glass domes on the sea floor, lit from inside like lanterns.",
+            "Coral-crusted halls joined by tunnels of thick glass."
+          ],
+          "began": [
+            "A sunken city whose people learned to stay under.",
+            "A pearl-diving camp that went deeper every year."
+          ],
+          "life": [
+            "Kelp farms at dawn, fish markets at noon, and the tide-bell at dusk.",
+            "Everyone swims before they walk."
+          ],
+          "landmarks": [
+            "The Great Window, where whales pass close enough to touch.",
+            "A drowned temple older than the city."
+          ],
+          "trouble": [
+            "A crack in the north dome, and nobody wants to say how big.",
+            "Something large has been circling the lights."
+          ]
+        },
+        "Western": {
+          "only": [
+            "look",
+            "began",
+            "runs",
+            "life",
+            "landmarks",
+            "trouble"
+          ],
+          "look": [
+            "One dusty main street, a saloon, a bank and a gallows.",
+            "False-fronted shops, hitching posts and tumbleweed."
+          ],
+          "began": [
+            "A gold strike brought a thousand people in a month.",
+            "A railway stop that grew a town around its water tower.",
+            "A cattle crossing where the drovers stopped for whisky."
+          ],
+          "runs": [
+            "A sheriff with a fast draw and a slow temper.",
+            "The mine owner, whatever the mayor says.",
+            "A judge who rides in once a month."
+          ],
+          "life": [
+            "Cattle at dawn, poker at night, church on Sunday for the ones still standing.",
+            "Stagecoach day is the only news anyone gets."
+          ],
+          "landmarks": [
+            "The saloon with a bullet hole in every mirror.",
+            "Boot Hill, getting fuller every year.",
+            "The bank, which has been robbed twice and is very proud of it."
+          ],
+          "trouble": [
+            "The railway wants the land, and it is sending men to get it.",
+            "The well is drying up.",
+            "A gang is riding in on the noon train."
+          ]
+        },
+        "Alien": {
+          "only": [
+            "look",
+            "began",
+            "runs",
+            "life",
+            "landmarks",
+            "trouble",
+            "legend",
+            "meet",
+            "hooks"
+          ],
+          "look": [
+            "Spires grown rather than built, glowing faintly from inside.",
+            "A hive of hexagonal chambers sunk into a cliff of glassy stone.",
+            "Floating platforms tethered over a violet sea.",
+            "Domes of living shell that open and close with the tides."
+          ],
+          "began": [
+            "A seed-ship landed and the city grew from it like a tree.",
+            "The first nest was dug by a single queen, a thousand generations ago.",
+            "It drifted here on a current of warm air and never left."
+          ],
+          "runs": [
+            "A chorus of elders who speak as one.",
+            "The oldest mind in the hive.",
+            "Whoever the spires light up for that season."
+          ],
+          "life": [
+            "Everyone sleeps through the long noon and works through the cool dark.",
+            "Meals are shared by touch, not by mouth.",
+            "Its people change colour to argue, and go grey to agree."
+          ],
+          "landmarks": [
+            "The Singing Pool, whose ripples carry messages.",
+            "A spire so old it has stopped glowing.",
+            "The landing scar of something that came from the sky."
+          ],
+          "trouble": [
+            "The spires are dimming, one by one.",
+            "A strange signal from the stars, answered by nobody.",
+            "The young have stopped changing colour."
+          ],
+          "legend": [
+            "The first queen still sleeps beneath the city.",
+            "The sky once opened, and something looked in."
+          ],
+          "meet": [
+            "{Name}’s oldest elder, who remembers the seed-ship.",
+            "A young navigator who wants to see the stars.",
+            "A keeper of the Singing Pool, who hears everything."
+          ],
+          "hooks": [
+            "Visitors arrive from the sky, and they look nothing like the city expected.",
+            "A spire lights up that has been dark for a thousand years.",
+            "The Singing Pool falls silent."
+          ]
+        }
+      }
     },
     "land": {
       "noun": "Land",
@@ -11631,7 +12168,117 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Commercial": {
+          "only": [
+            "what",
+            "leads",
+            "wants",
+            "how",
+            "rival",
+            "secret",
+            "hooks"
+          ],
+          "what": [
+            "A bank with marble halls, brass grilles and a very old vault.",
+            "A savings bank built for working families, one small account at a time.",
+            "A merchant bank that lends to ships, caravans and very large ambitions."
+          ],
+          "how": [
+            "Through careful loans, longer memories and compound interest.",
+            "By knowing everyone’s business before they do.",
+            "Through the members, who all own a share and all have an opinion."
+          ],
+          "secret": [
+            "The vault has been empty for years.",
+            "The founder’s ledger shows a debt nobody has repaid.",
+            "One account has had no owner for a century, and keeps growing."
+          ],
+          "hooks": [
+            "A safe-deposit box is opened, and what is inside is still alive.",
+            "A clerk finds a loan made to someone who died before they borrowed it.",
+            "A run on the bank begins with a single rumour."
+          ],
+          "leads": [
+            "{person}, a banker who has never once raised their voice.",
+            "A board of grey-suited directors who all went to the same school.",
+            "{person}, the founder’s great-grandchild, who counts every coin twice.",
+            "The members, by vote, at a very long annual meeting."
+          ],
+          "wants": [
+            "To lend to the crown, and own a little of it.",
+            "To open a branch in every town in the land.",
+            "To outlast every rival bank, quietly."
+          ],
+          "rival": [
+            "A newer bank with lower fees and fewer scruples.",
+            "The moneylenders by the docks, who do not ask questions.",
+            "A foreign bank buying up its debts."
+          ]
+        },
+        "Cooperative": {
+          "only": [
+            "what",
+            "leads",
+            "wants",
+            "how",
+            "rival",
+            "secret",
+            "hooks"
+          ],
+          "what": [
+            "A bank with marble halls, brass grilles and a very old vault.",
+            "A savings bank built for working families, one small account at a time.",
+            "A merchant bank that lends to ships, caravans and very large ambitions."
+          ],
+          "how": [
+            "Through careful loans, longer memories and compound interest.",
+            "By knowing everyone’s business before they do.",
+            "Through the members, who all own a share and all have an opinion."
+          ],
+          "secret": [
+            "The vault has been empty for years.",
+            "The founder’s ledger shows a debt nobody has repaid.",
+            "One account has had no owner for a century, and keeps growing."
+          ],
+          "hooks": [
+            "A safe-deposit box is opened, and what is inside is still alive.",
+            "A clerk finds a loan made to someone who died before they borrowed it.",
+            "A run on the bank begins with a single rumour."
+          ],
+          "leads": [
+            "{person}, a banker who has never once raised their voice.",
+            "A board of grey-suited directors who all went to the same school.",
+            "{person}, the founder’s great-grandchild, who counts every coin twice.",
+            "The members, by vote, at a very long annual meeting."
+          ],
+          "wants": [
+            "To lend to the crown, and own a little of it.",
+            "To open a branch in every town in the land.",
+            "To outlast every rival bank, quietly."
+          ],
+          "rival": [
+            "A newer bank with lower fees and fewer scruples.",
+            "The moneylenders by the docks, who do not ask questions.",
+            "A foreign bank buying up its debts."
+          ]
+        },
+        "Goblin Clan": {
+          "what": [
+            "A noisy clan of goblins living in tunnels under the old road.",
+            "A goblin warband that thinks it is a trading company."
+          ],
+          "wants": [
+            "Shiny things, and a bigger cave.",
+            "The bridge toll, and the bridge."
+          ],
+          "how": [
+            "Ambushes, bargains and very loud singing.",
+            "Traps, mostly, and a lot of shouting."
+          ]
+        }
+      }
     },
     "faith": {
       "noun": "Faith",
@@ -11886,6 +12533,279 @@
             "A rich heir joins, and the family wants them back."
           ]
         }
+      },
+      "pairs": {
+        "from": "believe",
+        "to": "heresy",
+        "lines": {
+          "That the world is a dream, and someone is about to wake up.": [
+            [
+              "That the dreamer has already woken, and this is all that is left.",
+              "grave"
+            ],
+            [
+              "That dreaming harder can change the world.",
+              "light"
+            ]
+          ],
+          "In a sleeping god who will return when the last bell rings.": [
+            [
+              "That the god will never wake, and the bells are rung only for the collection.",
+              "grave"
+            ],
+            [
+              "That the last bell has already been rung, and nobody noticed.",
+              "mid"
+            ]
+          ],
+          "That every kindness is remembered by the stars.": [
+            [
+              "That the stars remember cruelty too, and keep a longer list.",
+              "mid"
+            ],
+            [
+              "That the stars are blind, and only people remember.",
+              "grave"
+            ]
+          ],
+          "In the old gods of field and flood, who must be fed.": [
+            [
+              "That the gods are full, and the offerings go to the priests’ table.",
+              "grave"
+            ],
+            [
+              "That a song will feed the gods as well as bread.",
+              "light"
+            ]
+          ],
+          "That the dead walk beside the living and must be kept happy.": [
+            [
+              "That the dead are glad to be gone, and want to be left alone.",
+              "mid"
+            ],
+            [
+              "That the dead can be bargained with, and the living ruled through them.",
+              "grave"
+            ]
+          ],
+          "That every kindness is remembered, somewhere.": [
+            [
+              "That nothing is remembered, so kindness must be its own reward.",
+              "mid"
+            ],
+            [
+              "That cruelty forgotten does not count.",
+              "grave"
+            ]
+          ],
+          "That the world is a dream, and the dreamer is waking.": [
+            [
+              "That the faithful should wake the dreamer early, by any means.",
+              "grave"
+            ],
+            [
+              "That the dream is a happy one, and nobody should hurry the morning.",
+              "light"
+            ]
+          ],
+          "That the dead watch, and judge, and sometimes help.": [
+            [
+              "That the dead watch, but cannot judge, so anything is allowed.",
+              "grave"
+            ],
+            [
+              "That the dead help only those who ask politely.",
+              "light"
+            ]
+          ],
+          "That nothing is owned, only borrowed.": [
+            [
+              "That the temple’s gold is borrowed too, and should be given back.",
+              "grave"
+            ],
+            [
+              "That a borrowed thing may be kept if it is loved enough.",
+              "light"
+            ]
+          ],
+          "That the next prophet is already born.": [
+            [
+              "That the prophet has come and gone, and was turned away.",
+              "grave"
+            ],
+            [
+              "That there are two prophets, and they will argue.",
+              "mid"
+            ]
+          ],
+          "The world was sung into being, and the song is not finished.": [
+            [
+              "That the song is finished, and the faithful are only the echo.",
+              "mid"
+            ],
+            [
+              "That anyone may add a verse, not only the priests.",
+              "grave"
+            ]
+          ],
+          "Every soul is weighed on a scale against a single feather.": [
+            [
+              "That the scale can be tipped with gold.",
+              "grave"
+            ],
+            [
+              "That the feather is a different weight for everyone.",
+              "light"
+            ]
+          ],
+          "Each person is born with a purpose, and the faith helps them find it.": [
+            [
+              "That some are born with no purpose at all, and are free.",
+              "mid"
+            ],
+            [
+              "That a person may choose a purpose, and need no priest.",
+              "grave"
+            ]
+          ],
+          "Kindness to strangers is the highest prayer.": [
+            [
+              "That strangers should be kind first.",
+              "light"
+            ],
+            [
+              "That kindness without prayer is worth more than prayer without kindness.",
+              "mid"
+            ]
+          ],
+          "God is in the small things: bread, water, a kind word.": [
+            [
+              "That God is only in the small things, and the great temple is empty.",
+              "grave"
+            ],
+            [
+              "That God is in cake as well, and feast days should be longer.",
+              "light"
+            ]
+          ],
+          "Everyone is forgiven, but everyone must ask.": [
+            [
+              "That everyone is forgiven without asking.",
+              "mid"
+            ],
+            [
+              "That some things are never forgiven, whatever the priests say.",
+              "grave"
+            ]
+          ],
+          "Silence is the truest prayer.": [
+            [
+              "That singing is truer still.",
+              "light"
+            ],
+            [
+              "That silence was imposed to hide what the first monks said.",
+              "grave"
+            ]
+          ],
+          "The world is a distraction; the work is everything.": [
+            [
+              "That rest is holy too.",
+              "light"
+            ],
+            [
+              "That the work is a distraction, and the world is everything.",
+              "grave"
+            ]
+          ],
+          "Wisdom is earned through labour and patience.": [
+            [
+              "That wisdom can be found in a single moment, without labour.",
+              "mid"
+            ],
+            [
+              "That wisdom can be bought.",
+              "grave"
+            ]
+          ],
+          "The sun is a god who must be fed with songs.": [
+            [
+              "That the sun would rise without the songs.",
+              "grave"
+            ],
+            [
+              "That the moon should be sung to as well.",
+              "light"
+            ]
+          ],
+          "The dead walk with the living, one step behind.": [
+            [
+              "That the dead walk one step ahead, and lead.",
+              "mid"
+            ],
+            [
+              "That the dead can be made to walk faster.",
+              "grave"
+            ]
+          ],
+          "The river is a goddess, and every flood is her anger.": [
+            [
+              "That the floods are her joy, not her anger.",
+              "mid"
+            ],
+            [
+              "That the river can be dammed, and the goddess with it.",
+              "grave"
+            ]
+          ],
+          "The end is coming, on a date they keep changing.": [
+            [
+              "That there is no date, and there never was.",
+              "grave"
+            ],
+            [
+              "That the end has already come, and this is the bit after.",
+              "mid"
+            ]
+          ],
+          "Their leader is the last true prophet.": [
+            [
+              "That the leader is not a prophet at all, and has the receipts to prove it.",
+              "grave"
+            ],
+            [
+              "That there will be a prophet after the leader.",
+              "grave"
+            ]
+          ],
+          "The stars are watching, and will return for the chosen.": [
+            [
+              "That everyone is chosen.",
+              "mid"
+            ],
+            [
+              "That the stars will return for the leader only.",
+              "grave"
+            ]
+          ]
+        }
+      },
+      "heresyTreat": {
+        "light": [
+          "How it is treated: a gentle telling-off from the pulpit, and a smile.",
+          "How it is treated: argued about over supper, and mostly forgiven.",
+          "How it is treated: frowned on, but nobody is punished for it."
+        ],
+        "mid": [
+          "How it is treated: those who preach it lose their place in the temple.",
+          "How it is treated: its followers are shunned at market and turned away at feasts.",
+          "How it is treated: a fine, a public penance, and a long memory."
+        ],
+        "grave": [
+          "How it is treated: its preachers are cast out, and their books are burned.",
+          "How it is treated: anyone caught teaching it is driven out of the land.",
+          "How it is treated: the temple guard hunts its followers by night."
+        ]
       }
     },
     "team": {
@@ -13046,7 +13966,49 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Cyberpunk Drink": {
+          "only": [
+            "taste",
+            "maker",
+            "where",
+            "secret",
+            "effect"
+          ],
+          "taste": [
+            "Electric blue, fizzing, and tastes faintly of batteries.",
+            "Clear as glass until the lights hit it, then it glows.",
+            "Synthetic citrus over something nobody can name.",
+            "Black, oily and sweet, served over dry ice.",
+            "Neon pink, with a chip of something that clicks on your teeth."
+          ],
+          "maker": [
+            "A vat bar in the lower city that brews it in an old coolant tank.",
+            "A megacorp lab, by accident, in the middle of a different experiment.",
+            "A bartender with chrome hands and a long memory.",
+            "Nobody: it is printed, one glass at a time, from a stolen recipe file."
+          ],
+          "effect": [
+            "Your implants run a little faster and your hands shake a little more.",
+            "Colours sharpen; the adverts get louder.",
+            "It numbs the ache where the cyberware meets the skin.",
+            "Three glasses and you can hear the city’s wireless chatter."
+          ],
+          "where": [
+            "Only in a basement bar under the monorail in {place}.",
+            "In the arcology’s sky lounge, at sky prices.",
+            "From a vending machine that has been hacked to serve it.",
+            "At the noodle stall outside the clinic, if you ask quietly."
+          ],
+          "secret": [
+            "A trace of a banned nootropic.",
+            "Recycled coolant, filtered three times. Probably.",
+            "A flavour patented by a megacorp that wants it back.",
+            "Glowing algae from the harbour, which should not glow."
+          ]
+        }
+      }
     },
     "plant": {
       "noun": "Plant",
@@ -13503,7 +14465,117 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Megacorp": {
+          "only": [
+            "makes",
+            "leads",
+            "culture",
+            "rival",
+            "scandal",
+            "hooks"
+          ],
+          "rows": [
+            [
+              "Founded",
+              [
+                "{num:40-160} years ago, as a defence contractor",
+                "before the old government sold it the city",
+                "in the last war, and it profited from both sides"
+              ]
+            ],
+            [
+              "Staff",
+              [
+                "about {num:2-90} million, counting the contractors",
+                "{num:300-900} thousand, and every one of them chipped",
+                "nobody knows; half are subsidiaries of subsidiaries"
+              ]
+            ]
+          ],
+          "quotes": [
+            "Your future, under licence.",
+            "Read the terms. Nobody does.",
+            "We own the sky, so the rain is extra.",
+            "Safety is a subscription.",
+            "Loyalty is rewarded. Disloyalty is invoiced."
+          ],
+          "labels": {
+            "makes": "What they own"
+          },
+          "makes": [
+            "The water, the power and the air filters for the whole lower city.",
+            "Cybernetic limbs, eyes and spines, each with a monthly licence.",
+            "Private security, drones and the prisons they fill.",
+            "The news, the adverts between it and the ratings of both.",
+            "Arcologies: cities in a single tower, for people who can afford the lift.",
+            "Memory implants that help you remember, and remember what you bought.",
+            "Orbital farms, and the only food that is not grown in a vat.",
+            "Synthetic people, sold as staff, companions or bodyguards."
+          ],
+          "leads": [
+            "{person}, a chief executive who has been the same age for fifty years.",
+            "A board of twelve, three of whom are artificial intelligences.",
+            "{person}, the founder’s heir, who has never set foot below the hundredth floor.",
+            "An AI nobody admits is in charge.",
+            "{person}, a former street fixer who bought the company from the inside.",
+            "A family that has run it for four generations and owns half the police."
+          ],
+          "culture": [
+            "Sixteen-hour shifts, and a pod upstairs so you never have to leave.",
+            "Mood chips are part of the uniform, and so is smiling.",
+            "Everything is recorded, including the bathroom breaks.",
+            "Staff are paid in company scrip, spendable only in company shops.",
+            "Promotions are decided by an algorithm, and it holds grudges.",
+            "Loyalty implants are optional, like breathing."
+          ],
+          "rival": [
+            "A rival megacorp across the river, and a cold war fought with lawyers and drones.",
+            "The street gangs who steal its tech and sell it back at half the price.",
+            "A hacker collective that leaks one secret every Friday.",
+            "The last independent city council, which will not sell.",
+            "Its own security division, which is starting to get ideas."
+          ],
+          "scandal": [
+            "A batch of implants is switching off when the payments stop, mid-step.",
+            "Its arcology’s air filters were cheapened, and the lower floors are coughing.",
+            "A clinic in the slums was testing something nobody consented to.",
+            "Its drones were sold to both sides of a street war.",
+            "A memory-implant update has been editing what people remember about the company."
+          ],
+          "hooks": [
+            "A courier is paid to carry a data chip across the city, and everyone wants it.",
+            "A synthetic employee asks for asylum.",
+            "The chief executive’s backup body goes missing.",
+            "A blackout hits the arcology, and the doors stay locked.",
+            "An ex-employee offers to sell their memories of the hundredth floor.",
+            "A hacker finds the company’s real accounts, and the real owner."
+          ]
+        },
+        "Industrial": {
+          "labels": {
+            "makes": "What they make"
+          },
+          "makes": [
+            "Steam engines, boilers and the rails they run on.",
+            "Steel, by the mile, from furnaces that never go out.",
+            "Looms that do the work of a hundred hands.",
+            "Bricks, chimneys and the factories they build.",
+            "Ships’ hulls, riveted by hand, for every navy that pays."
+          ],
+          "leads": [
+            "{person}, who started on the factory floor and never lets anyone forget it.",
+            "A board of mill owners in very tall hats.",
+            "{person}, the founder’s widow, who runs it better than he did."
+          ],
+          "culture": [
+            "Twelve-hour shifts, a whistle at dawn and a brass band on Sundays.",
+            "The company built the town, the church and the school, and owns all three.",
+            "Wages are paid on Friday, mostly in the company pub."
+          ]
+        }
+      }
     },
     "byNote": "sparks.<kind>.by.<category>.<box> (and .quotes): a category's own lines, mixed in with the kind's shared ones, so taverns, faiths, governments, plagues, plants, pets and skies of different kinds read differently.",
     "invention": {
@@ -13770,19 +14842,6 @@
               "Outsiders can buy a phrasebook, and it will get them into trouble.",
               "A school in {place} still teaches it to anyone who asks.",
               "Songs keep it alive where speech has faded."
-            ]
-          ]
-        },
-        {
-          "key": "secret",
-          "label": "A secret",
-          "secret": true,
-          "parts": [
-            [
-              "An old dialect of it is still spoken by a family who claim the throne.",
-              "Its oldest books are written in a code that nobody has broken.",
-              "There is one word that is never said aloud, and only the old know what it means.",
-              "Spies learn it first, because hardly anyone outside expects to be understood."
             ]
           ]
         }
@@ -17580,11 +18639,6 @@
           "The two sides still share the same holy days, and sit apart.",
           "Families have broken over it.",
           "It is healing, slowly, and some people would rather it did not."
-        ],
-        "heresy": [
-          "It is spreading quietly, among people who should know better.",
-          "Punished harshly once; now, mostly ignored.",
-          "Some of the clergy secretly believe it."
         ]
       },
       "team": {
