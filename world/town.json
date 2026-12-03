@@ -1,0 +1,1516 @@
+{
+ "note": "Life in World's towns: musicians, set lists, menus, libraries, holy places, schools, orphanages, illnesses, specialities and treasures. Read as data by the app (townlife.js); {slots} are filled in there.",
+ "solo": {
+  "fantasy": {
+   "kinds": [
+    "lute player",
+    "harpist",
+    "fiddler",
+    "piper",
+    "hurdy-gurdy player",
+    "drummer and singer",
+    "balladeer",
+    "singer of sea songs",
+    "flute player",
+    "lyre player"
+   ],
+   "about": [
+    "Plays most nights by the fire, for a meal and a bed.",
+    "Knows every song in the realm, and a few that were banned.",
+    "Came in from the road one winter and never left.",
+    "Plays for coins thrown in an upturned hat.",
+    "Sings the old songs slowly, and the new ones fast.",
+    "Has a voice that quiets the loudest room."
+   ],
+   "word": "Bard"
+  },
+  "modern": {
+   "kinds": [
+    "singer-songwriter",
+    "piano player",
+    "acoustic guitarist",
+    "jazz pianist",
+    "folk singer",
+    "blues guitarist",
+    "cellist",
+    "open-mic regular",
+    "crooner",
+    "harmonica player"
+   ],
+   "about": [
+    "Plays Thursday to Saturday, from nine.",
+    "Takes requests, but mostly ignores them.",
+    "Has been playing the same corner for eleven years.",
+    "Sells home-made CDs from a shoebox at the door.",
+    "Plays covers until midnight, then their own songs.",
+    "Says they were nearly famous once."
+   ],
+   "word": "Resident act"
+  },
+  "future": {
+   "kinds": [
+    "synth soloist",
+    "holo-pianist",
+    "loop artist",
+    "voice-mod singer",
+    "theremin player",
+    "drone-harp player",
+    "solo DJ",
+    "glass-organ player"
+   ],
+   "about": [
+    "Plays a set every shift change.",
+    "Their rig is older than the bar.",
+    "Mixes old Earth songs with station static.",
+    "Streams every show, and nobody watches.",
+    "Plays until the lights cycle down."
+   ],
+   "word": "Resident act"
+  },
+  "alien": {
+   "taverns": [
+    "The {x} Pool",
+    "The {x} Burrow",
+    "The Warm {x}",
+    "The {x} Den",
+    "The Drinking Hollow of {x}",
+    "The {x} Shell"
+   ],
+   "tx": [
+    "Glowcap",
+    "Low Moon",
+    "Tidewater",
+    "Red Dust",
+    "Ninth Tide",
+    "Spiral",
+    "Sky-Eel",
+    "Deep Stone",
+    "Bloomfruit",
+    "Glass"
+   ],
+   "kinds": [
+    "shell-horn player",
+    "drone-singer",
+    "pulse drummer",
+    "chime-weaver",
+    "breath-flautist",
+    "song-carrier",
+    "hum-chanter",
+    "string-spinner"
+   ],
+   "about": [
+    "Plays in the warm hours, when the hall is full.",
+    "Sings in a pitch only half the room can hear.",
+    "Has carried the old songs across three moons.",
+    "Plays for a share of the night's takings.",
+    "Their song changes with the weather."
+   ],
+   "word": "Player"
+  }
+ },
+ "band": {
+  "fantasy": {
+   "kinds": [
+    [
+     "Minstrel troupe",
+     "pipes, drums and lutes"
+    ],
+    [
+     "Court consort",
+     "viols and recorders"
+    ],
+    [
+     "Drinking band",
+     "fiddles, drums and shouting"
+    ],
+    [
+     "Pipe band",
+     "pipes and drums"
+    ],
+    [
+     "Choir",
+     "thirty voices"
+    ],
+    [
+     "Wandering players",
+     "songs, tumbling and a bear"
+    ],
+    [
+     "Dwarven horn band",
+     "deep horns and anvils"
+    ],
+    [
+     "Elven chorus",
+     "harps and voices"
+    ]
+   ],
+   "names": [
+    "The {x} Players",
+    "The {x} Consort",
+    "{x}'s Company",
+    "The Merry {x}",
+    "The {x} Pipers",
+    "The Brothers {x}",
+    "The {x} Choir",
+    "The Wandering {x}"
+   ],
+   "x": [
+    "Lantern",
+    "Crow",
+    "Thornfield",
+    "Red Stag",
+    "Willow",
+    "Hollow Oak",
+    "Kingsroad",
+    "Owl",
+    "Ember",
+    "Blackwater",
+    "Silver Bell",
+    "Fox"
+   ],
+   "venue": [
+    "The {x} Hall",
+    "The {x} Playhouse",
+    "The {x} Theatre",
+    "The {x} Amphitheatre",
+    "The Guildhall"
+   ],
+   "about": [
+    "Plays the great hall on feast days.",
+    "Booked for every wedding in the realm.",
+    "Toured the whole realm on one cart.",
+    "Played once for the {title}, and talk of it still.",
+    "Banned from two towns for a song about the {title}."
+   ],
+   "word": "Troupe"
+  },
+  "modern": {
+   "names": [],
+   "venue": [
+    "The {x} Ballroom",
+    "The {x} Club",
+    "The {x} Room",
+    "{x} Hall",
+    "The {x} Arena",
+    "The {x}",
+    "The Old {x} Theatre"
+   ],
+   "x": [
+    "Electric",
+    "Empire",
+    "Velvet",
+    "Lantern",
+    "Union",
+    "Roxy",
+    "Paramount",
+    "Basement",
+    "Crown",
+    "Palace",
+    "Railway",
+    "Echo"
+   ],
+   "about": [
+    "Sold out the last three nights.",
+    "Their first album was recorded in a garage here.",
+    "Plays loud enough to rattle the windows across the street.",
+    "Huge in {realm}, unknown anywhere else.",
+    "Back on tour after a long break and a longer argument."
+   ],
+   "word": "Band"
+  },
+  "future": {
+   "names": [],
+   "venue": [
+    "The {x} Dome",
+    "{x} Arena",
+    "The {x} Deck",
+    "Club {x}",
+    "The {x} Hangar"
+   ],
+   "x": [
+    "Neon",
+    "Orbit",
+    "Zero-G",
+    "Halo",
+    "Quasar",
+    "Lumen",
+    "Static",
+    "Vector",
+    "Helix",
+    "Ion"
+   ],
+   "about": [
+    "Their shows are streamed to six colonies.",
+    "Plays in the old cargo bay every rest-day.",
+    "Half the band is a hologram.",
+    "Their last tour went to every station in the system.",
+    "Banned from the orbital rings for being too loud."
+   ],
+   "word": "Band"
+  },
+  "alien": {
+   "kinds": [
+    [
+     "Hum choir",
+     "a hundred throats"
+    ],
+    [
+     "Shell orchestra",
+     "horns grown from shells"
+    ],
+    [
+     "Pulse band",
+     "drums felt more than heard"
+    ],
+    [
+     "Chime circle",
+     "hanging crystal"
+    ],
+    [
+     "Breath ensemble",
+     "pipes played by many at once"
+    ]
+   ],
+   "names": [
+    "The {x} Hum",
+    "The {x} Circle",
+    "Voices of {x}",
+    "The {x} Chorus",
+    "The {x} Drift"
+   ],
+   "x": [
+    "Deep",
+    "Ninth Tide",
+    "Low Moon",
+    "Glass",
+    "Red Dust",
+    "Spiral",
+    "Warm Stone",
+    "Far Shore"
+   ],
+   "venue": [
+    "The {x} Hollow",
+    "The {x} Bowl",
+    "The {x} Chamber",
+    "The {x} Spire"
+   ],
+   "about": [
+    "Their songs last a whole night.",
+    "Played at the last joining of the clans.",
+    "Their music is said to make the ground hum.",
+    "Only plays when both moons are up."
+   ],
+   "word": "Ensemble"
+  }
+ },
+ "bandInfo": {
+  "Rock": "guitars, bass and drums",
+  "Punk": "three chords and no patience",
+  "Pop": "big choruses and bright lights",
+  "Alternative": "jangling guitars and quiet-loud songs",
+  "Synthwave": "synthesisers and drum machines",
+  "Metal": "heavy guitars and thunder drums"
+ },
+ "songs": {
+  "fantasy": [
+   "The Rover's Return",
+   "The Lantern Maid",
+   "Over the Hills to {town}",
+   "The Miller's Wife",
+   "Drink to the {title}",
+   "The Wolf in Winter",
+   "Bury Me in {realm}",
+   "The Last Ship Home",
+   "The Dragon of the North",
+   "Three Crows on a Gallows",
+   "The Tinker's Purse",
+   "Red Is the Rose",
+   "Down by the Mill Pond",
+   "The Black Knight's Lament",
+   "The Siege of {capital}",
+   "Ale Before Breakfast",
+   "The Shepherd and the Star",
+   "Long Road to {capital}",
+   "The Fair at {town}",
+   "The Witch of the Wood",
+   "The Fisherman's Daughter",
+   "Swords and Plowshares",
+   "The King Who Lost His Crown",
+   "Oak and Ash and Thorn",
+   "The Wedding Reel",
+   "The Ghost of the Bridge",
+   "Sing for Your Supper",
+   "Fare Thee Well, {town}",
+   "The Knight of the Ragged Cloak",
+   "Winter Comes to {realm}"
+  ],
+  "modern": [
+   "Wren on the Wire",
+   "Neon and Rain",
+   "Back Seat Kings",
+   "Kerosene",
+   "Last Train to {town}",
+   "Paper Hearts",
+   "Static",
+   "Highway Ghosts",
+   "Slow Burn",
+   "Summer in {capital}",
+   "Glass Houses",
+   "Midnight Diner",
+   "Ride It Out",
+   "Electric Blue",
+   "Never Leave {realm}",
+   "Cold Coffee",
+   "Broken Radio",
+   "Gold Teeth",
+   "Sunday Drivers",
+   "Rooftop Song",
+   "Heartbreak Motel",
+   "Nineteen",
+   "Lights of {town}",
+   "Red Dress",
+   "Small Hours",
+   "Dead Battery",
+   "Ocean Avenue",
+   "Loud Neighbours",
+   "Wildfire",
+   "Overtime"
+  ],
+  "future": [
+   "Station Lights",
+   "Ninth Generation Blues",
+   "Zero Gravity Love",
+   "Last Ship to Earth",
+   "Static on the Line",
+   "Chrome Heart",
+   "Orbit",
+   "Neon Saints",
+   "Low Oxygen",
+   "Signal Lost",
+   "Dyson Dreams",
+   "Red Shift",
+   "Airlock",
+   "Synthetic Sun",
+   "Ghost in the Grid",
+   "Cold Fusion",
+   "Colony Kids",
+   "Lights Over {capital}",
+   "Hull Breach",
+   "Backup Memory"
+  ],
+  "alien": [
+   "The Song of the Two Moons",
+   "Warm Stone",
+   "The Long Swim",
+   "Song for the Lost Brood",
+   "The Deep Hum",
+   "Under the Red Sky",
+   "The Glass Tide",
+   "Call of the Spire",
+   "The Shedding",
+   "Ninth Tide Rising",
+   "Old Shell, New Shell",
+   "The Joining",
+   "The Wandering Light",
+   "Hymn to {realm}",
+   "The First Rain",
+   "Night Bloom"
+  ]
+ },
+ "menu": {
+  "fantasy": {
+   "coin": [
+    "copper",
+    "coppers"
+   ],
+   "big": [
+    "silver",
+    "silvers"
+   ],
+   "food": [
+    [
+     "Mutton stew and bread",
+     3
+    ],
+    [
+     "Roast chicken",
+     6
+    ],
+    [
+     "Pie of the day",
+     4
+    ],
+    [
+     "Bread, cheese and pickles",
+     2
+    ],
+    [
+     "Pottage",
+     1
+    ],
+    [
+     "Venison haunch",
+     9
+    ],
+    [
+     "Fried river fish",
+     4
+    ],
+    [
+     "Pork and apple sausages",
+     3
+    ],
+    [
+     "Honey cakes",
+     2
+    ],
+    [
+     "Mushroom and barley soup",
+     2
+    ],
+    [
+     "Boar on a spit, by the slice",
+     7
+    ],
+    [
+     "Eel pie",
+     4
+    ],
+    [
+     "Baked turnips with butter",
+     1
+    ],
+    [
+     "Rabbit pie",
+     4
+    ],
+    [
+     "Smoked trout",
+     5
+    ]
+   ],
+   "drink": [
+    [
+     "Ale, by the tankard",
+     1
+    ],
+    [
+     "Mead",
+     3
+    ],
+    [
+     "Cider",
+     1
+    ],
+    [
+     "Red wine, by the cup",
+     4
+    ],
+    [
+     "Mulled wine",
+     3
+    ],
+    [
+     "Small beer",
+     1
+    ],
+    [
+     "Dwarven stout",
+     4
+    ],
+    [
+     "Elderflower cordial",
+     2
+    ],
+    [
+     "Elven summer wine",
+     8
+    ],
+    [
+     "Spiced rum",
+     5
+    ]
+   ],
+   "bed": [
+    "A bed for the night, 5 coppers",
+    "A bed and a bath, 1 silver",
+    "Straw in the stable, 1 copper"
+   ]
+  },
+  "modern": {
+   "coin": [
+    "",
+    ""
+   ],
+   "big": [
+    "",
+    ""
+   ],
+   "food": [
+    [
+     "Burger and fries",
+     12
+    ],
+    [
+     "Fish and chips",
+     13
+    ],
+    [
+     "Club sandwich",
+     10
+    ],
+    [
+     "Loaded nachos",
+     9
+    ],
+    [
+     "Chicken wings",
+     9
+    ],
+    [
+     "Soup of the day",
+     6
+    ],
+    [
+     "Steak and fries",
+     22
+    ],
+    [
+     "Mac and cheese",
+     10
+    ],
+    [
+     "Caesar salad",
+     9
+    ],
+    [
+     "Pulled pork sliders",
+     11
+    ],
+    [
+     "Veggie chili",
+     10
+    ],
+    [
+     "Pizza, by the slice",
+     4
+    ],
+    [
+     "Pretzel with mustard",
+     5
+    ]
+   ],
+   "drink": [
+    [
+     "Draught beer, a pint",
+     6
+    ],
+    [
+     "House red, a glass",
+     8
+    ],
+    [
+     "Whisky, neat",
+     9
+    ],
+    [
+     "Gin and tonic",
+     9
+    ],
+    [
+     "Cola",
+     3
+    ],
+    [
+     "Coffee",
+     3
+    ],
+    [
+     "Craft IPA",
+     7
+    ],
+    [
+     "Cider",
+     6
+    ],
+    [
+     "Espresso martini",
+     12
+    ],
+    [
+     "Lemonade",
+     3
+    ]
+   ]
+  },
+  "future": {
+   "coin": [
+    "credit",
+    "credits"
+   ],
+   "big": [
+    "credit",
+    "credits"
+   ],
+   "food": [
+    [
+     "Vat-grown steak",
+     40
+    ],
+    [
+     "Kelp noodles",
+     12
+    ],
+    [
+     "Protein bar, any flavour",
+     4
+    ],
+    [
+     "Hydroponic salad",
+     15
+    ],
+    [
+     "Synthetic sushi",
+     22
+    ],
+    [
+     "Insect tacos",
+     10
+    ],
+    [
+     "Printed pizza",
+     14
+    ],
+    [
+     "Algae burger",
+     11
+    ],
+    [
+     "Real Earth apple, one",
+     60
+    ],
+    [
+     "Mycoprotein curry",
+     13
+    ]
+   ],
+   "drink": [
+    [
+     "Recycled-water lager",
+     6
+    ],
+    [
+     "Neon spritz",
+     12
+    ],
+    [
+     "Synthahol shot",
+     5
+    ],
+    [
+     "Zero-G whisky",
+     25
+    ],
+    [
+     "Caf, black",
+     3
+    ],
+    [
+     "Hydroponic wine",
+     18
+    ],
+    [
+     "Electrolyte cola",
+     4
+    ]
+   ]
+  },
+  "alien": {
+   "coin": [
+    "shell",
+    "shells"
+   ],
+   "big": [
+    "pearl",
+    "pearls"
+   ],
+   "food": [
+    [
+     "Roasted tide-crawler",
+     6
+    ],
+    [
+     "Glowcap broth",
+     3
+    ],
+    [
+     "Pressed moss cakes",
+     2
+    ],
+    [
+     "Sweet root, boiled",
+     2
+    ],
+    [
+     "Smoked sky-eel",
+     8
+    ],
+    [
+     "Spiced grub skewers",
+     4
+    ],
+    [
+     "Bloomfruit, sliced",
+     3
+    ],
+    [
+     "Stonebread with nut paste",
+     2
+    ],
+    [
+     "Deep-reef fish, raw",
+     7
+    ],
+    [
+     "Spore pudding",
+     4
+    ]
+   ],
+   "drink": [
+    [
+     "Fermented sap",
+     2
+    ],
+    [
+     "Moonmilk",
+     3
+    ],
+    [
+     "Cold spring water, with salts",
+     1
+    ],
+    [
+     "Hot leaf tea",
+     1
+    ],
+    [
+     "Bitter dark nectar",
+     4
+    ],
+    [
+     "Sparkling pod juice",
+     3
+    ],
+    [
+     "Old tide wine",
+     7
+    ]
+   ]
+  }
+ },
+ "library": {
+  "fantasy": {
+   "about": [
+    "Its oldest shelves are chained, so no one walks off with a book.",
+    "The librarians are monks who have taken a vow of quiet.",
+    "Scholars travel from across the realm to read here.",
+    "Half the books are copies; the other half are priceless."
+   ],
+   "rare": [
+    "the only copy of {book}",
+    "{book}, in the hand of its author",
+    "a map of the world before the {event}",
+    "the founding charter of {realm}",
+    "the true history of the {title}s of {realm}",
+    "a book of spells nobody can read",
+    "the recipe book of a famous poisoner",
+    "the star charts of a mad astronomer"
+   ],
+   "knows": [
+    "how the old kings were crowned",
+    "where the first city stood",
+    "the names of every dragon ever slain",
+    "the cure for a long-forgotten plague",
+    "the old tongue of the first people",
+    "the true borders of the realm"
+   ]
+  },
+  "modern": {
+   "about": [
+    "Open late, with free coffee in the lobby.",
+    "Its reading room has a famous glass dome.",
+    "The archive in the basement goes back four centuries.",
+    "Funded by an old fortune nobody talks about."
+   ],
+   "rare": [
+    "a first edition of {book}",
+    "the original manuscript of {book}",
+    "the city's founding papers",
+    "a map of {realm} from before the {event}",
+    "the diaries of a famous explorer",
+    "the only copy of a banned newspaper",
+    "the letters of a former {title}"
+   ],
+   "knows": [
+    "the history of every street in town",
+    "who really built the old bridge",
+    "records of every birth and death for two hundred years",
+    "the old maps of the coast"
+   ]
+  },
+  "future": {
+   "about": [
+    "Every book ever written, stored in a crystal the size of a fist.",
+    "The last library with paper books in the system.",
+    "Run by an archivist AI that has read everything twice."
+   ],
+   "rare": [
+    "a real paper copy of {book}",
+    "the original colony charter",
+    "the logs of the first ship to land",
+    "the last recordings from Earth",
+    "a map of {realm} before the {event}"
+   ],
+   "knows": [
+    "what Earth was really like",
+    "the codes to the old colony ships",
+    "the history of every family on the station"
+   ]
+  },
+  "alien": {
+   "about": [
+    "Its books are carved into long stone ribbons.",
+    "Knowledge is kept here in song, sung by keepers.",
+    "The shelves grow out of the walls, like coral."
+   ],
+   "rare": [
+    "the song-record of the first joining",
+    "the oldest carved ribbon of {realm}",
+    "a star map older than the moons",
+    "the account of the {event}"
+   ],
+   "knows": [
+    "where the first nests were",
+    "the true names of the moons",
+    "the long history of the tides"
+   ]
+  }
+ },
+ "holy": {
+  "fantasy": {
+   "kinds": [
+    "Great Temple",
+    "Cathedral",
+    "Shrine",
+    "Holy Grove",
+    "Monastery",
+    "Sacred Spring",
+    "Standing Stones",
+    "Pilgrim Chapel"
+   ],
+   "small": "Shrine",
+   "names": [
+    "The {kind} of {holy}",
+    "The {kind} of {holy}",
+    "The {kind} of {holy} at {town}"
+   ],
+   "saints": [
+    "Saint Alder",
+    "the First Light",
+    "the Weeping Mother",
+    "the Hollow King",
+    "the Sky Father",
+    "the Green Lady",
+    "Saint Orrin",
+    "the Lantern Saint",
+    "the Watcher"
+   ],
+   "about": [
+    "Pilgrims walk barefoot the last mile.",
+    "Its bells are rung only for kings and storms.",
+    "A miracle is said to have happened on its steps.",
+    "Built over the bones of a saint.",
+    "Its lamp has not gone out in three hundred years.",
+    "The faithful leave ribbons on the trees around it."
+   ]
+  },
+  "modern": {
+   "kinds": [
+    "Cathedral",
+    "Temple",
+    "Mosque",
+    "Shrine",
+    "Chapel",
+    "Abbey",
+    "Pilgrim Church",
+    "Monastery"
+   ],
+   "small": "Chapel",
+   "names": [
+    "The {kind} of {holy}",
+    "The {kind} of {holy}",
+    "The {town} {kind} of {holy}"
+   ],
+   "saints": [
+    "Saint Mary",
+    "Saint Michael",
+    "the Holy Cross",
+    "Saint Andrew",
+    "the Martyrs",
+    "Saint Catherine",
+    "Our Lady of the Sea",
+    "the Light"
+   ],
+   "about": [
+    "Tourists outnumber the worshippers, except at festivals.",
+    "Its spire is the tallest building in town.",
+    "A pilgrimage route ends at its doors.",
+    "Rebuilt twice after fires.",
+    "Its choir is famous across {realm}."
+   ]
+  },
+  "future": {
+   "kinds": [
+    "Meditation Dome",
+    "Memorial Shrine",
+    "Temple",
+    "Sanctuary",
+    "Star Chapel"
+   ],
+   "small": "Memorial Shrine",
+   "names": [
+    "The {kind} of {holy}"
+   ],
+   "saints": [
+    "the Long Voyage",
+    "the First Colonists",
+    "the Quiet Sky",
+    "Earth Remembered",
+    "the Light Between"
+   ],
+   "about": [
+    "Lit by real candles, which is against the fire rules.",
+    "The names of everyone lost in space are written on its walls.",
+    "Open to every faith, and some that are not."
+   ]
+  },
+  "alien": {
+   "kinds": [
+    "Spawning Pool",
+    "Moon Spire",
+    "Singing Stone",
+    "Ancestor Hollow",
+    "Tide Shrine"
+   ],
+   "small": "Tide Shrine",
+   "names": [
+    "The {kind} of {holy}"
+   ],
+   "saints": [
+    "the First Mother",
+    "the Two Moons",
+    "the Deep Sleeper",
+    "the Old Tide",
+    "the Shining One"
+   ],
+   "about": [
+    "Only the eldest may enter its inner chamber.",
+    "The young are brought here on their first day.",
+    "The stone hums when the moons align."
+   ]
+  }
+ },
+ "school": {
+  "fantasy": {
+   "plain": [
+    "{town} Grammar School",
+    "The Temple School",
+    "The {town} Dame School",
+    "The Guild School of {town}"
+   ],
+   "magic": [
+    "The {town} Academy of the Arcane",
+    "The Tower of {town}",
+    "The College of Wands",
+    "The {realm} School of Sorcery"
+   ],
+   "plain_about": [
+    "Children learn letters, numbers and prayers.",
+    "Taught by a stern old priest with a long stick, never used.",
+    "Most pupils leave at twelve to learn a trade."
+   ],
+   "magic_about": [
+    "Children who show the gift are sent here, by law.",
+    "Its pupils wear robes the colour of their first spell.",
+    "Lessons are held in a tower with no stairs.",
+    "Nobody has failed its final test and kept their eyebrows."
+   ],
+   "teach": [
+    "letters",
+    "sums",
+    "history of {realm}",
+    "prayers",
+    "riding",
+    "swordplay",
+    "music"
+   ],
+   "spells": [
+    "light and fire",
+    "healing",
+    "wards",
+    "weather",
+    "speaking with beasts",
+    "illusion",
+    "finding lost things"
+   ]
+  },
+  "modern": {
+   "plain": [
+    "{town} Primary School",
+    "{town} High School",
+    "St. {saint}'s School",
+    "{town} Academy"
+   ],
+   "magic": [],
+   "plain_about": [
+    "The school bus is always late.",
+    "Famous for its marching band.",
+    "Rebuilt after a fire in the old wing.",
+    "Its football team has not won in years."
+   ],
+   "teach": [
+    "reading",
+    "maths",
+    "science",
+    "history",
+    "art",
+    "music",
+    "sport"
+   ]
+  },
+  "future": {
+   "plain": [
+    "{town} Learning Hub",
+    "The Colony School",
+    "{town} Education Deck"
+   ],
+   "magic": [],
+   "plain_about": [
+    "Lessons are half in person, half in a headset.",
+    "Every child learns to fix an air pump before they can read.",
+    "Taught by an AI with a very patient voice."
+   ],
+   "teach": [
+    "reading",
+    "orbital maths",
+    "hydroponics",
+    "history of Earth",
+    "repair",
+    "code"
+   ]
+  },
+  "alien": {
+   "plain": [
+    "The {town} Brood School",
+    "The Nest of Learning",
+    "The {town} Song-school"
+   ],
+   "magic": [
+    "The {town} Hall of the Gifted"
+   ],
+   "plain_about": [
+    "The young are taught in great circles, all at once.",
+    "Lessons are sung, not written.",
+    "Every young one learns the tides first."
+   ],
+   "magic_about": [
+    "Those born with the inner light are taught here to control it.",
+    "Its pupils glow faintly at night."
+   ],
+   "teach": [
+    "the tides",
+    "the songs",
+    "counting",
+    "the clan histories",
+    "shell-craft"
+   ],
+   "spells": [
+    "light",
+    "mind-speech",
+    "calling water",
+    "warmth",
+    "far-seeing"
+   ]
+  }
+ },
+ "orphanage": {
+  "fantasy": {
+   "names": [
+    "The {town} Foundling Home",
+    "The House of {holy}",
+    "The {town} Home for Children",
+    "The Temple Orphanage"
+   ],
+   "about": [
+    "Run by kindly priests who are strict about bedtime.",
+    "The children learn a trade there and are found apprenticeships.",
+    "The {title} pays for it, and visits at midwinter."
+   ]
+  },
+  "modern": {
+   "names": [
+    "{town} Children's Home",
+    "St. {saint}'s Children's Home",
+    "The {town} Family House"
+   ],
+   "about": [
+    "Run by a charity, with too few staff and a lot of heart.",
+    "Most children are fostered within a year.",
+    "Has a big garden and a very old piano."
+   ]
+  },
+  "future": {
+   "names": [
+    "The {town} Care Deck",
+    "The Colony Children's Home"
+   ],
+   "about": [
+    "Every child has their own sleep pod and a carer.",
+    "Children here are looked after by the whole station."
+   ]
+  },
+  "alien": {
+   "names": [
+    "The {town} Common Nest",
+    "The Brood Hall"
+   ],
+   "about": [
+    "Among these people, every elder is a parent to every young one.",
+    "The young are raised together in warm sand."
+   ]
+  }
+ },
+ "illness": {
+  "fantasy": {
+   "plain": [
+    [
+     "Marsh Fever",
+     "chills every third day"
+    ],
+    [
+     "The Sweating Sickness",
+     "fever and a cold sweat"
+    ],
+    [
+     "Grey Lung",
+     "a cough that never quite goes"
+    ],
+    [
+     "Stonebone",
+     "aching, stiffening joints"
+    ],
+    [
+     "The Shakes",
+     "trembling hands"
+    ],
+    [
+     "Winter Cough",
+     "a bad chest every winter"
+    ],
+    [
+     "Miner's Lung",
+     "a cough from the deep dust"
+    ],
+    [
+     "Pox Scars",
+     "old scars from the pox, long healed"
+    ],
+    [
+     "Gout",
+     "swollen, painful feet"
+    ],
+    [
+     "Sailor's Gums",
+     "bleeding gums from a long voyage"
+    ],
+    [
+     "Weak Heart",
+     "breathless on stairs"
+    ],
+    [
+     "Night Blindness",
+     "cannot see well after dark"
+    ]
+   ],
+   "magic": [
+    [
+     "Mana Burn",
+     "pain after casting, from using too much magic"
+    ],
+    [
+     "Spellrot",
+     "magic that slowly sours and fails"
+    ],
+    [
+     "Fey-Touch",
+     "forgets things and hears music no one else does"
+    ],
+    [
+     "Dragon Fever",
+     "skin hot as an oven and dreams of fire"
+    ],
+    [
+     "Shadow Blight",
+     "a cold, dark mark that spreads slowly"
+    ],
+    [
+     "Wraith-Chill",
+     "cold to the touch, ever since a haunting"
+    ],
+    [
+     "Moon Madness",
+     "restless and strange at the full moon"
+    ],
+    [
+     "Stoneskin Creep",
+     "patches of skin turning to stone"
+    ],
+    [
+     "Hexed Luck",
+     "an old curse; things go wrong"
+    ],
+    [
+     "Wild-Spark",
+     "magic sparks off them when they are upset"
+    ],
+    [
+     "The Withering",
+     "magic was drained from them, and they tire easily"
+    ],
+    [
+     "Echo Sickness",
+     "hears thoughts that are not theirs"
+    ]
+   ]
+  },
+  "modern": {
+   "plain": [
+    [
+     "Asthma",
+     "needs an inhaler"
+    ],
+    [
+     "Migraines",
+     "bad headaches now and then"
+    ],
+    [
+     "Diabetes",
+     "watches their sugar"
+    ],
+    [
+     "Long-term back pain",
+     "an old injury"
+    ],
+    [
+     "High blood pressure",
+     "on tablets for it"
+    ],
+    [
+     "Insomnia",
+     "sleeps badly"
+    ],
+    [
+     "Hay fever",
+     "sneezes all spring"
+    ],
+    [
+     "A heart murmur",
+     "nothing serious, the doctors say"
+    ],
+    [
+     "Arthritis",
+     "stiff in the mornings"
+    ],
+    [
+     "Tinnitus",
+     "a ringing in the ears"
+    ],
+    [
+     "Lyme disease, recovering",
+     "tired, but getting better"
+    ],
+    [
+     "Chronic fatigue",
+     "tired, all the time"
+    ]
+   ],
+   "magic": []
+  },
+  "future": {
+   "plain": [
+    [
+     "Spacer's Bone",
+     "thin bones from years in low gravity"
+    ],
+    [
+     "Rad Sickness, mild",
+     "too long near an old reactor"
+    ],
+    [
+     "Cryo Lag",
+     "memory gaps after a long sleep"
+    ],
+    [
+     "Implant Rejection",
+     "a body fighting its own implant"
+    ],
+    [
+     "Void Nerves",
+     "panic in open spaces"
+    ],
+    [
+     "Recycled-Air Cough",
+     "a dry cough from station air"
+    ],
+    [
+     "Gene-Drift",
+     "an old gene edit going wrong"
+    ],
+    [
+     "Nano Fever",
+     "fever from faulty medical nanites"
+    ]
+   ],
+   "magic": []
+  },
+  "alien": {
+   "plain": [
+    [
+     "Shell Rot",
+     "a soft patch on the shell"
+    ],
+    [
+     "Dry Gill",
+     "short of breath in dry air"
+    ],
+    [
+     "Moon Sickness",
+     "dizzy when both moons are full"
+    ],
+    [
+     "Molt Fever",
+     "a hard time shedding"
+    ],
+    [
+     "Spore Lung",
+     "a cough from the deep forests"
+    ]
+   ],
+   "magic": [
+    [
+     "Glow Fade",
+     "their inner light is dimming"
+    ],
+    [
+     "Mind-Echo",
+     "hears the thoughts of the clan, too loudly"
+    ],
+    [
+     "Starburn",
+     "too close to the sky-light, and still feels it"
+    ]
+   ]
+  }
+ },
+ "special": {
+  "fantasy": [
+   "the only mithril mine in the world",
+   "the last dragon hatchery",
+   "black pearls from its deep bays",
+   "a wine so fine kings go to war for it",
+   "the only school that teaches weather magic",
+   "giant war-elk, bred nowhere else",
+   "starsteel, forged from fallen stars",
+   "silk spun by giant spiders",
+   "the only griffin riders in the world",
+   "healing springs that cure almost anything",
+   "glass that never breaks",
+   "the world's best maps, made by its guild",
+   "salt from a magic lake, worth more than gold",
+   "an orchard of golden apples",
+   "the only living phoenix",
+   "runestones that remember spoken words"
+  ],
+  "modern": [
+   "the world's richest oil field",
+   "the only factory making a famous sports car",
+   "the best universities in the world",
+   "a coffee grown nowhere else",
+   "the world's largest seed vault",
+   "the only rare-earth mine on the continent",
+   "the world's fastest trains",
+   "a famous chocolate, made to a secret recipe",
+   "the world's busiest port",
+   "the largest telescope on the planet",
+   "a cheese protected by law",
+   "the world's biggest film studios"
+  ],
+  "future": [
+   "the only working faster-than-light drive",
+   "the system's only helium-3 mine",
+   "the last real forest",
+   "the only cloning licence",
+   "a fleet of terraforming ships",
+   "the system's biggest AI core",
+   "the only spaceport that can take colony ships",
+   "the secret of cold fusion"
+  ],
+  "alien": [
+   "the only nesting grounds of the sky-whales",
+   "crystal that sings when it is struck",
+   "the deepest sea trench, and what lives there",
+   "a fruit that lets you dream another's dreams",
+   "living ships, grown not built",
+   "the only light-tree, which glows at night",
+   "shells harder than steel"
+  ]
+ },
+ "treasure": {
+  "fantasy": [
+   "the Crown of {realm}",
+   "a sword that was used to slay a dragon",
+   "the bones of a saint",
+   "a jewelled egg",
+   "a golden harp that plays itself",
+   "the first map of the world",
+   "a cup said to heal any wound",
+   "a dragon's skull",
+   "the Seal of the First {title}",
+   "a mirror that shows the past"
+  ],
+  "modern": [
+   "a famous painting",
+   "the original national charter",
+   "a crown jewel",
+   "a meteorite",
+   "a priceless violin",
+   "the first printed bible of {realm}",
+   "a dinosaur skeleton",
+   "a solid gold statue"
+  ],
+  "future": [
+   "the first ship's flight recorder",
+   "a sealed seed of a lost Earth tree",
+   "the original AI core",
+   "a piece of the Moon",
+   "the last unopened bottle from Earth"
+  ],
+  "alien": [
+   "the egg of the first queen",
+   "a singing crystal the size of a body",
+   "the oldest carved ribbon",
+   "a star-metal blade",
+   "the shell of a sky-whale"
+  ]
+ }
+}

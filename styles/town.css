@@ -1,0 +1,28 @@
+/* Town life (World): the "In town" list on a town's card, with its taverns, music, menus, library and the rest. */
+.tl-box{margin:12px 0 4px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface2,rgba(255,255,255,.04));font-family:"DM Sans",system-ui,sans-serif}
+.tl-headline{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:4px;font:700 .72rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--text)}
+.tl-count{color:var(--sub);font-weight:400}
+.tl-pop{margin:0 0 10px;color:var(--sub);font-size:.86rem;line-height:1.35}
+.tl-row{display:flex;align-items:center;gap:10px;width:100%;margin:0 0 8px;padding:8px 10px;min-height:52px;border:1px solid var(--line);border-radius:12px;background:var(--surface,transparent);color:var(--text);text-align:left;cursor:pointer;font:inherit}
+.tl-row:hover,.tl-row[aria-expanded=true]{border-color:var(--accent)}
+.tl-ic{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1rem;background:color-mix(in srgb,var(--accent) 14%,var(--surface2));border:1px solid color-mix(in srgb,var(--accent) 40%,transparent)}
+.tl-words{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.tl-t{font:600 1rem/1.2 "Baskervville",Georgia,serif;color:var(--accent)}
+.tl-s{color:var(--sub);font-size:.8rem;line-height:1.3}
+.tl-go{flex:none;color:var(--sub);font-size:1.3rem;transition:transform .2s}
+.tl-row[aria-expanded=true] .tl-go{transform:rotate(90deg)}
+.tl-open{margin:-2px 0 12px;padding:4px 12px 10px;border-left:2px solid color-mix(in srgb,var(--accent) 50%,transparent)}
+.tl-h{margin:10px 0 4px;font:700 .66rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.tl-box .tl-p{margin:2px 0;color:var(--text);font-size:.88rem;line-height:1.4}
+.tl-box .tl-who{margin:2px 0;font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
+.tl-box .tl-small{color:var(--sub);font-size:.8rem;margin-top:6px}
+.tl-set,.tl-list{margin:2px 0;padding-left:22px;color:var(--text);font-size:.88rem;line-height:1.5}
+.tl-set li::marker{color:var(--accent);font-weight:700}
+.tl-menu{display:flex;flex-direction:column;gap:3px;margin:4px 0;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,#f3e6c8 92%,transparent);color:#2b2119;font-family:"Baskervville",Georgia,serif}
+.tl-menu .tl-mh{margin:6px 0 2px;font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#7a5a3a;text-align:center}
+.tl-menu .tl-mh:first-child{margin-top:0}
+.tl-item{display:flex;align-items:baseline;gap:6px;font-size:.9rem;line-height:1.3}
+.tl-menu .tl-dish{color:#2b2119}
+.tl-dots{flex:1;min-width:12px;border-bottom:1px dotted #9a8060;transform:translateY(-3px)}
+.tl-menu .tl-price{flex:none;color:#5b4a3a;font-style:italic;white-space:nowrap}
+.tl-box .tl-set li,.tl-box .tl-list li{display:list-item;margin:0;padding:1px 0;border:0;min-height:0;font:400 .9rem/1.45 "DM Sans",system-ui,sans-serif;color:var(--text);background:none}
