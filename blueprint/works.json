@@ -227,14 +227,36 @@
      "The Miller’s Wife|And it’s round goes the wheel and the water runs free,\nand the miller’s wife smiles, but she’s not smiling at me.",
      "Drink to the King|Drink to the king, boys, drink to the king,\nhe’s never once paid for the songs that we sing;\nhe sits on his throne and we sit on the floor,\nso drink to the king, boys, and order some more.",
      "The Wolf in Winter|Hush now, the wolf in winter\nis walking by the door;\nhe only wants a bone, my love,\nand never wanted more.",
-     "Farewell to {place}|So farewell to {place} and the green of its fields,\nand farewell to the girl with the silver-shod heels;\nI’ll come back in the spring, if the spring will have me,\nor I’ll lie with the sailors asleep in the sea."
+     "Farewell to {place}|So farewell to {place} and the green of its fields,\nand farewell to the girl with the silver-shod heels;\nI’ll come back in the spring, if the spring will have me,\nor I’ll lie with the sailors asleep in the sea.",
+     "The Ferryman’s Toll|Pay the ferryman’s toll, pay it in silver or song,\nhe’ll take you over the water, but he won’t take you long;\nand if you’ve nothing to give him, then sing it loud and clear,\nfor the ferryman’s toll is the cheapest in the year.",
+     "Three Crows Over {place}|Three crows over {place},\none for the bride and one for the dead,\nand one for the fool who went over the hill\nwith a crown on the wrong man’s head.",
+     "Ale and Iron|Ale and iron, ale and iron,\nwe’ll drink till the forge goes cold;\nthe king can keep his silver,\nand the bishop keep his gold.",
+     "Bonny {name}|Oh, bonny {name}, bonny {name},\nyou stole my heart and my second-best shoes;\nyou left me a note and a kiss on the door,\nand a song that I’ll never lose.",
+     "The Long Road Home|It’s the long road home and the night coming down,\nand the inn has no beds and the river no crown;\nbut I’ve two good feet and a song for the cold,\nand the long road home never once made me old.",
+     "When the Bells Ring Out|When the bells ring out over {place},\nput down your plough and your pail;\nthe war is done and the boys come home,\nthe ones who came back from the vale.",
+     "The Red Lady of the Fen|Don’t go walking on the causeway when the mist lies thin,\nfor the Red Lady of the Fen will want to let you in;\nshe’ll give you wine and a feather bed and a kiss upon the brow,\nand they’ll never find you, not then and not now.",
+     "A Penny for the Piper|A penny for the piper and a farthing for the drum,\nand a crust for the dancer, for the dancer’s overcome;\nwe’ll play until the candle and the landlord both run dry,\nso a penny for the piper, and a fig for passing by.",
+     "The Smith’s Daughter|The smith’s daughter swings a hammer\nlike her father never could;\nshe’s turned down a lord and a merchant\nand a knight who wasn’t any good."
     ],
     "verses": [
      "I went down to the harbour\nwhere the tall ships lie,\nand I asked a grey old sailor\nwhy the gulls all cry.",
      "My father was a cooper\nand my mother sold the ale,\nand I was born the night\nthe old king’s guard went to jail.",
      "There’s a light in the window\nand a key beneath the stone,\nand a fire in the kitchen\nfor a girl who walks alone.",
      "The captain had a parrot\nand the parrot had a curse,\nand every time it opened its beak\nthe weather got worse.",
-     "I’ve walked from {place} to the mountains\nand back again by sea,\nand nobody in all that way\nhas had a word for me."
+     "I’ve walked from {place} to the mountains\nand back again by sea,\nand nobody in all that way\nhas had a word for me.",
+     "The baker’s boy went soldiering\nwith a pot upon his head,\nand he came home a captain\nwith a wagon full of bread.",
+     "There was a lord in {place}\nwho kept a hundred hounds,\nand not a single one of them\nwould follow him to town.",
+     "My love went over the mountain\nwith {thing} in her pack,\nand she swore by every star above\nthat she was coming back.",
+     "The tinker came at harvest time\nand mended every pan,\nand left with half the village silver\nand the widow’s second man.",
+     "I had a horse called Hopeful\nand a dog called Never-Mind,\nand one of them went on ahead\nand one stayed close behind.",
+     "Old {name2} kept the lighthouse\nfor forty years or more,\nand never once in all that time\nset foot upon the shore.",
+     "They hanged a man in {place}\nfor singing this same song,\nso if you hear the watchmen come,\nyou never sang along.",
+     "The abbot brews the strongest beer\nfrom here down to the sea,\nand every friar takes a vow\nof silence after three.",
+     "I met {name} at the fair\nbeneath the cider tree,\nshe bought a ribbon for her hair\nand a heartache for me.",
+     "The snow came down on {place}\nand it lay there half a year,\nand we burned the chairs and the old king’s throne\nand drank the last of the beer.",
+     "When I was young and foolish\nI went sailing with a thief,\nand we stole the duke’s own pleasure barge\nand sank it on a reef.",
+     "The witch who lives in the willow\ngave my mother {thing},\nand my mother gave it back again\nand never told the king.",
+     "There’s a rose upon the gatepost\nand a dagger in the wall,\nand a lady in the tower room\nwho will not come to the ball."
     ],
     "albumWord": "From the songbook"
    }
@@ -420,13 +442,34 @@
      "Kerosene|Pour me another, kerosene,\nI’ll light up the town like I’ve never been seen;\nyou can call it a fire, you can call it a scene,\nbut tonight I’m the brightest thing you’ve ever seen.",
      "Last Train to {place}|Last train to {place},\nand I’m not getting on;\nyou can keep the house, the dog, the car,\nI’ll keep the song.",
      "Paper Hearts|We’ve got paper hearts and a cardboard sky,\nand a rented room where the neighbours cry;\nbut I’d rather be here with my paper heart\nthan anywhere else in the world apart.",
-     "Slow Burn|It’s a slow burn, baby, it’s a slow burn,\nand I’m never gonna learn,\nno, I’m never gonna learn."
+     "Slow Burn|It’s a slow burn, baby, it’s a slow burn,\nand I’m never gonna learn,\nno, I’m never gonna learn.",
+     "Static|And it’s static, static on the radio,\nall the songs we used to know;\nI keep turning up the dial,\nbut you’re gone, and you’ve been gone a while.",
+     "Gasoline Halo|You wear a gasoline halo,\nyou light up every room,\nand everybody’s burning\nby the end of the afternoon.",
+     "Cheap Champagne|Cheap champagne on a Tuesday night,\nnothing to celebrate, nothing quite right;\nbut we’re still here and the bottle’s still cold,\nso cheap champagne till we’re both getting old.",
+     "Southbound|Southbound, I’m southbound,\nwith the windows rolled down;\nI don’t know where I’m going,\nbut I know I’m leaving town.",
+     "Ghosts of {place}|We’re the ghosts of {place},\nwe still haunt the old arcade;\nwe still meet by the fountain\nwhere the promises were made.",
+     "Hold the Line|Hold the line, hold the line,\nI’m still here, I’m doing fine;\nit’s just the rain on the windowpane,\nhold the line, hold the line.",
+     "Broken Neon Heart|I’ve got a broken neon heart,\nhalf the letters don’t light up;\nit used to spell forever,\nnow it only spells enough.",
+     "Kids in the Car Park|We were kids in the car park at the end of the world,\nwith a crate of warm lager and the cassette deck unfurled;\nand we swore we’d get out and we swore we’d be kings,\nand we stayed, and we’re fine, and we’re still on the swings.",
+     "Undertow|Don’t let go, don’t let go,\nyou’re the only thing that holds me in the undertow."
     ],
     "verses": [
      "You left the porch light burning\nlike a promise you forgot,\nand I sat out on the steps till dawn\nwith everything I’ve got.",
      "Mama worked the late shift\nat the hospital in town,\nand Daddy played the jukebox\ntill they shut the jukebox down.",
      "I’ve got a jacket from a stranger\nand a lighter from a friend,\nand a feeling that this summer\nis the summer it all ends.",
-     "We met outside the chip shop\nin the coldest part of June,\nyou were singing something stupid\nand I knew all of the tune."
+     "We met outside the chip shop\nin the coldest part of June,\nyou were singing something stupid\nand I knew all of the tune.",
+     "I work the till at the petrol station\nfrom midnight until four,\nand you came in for cigarettes\nand you didn’t want much more.",
+     "There’s a photo on the fridge door\nof a summer we were young,\nand a song still on the tip of my mind\nthat I’ve never quite sung.",
+     "My brother drives a taxi\nthrough the city in the rain,\nand every fare that climbs inside\nhas a story and a pain.",
+     "We painted our names on the bridge\nin letters ten feet tall,\nand the council painted over them,\nbut you can still see them all.",
+     "You said you’d call from {place}\nwhen you got off the plane,\nand I’ve been sleeping by the phone\nlike a dog left in the rain.",
+     "The band played every Friday\nat the bowling alley bar,\nand the singer had a broken heart\nand a borrowed red guitar.",
+     "I quit my job on a Monday,\nI sold my car on a Thursday,\nand by Sunday I was waiting tables\nin a town I couldn’t say.",
+     "Grandad fought in a war\nthat nobody talks about,\nand he grows tomatoes now\nand never lets them out.",
+     "The landlord wants the rent\nand the cat wants to be fed,\nand you want to talk about the future\nwhile I’m still lying in bed.",
+     "We drove out to the coast\nin a car with no reverse,\nand every time we took a wrong turn\nthe singing got worse.",
+     "She keeps a list of exes\nin the back of her diary,\nand I’m number seven, crossed out twice,\nand number nine, in pencil, quietly.",
+     "The factory closed in {place}\nthe summer I turned twenty,\nand we all got the same goodbye\nand nobody got plenty."
     ],
     "albumWord": "From the album",
     "albums": [
@@ -436,7 +479,12 @@
      "The Quiet Years",
      "Motel Prayers",
      "Kerosene Summer",
-     "Second Hand Sky"
+     "Second Hand Sky",
+     "Northern Lights Motel",
+     "Paper Hearts",
+     "Static and Rain",
+     "The Car Park Tapes",
+     "Southbound"
     ]
    }
   },
@@ -527,18 +575,47 @@
     "kind": "Song",
     "choruses": [
      "Station Lights|Oh, the station lights are burning\nand the cargo’s on its way,\nand I’ll be home by the next eclipse\nor the one after, anyway.",
-     "Ninth Generation Blues|I’ve got the ninth generation blues,\nnever seen a sky, never worn real shoes;\nmy great-great-grandma left the Earth behind,\nand she never once asked me if I’d mind."
+     "Ninth Generation Blues|I’ve got the ninth generation blues,\nnever seen a sky, never worn real shoes;\nmy great-great-grandma left the Earth behind,\nand she never once asked me if I’d mind.",
+     "Zero-G Waltz|One, two, three, and we’re floating free,\nit’s a zero-g waltz for you and me;\nno up, no down, no floor, no wall,\nwe’re dancing on nothing at all.",
+     "Long Haul|It’s a long haul, darling, a long haul home,\nsix months of coffee and the engine’s drone;\nkeep a light on the dock and a seat by the screen,\nI’ll be back before the next one’s ever seen.",
+     "Blue Marble|Oh, blue marble, blue marble,\nhanging in the dark,\nmy grandmother was born there,\nand it left a mark.",
+     "Airlock Blues|I’ve got the airlock blues, the airlock blues,\nthe outer door’s open and I’ve got nothing to lose;\nbut the inner door’s locked and the captain’s asleep,\nso I’ll sing the airlock blues and I’ll sing them deep.",
+     "Starlight on {place}|Starlight on {place},\nthe domes are shining bright;\nI’ll meet you on the long walkway\nat the end of the third night.",
+     "Signal Lost|Signal lost, signal lost,\nI keep calling at any cost;\nthere’s a light-year between your voice and mine,\nsignal lost, but I’m doing fine.",
+     "Dust and Diamonds|We were dust and diamonds,\nwe were born in the belt,\nwith a pickaxe and a pressure suit\nand whatever else we felt.",
+     "Red Shift|You’re in red shift, honey,\nmoving away from me;\nthe faster that you’re leaving,\nthe redder you will be.",
+     "Ballad of the Drifter Crew|So here’s to the drifter crew, boys,\nwho never came back to port;\nthey sailed on past the last bright buoy,\nand they never once fell short.",
+     "Hydroponic Love|It’s a hydroponic love, it grows without the sun,\nit’s planted under purple light and tended by someone;\nit doesn’t need the soil, it doesn’t need the rain,\nit’s a hydroponic love, and it grows back again.",
+     "Countdown|Ten, nine, eight, and my heart won’t wait,\nseven, six, five, I have never felt so alive;\nfour, three, two, I’m coming up to you,\none, and the countdown’s done."
     ],
     "verses": [
      "My father fixed the scrubbers\nand my mother flew the shuttle,\nand I sang in the hydro bay\nwhere the echoes all go subtle.",
-     "There’s a girl on the outer ring\nwho says she’s seen a planet,\nand nobody believes her,\nbut nobody can ban it."
+     "There’s a girl on the outer ring\nwho says she’s seen a planet,\nand nobody believes her,\nbut nobody can ban it.",
+     "I was born on a freighter\nbetween two distant stars,\nand my cradle was a cargo crate\nof spare parts for the cars.",
+     "The mining boss in {place}\nhas a heart like cold steel plate,\nbut he hums along to this one\nwhen the night shift’s running late.",
+     "We traded {thing}\nfor a crate of real tea,\nand the whole deck drank it on the night\nthe captain set us free.",
+     "My first love was a pilot\nwith a scar across her cheek,\nwho flew the run to {place}\nand back three times a week.",
+     "There’s a garden on the station\nwhere the tomatoes never die,\nand the old gardener talks to them\nlike a man talks to the sky.",
+     "The ship’s computer told me\nthat it loved me, once, at three,\nand I put it down to a fault in the code,\nbut it’s never been sure of me.",
+     "We buried old {name2}\nin a capsule bright and small,\nand we pointed it at the nearest sun,\nand he’s still falling, after all.",
+     "I’ve never felt the rain\nexcept the sprinklers on Deck Four,\nbut my mother had a recording\nand she played it more and more.",
+     "There’s a bar out on the edge\nwhere the gravity is light,\nand everybody dances\nlike a feather in the night.",
+     "They sent us out to terraform\na rock with nothing on,\nand fifty years later there’s a forest\nand everyone who planted it is gone.",
+     "{name} runs the cargo bay\nwith a wrench and a lucky charm,\nand nobody has ever seen\nher come to any harm.",
+     "We picked up a distress call\nfrom a ship that died in flight,\nand all it said was ‘sing for us’,\nso we sang the whole long night.",
+     "The colony ships went out\nlike seeds upon the breeze,\nand some of them found gardens\nand some found only seas.",
+     "The quarantine lasted forty days\nin a tin can on the ring,\nand we learned each other’s songs by heart\nand there was nothing else to sing."
     ],
     "albumWord": "From the album",
     "albums": [
      "Hull Songs",
      "Outer Ring",
      "Earthlight",
-     "Dead Reckoning"
+     "Dead Reckoning",
+     "Long Haul",
+     "Signal Lost",
+     "Zero-G Waltz",
+     "The Belt Sessions"
     ]
    }
   }
