@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.113",
+  "date": "3 Dec 2026",
+  "title": "Calmer cover",
+  "changes": [
+   "The cover no longer flickers when the app opens: it was drawn twice in quick succession, so one background swapped for another. It is now drawn once.",
+   "The missing-picture cards no longer flash on and off."
+  ]
+ },
+ {
   "version": "1.112",
   "date": "3 Dec 2026",
   "title": "Herald and History together, details in the tab, a forge on the anvil",
