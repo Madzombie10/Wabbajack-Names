@@ -410,6 +410,12 @@
     "Take us to whoever is in charge",
     "Do not be afraid. We are lost",
     "We have been listening for a long time"
+   ],
+   "alien": [
+    "We come from the third world of a yellow sun",
+    "Your songs reached us across the stars",
+    "We mean no harm. We only want to trade",
+    "We followed your singing across the dark"
    ]
   },
   "plant": {
@@ -945,7 +951,7 @@
    }
   },
   "longnight": {
-   "w": 0.5,
+   "w": 0.6,
    "fantasy": {
     "title": [
      "The Long Night",
@@ -1004,6 +1010,103 @@
        "When the sun came back, {title} {ruler} gave thanks with a feast that lasted as long as the dark had."
       ],
       "p": 0.5
+     }
+    ]
+   },
+   "modern": {
+    "title": [
+     "The Great Eclipse",
+     "The Day the Sun Went Out",
+     "The Eclipse of {year}"
+    ],
+    "line": [
+     "A total eclipse of the sun crossed {realm}; for {mins} minutes it was night at noon, and {crowd} people stood in the streets to watch.",
+     "The moon swallowed the sun over {realm} for {mins} minutes, the longest eclipse there in five hundred years."
+    ],
+    "facts": [
+     [
+      "Path",
+      [
+       "right across {realm}"
+      ]
+     ],
+     [
+      "Totality",
+      [
+       "{mins} minutes"
+      ]
+     ],
+     [
+      "Watched by",
+      [
+       "{crowd} people"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "Some said it was an omen. A doomsday preacher in {realm} gathered followers who still wait for the end.",
+       "Hotels along the path were booked for years ahead; {realm} still holds an eclipse festival every year."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "A climber in {other} lost her sight looking straight at it, and sued the government for not warning her."
+      ],
+      "p": 0.3
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "The Double Dark",
+     "The Swallowing",
+     "The Night of Two Moons"
+    ],
+    "line": [
+     "Both moons crossed the sun at once over {realm}, and for {days} cycles the hives went dark and still.",
+     "The moons met in front of the sun; {realm} lay in shadow for {days} cycles, and the sky-gardens froze."
+    ],
+    "facts": [
+     [
+      "Where",
+      [
+       "{realm}"
+      ]
+     ],
+     [
+      "Lasted",
+      [
+       "{days} cycles"
+      ]
+     ],
+     [
+      "Next one",
+      [
+       "in {next} cycles"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The hive-singers of {realm} say the Double Dark is when the old queens are reborn.",
+       "{realm} built mirror-towers so the light would never go out again."
+      ],
+      "p": 0.6
+     },
+     {
+      "text": [
+       "{realm} blamed the sky-readers of {other} for not warning them, and went to war.",
+       "{other} had known it was coming, and said nothing; {realm} went to war with them."
+      ],
+      "p": 0.4,
+      "do": "war",
+      "why": [
+       "blaming them for the Double Dark"
+      ]
      }
     ]
    }
@@ -2697,6 +2800,63 @@
        "The visitors opened an embassy in {city}; {other} complained it was not in theirs."
       ],
       "p": 0.7
+     }
+    ]
+   },
+   "alien": {
+    "title": [
+     "First Contact",
+     "The Coming of the Strangers",
+     "The Star-Ship"
+    ],
+    "line": [
+     "A ship from another star, the {ship}, came down outside {city}, in {realm}. Its crew were soft, two-eyed and had no shells. Their first words: “{words}.”",
+     "The {ship} landed outside {city}, and strangers from another star walked out. They said: “{words}.”"
+    ],
+    "facts": [
+     [
+      "Landed",
+      [
+       "outside {city}, in {realm}"
+      ]
+     ],
+     [
+      "Ship",
+      [
+       "the {ship}"
+      ]
+     ],
+     [
+      "First words",
+      [
+       "“{words}.”"
+      ]
+     ],
+     [
+      "The strangers",
+      [
+       "soft-skinned, two-eyed, with no shells"
+      ]
+     ]
+    ],
+    "thread": [
+     {
+      "text": [
+       "The strangers traded medicines for {realm}’s singing-crystals, and stayed.",
+       "The strangers left after a cycle, promising to come back with more ships."
+      ],
+      "p": 0.7
+     },
+     {
+      "text": [
+       "{other} said the strangers were spies, and went to war with {realm} for sheltering them.",
+       "{other} wanted the strangers’ ship for itself, and went to war with {realm} over it."
+      ],
+      "p": 0.45,
+      "do": "war",
+      "why": [
+       "over the strangers from the stars"
+      ]
      }
     ]
    }
