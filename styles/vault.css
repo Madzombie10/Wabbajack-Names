@@ -223,3 +223,6 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-guest-tie{margin:2px 0;font:400 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--vt-sub)}
 .vt-guest-h{margin:10px 0 4px;font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vt-brass)}
 .vt-guest-story{margin:0;padding-left:18px}.vt-guest-story li{margin:0 0 5px;padding:0;border:0;min-height:0;background:none;display:list-item;font:400 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:inherit}
+.vt-klist .vt-song{display:inline;min-height:0;padding:3px 0;border:0;background:none;color:#e0d7c4;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted rgba(201,162,74,.7);text-underline-offset:4px}
+.vt-klist .vt-song[aria-expanded=true]{color:#c9a24a}
+.vt-songopen{margin:6px 0 10px}

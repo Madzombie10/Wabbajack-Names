@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.103",
+  "date": "3 Dec 2026",
+  "title": "Songs in the Vault",
+  "changes": [
+   "A band or bard kept in the Vault now has a set list you can tap: each song opens its song sheet, the same one it has in the town. Kept towns work the same way for their taverns and venues.",
+   "Things kept from now on remember their world’s age, so their songs read as they did there. Bands kept before this get modern-style songs."
+  ]
+ },
+ {
   "version": "1.102",
   "date": "3 Dec 2026",
   "title": "Lighter still",
