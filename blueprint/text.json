@@ -17761,5 +17761,199 @@
         ]
       }
     }
+  },
+  "illness": {
+    "fantasy": {
+      "plain": [
+        [
+          "Marsh Fever",
+          "chills every third day"
+        ],
+        [
+          "The Sweating Sickness",
+          "fever and a cold sweat"
+        ],
+        [
+          "Grey Lung",
+          "a cough that never quite goes"
+        ],
+        [
+          "Stonebone",
+          "aching, stiffening joints"
+        ],
+        [
+          "The Shakes",
+          "trembling hands"
+        ],
+        [
+          "Winter Cough",
+          "a bad chest every winter"
+        ],
+        [
+          "Miner's Lung",
+          "a cough from the deep dust"
+        ],
+        [
+          "Pox Scars",
+          "old scars from the pox, long healed"
+        ],
+        [
+          "Gout",
+          "swollen, painful feet"
+        ],
+        [
+          "Sailor's Gums",
+          "bleeding gums from a long voyage"
+        ],
+        [
+          "Weak Heart",
+          "breathless on stairs"
+        ],
+        [
+          "Night Blindness",
+          "cannot see well after dark"
+        ]
+      ],
+      "magic": [
+        [
+          "Mana Burn",
+          "pain after casting, from using too much magic"
+        ],
+        [
+          "Spellrot",
+          "magic that slowly sours and fails"
+        ],
+        [
+          "Fey-Touch",
+          "forgets things and hears music no one else does"
+        ],
+        [
+          "Dragon Fever",
+          "skin hot as an oven and dreams of fire"
+        ],
+        [
+          "Shadow Blight",
+          "a cold, dark mark that spreads slowly"
+        ],
+        [
+          "Wraith-Chill",
+          "cold to the touch, ever since a haunting"
+        ],
+        [
+          "Moon Madness",
+          "restless and strange at the full moon"
+        ],
+        [
+          "Stoneskin Creep",
+          "patches of skin turning to stone"
+        ],
+        [
+          "Hexed Luck",
+          "an old curse; things go wrong"
+        ],
+        [
+          "Wild-Spark",
+          "magic sparks off them when they are upset"
+        ],
+        [
+          "The Withering",
+          "magic was drained from them, and they tire easily"
+        ],
+        [
+          "Echo Sickness",
+          "hears thoughts that are not theirs"
+        ]
+      ]
+    },
+    "modern": {
+      "plain": [
+        [
+          "Asthma",
+          "needs an inhaler"
+        ],
+        [
+          "Migraines",
+          "bad headaches now and then"
+        ],
+        [
+          "Diabetes",
+          "watches their sugar"
+        ],
+        [
+          "Long-term back pain",
+          "an old injury"
+        ],
+        [
+          "High blood pressure",
+          "on tablets for it"
+        ],
+        [
+          "Insomnia",
+          "sleeps badly"
+        ],
+        [
+          "Hay fever",
+          "sneezes all spring"
+        ],
+        [
+          "A heart murmur",
+          "nothing serious, the doctors say"
+        ],
+        [
+          "Arthritis",
+          "stiff in the mornings"
+        ],
+        [
+          "Tinnitus",
+          "a ringing in the ears"
+        ],
+        [
+          "Lyme disease, recovering",
+          "tired, but getting better"
+        ],
+        [
+          "Chronic fatigue",
+          "tired, all the time"
+        ]
+      ],
+      "magic": []
+    },
+    "scifi": {
+      "plain": [
+        [
+          "Spacer's Bone",
+          "thin bones from years in low gravity"
+        ],
+        [
+          "Rad Sickness, mild",
+          "too long near an old reactor"
+        ],
+        [
+          "Cryo Lag",
+          "memory gaps after a long sleep"
+        ],
+        [
+          "Implant Rejection",
+          "a body fighting its own implant"
+        ],
+        [
+          "Void Nerves",
+          "panic in open spaces"
+        ],
+        [
+          "Recycled-Air Cough",
+          "a dry cough from station air"
+        ],
+        [
+          "Gene-Drift",
+          "an old gene edit going wrong"
+        ],
+        [
+          "Nano Fever",
+          "fever from faulty medical nanites"
+        ]
+      ],
+      "magic": []
+    }
   }
 }
