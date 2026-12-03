@@ -35,3 +35,11 @@
 .tl-hg{color:var(--sub);font-size:.8rem}
 .tl-hr{font-style:italic}
 .tl-crew{list-style:none;margin:4px 0;padding:0}.tl-box .tl-crew li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--sub)}.tl-crew li:last-child{border-bottom:0}.tl-crew b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
+.tl-live{margin-top:8px}
+.tl-stage{position:relative;width:100%;aspect-ratio:1;margin:4px 0 8px;border-radius:12px;overflow:hidden}
+.tl-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.tl-speed{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface,transparent);color:var(--text);font:600 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.tl-speed[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.tl-feed{list-style:none;margin:2px 0;padding:0}
+.tl-box .tl-feed li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .84rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.tl-feed li:last-child{border-bottom:0}

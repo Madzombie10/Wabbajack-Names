@@ -1981,5 +1981,211 @@
    "land": "No one rules {world}. Its life is wild:",
    "ocean": "{world} is ocean from pole to pole, with only a scatter of islands. Its life is under the waves:"
   }
+ },
+ "folk": {
+  "fantasy": [
+   [
+    "baker",
+    "house"
+   ],
+   [
+    "blacksmith",
+    "house"
+   ],
+   [
+    "market trader",
+    "market"
+   ],
+   [
+    "guard",
+    "gate"
+   ],
+   [
+    "guard",
+    "keep"
+   ],
+   [
+    "clerk",
+    "keep"
+   ],
+   [
+    "priest",
+    "temple"
+   ],
+   [
+    "scribe",
+    "library"
+   ],
+   [
+    "teacher",
+    "school"
+   ],
+   [
+    "weaver",
+    "house"
+   ],
+   [
+    "carpenter",
+    "house"
+   ],
+   [
+    "fishmonger",
+    "market"
+   ],
+   [
+    "cook",
+    "keep"
+   ],
+   [
+    "stable hand",
+    "gate"
+   ],
+   [
+    "apothecary",
+    "market"
+   ],
+   [
+    "chandler",
+    "market"
+   ]
+  ],
+  "modern": [
+   [
+    "barista",
+    "market"
+   ],
+   [
+    "bus driver",
+    "gate"
+   ],
+   [
+    "office worker",
+    "keep"
+   ],
+   [
+    "police officer",
+    "keep"
+   ],
+   [
+    "nurse",
+    "house"
+   ],
+   [
+    "shop assistant",
+    "market"
+   ],
+   [
+    "teacher",
+    "school"
+   ],
+   [
+    "librarian",
+    "library"
+   ],
+   [
+    "mechanic",
+    "gate"
+   ],
+   [
+    "programmer",
+    "house"
+   ],
+   [
+    "vicar",
+    "temple"
+   ],
+   [
+    "chef",
+    "market"
+   ],
+   [
+    "postal worker",
+    "market"
+   ],
+   [
+    "electrician",
+    "house"
+   ]
+  ],
+  "future": [
+   [
+    "drone pilot",
+    "gate"
+   ],
+   [
+    "hydroponics tech",
+    "house"
+   ],
+   [
+    "data broker",
+    "keep"
+   ],
+   [
+    "med-tech",
+    "house"
+   ],
+   [
+    "security officer",
+    "keep"
+   ],
+   [
+    "vendor",
+    "market"
+   ],
+   [
+    "teacher",
+    "school"
+   ],
+   [
+    "archivist",
+    "library"
+   ],
+   [
+    "recycler",
+    "gate"
+   ],
+   [
+    "engineer",
+    "house"
+   ]
+  ],
+  "alien": [
+   [
+    "shell-mender",
+    "house"
+   ],
+   [
+    "grower",
+    "market"
+   ],
+   [
+    "watcher",
+    "gate"
+   ],
+   [
+    "keeper of songs",
+    "library"
+   ],
+   [
+    "elder's aide",
+    "keep"
+   ],
+   [
+    "tide-reader",
+    "temple"
+   ],
+   [
+    "teacher of the young",
+    "school"
+   ],
+   [
+    "trader",
+    "market"
+   ],
+   [
+    "builder",
+    "house"
+   ]
+  ]
  }
 }
