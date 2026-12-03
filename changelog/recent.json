@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.88",
+  "date": "3 Dec 2026",
+  "title": "Smoother switching between name pages",
+  "changes": [
+   "Opening a name page no longer has the app sort out its background on the spot: each background now comes already trimmed, and is drawn a moment after the page appears, fading in. Switching between pages like Bunny Kin and Gnoll should no longer stutter."
+  ]
+ },
+ {
   "version": "1.87",
   "date": "3 Dec 2026",
   "title": "Smoother backgrounds, without stopping",
