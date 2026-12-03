@@ -1198,6 +1198,8 @@ Leonie Graf`)),
     const g = (many ? GROUPS.FaithMany : GROUPS[key]) || GROUPS.Guild;
     const members = (ctx.name.replace(/^The /, '').split(' ').pop() || 'members').toLowerCase();
     Object.assign(ctx, GROUP_WORDS, {members});
+    // A language from a world is spoken by that world's people, not by someone made up.
+    if (key === 'Language' && typeof ctx.given.speakers === 'string' && ctx.given.speakers) Object.assign(ctx, {spoken: 'by ' + ctx.given.speakers, langPeople: ctx.given.speakers});
     return compose(ctx, [
       typeof g.start === 'function' ? g.start(ctx) : g.start,
       g.core,

@@ -51,8 +51,9 @@ const FableForge = (() => {
     if (section === 'Religion' && key === 'Religion') return /ism$/.test(name) || !/(Creed|Church|Rite|Covenant|Doctrine|Way|Faith|Path|Order|Temple|Circle)$/.test(name) ? name : 'the ' + name;
     return 'the ' + name;
   };
-  // forge() gives the story and, for sicknesses, short lists to show under headings (symptoms, vectors).
-  function forge(name, section, key) {
+  // forge() gives the story and, for sicknesses, short lists to show under headings (symptoms, vectors). `given` is
+  // what a world already knows about the thing (who speaks a language), so the story does not contradict it.
+  function forge(name, section, key, given = null) {
     name = String(name).replace(/[{}]/g, '').replace(/\s+/g, ' ').trim() || 'Nameless';
     const found = themesIn(name), fallback = DEFAULT_THEMES[key] ? DEFAULT_THEMES[key].split(' ') : [];
     const tName = found.length ? pick(found) : fallback.length && chance(.75) ? pick(fallback) : 'plain';
@@ -61,7 +62,7 @@ const FableForge = (() => {
     // An epithet needs a closing comma mid-sentence: "Othara, Keeper of Embers, is ...". tidy() drops it before a full stop.
     const mid = sayName(name, section, key) + (/, /.test(name) ? ',' : '');
     const ctx = {...lore, name: mid, mid, lead: cap(mid), first: section === 'Hero' ? shortName(name) : firstName(name), short: shortName(name), t: THEMES[tName], u: THEMES[uName], plain: THEMES.plain,
-      holder: 'its bearer', city: () => FORGE.city(), used: new Set()};
+      holder: 'its bearer', city: () => FORGE.city(), used: new Set(), given: given || {}};
     // "The" in a place name reads "the" mid-sentence ("under the Golden Steeple").
     const text = tell(ctx, name, section, key).replace(/([a-z,;:’'] )The (?=[A-Z])/g, '$1the ');
     return {text, notes: ctx.notes || [], facts: factsFor(ctx, section, key)};

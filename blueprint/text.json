@@ -4444,7 +4444,91 @@
             ]
           ]
         }
-      ]
+      ],
+      "by": {
+        "Mecha": {
+          "rows": [
+            [
+              "Built",
+              [
+                "{num:2-60} years ago",
+                "in a hidden hangar, in a hurry",
+                "from the wreck of an older machine",
+                "last year, and it still smells of new paint"
+              ]
+            ],
+            [
+              "Pilot",
+              [
+                "{person}",
+                "{person}, its third pilot",
+                "{person}, who has never lost a fight in it",
+                "two pilots, who must think as one"
+              ]
+            ]
+          ]
+        },
+        "Rocket": {
+          "rows": [
+            [
+              "First launch",
+              [
+                "{num:1-30} years ago",
+                "last spring, a week late",
+                "on the third attempt",
+                "in secret, at night"
+              ]
+            ],
+            [
+              "Flights",
+              [
+                "{num:2-60}",
+                "none yet",
+                "{num:2-20}, and one it does not talk about"
+              ]
+            ]
+          ]
+        },
+        "Space Station": {
+          "rows": [
+            [
+              "In orbit since",
+              [
+                "{num:5-90} years ago",
+                "before most of its crew were born",
+                "the end of the last war"
+              ]
+            ],
+            [
+              "Crew",
+              [
+                "{num:6-400} people",
+                "about {num:1000-9000}, and rising",
+                "a skeleton crew of {num:3-9}"
+              ]
+            ]
+          ]
+        },
+        "Satellite": {
+          "rows": [
+            [
+              "Launched",
+              [
+                "{num:2-60} years ago",
+                "on a rocket that blew up a minute later",
+                "by a company that no longer exists"
+              ]
+            ],
+            [
+              "Crew",
+              [
+                "none: it runs itself",
+                "none, though it sometimes answers when spoken to"
+              ]
+            ]
+          ]
+        }
+      }
     },
     "group": {
       "noun": "Order",
