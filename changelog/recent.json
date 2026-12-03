@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.82",
+  "date": "3 Dec 2026",
+  "title": "Fresh front page, and real languages",
+  "changes": [
+   "The app now asks for a fresh copy of its files with every update, so a phone or browser that kept an older copy no longer shows the old front page.",
+   "In World, modern nations that are “much like” a real country now speak its language (Australia speaks English, Brazil Portuguese, Switzerland German, French and Italian).",
+   "Languages in fantasy worlds are explained by the people who speak them, and mecha, rockets, stations and satellites have sheets of their own."
+  ]
+ },
+ {
   "version": "1.81",
   "date": "3 Dec 2026",
   "title": "New names, and new things in World",
