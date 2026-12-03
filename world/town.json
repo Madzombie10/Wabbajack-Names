@@ -1778,5 +1778,84 @@
     "herd-beasts"
    ]
   }
+ },
+ "station": {
+  "roles": [
+   "Station commander",
+   "Astrobiologist",
+   "Engineer",
+   "Medic",
+   "Geologist",
+   "Climate scientist",
+   "Pilot",
+   "AI specialist",
+   "Botanist",
+   "Physicist",
+   "Communications officer",
+   "Xenolinguist"
+  ],
+  "alienRoles": [
+   "Keeper of the seed",
+   "Star-watcher",
+   "Shell-mender",
+   "Healer",
+   "Listener",
+   "Pilot",
+   "Grower"
+  ],
+  "study": [
+   "the weather on {world}, from above",
+   "how plants grow without gravity",
+   "the ash still in the upper air",
+   "signals from the edge of the system",
+   "the moons, and what is under their ice",
+   "the sun's storms",
+   "how long people can live in space",
+   "a strange object that drifts past every {n} days",
+   "the ocean currents of {world}",
+   "cosmic rays, and how to shield against them"
+  ],
+  "about": [
+   "Six months up, then home; most sign on again.",
+   "The crew are rotated every year by a supply ship.",
+   "Small, cramped, and loved by everyone who has served aboard.",
+   "Its crew eat dinner together every night, by tradition."
+  ],
+  "dead": [
+   "No one is aboard. The last log entry is {n} years old.",
+   "Dark and silent. Its crew left in the last escape pod.",
+   "Empty. Its lights still blink on, once a day."
+  ]
+ },
+ "cities": {
+  "names": [
+   "{x} Orbital",
+   "New {capital}",
+   "{x} Habitat",
+   "Skyhaven",
+   "{x} Ring",
+   "Port {x}",
+   "Halo City",
+   "{x} Spire"
+  ],
+  "x": [
+   "Aurora",
+   "Zenith",
+   "Elysium",
+   "Meridian",
+   "Helios",
+   "Tranquility",
+   "Horizon",
+   "Arcadia",
+   "Nova",
+   "Celeste"
+  ],
+  "about": [
+   "A spinning ring two miles across, with fields and a lake on its inner face.",
+   "Built by {realm} after the last war, as a place no army could reach.",
+   "Its streets curve up and over your head.",
+   "Home to the rich, the brave and those who cannot afford the trip back down.",
+   "Its gardens feed half a million people, and its sunsets come every ninety minutes."
+  ]
  }
 }

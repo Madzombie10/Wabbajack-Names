@@ -34,3 +34,4 @@
 .tl-hunt b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
 .tl-hg{color:var(--sub);font-size:.8rem}
 .tl-hr{font-style:italic}
+.tl-crew{list-style:none;margin:4px 0;padding:0}.tl-box .tl-crew li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--sub)}.tl-crew li:last-child{border-bottom:0}.tl-crew b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
