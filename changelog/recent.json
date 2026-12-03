@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.81",
+  "date": "3 Dec 2026",
+  "title": "New names, and new things in World",
+  "changes": [
+   "About 60 new kinds of names, each with Fable Forge stories: new peoples and creatures (Amazonians, barbarians, dark elves, ghouls, gorgons, lamiae, loch monsters, valkyries, wuxia and xianxia heroes and more), places from beaches and fjords to graveyards and dungeons, a new section of shops, schools and towers, books, potions and poisons, languages, armies and treaties, holy and cursed artifacts, rockets, mecha and the nations that rise after an apocalypse.",
+   "New worlds in World use them: Amazonian queendoms, barbarian tribes and dark elf realms; castles, graveyards, lighthouses, libraries, mage towers, magic schools and dungeons on the map; ghouls, gorgons, lamiae and barbarian war-bands in the wild, and a monster in some lakes. Each people speaks its own language, wars are fought by named armies and end in named treaties, and treasures can be holy or cursed. Ruined worlds have survivor nations, and futuristic worlds have rockets on the launch pads and mecha in the hangars.",
+   "Worlds you saved or shared before this stay exactly as they were. New worlds have codes that start WAB2-.",
+   "Languages and buildings (shops, schools and towers) now have sheets of their own in the Fable Forge."
+  ]
+ },
+ {
   "version": "1.80",
   "date": "30 Nov 2026",
   "title": "World, the Fable Forge tab, and new names",

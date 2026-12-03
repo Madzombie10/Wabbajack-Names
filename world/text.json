@@ -361,6 +361,98 @@
       ],
       "weight": 0.7,
       "icon": "fort"
+    },
+    {
+      "label": "Amazonians",
+      "names": [
+        "Fantasy",
+        "Amazonian"
+      ],
+      "city": [
+        "City",
+        "Ancient Greek"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "temple",
+      "gen": 2,
+      "female": true,
+      "realm": [
+        "The Queendom of {c}|Queendom",
+        "The Amazon Sisterhood of {c}|Warrior sisterhood",
+        "The Matriarchy of {c}|Matriarchy",
+        "The Shieldlands of {c}|Warrior queendom"
+      ],
+      "rulers": [
+        "Queen",
+        "War Queen",
+        "High Priestess",
+        "Battle Mother"
+      ]
+    },
+    {
+      "label": "Barbarian tribes",
+      "names": [
+        "Fantasy",
+        "Barbarian"
+      ],
+      "city": [
+        "Town",
+        "Mountainous"
+      ],
+      "town": [
+        "Town",
+        "Rural"
+      ],
+      "weight": 1,
+      "icon": "tent",
+      "high": true,
+      "gen": 2,
+      "realm": [
+        "The Tribes of {c}|Tribal confederacy",
+        "The Horde of {c}|Horde",
+        "The Clanholds of {c}|Clan lands",
+        "The Free Clans of {c}|Free clans"
+      ],
+      "rulers": [
+        "Chieftain|Chieftainess",
+        "Warlord",
+        "High King|High Queen",
+        "Jarl"
+      ]
+    },
+    {
+      "label": "Dark elves",
+      "names": [
+        "Fantasy",
+        "Dark Elf"
+      ],
+      "city": [
+        "City",
+        "Elven"
+      ],
+      "town": [
+        "Town",
+        "Fantasy"
+      ],
+      "weight": 1,
+      "icon": "gothic",
+      "gen": 2,
+      "realm": [
+        "The Shadow Court of {c}|Shadow court",
+        "The Underrealm of {c}|Kingdom under the earth",
+        "The Night Kingdom of {c}|Night kingdom",
+        "The Deep Dominion of {c}|Deep dominion"
+      ],
+      "rulers": [
+        "Shadow King|Shadow Queen",
+        "Archon",
+        "Night Lord|Night Lady",
+        "Prince of the Deep|Princess of the Deep"
+      ]
     }
   ],
   "governments": [
@@ -4104,5 +4196,256 @@
       "A crystal lattice in orbit that sings when the sun touches it.",
       "A swarm of drones that hold together as one great station."
     ]
+  },
+  "more": {
+    "note": "Read only by worlds made after the December 2026 names (world generation 2); older worlds never use these, so they are rebuilt exactly as they were.",
+    "featureFolk": {
+      "old": {
+        "swamp": [
+          [
+            "Fantasy",
+            "Ghoul",
+            "ghoul"
+          ]
+        ],
+        "desert": [
+          [
+            "Fantasy",
+            "Ghoul",
+            "ghoul"
+          ],
+          [
+            "Fantasy",
+            "Lamia",
+            "lamia"
+          ]
+        ],
+        "mountain": [
+          [
+            "Fantasy",
+            "Gorgon",
+            "gorgon"
+          ],
+          [
+            "Fantasy",
+            "Barbarian",
+            "warband"
+          ]
+        ],
+        "plains": [
+          [
+            "Fantasy",
+            "Barbarian",
+            "warband"
+          ]
+        ],
+        "lake": [
+          [
+            "Mythology",
+            "Loch Monster",
+            "loch"
+          ]
+        ]
+      }
+    },
+    "folkLines": {
+      "ghoul": [
+        "Ghouls dig among the drowned graves here; the boldest of them is {who}.",
+        "Travellers who stray off the path meet {who}, a ghoul who has learned to call out in a friendly voice."
+      ],
+      "lamia": [
+        "{who}, a lamia, coils in the ruins of an old oasis and sings to lone travellers.",
+        "Caravans give a wide berth to the dunes where {who} the lamia lies in the sun."
+      ],
+      "gorgon": [
+        "{who}, a gorgon, lives in a high cave; the slopes below are full of stone climbers.",
+        "Nobody looks up at the crags here: {who} the gorgon watches from them."
+      ],
+      "warband": [
+        "A barbarian war-band led by {who} camps up here, and rides down to raid the lowlands every autumn.",
+        "{who} leads a barbarian war-band that roams these lands, taking tolls from anyone who passes."
+      ],
+      "loch": [
+        "Something lives in the deep water: the locals call it {who}, and swear they have seen its long neck at dusk.",
+        "Fishermen leave a share of the catch on the shore for {who}, the monster of the deep water."
+      ]
+    },
+    "landmarks": [
+      {
+        "icon": "castle",
+        "list": [
+          "Place",
+          "Castle"
+        ],
+        "eras": [
+          "old",
+          "modern"
+        ],
+        "about": [
+          "Its walls have never been taken, though many have tried.",
+          "The family that built it still lives in one cold wing.",
+          "Its dungeons are said to go deeper than its towers go high."
+        ],
+        "modern": [
+          "Now a museum, with a café in the old kitchens.",
+          "Still lived in by the old family, who open it to visitors on Sundays.",
+          "Half a ruin and half a wedding venue."
+        ]
+      },
+      {
+        "icon": "obelisk",
+        "list": [
+          "Place",
+          "Graveyard"
+        ],
+        "eras": [
+          "old",
+          "modern"
+        ],
+        "about": [
+          "The oldest graves have no names, only carved hands.",
+          "Lanterns are left burning on the graves every winter night.",
+          "The gravediggers here are paid double, and do not say why."
+        ],
+        "modern": [
+          "Famous people are buried here, and tourists come with flowers.",
+          "Its old yews are older than the town around it.",
+          "A night watchman still walks it, though nobody remembers why."
+        ]
+      },
+      {
+        "icon": "lighthouse",
+        "list": [
+          "Building",
+          "Lighthouse"
+        ],
+        "eras": [
+          "old",
+          "modern"
+        ],
+        "coast": true,
+        "about": [
+          "Its keeper has not missed a night in forty years.",
+          "The light has turned green twice, both times before a great storm.",
+          "Wreckers once put it out; the keepers have kept a sword by the lamp ever since."
+        ],
+        "modern": [
+          "Automatic now, but a keeper still lives in the cottage below.",
+          "Its light can be seen from three countries on a clear night.",
+          "The last manned lighthouse on the coast."
+        ]
+      },
+      {
+        "icon": "library",
+        "list": [
+          "Building",
+          "Library"
+        ],
+        "eras": [
+          "old",
+          "modern"
+        ],
+        "about": [
+          "Some of its books are chained to the shelves, and some to the floor.",
+          "Scholars come from every realm to read its oldest scrolls.",
+          "Its librarians take a vow of silence, and keep it."
+        ],
+        "modern": [
+          "Its reading room is open all night.",
+          "It holds a copy of every book printed in the country.",
+          "Its basement archive goes down five floors."
+        ]
+      },
+      {
+        "icon": "tower",
+        "list": [
+          "Building",
+          "Mage Tower"
+        ],
+        "eras": [
+          "old"
+        ],
+        "about": [
+          "Its windows glow a different colour every night.",
+          "Nobody has seen the door open in years, but the mage inside still sends letters.",
+          "Apprentices climb its stairs for seven years before they reach the top."
+        ]
+      },
+      {
+        "icon": "spire",
+        "list": [
+          "Building",
+          "Magic School"
+        ],
+        "eras": [
+          "old"
+        ],
+        "about": [
+          "Its students learn to light candles in their first year and to move mountains, in theory, by their last.",
+          "The school takes in any child who can make a spark, rich or poor.",
+          "Exams are held at midnight, under the full moon."
+        ]
+      },
+      {
+        "icon": "skull",
+        "list": [
+          "Place",
+          "Dungeon"
+        ],
+        "eras": [
+          "old"
+        ],
+        "about": [
+          "Its lower levels were dug by someone, or something, long before the realm was founded.",
+          "Adventurers go in with torches and come out, now and then, with gold.",
+          "The old prison was sealed when its last prisoner refused to leave."
+        ],
+        "dweller": 0.6
+      }
+    ],
+    "relicWhere": {
+      "Holy Artifact": [
+        "kept on the high altar in {capital}, and carried out at every coronation",
+        "guarded by an order of priests sworn never to leave its side",
+        "taken on pilgrimage around the realm once in every generation"
+      ],
+      "Cursed Artifact": [
+        "sealed in lead beneath {capital}, where nobody is allowed to touch it",
+        "locked in a vault that the {ruler} alone may open, and never does",
+        "kept behind seven locks; whoever last held it went mad"
+      ]
+    },
+    "armies": [
+      "{agg} sent {aggArmy} across the border; {def} answered with {defArmy}.",
+      "{aggArmy} marched for {agg}, and {defArmy} rode out to meet it.",
+      "{def} raised {defArmy} to hold back {aggArmy}."
+    ],
+    "treaty": [
+      "{treaty} ended the war between {realm} and {other}.",
+      "{realm} and {other} made peace at last, in {treaty}."
+    ],
+    "treatyTurn": [
+      "{treaty} was signed, and the war between {winner} and {loser} was over.",
+      "The peace was written down as {treaty}, and sealed by {winner} and {loser}."
+    ],
+    "rocket": [
+      "{who} stands on the launch pad, fuelled and waiting.",
+      "{who} is being readied for its next launch.",
+      "{who} came back down last week, and is being refitted."
+    ],
+    "mecha": {
+      "names": [
+        "The {short} Mecha Yards",
+        "The {capital} Hangars"
+      ],
+      "about": [
+        "Where the megastate builds and keeps its war machines.",
+        "Huge doors, heavy guards, and the ground shakes when anything walks out."
+      ],
+      "line": [
+        "{who} is kept here, ready for war.",
+        "{who} stands in the main hangar, the pride of the yards."
+      ]
+    }
   }
 }

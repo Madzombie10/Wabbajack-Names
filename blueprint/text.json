@@ -6652,6 +6652,356 @@
           ]
         }
       ]
+    },
+    "language": {
+      "noun": "Language",
+      "emblem": "scholar",
+      "roman": [
+        "XII",
+        "C",
+        "CCC",
+        "DC",
+        "M"
+      ],
+      "quotes": [
+        "Learn its word for home and you have learned half the language.",
+        "It has eleven words for rain and none for hurry.",
+        "Every speaker swears it sounds better sung.",
+        "Its insults are famous; its poems, less so.",
+        "Children pick it up in a summer; scholars, never.",
+        "Nobody agrees how to spell it, least of all its scribes."
+      ],
+      "rows": [
+        [
+          "Spoken by",
+          [
+            "about {num:3000-900000} people",
+            "a few hundred old families",
+            "most of a kingdom",
+            "fewer people every year",
+            "traders on every road"
+          ]
+        ],
+        [
+          "Written in",
+          [
+            "an old script of straight lines, made for carving",
+            "a flowing hand of loops and dots",
+            "its neighbours’ letters, with extra marks of its own",
+            "pictures that slowly became letters",
+            "nothing: it has never been written down"
+          ]
+        ],
+        [
+          "Sounds like",
+          [
+            "water over stones",
+            "a song half-remembered",
+            "someone clearing their throat, politely",
+            "bells in the distance",
+            "an argument, even when it is not one"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "what",
+          "label": "What it is like",
+          "parts": [
+            [
+              "{Name} is spoken slowly, and every sentence ends on a rising note, like a question.",
+              "{Name} puts the verb last, so listeners must wait to find out what happened.",
+              "{Name} is full of soft sounds, and has no hard k at all.",
+              "{Name} has three ways to say you: for strangers, for friends, and for enemies.",
+              "{Name} borrows freely from its neighbours, and never gives anything back."
+            ],
+            [
+              "Its grammar is simple; its spelling is not.",
+              "Its poetry rhymes on the first sound of a word, not the last.",
+              "Its numbers count in twelves, which confuses every merchant from abroad.",
+              "Old and young speak it so differently that they sometimes need a go-between."
+            ]
+          ]
+        },
+        {
+          "key": "words",
+          "label": "Words worth knowing",
+          "list": true,
+          "parts": [
+            [
+              "Its word for friend also means one who shares bread.",
+              "It has a single word for the smell of rain on dry ground.",
+              "Its word for stranger and its word for guest are the same.",
+              "There is no word for goodbye, only one for until next time.",
+              "Its word for year means one turn of the river.",
+              "The word for king is borrowed from another language, and everyone knows it.",
+              "Its word for truth is very short, and its word for lie very long.",
+              "It has a word for the feeling of a door left open behind you."
+            ]
+          ]
+        },
+        {
+          "key": "where",
+          "label": "Where it is heard",
+          "parts": [
+            [
+              "In the markets, where it is the language of bargaining.",
+              "At home, by the fire, while the court speaks something grander.",
+              "In temples, where the oldest prayers are said in it.",
+              "On the roads, among carters and drovers who learned it young."
+            ],
+            [
+              "Outsiders can buy a phrasebook, and it will get them into trouble.",
+              "A school in {place} still teaches it to anyone who asks.",
+              "Songs keep it alive where speech has faded."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "A secret",
+          "secret": true,
+          "parts": [
+            [
+              "An old dialect of it is still spoken by a family who claim the throne.",
+              "Its oldest books are written in a code that nobody has broken.",
+              "There is one word that is never said aloud, and only the old know what it means.",
+              "Spies learn it first, because hardly anyone outside expects to be understood."
+            ]
+          ]
+        }
+      ]
+    },
+    "building": {
+      "noun": "Building",
+      "emblem": "town",
+      "roman": [
+        "XX",
+        "L",
+        "C",
+        "CCC",
+        "D"
+      ],
+      "quotes": [
+        "The door sticks, the stairs creak, and nobody would change a thing.",
+        "Everyone in town has a story about this place.",
+        "It has outlasted three owners and two fires.",
+        "Knock twice; the bell has not worked in years.",
+        "It looks smaller from the outside.",
+        "Ask for the old keeper, and see who goes quiet."
+      ],
+      "rows": [
+        [
+          "Built",
+          [
+            "{num:20-600} years ago",
+            "before the town had a name",
+            "on the ruins of something older",
+            "last century, by a founder nobody liked",
+            "in a single summer, and it shows"
+          ]
+        ],
+        [
+          "Kept by",
+          [
+            "{person}",
+            "{person}, who inherited it and never wanted it",
+            "{person}, the third of the family to run it",
+            "{person}, who arrived as an apprentice and never left"
+          ]
+        ]
+      ],
+      "boxes": [
+        {
+          "key": "look",
+          "label": "First look",
+          "parts": [
+            [
+              "A narrow front, a crooked sign and a door painted a colour nobody else would choose.",
+              "Old stone below and newer brick above, where the top floor was rebuilt after a fire.",
+              "Tall windows, always lit, even late at night.",
+              "A courtyard full of crates, cats and half-finished work."
+            ]
+          ]
+        },
+        {
+          "key": "inside",
+          "label": "Inside",
+          "parts": [
+            [
+              "Shelves to the ceiling, ladders on rails, and a smell of dust and oil.",
+              "A long counter, a back room behind a curtain, and stairs nobody uses.",
+              "Rooms that open onto other rooms, in an order that makes sense only to the keeper.",
+              "A great hall with a cold fireplace and a warm kitchen behind it."
+            ]
+          ]
+        },
+        {
+          "key": "people",
+          "label": "Who you will meet",
+          "list": true,
+          "parts": [
+            [
+              "{person}, who has worked here longer than anyone can remember.",
+              "An apprentice with more questions than sense.",
+              "A regular visitor who never says what they came for.",
+              "{person}, who keeps the accounts, and the secrets.",
+              "A cat that belongs to nobody and goes everywhere.",
+              "A rival from across town, pretending to browse."
+            ]
+          ]
+        },
+        {
+          "key": "trouble",
+          "label": "Trouble",
+          "parts": [
+            [
+              "The rent has doubled, and the new owner of the land wants it gone.",
+              "Something has gone missing from the locked room, and the lock is untouched.",
+              "A guild says the place has broken its rules, and wants a fine paid by spring.",
+              "The keeper is ill, and nobody else knows how things are done."
+            ]
+          ]
+        },
+        {
+          "key": "secret",
+          "label": "A secret",
+          "secret": true,
+          "parts": [
+            [
+              "A cellar below the cellar, which does not appear on any plan.",
+              "The founder never died: they simply moved into the attic.",
+              "The building stands on an old boundary stone, and two realms claim it.",
+              "A letter hidden in the walls names the true owner."
+            ]
+          ]
+        },
+        {
+          "key": "hooks",
+          "label": "Story hooks",
+          "list": true,
+          "parts": [
+            [
+              "The keeper asks you to watch the place for one night, and will not say why.",
+              "A stranger offers to buy it, for far too much money.",
+              "A fire breaks out, and only one room burns.",
+              "An old visitor returns after twenty years, asking for something they left behind.",
+              "The town wants it torn down for a new road.",
+              "A message arrives addressed to a keeper who died long ago."
+            ]
+          ]
+        }
+      ],
+      "by": {
+        "Library": {
+          "look": [
+            "Wide steps, stone lions and a reading room with a painted ceiling.",
+            "A narrow house crammed with books from cellar to roof."
+          ],
+          "inside": [
+            "Chained books, rolling ladders and a reading room silent as snow."
+          ],
+          "quotes": [
+            "Shh."
+          ]
+        },
+        "Lighthouse": {
+          "look": [
+            "A white tower on the rocks, with a keeper's cottage at its foot.",
+            "A squat stone tower, black with salt, its lamp turning all night."
+          ],
+          "inside": [
+            "A spiral stair of a hundred and twelve steps, and a lamp room full of brass and glass."
+          ],
+          "quotes": [
+            "The light must not go out."
+          ]
+        },
+        "Mage Tower": {
+          "look": [
+            "A crooked tower with windows that glow a different colour each night.",
+            "A thin black spire that seems taller every time you look."
+          ],
+          "inside": [
+            "Stairs that are not always the same number, and rooms full of jars, maps and humming things."
+          ],
+          "quotes": [
+            "Do not touch anything that hums."
+          ]
+        },
+        "Magic School": {
+          "look": [
+            "Towers, cloisters and courtyards behind the walls of an old castle.",
+            "A great hall with a hundred chimneys, all smoking different colours."
+          ],
+          "inside": [
+            "Classrooms where the chalk writes by itself, and corridors that rearrange during exams."
+          ],
+          "quotes": [
+            "Lessons begin at dawn; explosions, shortly after."
+          ]
+        },
+        "School": {
+          "look": [
+            "A red-brick building with a bell tower and a muddy playing field.",
+            "A long low schoolhouse with a slate roof and a crooked weathervane."
+          ],
+          "inside": [
+            "Rows of desks carved with a century of initials, and a staff room nobody enters."
+          ],
+          "quotes": [
+            "Late again."
+          ]
+        },
+        "Blacksmith": {
+          "look": [
+            "An open forge glowing under a sooty roof, with horseshoes nailed over the door.",
+            "A low stone smithy, ringing with hammers from dawn to dusk."
+          ],
+          "inside": [
+            "Anvils, tongs and quenching barrels, and a rack of blades awaiting their owners."
+          ],
+          "quotes": [
+            "Strike while it is hot."
+          ]
+        },
+        "Bookstore": {
+          "look": [
+            "A bow window piled with books, and a bell that rings when the door opens.",
+            "A narrow shop with books stacked on the pavement outside."
+          ],
+          "inside": [
+            "Shelves that lean together overhead, and a back room of books not for sale."
+          ],
+          "quotes": [
+            "We do not sell books. We introduce them."
+          ]
+        },
+        "Laboratory": {
+          "look": [
+            "A plain building with heavy doors and a great many locks.",
+            "Glass walls, steel benches and a warning sign on every door."
+          ],
+          "inside": [
+            "Benches crowded with glassware, notes taped to every surface, and something bubbling in the corner."
+          ],
+          "quotes": [
+            "It worked yesterday."
+          ]
+        },
+        "Magic Shop": {
+          "look": [
+            "A crooked little shop with a window full of things that move when you are not looking.",
+            "A door hung with charms, and a sign that changes its words for each customer."
+          ],
+          "inside": [
+            "Jars of eyes, drawers of feathers, and a cabinet the owner will not open."
+          ],
+          "quotes": [
+            "Every sale is final, and some are permanent."
+          ]
+        }
+      }
     }
   },
   "custom": {
