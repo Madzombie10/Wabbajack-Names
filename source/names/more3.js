@@ -406,16 +406,19 @@ if (typeof sectionMarks !== 'undefined') Object.assign(sectionMarks, {
 {
   // The last categories on the oldest scenes each get one of the newer scenes that fits them.
   const MOVED = {
-    Fantasy: {Griffin: 'highpeaks', Elf: 'elvenwood', 'High Elf': 'mooncircle', Angel: 'godrays', Devil: 'emberforge', Demon: 'caldera', Chimera: 'dragonlair', 'Hell Hound': 'caldera',
-      'Dwarven Names': 'emberforge', Wizard: 'velvetmoon'},
-    Artifact: {'Cursed Artifact': 'gravemist', Dwarven: 'emberforge', Enchanted: 'faeglade', Alien: 'voidrift'},
+    Fantasy: {Griffin: 'highpeaks', Elf: 'greentree', 'High Elf': 'elftree', Angel: 'angel', Devil: 'emberforge', Demon: 'caldera', Chimera: 'dragonlair', 'Hell Hound': 'caldera',
+      'Dwarven Names': 'runes', Wizard: 'lunarscape', Gargoyle: 'gravemist', Giant: 'dustdusk', Goblin: 'firelight', Harpy: 'spirecloud', Troll: 'thornwall', Wyvern: 'skydragon'},
+    Artifact: {'Cursed Artifact': 'gravemist', Dwarven: 'runes', Enchanted: 'faeglade', Alien: 'voidrift'},
     Faction: {Treaty: 'castlehill'},
-    City: {Dwarven: 'goldvault', Alien: 'redplanet'},
-    Spell: {Warding: 'thornwall'}, Caster: {Warden: 'castlehill'}, Language: {Language: 'worldglobe'},
+    City: {Dwarven: 'runes', Alien: 'redplanet'},
+    Spell: {Warding: 'thornwall'}, Caster: {Warden: 'dustbeams', Illusionist: 'stagelights'}, Language: {Language: 'worldglobe'},
     Pathogen: {Curse: 'gravemist', Virus: 'neonrain'}, Government: {Magical: 'mooncircle', Star: 'nebula'},
     Building: {'Mage Tower': 'spirecloud'}, Book: {'Magic Book': 'dustbeams'},
     'Sci Fi': {Spacefarer: 'hyperspace', Alien: 'nebula', Starship: 'hyperspace', 'Solar System': 'nebula', 'Black Hole': 'voidrift', Android: 'datagrid', 'Artificial Intelligence': 'datagrid'},
-    Place: {Spaceport: 'redplanet'}, Town: {Alien: 'redplanet'}, Monster: {Alien: 'nebula'}, Company: {Technology: 'datagrid'}
+    Place: {Spaceport: 'redplanet', Cliff: 'tideline', Dungeon: 'stonemaze', Harbour: 'dockside', Volcano: 'emberforge', Country: 'cloudshade'},
+    Town: {Alien: 'redplanet'}, Monster: {Alien: 'nebula', Mountain: 'fjord', Sky: 'thunderhead'}, Company: {Technology: 'datagrid'},
+    Mythology: {'Arthurian Legend': 'camelot', Cyclops: 'crags', 'Loch Monster': 'stillglade', Wendigo: 'deepwood'},
+    Hero: {Superhero: 'smokestacks', Villain: 'backstreet', Xianxia: 'toriimist'}
   };
   for (const [section, moves] of Object.entries(MOVED)) for (const [name, scene] of Object.entries(moves)) { const e = catalog[section]?.[name]; if (!e) throw new Error('MOVED: no ' + section + ' > ' + name); e.scene = scene; }
 }

@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.85",
+  "date": "3 Dec 2026",
+  "title": "Smoother backgrounds and fixes",
+  "changes": [
+   "Backgrounds hold still while you scroll or step back to the list, and the busiest ones have fewer moving parts, so name pages should feel smoother.",
+   "Back now works on Alien creature, World and Alien names.",
+   "The flickering window and beacon lights in the Wuxia and Spaceport backgrounds (and other night towns) no longer bounce.",
+   "Angel has falling feathers again, Dwarven, Elf and High Elf have their old backgrounds back, and Arthurian Legend has its old dawn castle.",
+   "New backgrounds for Gargoyle, Giant, Goblin, Harpy, Troll, Wizard, Wyvern, Illusionist, Warden, Cyclops, Loch Monster, Wendigo, Superhero, Villain, Xianxia, Mountain Monster, Sky Monster, Cliff, Dungeon, Harbour and Volcano.",
+   "Country has a steady sky with clouds high up whose shadows pass over the fields below.",
+   "Mountain and Sky monster names no longer borrow Harpy, Griffin, Troll, Wyvern and other names from their own lists."
+  ]
+ },
+ {
   "version": "1.84",
   "date": "3 Dec 2026",
   "title": "Clear titles and fresher backgrounds",

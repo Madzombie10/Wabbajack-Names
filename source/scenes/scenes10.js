@@ -514,5 +514,19 @@ Object.assign(categoryScenes, {
     scLayer(box, `<ellipse fill="${scPal('#050302', '#2a1a10')}" cx="50" cy="86" rx="46" ry="10"/><ellipse fill="${scPal('#0a0604', '#3a2414')}" cx="50" cy="66" rx="30" ry="6"/>`, 50);
     for (let k = 0; k < 8; k++) sceneEl(box, 'sc-fungus', '', `${scAbs}left:${sceneRand(6, 94).toFixed(0)}%;top:${sceneRand(40, 92).toFixed(0)}vh;width:8px;height:8px;border-radius:50%;background:#7affd8;box-shadow:0 0 14px 5px #5affc888;animation:s6Breathe ${sceneRand(2, 5).toFixed(1)}s ease-in-out ${-sceneRand(0, 3).toFixed(1)}s infinite alternate`);
     scDots(box, 20, 'fall', 'width:2px;height:2px;border-radius:50%;background:#a8885a', [12, 20]);
+  },
+
+  // Countries and open land: a steady blue sky with big clouds high up. Their shadows slide over the fields below, in step with them.
+  cloudshade(box) {
+    const L = scLight();
+    scSky(box, L ? '#4f9fe6' : '#101c44', L ? '#b8dcf6' : '#33507e');
+    const cloud = L ? '#ffffffee' : '#c4d4f066', shade = L ? '#0a3a1a55' : '#00000066', opt = {w: 78, h: 12, blur: 12, d: 90};
+    scBanks(box, 3, 3, 10, cloud, opt);
+    scHills(box, L ? '#8cc46a' : '#1e4030', 60, 40, 52, 14);
+    scHills(box, L ? '#6aa850' : '#163424', 44, 34, 46, 12);
+    scBanks(box, 3, 52, 14, shade, {...opt, h: 16, blur: 18});
+    let trees = '';
+    [10, 34, 58, 86].forEach(x => { const r = sceneRand(2.4, 4); trees += `<circle fill="${scPal('#0c2418', '#3f7a38')}" cx="${x}" cy="${88 - r}" r="${r}"/><rect fill="${scPal('#0c1a12', '#4a3a2a')}" x="${x - .4}" y="${88 - r}" width=".8" height="${r}"/>`; });
+    scLayer(box, trees, 30);
   }
 });

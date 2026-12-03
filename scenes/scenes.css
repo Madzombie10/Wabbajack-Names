@@ -52,8 +52,8 @@ html[data-theme] .category-scene.scene-over{z-index:2;opacity:1}
 .category-scene.scene-elftree{opacity:.92}
 .scene-elftree .leaf{width:14px}
 .scene-elftree .leaf:nth-child(3n){width:11px}
-html[data-theme="light"] #generator:has(.scene-elftree) :is(#styleTitle,#up){text-shadow:0 0 6px #f7f3e9,0 0 3px #f7f3e9,0 0 1px #f7f3e9}
-html[data-theme="dark"] #generator:has(.scene-elftree) :is(#styleTitle,#up){text-shadow:0 0 6px #141012,0 0 3px #141012,0 0 1px #141012}
+html[data-theme="light"] #generator:has(.scene-elftree,.scene-camelot) :is(#styleTitle,#up){text-shadow:0 0 6px #f7f3e9,0 0 3px #f7f3e9,0 0 1px #f7f3e9}
+html[data-theme="dark"] #generator:has(.scene-elftree,.scene-camelot) :is(#styleTitle,#up){text-shadow:0 0 6px #141012,0 0 3px #141012,0 0 1px #141012}
 .b1{color:var(--witch1)}
 .b2{color:var(--witch2)}
 .leaf.l1{color:var(--leaf1)}
@@ -67,9 +67,9 @@ html[data-theme="dark"] #generator:has(.scene-elftree) :is(#styleTitle,#up){text
 .scene-feathers .ray{position:absolute;left:0;top:0;width:var(--rw);height:150vh;margin-left:calc(var(--rw) / -2);transform-origin:50% 0;rotate:var(--a);background:linear-gradient(var(--ray),transparent 85%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);opacity:var(--ro);animation:sceneBeam var(--d) ease-in-out var(--dl) infinite alternate}
 .scene-feathers .glimmer{width:11px;color:var(--ray-core)}
 .scene-feathers .glimmer path{fill:currentColor}
-.scene-feathers .feather{width:26px}
-.scene-feathers .feather path{fill:var(--feather)}
-.scene-feathers .sway{display:block;animation:sceneSway var(--sw) ease-in-out infinite alternate}
+.scene-feathers .feather,.scene-godrays .feather{width:26px}
+.scene-feathers .feather path,.scene-godrays .feather path{fill:var(--feather)}
+.scene-feathers .sway,.scene-godrays .sway{display:block;animation:sceneSway var(--sw) ease-in-out infinite alternate}
 .scene-stars .sky{position:absolute;animation:sceneTurn 240s linear infinite}
 .scene-stars .sky svg{width:100%;height:100%;fill:var(--star)}
 .scene-stars .sky .twinkling{animation:sceneStar var(--d) ease-in-out infinite alternate}
@@ -670,3 +670,14 @@ html[data-theme="dark"] #generator:has(.category-scene:not(.scene-corner)) aside
    the cog no longer turns on its own; no blurs. Taps still animate. */
 html[data-saver="on"] .category-scene *,html[data-saver="on"] .category-scene *::before,html[data-saver="on"] .category-scene *::after{animation:none!important;transition:none!important}
 html[data-saver="on"] .category-scene .piece{top:var(--y)}
+.scene-camelot .dawn{position:absolute;inset:0;background:linear-gradient(var(--dawn-top),var(--dawn-mid) 35%,transparent 70%)}
+.scene-camelot .grail-beam{position:absolute;top:-6vh;bottom:8vh;width:150px;translate:-50% 0;rotate:9deg;transform-origin:50% 100%;background:linear-gradient(transparent,var(--beam) 70%,transparent);opacity:.45;clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);filter:blur(6px);animation:sceneBeam 5s ease-in-out infinite alternate;--ro:.5}
+.scene-camelot .beam-mote{width:3px;height:3px;border-radius:50%;background:var(--beam);box-shadow:0 0 5px var(--beam)}
+.scene-camelot .mist{position:absolute;left:-60%;width:120%;height:var(--h);border-radius:50%;background:radial-gradient(var(--mist),transparent 68%);opacity:.18;filter:blur(8px);animation:sceneMist var(--d) linear var(--dl) infinite}
+.scene-camelot .doves{position:absolute;left:0;width:60px;height:30px}
+.scene-camelot .dove{position:absolute;width:20px;color:#fdfbf6;filter:drop-shadow(0 0 2px #0004);animation:sceneDove .5s ease-in-out var(--dl) infinite alternate}
+.scene-camelot .dove svg{display:block;width:100%;fill:currentColor}
+@keyframes s10Glow{from{opacity:.5}to{opacity:1}}
+.category-scene svg [style*="s7Flick"]{transform-box:fill-box;transform-origin:50% 100%}
+.category-scene svg rect[style*="s7Flick"]{animation-name:s10Glow!important;transform:none!important}
+@keyframes sceneDove{from{scale:1 1}to{scale:1 -.6}}

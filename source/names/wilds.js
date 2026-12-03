@@ -81,15 +81,15 @@ catalog.Monster = {
     'Forest monsters take their names from the trees they hide among: thorn stalkers, moss hags, bramble wolves.'),
   Sea: titles('Deep|Tide|Brine|Abyssal|Reef|Kelp|Storm|Drowned|Salt|Wreck|Fathom|Undertow', 'Serpent|Leviathan|Horror|Maw|Eel|Shark|Crab|Hydra|Stalker|Lurker|Wyrm|Siren', ' ',
     'Sea monsters are named by sailors, which is to say plainly and in a hurry: the thing in the deep, the serpent in the wreck.'),
-  Mountain: titles('Crag|Peak|Frost|Stone|Cliff|Avalanche|Rime|Thunder|Granite|Ridge|Summit|Scree', 'Wyvern|Troll|Roc|Drake|Ogre|Yeti|Golem|Griffin|Harpy|Ram|Cat|Wurm', ' ',
-    'Mountain beasts are named for the heights they rule: crag wyverns, rime trolls, a roc on the summit.'),
+  Mountain: titles('Crag|Peak|Frost|Stone|Cliff|Avalanche|Rime|Thunder|Granite|Ridge|Summit|Scree', 'Stalker|Beast|Ram|Cat|Wurm|Bear|Goat|Lurker|Crawler|Horror|Condor|Hound', ' ',
+    'Mountain beasts are named for the heights they rule: crag stalkers, rime rams, a condor on the summit.'),
   Undead: titles('Grave|Bone|Barrow|Crypt|Hollow|Pale|Ash|Mourning|Gallows|Plague|Marrow|Shroud', 'Wight|Ghoul|Revenant|Walker|Knight|Hound|Shade|Lich|Wraith|Horror|Bride|Piper', ' ',
     'The restless dead are named for where they rose and what they were: barrow wights, gallows knights, a grave hound.'),
   Eldritch: titles('Thousand-Eyed|Whispering|Starless|Writhing|Nameless|Dreaming|Veiled|Sunken|Hungering|Folded|Laughing|Silent', 'Horror|Watcher|Maw|Thing|Spawn|One|Mouth|Choir|Dreamer|Shape|Guest|Hunger', ' ',
     'Things from beyond the edge of the world are hard to name, so people name the feeling instead: the whispering thing, the starless watcher.'),
   Desert: titles('Sand|Dune|Sun|Bone|Glass|Dust|Scorch|Mirage|Salt|Red|Ember|Mesa', 'Wyrm|Scorpion|Stalker|Ghoul|Basilisk|Jackal|Serpent|Sphinx|Drake|Vulture|Beetle|Lion', ' ',
     'Desert creatures are named for sun and sand, and for the tricks the heat plays: a mirage stalker, a glass serpent.'),
-  Sky: titles('Storm|Cloud|Sky|Gale|Sun|Wind|Lightning|Dawn|Star|Squall|Thunderhead|Highwind', 'Roc|Wyvern|Harpy|Serpent|Drake|Eagle|Ray|Kite|Griffin|Moth|Whale|Hawk', ' ',
+  Sky: titles('Storm|Cloud|Sky|Gale|Sun|Wind|Lightning|Dawn|Star|Squall|Thunderhead|Highwind', 'Roc|Serpent|Condor|Eagle|Ray|Kite|Glider|Moth|Whale|Hawk|Swarm|Stalker', ' ',
     'Sky beasts are named for the weather they fly in: storm rocs, cloud serpents, a sky whale drifting past the moon.')
 };
 
