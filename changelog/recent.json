@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.94",
+  "date": "3 Dec 2026",
+  "title": "Tidier World buttons",
+  "changes": [
+   "Copy world, Share world and Save this world now sit in a collapsible “Copy, save & share” heading under New world."
+  ]
+ },
+ {
   "version": "1.93",
   "date": "3 Dec 2026",
   "title": "Calmer World, rarer dragon slayers",

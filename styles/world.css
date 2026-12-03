@@ -169,3 +169,8 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 .w-turn-list li.w-turn-ev{font-weight:600}
 .w-turn-list li.w-turn-ev::marker{content:"✦ "}
 .sm-open{--ev:var(--accent);display:block;margin:10px 0 4px}
+/* Copy, Save and Share world: folded away under "New world". */
+.w-newrow{grid-template-columns:minmax(0,1fr)}
+.w-fold{margin:12px 0 0;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent);overflow:hidden}
+.w-fold .w-share-box{padding:0 12px 12px}
+.w-fold .w-share-box[hidden]{display:none}
