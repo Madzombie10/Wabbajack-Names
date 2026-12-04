@@ -55,8 +55,8 @@
 .tl-rm-heard{display:block;color:var(--sub);font-size:.78rem;font-style:italic;margin:3px 0 6px}
 /* Watching a town live: full screen, with Back at the top left. */
 html.tl-locked,html.tl-locked body{overflow:hidden}
-html.tl-locked body>:not(.tl-full):not(.toast){content-visibility:hidden}
-html.tl-locked body>:not(.tl-full):not(.toast),html.tl-locked body>:not(.tl-full):not(.toast) *{animation-play-state:paused!important}
+html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble){content-visibility:hidden}
+html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble),html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble) *{animation-play-state:paused!important}
 .tl-full{position:fixed;inset:0;z-index:63;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif}
 .tl-full-top{flex:none;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 10px;border-bottom:1px solid var(--line);background:var(--bg)}
 .tl-back{display:inline-flex;align-items:center;gap:4px;min-height:38px;padding:0 14px 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}
@@ -112,3 +112,4 @@ html.tl-locked .toast{z-index:70}
 .tl-stage .tl-room canvas{position:static;width:100%;height:auto;border-radius:8px}
 .tl-room-name{margin:0;text-align:center;font:600 .8rem/1.3 "DM Sans",system-ui,sans-serif;color:var(--accent)}
 .tl-stage .tl-zoom{z-index:2}
+.tl-help{margin-left:auto;flex:none;width:38px;height:38px;min-height:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--accent);font:700 1.05rem Georgia,serif;cursor:pointer}

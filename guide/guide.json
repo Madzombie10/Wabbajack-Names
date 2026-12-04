@@ -1,0 +1,470 @@
+{
+ "note": "The in-app Guide (guide.js). chapters: the parts of the app; topics: one each, with at = the places where Help shows it (start, names, forge, world, map, town, building, live, vault); tips: shown once, the first time each place is reached, opening topic.",
+ "title": "The Guide",
+ "sub": "How Wabbajack works, a step at a time",
+ "search": "Search the Guide: follow, Kin, years…",
+ "all": "All",
+ "none": "Nothing in the Guide matches that. Try another word.",
+ "more": "More in the Guide ›",
+ "thisPage": "Help for what is on screen",
+ "showMe": "Show me",
+ "gotIt": "Got it",
+ "noTips": "No more tips",
+ "tipsOff": "Turn first-time tips off",
+ "tipsOn": "Turn first-time tips back on",
+ "here": {
+  "start": "Getting around",
+  "names": "Help: Names",
+  "forge": "Help: the Fable Forge",
+  "world": "Help: building a world",
+  "map": "Help: your world",
+  "town": "Help: a town",
+  "building": "Help: inside a building",
+  "live": "Help: the live town",
+  "vault": "Help: the Vault"
+ },
+ "start": {
+  "title": "Start here: three minutes",
+  "steps": [
+   "Open Names, pick a deck and a category, and tap Roll six names. Tap a name you like to copy it.",
+   "Open the Fable Forge, leave everything on Surprise me, and tap Forge it. That is a whole character.",
+   "Open the World Workshop, tap Build a world, then tap a town and Watch the town live.",
+   "Anything you like, save with ☆. It waits for you in the Vault."
+  ]
+ },
+ "chapters": [
+  {
+   "id": "start",
+   "title": "Getting around",
+   "short": "Basics"
+  },
+  {
+   "id": "names",
+   "title": "Names"
+  },
+  {
+   "id": "forge",
+   "title": "Fable Forge",
+   "short": "Forge"
+  },
+  {
+   "id": "world",
+   "title": "World Workshop",
+   "short": "World"
+  },
+  {
+   "id": "town",
+   "title": "Towns and their people",
+   "short": "Towns"
+  },
+  {
+   "id": "vault",
+   "title": "The Vault and Settings",
+   "short": "Vault"
+  }
+ ],
+ "topics": [
+  {
+   "id": "s-bar",
+   "ch": "start",
+   "at": [
+    "start"
+   ],
+   "icon": "🧭",
+   "title": "The bar at the bottom",
+   "steps": [
+    "Index opens the four parts: Names, Fable Forge, World Workshop and the Vault, and this Guide.",
+    "Home goes back to Choose your path. On that page it becomes Cover.",
+    "Help explains whatever is on screen right now.",
+    "Back goes back one step, the same as the page's own back."
+   ],
+   "tip": "The bar tucks itself away after a few quiet seconds. Tap the little handle at the bottom to bring it back, or keep it in Settings."
+  },
+  {
+   "id": "s-help",
+   "ch": "start",
+   "at": [
+    "start"
+   ],
+   "icon": "💡",
+   "title": "Help, the Guide and tips",
+   "steps": [
+    "Help in the bar shows the help for the page you are on.",
+    "Guide, at the bottom of the Index, holds everything, with a search box.",
+    "The first time you reach something new, a short tip appears once. Show me opens its part of the Guide."
+   ],
+   "tip": "Tired of tips? Tap No more tips on any of them, or use the switch at the bottom of the Guide."
+  },
+  {
+   "id": "s-path",
+   "ch": "start",
+   "at": [
+    "start"
+   ],
+   "icon": "📖",
+   "title": "Choose your path",
+   "steps": [
+    "Turn the page (tap the folded corner or swipe) to see each part.",
+    "Tap Begin the tale to open it."
+   ]
+  },
+  {
+   "id": "n-find",
+   "ch": "names",
+   "at": [
+    "names"
+   ],
+   "icon": "🃏",
+   "title": "Finding a list",
+   "steps": [
+    "Swipe the deck to choose People and Creatures, Places and Worlds, Real World or Bits n Bobs, then tap the card.",
+    "Pick a group at the top (Fantasy, Mythology, Monsters…) and a category from A to Z.",
+    "Or type into Search every category. The dice button opens one at random."
+   ],
+   "text": [
+    "There are over 440 lists, from elves and dragons to every real country, taverns, ships, spells, inventions and more."
+   ]
+  },
+  {
+   "id": "n-roll",
+   "ch": "names",
+   "at": [
+    "names"
+   ],
+   "icon": "🎲",
+   "title": "Rolling names",
+   "steps": [
+    "Choose Male, Female or Male & female (where a list has both).",
+    "Tap Roll six names. Roll again as often as you like.",
+    "Tap a name to copy it, or to forge its fable in the Fable Forge."
+   ],
+   "tip": "Names you have just seen are not repeated for a while, so every roll is fresh."
+  },
+  {
+   "id": "n-engine",
+   "ch": "names",
+   "at": [
+    "names"
+   ],
+   "icon": "⚙️",
+   "title": "Fragment engine, last names and naming notes",
+   "steps": [
+    "Fragment engine invents new names in the list's own style, so you never run out.",
+    "Last Names adds a family name in the same style.",
+    "Naming notes, under the names, says how names work in that culture."
+   ],
+   "tip": "The small i buttons explain each switch."
+  },
+  {
+   "id": "f-make",
+   "ch": "forge",
+   "at": [
+    "forge"
+   ],
+   "icon": "⚒️",
+   "title": "Making a character",
+   "steps": [
+    "Choose Character, Scenario or Custom at the top.",
+    "Fill in only what you care about: name, kind, age, country, woman or man, and anything else. Leave the rest on Surprise me.",
+    "Tap Forge it."
+   ],
+   "text": [
+    "Kinds go well beyond humans: elves, dwarves, orcs, beastfolk, creatures and more, each with ages that suit their kind. A very old character gets a reason for it.",
+    "Scenario makes a whole situation to play in; Custom builds from a setting like cyberpunk, pirates, a haunted house or the Old West."
+   ]
+  },
+  {
+   "id": "f-sheet",
+   "ch": "forge",
+   "at": [
+    "forge"
+   ],
+   "icon": "📜",
+   "title": "Reading and changing a sheet",
+   "steps": [
+    "A sheet has their fable, who they are, daily life, voice, wants, flaw, what they carry, a secret, their people, a story arc and story hooks.",
+    "Shuffle a single part to change just that, or Shuffle all for a new take.",
+    "Tap someone under People to give them a sheet of their own, linked to this one."
+   ],
+   "tip": "Sheets follow their world: an apocalypse survivor has no money, a sailor's family waits at the harbour."
+  },
+  {
+   "id": "f-kin",
+   "ch": "forge",
+   "at": [
+    "forge"
+   ],
+   "icon": "💬",
+   "title": "Copy as a Kin",
+   "steps": [
+    "On a finished sheet, tap Copy as a Kin.",
+    "It copies a backstory, key memories, a directive and an example message, laid out to paste into a new Kin in Kindroid.",
+    "Copy sheet copies the whole sheet as plain text instead."
+   ]
+  },
+  {
+   "id": "f-world",
+   "ch": "forge",
+   "at": [
+    "forge",
+    "town"
+   ],
+   "icon": "🌍",
+   "title": "Forge characters in World",
+   "steps": [
+    "On a sheet, tap Place in World and choose a world and a town.",
+    "They live there from then on: in the live town they are a purple dot with their name, with a home, a job and evenings out.",
+    "Going the other way, Give it a spark on a town, a person or a treasure in World sends it to the Forge for a full sheet."
+   ]
+  },
+  {
+   "id": "w-build",
+   "ch": "world",
+   "at": [
+    "world"
+   ],
+   "icon": "🪐",
+   "title": "Building a world",
+   "steps": [
+    "Choose an Age: Fantasy, Medieval, Modern, Futuristic or Alien (or the dice).",
+    "Choose how many realms: None, Few, Some or Many.",
+    "Choose its state: Thriving, or Ruined (by a plague, zombies, a curse, an asteroid…).",
+    "Tap Build a world."
+   ],
+   "text": [
+    "Have a world code? Tap it to bring back a world exactly as it was shared."
+   ]
+  },
+  {
+   "id": "w-ages",
+   "ch": "world",
+   "at": [
+    "world"
+   ],
+   "icon": "⏳",
+   "title": "The Ages",
+   "text": [
+    "Fantasy: magic, monsters, many peoples, schools of magic and adventurers' guilds.",
+    "Medieval: the same times without magic. Guilds hunt wolves and outlaws, not dragons.",
+    "Modern: nations, cities, high streets, bars and the news.",
+    "Futuristic: stations, insignia, bounty halls and things the old world never had.",
+    "Alien: whole planets of alien peoples, plants and creatures."
+   ]
+  },
+  {
+   "id": "w-map",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🗺️",
+   "title": "The map",
+   "steps": [
+    "Use + and − to zoom, and drag to look around.",
+    "Tap a realm, a town or a landmark to open it.",
+    "Full screen gives the map the whole screen. Tap something to see its card over the map."
+   ],
+   "text": [
+    "The facts row above the list counts wars, alliances and the biggest realm. Tap one to see who it is between."
+   ]
+  },
+  {
+   "id": "w-realm",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "👑",
+   "title": "Realms",
+   "steps": [
+    "Tap a realm in the Realms list (or on the map).",
+    "Its card shows its ruler and their family, its towns, faith, treasure, armies and notable people.",
+    "Tap a town to open it. ‹ Back to Realms returns to the list."
+   ]
+  },
+  {
+   "id": "w-years",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "📅",
+   "title": "Passing the years",
+   "steps": [
+    "Tap Pass the years.",
+    "Wars, alliances, borders, rulers and towns change. Tap Pass more years to keep going.",
+    "The Herald shows the latest news; All history shows everything that has happened."
+   ],
+   "tip": "Towns change with the years too: their rumours, quest boards and people."
+  },
+  {
+   "id": "w-save",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "💾",
+   "title": "Saving and sharing a world",
+   "steps": [
+    "☆ Save this world keeps it in the Vault, with its notable people.",
+    "Share world gives a world code. Anyone with the code can build the same world.",
+    "New world starts again from the Workshop."
+   ]
+  },
+  {
+   "id": "t-card",
+   "ch": "town",
+   "at": [
+    "town",
+    "map"
+   ],
+   "icon": "🏘️",
+   "title": "A town's card",
+   "steps": [
+    "Tap a place to read about it: a tavern's musician, set list and menu, a library's treasures, a school's lessons, a guild's quest board.",
+    "Step inside (on the open place) shows its floor plan and who is there.",
+    "See the town shows its map. Watch the town live shows everyone's day.",
+    "The Rumour board says what people are talking about. Tap a place in a rumour to fly there."
+   ],
+   "tip": "☆ Keep this town saves it to the Vault."
+  },
+  {
+   "id": "t-inside",
+   "ch": "town",
+   "at": [
+    "building",
+    "town"
+   ],
+   "icon": "🚪",
+   "title": "Inside a building",
+   "steps": [
+    "The plan shows every room. Tap a number to find it in the list, or a list entry to find it on the plan.",
+    "Who's here lists the staff, visitors, the town's famous people and their families, and your own characters, each in their room.",
+    "Tap a person to see where they are on the plan."
+   ],
+   "text": [
+    "Dot colours: blue staff, grey visitors, gold famous people, orange family, purple your characters, green pupils, teal musicians."
+   ]
+  },
+  {
+   "id": "t-live",
+   "ch": "town",
+   "at": [
+    "live"
+   ],
+   "icon": "🕰️",
+   "title": "The live town",
+   "steps": [
+    "Everyone keeps their own day: home, work, errands, lunch, an evening out, home again.",
+    "The clock is your real time. Speed up runs a whole day in about twelve minutes.",
+    "Out and about lists who is going where."
+   ],
+   "text": [
+    "Dots: yellow townsfolk, white passers-by (blue at night, the night watch), gold the town's famous people, purple your Forge characters. A red number on a building says how many are inside."
+   ]
+  },
+  {
+   "id": "t-follow",
+   "ch": "town",
+   "at": [
+    "live"
+   ],
+   "icon": "👣",
+   "title": "Following someone",
+   "steps": [
+    "Tap a name under Follow someone, or tap a dot on the map.",
+    "The view follows them. The line under the names says where they are and where they go next.",
+    "Their list shows what they do and what is said when they meet someone.",
+    "When they go indoors, the view goes in with them and shows the room they are in. When they leave, it zooms back out."
+   ],
+   "tip": "Tap Nobody to stop following."
+  },
+  {
+   "id": "t-hobby",
+   "ch": "town",
+   "at": [
+    "live",
+    "town"
+   ],
+   "icon": "🎣",
+   "title": "Hobbies, guilds and quests",
+   "steps": [
+    "Most people have a hobby on two or three days a week: before work, at lunch or in the evening. On those days they really go: to the riverbank, the fields, the choir, or they stay in.",
+    "Fantasy and Medieval towns have an adventurers' guild (a bounty hall in the Futuristic Age) with a quest board.",
+    "On a quest day, adventurers sign in at the guild, set off through the gate into the wilds and come back to the tavern by evening."
+   ],
+   "tip": "Days differ, so look in again tomorrow."
+  },
+  {
+   "id": "v-keep",
+   "ch": "vault",
+   "at": [
+    "vault"
+   ],
+   "icon": "🏛️",
+   "title": "What the Vault keeps",
+   "steps": [
+    "Tap ☆ on anything you like: a sheet, a world, a town, a song, a band, a creature, a treasure.",
+    "It goes onto its own shelf in the Vault.",
+    "Tap something on a shelf to open it again."
+   ],
+   "tip": "Deleting is permanent, so it asks you to tap twice."
+  },
+  {
+   "id": "v-set",
+   "ch": "vault",
+   "at": [
+    "vault",
+    "start"
+   ],
+   "icon": "⚙️",
+   "title": "Settings",
+   "steps": [
+    "The cog, top right, opens Settings.",
+    "Appearance: dark or light, four dark and three light themes, your own colour, and glow.",
+    "Accessibility: less motion. Extras: battery saver, and whether the bar tucks itself away."
+   ],
+   "text": [
+    "Everything you save and choose is kept in the app's own files, so it is all there next time."
+   ]
+  }
+ ],
+ "tips": {
+  "start": {
+   "text": "Welcome! Turn the page to pick Names, the Fable Forge or World. Help, in the bar, explains whatever is on screen.",
+   "topic": "s-help"
+  },
+  "names": {
+   "text": "Pick a deck, then a category. Tap any name to copy it or forge its fable.",
+   "topic": "n-roll"
+  },
+  "forge": {
+   "text": "Leave anything on Surprise me and tap Forge it. Copy as a Kin turns a sheet into a ready-made Kin.",
+   "topic": "f-kin"
+  },
+  "world": {
+   "text": "Choose an Age and tap Build a world. A world code brings back one someone shared.",
+   "topic": "w-build"
+  },
+  "map": {
+   "text": "Tap a realm or a town to open it, and Pass the years to watch history happen.",
+   "topic": "w-years"
+  },
+  "town": {
+   "text": "Tap a place to read about it and step inside, or Watch the town live to see everyone's day.",
+   "topic": "t-card"
+  },
+  "live": {
+   "text": "Tap a name to follow them through their day, even indoors.",
+   "topic": "t-follow"
+  },
+  "building": {
+   "text": "Tap a number or a person to find them on the plan.",
+   "topic": "t-inside"
+  },
+  "vault": {
+   "text": "Everything you save with ☆ lands here, on its own shelf.",
+   "topic": "v-keep"
+  }
+ }
+}

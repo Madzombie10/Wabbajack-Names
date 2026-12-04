@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.125",
+  "date": "4 Dec 2026",
+  "title": "The Guide",
+  "changes": [
+   "A new Guide explains everything in Wabbajack, a step at a time: Names, the Fable Forge, the World Workshop, towns and their people, the Vault and Settings. Open it from the Index (Guide, at the bottom), search it, or pick a chapter.",
+   "Help, a new button in the bottom bar, shows just the help for what is on screen. Full-screen town views have a ? at the top that does the same.",
+   "The first time you reach something new, a short tip appears once. Show me opens its part of the Guide; No more tips turns them off (and the Guide has a switch to turn them back on)."
+  ]
+ },
+ {
   "version": "1.124",
   "date": "4 Dec 2026",
   "title": "Hobbies, and adventurers’ guilds",
