@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.141",
+  "date": "4 Dec 2026",
+  "title": "Fuller history, truer worlds",
+  "changes": [
+   "Fixed lines like 'the The Upside-Down Hamlet river' and 'The the Beizhou School' when a place's name starts with 'The'.",
+   "Fixed famous people in Medieval worlds showing a magic illness with 'undefined' after it. Medieval worlds no longer get magic illnesses, and a tavern band or a deed is never left half-written when the magic is taken out.",
+   "The facts strip above the realms no longer cuts off a long ruler's name or place with '…'. It wraps onto a second line.",
+   "Passing the years: about three times as many ways to tell each kind of news (wars, peace, alliances, new rulers, floods, famines, plagues, faiths), and a world avoids repeating a wording it used recently.",
+   "Futuristic worlds have their own history lines (drone strikes, orbital stations, arcology floods) on top of the Modern ones.",
+   "Alien worlds have far more founding history: how hives began, old wars, lost relics, battles and disasters.",
+   "Towns, capitals and villages have many more one-line descriptions in every Age. Villages now get village lines, not town lines, and Futuristic places have their own.",
+   "Rulers have many more ways of coming to power, ruling and worrying, and the way they came to power now suits their government: no elections for absolute monarchs, no crowns for republics.",
+   "Townsfolk talk more, and in their own Age: Alien and Futuristic towns have their own market, tavern, temple, school and work talk, and Modern markets and pubs sound modern.",
+   "More peace treaties, army notes, signs of grief and trauma in famous people, treasure rumours at ruins, and short quotes on Forge sheets opened from World."
+  ]
+ },
+ {
   "version": "1.140",
   "date": "4 Dec 2026",
   "title": "Computers, songs and smoother towns",

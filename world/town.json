@@ -2688,7 +2688,7 @@
   }
  },
  "talk": {
-  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), won and hurt (said to {b}, an adventurer back from a quest), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first. birthday (said to {b} on their birthday), fest (on a festival).",
+  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), won and hurt (said to {b}, an adventurer back from a quest), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first. birthday (said to {b} on their birthday), fest (on a festival). eras: per Age (modern, future, alien), lists that replace the shared ones of the same name.",
   "any": [
    [
     "{b}! Haven't seen you in an age.",
@@ -2729,6 +2729,46 @@
    [
     "Any work going, {b}?",
     "Ask me tomorrow. Today's a mess."
+   ],
+   [
+    "Morning, {b}.",
+    "Is it? Feels like it's been morning for days."
+   ],
+   [
+    "Where are you off to in such a rush?",
+    "If I stop to tell you, I'll be late."
+   ],
+   [
+    "{b}, you've got something on your sleeve.",
+    "I know. I'm hoping nobody else notices."
+   ],
+   [
+    "Are you going to the wedding?",
+    "I'm going for the food. The wedding's the price."
+   ],
+   [
+    "Heard your neighbour's moving away.",
+    "Heard it from them, or heard it from you?"
+   ],
+   [
+    "You'll catch your death dressed like that.",
+    "I'll catch it quicker standing here talking."
+   ],
+   [
+    "Busy?",
+    "Never too busy for you, {b}. What is it?"
+   ],
+   [
+    "I've been meaning to ask you something.",
+    "If it's about the money, ask me next week."
+   ],
+   [
+    "Did you sleep at all?",
+    "A little. The dog had other plans."
+   ],
+   [
+    "Fancy seeing you here.",
+    "I live here, {a}."
    ]
   ],
   "market": [
@@ -3208,7 +3248,507 @@
     "Dance with me, {b}!",
     "Only if nobody's watching."
    ]
-  ]
+  ],
+  "eras": {
+   "modern": {
+    "market": [
+     [
+      "How much for these?",
+      "Two for one today. Don't tell my boss."
+     ],
+     [
+      "Card or cash?",
+      "Whatever you've got, love."
+     ],
+     [
+      "They've changed the layout again.",
+      "Every time I learn it, they move the milk."
+     ],
+     [
+      "Is this queue moving?",
+      "Only if you count backwards."
+     ],
+     [
+      "Got any of the good bread left?",
+      "Last loaf. It's got your name on it, {b}."
+     ],
+     [
+      "Self-checkout's broken again.",
+      "Unexpected item in the bagging area. Story of my life."
+     ]
+    ],
+    "tavern": [
+     [
+      "Your round, {b}.",
+      "It's always my round when you're about."
+     ],
+     [
+      "Pint?",
+      "Make it a half. Work tomorrow."
+     ],
+     [
+      "Quiz night tonight. You in?",
+      "Only if we're on the same team this time."
+     ],
+     [
+      "Who's the new barman?",
+      "No idea, but he pours a decent pint."
+     ],
+     [
+      "Is the match on?",
+      "Second half. Don't ask about the first."
+     ],
+     [
+      "One more and then home.",
+      "You said that two drinks ago."
+     ],
+     [
+      "Anyone sitting here?",
+      "You are now."
+     ],
+     [
+      "Long week?",
+      "The longest. And it's only Tuesday."
+     ]
+    ]
+   },
+   "future": {
+    "any": [
+     [
+      "Morning, {b}. Your status says 'busy'.",
+      "My status always says busy. It's the only way to get peace."
+     ],
+     [
+      "Did you get my message?",
+      "All forty of them, {a}."
+     ],
+     [
+      "New implant?",
+      "Just an upgrade. The old one kept playing adverts."
+     ],
+     [
+      "Is the maglev running?",
+      "Running late. Which is to say, running."
+     ],
+     [
+      "You look tired, {b}.",
+      "My sleep tracker says I'm fine. My face disagrees."
+     ],
+     [
+      "The air filters are humming again.",
+      "They always hum. You just notice it when you're worried."
+     ],
+     [
+      "How's the family?",
+      "On three different stations, and all of them call at once."
+     ],
+     [
+      "Mind if I sit?",
+      "Sit. The chair will adjust. Eventually."
+     ]
+    ],
+    "market": [
+     [
+      "Is this real fruit?",
+      "Printed this morning. Tastes real enough."
+     ],
+     [
+      "Price went up again.",
+      "The algorithm thinks you look rich today, {b}."
+     ],
+     [
+      "Delivery drone's late.",
+      "It's circling. Probably lost its nerve."
+     ],
+     [
+      "Any off-world goods in?",
+      "A crate from the moon. Mostly dust and promises."
+     ],
+     [
+      "Can I scan it?",
+      "Scan anything you like. Paying's another matter."
+     ],
+     [
+      "Grown or printed?",
+      "Grown, and you'll pay for the difference."
+     ]
+    ],
+    "tavern": [
+     [
+      "Your round, {b}.",
+      "It's always my round when you're about."
+     ],
+     [
+      "What are you drinking?",
+      "Something blue. I didn't ask what's in it."
+     ],
+     [
+      "Real alcohol or the synthetic?",
+      "Real. I've had a synthetic sort of day."
+     ],
+     [
+      "The bar-bot's in a mood.",
+      "It's a machine, {a}. It doesn't have moods. It has settings."
+     ],
+     [
+      "Who's playing tonight?",
+      "Some band from the orbitals. Very loud, very low gravity."
+     ],
+     [
+      "One more and then home.",
+      "You said that two drinks ago."
+     ]
+    ],
+    "holy": [
+     [
+      "Come to be quiet, {b}?",
+      "Only place in the city without a screen."
+     ],
+     [
+      "Do you believe any of it?",
+      "I believe in the silence. That's enough."
+     ],
+     [
+      "They've put the old prayers online.",
+      "It's not the same without the candles."
+     ],
+     [
+      "Peace be with you.",
+      "And with you. Even the drones need it."
+     ]
+    ],
+    "library": [
+     [
+      "Still reading paper, {b}?",
+      "Paper doesn't need charging."
+     ],
+     [
+      "The archive's down again.",
+      "Then we'll have to look things up the old way. With our eyes."
+     ],
+     [
+      "Find what you were after?",
+      "Found it, and seven things the AI says I'll like."
+     ],
+     [
+      "Quiet in here.",
+      "It's the only room in the arcology without a feed."
+     ]
+    ],
+    "school": [
+     [
+      "Lessons going well?",
+      "They learn faster than I can teach. Then they forget it all."
+     ],
+     [
+      "Who hacked the whiteboard?",
+      "The same one as last week."
+     ],
+     [
+      "Did you mark the work?",
+      "The marking bot did. I checked it twice."
+     ],
+     [
+      "The new one's clever.",
+      "The new one's trouble. Clever trouble."
+     ]
+    ],
+    "work": [
+     [
+      "Back to it, then.",
+      "Back to it. The machines don't wait."
+     ],
+     [
+      "Who's on shift?",
+      "Us, and three hundred robots."
+     ],
+     [
+      "You're late, {b}.",
+      "The lift had an argument with itself."
+     ],
+     [
+      "Systems green?",
+      "Mostly green. One yellow. Don't touch the yellow."
+     ],
+     [
+      "Break soon?",
+      "Not till the quota's met."
+     ],
+     [
+      "Did the update go through?",
+      "It went through. Now nothing works."
+     ]
+    ],
+    "visit": [
+     [
+      "Come in, the door knows you.",
+      "Last time it didn't. I stood outside an hour."
+     ],
+     [
+      "You didn't have to bring anything.",
+      "I didn't. I had it delivered."
+     ],
+     [
+      "Sit, I'll get the cooker going.",
+      "Something real, if you've got it."
+     ],
+     [
+      "You heard what happened?",
+      "Why do you think I came round?"
+     ]
+    ],
+    "out": [
+     [
+      "Lovely morning for it, {b}.",
+      "The air's clean today. Makes a change."
+     ],
+     [
+      "Any luck?",
+      "Not yet. That's not the point, though."
+     ],
+     [
+      "Didn't know you came out past the dome, {b}.",
+      "Most days. You can hear yourself think out here."
+     ]
+    ],
+    "guild": [
+     [
+      "Anything worth taking on the board, {b}?",
+      "One contract. Bad pay, worse odds."
+     ],
+     [
+      "Pay's poor for the danger.",
+      "Pay's always poor for the danger."
+     ],
+     [
+      "Need another pair of hands on the outer road?",
+      "Only if your suit's rated for it."
+     ],
+     [
+      "Heard you came back with proof.",
+      "Footage, and all my fingers, this time."
+     ]
+    ]
+   },
+   "alien": {
+    "any": [
+     [
+      "Your colours are dull today, {b}.",
+      "The long dark is coming. One feels it in the shell."
+     ],
+     [
+      "You walk quickly, {b}.",
+      "The hive calls. It always calls."
+     ],
+     [
+      "Did you hear the singing last night?",
+      "All of it. I could not sleep for the joy."
+     ],
+     [
+      "Your young are well?",
+      "Hatched, hungry and loud. All is as it should be."
+     ],
+     [
+      "The wind smells of rain.",
+      "Good for the gardens. Bad for my joints."
+     ],
+     [
+      "Rest a moment with me.",
+      "A moment. Then the work."
+     ],
+     [
+      "You have been far, {b}.",
+      "To the edge of the marsh, and back."
+     ],
+     [
+      "Have you eaten?",
+      "Not since the last bloom. Share with me?"
+     ]
+    ],
+    "market": [
+     [
+      "Are these spores fresh?",
+      "Gathered at dawn. Smell them."
+     ],
+     [
+      "What will you trade for this shell?",
+      "Two baskets of glow-moss, and a song."
+     ],
+     [
+      "The crystal is cloudy this cycle.",
+      "Then it is cheap this cycle."
+     ],
+     [
+      "Busy today.",
+      "Busiest since the swarm came through. Mind your pouches."
+     ],
+     [
+      "Is that from the deep gardens?",
+      "Deeper. Do not ask how deep."
+     ],
+     [
+      "I am only looking.",
+      "You looked last cycle too, and left with a beetle."
+     ]
+    ],
+    "tavern": [
+     [
+      "Drink with me, {b}.",
+      "One bowl. Then the hive."
+     ],
+     [
+      "The nectar is strong tonight.",
+      "Too strong. The walls are humming at me."
+     ],
+     [
+      "Sing us something, {b}.",
+      "Only if you will join the chorus."
+     ],
+     [
+      "Who is the stranger by the pool?",
+      "Nobody knows their hive. That is the interesting part."
+     ],
+     [
+      "One more bowl and then rest.",
+      "You said that two bowls ago."
+     ],
+     [
+      "Is this place taken?",
+      "It is now."
+     ]
+    ],
+    "holy": [
+     [
+      "Come to listen, {b}?",
+      "Come to be still, mostly."
+     ],
+     [
+      "Did you hear the old voices?",
+      "Only the wind. Perhaps that is the same thing."
+     ],
+     [
+      "The shrine-tree is blooming.",
+      "A good sign. Or so the keepers say."
+     ],
+     [
+      "Peace in your shell.",
+      "And in yours."
+     ]
+    ],
+    "library": [
+     [
+      "Hush, the memory-stones are sleeping.",
+      "I said nothing!"
+     ],
+     [
+      "Find the song you were after?",
+      "I found three I was not after instead."
+     ],
+     [
+      "Who moved the old star-charts?",
+      "The keepers. They always move them."
+     ],
+     [
+      "Is that stone any good?",
+      "I do not know. I like how it glows."
+     ]
+    ],
+    "school": [
+     [
+      "Are the young learning?",
+      "They learn to sing before they learn to listen."
+     ],
+     [
+      "Who let the hatchlings out?",
+      "The same one as always."
+     ],
+     [
+      "The new one is clever.",
+      "The new one is trouble. Clever trouble."
+     ],
+     [
+      "Long cycle?",
+      "They have heard there is a festival soon. Nobody listens."
+     ]
+    ],
+    "work": [
+     [
+      "Back to the digging, then.",
+      "Back to it. The tunnels will not dig themselves."
+     ],
+     [
+      "Who leads today?",
+      "Whoever hums loudest."
+     ],
+     [
+      "You are late, {b}.",
+      "The tunnel shifted. I went the long way."
+     ],
+     [
+      "Help me with this?",
+      "Only if you help with mine."
+     ],
+     [
+      "Rest soon?",
+      "Not soon enough."
+     ],
+     [
+      "The gardens need tending.",
+      "The gardens always need tending."
+     ]
+    ],
+    "visit": [
+     [
+      "Come in, mind the low tunnel.",
+      "Every time. Every time I forget the tunnel."
+     ],
+     [
+      "You did not have to bring anything.",
+      "I did not. I ate it on the way."
+     ],
+     [
+      "Sit, I will warm the pool.",
+      "Warm, if you have it."
+     ],
+     [
+      "You heard what happened?",
+      "Why do you think I came?"
+     ]
+    ],
+    "out": [
+     [
+      "The sky is clear tonight, {b}.",
+      "The far lights are bright tonight."
+     ],
+     [
+      "Any luck?",
+      "Not yet. That is not the point."
+     ],
+     [
+      "I did not know you came out here, {b}.",
+      "Most cycles. The hive is loud."
+     ]
+    ],
+    "guild": [
+     [
+      "Anything on the calling-stone, {b}?",
+      "One hunt. Little reward, great danger."
+     ],
+     [
+      "The reward is poor for the danger.",
+      "It always is."
+     ],
+     [
+      "Need another hunter in the marsh?",
+      "Only if you can keep up."
+     ],
+     [
+      "They say you came back with proof.",
+      "And all my limbs, this time."
+     ]
+    ]
+   }
+  }
  },
  "staff": {
   "note": "Who works in and visits each kind of building, as [role, room number on its plan (from 0), 'v' if a visitor]. A role 'a|b' is a|b for men|women. All grown-ups; pupils and orphans are counted, not named.",

@@ -645,13 +645,25 @@
   "ruler": {
     "rise": [
       "Came to power young, after a sudden death nobody was allowed to investigate.",
-      "Won an election {they} had been expected to lose.",
-      "Was chosen by the council as a compromise, and surprised everyone.",
-      "Took power in a single night, with a hundred loyal guards.",
+      "Republic,Federation,Oligarchy,Collective|Won an election {they} had been expected to lose.",
+      "Republic,Oligarchy,Collective,Federation,Theocracy|Was chosen by the council as a compromise, and surprised everyone.",
+      "Dictatorship,Monarchy,Oligarchy,Magical,Strange|Took power in a single night, with a hundred loyal guards.",
       "Inherited the seat from a parent {they} barely knew.",
       "Was the third in line, until a hunting accident and a bad winter.",
-      "Was crowned after winning a war nobody wanted.",
-      "Rose from the ranks of the army, and never quite left them."
+      "Monarchy,Dictatorship,Magical,Strange|Was crowned after winning a war nobody wanted.",
+      "Rose from the ranks of the army, and never quite left them.",
+      "Theocracy|Was named by the high priests after a vision during the funeral rites.",
+      "Monarchy,Magical,Strange|Married into the ruling family, and outlived everyone in it.",
+      "Republic,Oligarchy,Federation|Was elected by the guilds after the last ruler emptied the treasury.",
+      "Dictatorship,Monarchy,Strange|Led a rising against a cruel ruler, and kept power afterwards.",
+      "Magical|Passed the trials of the tower, which no other candidate survived.",
+      "Was the old ruler's chosen successor, and spent ten years proving it.",
+      "Collective,Federation,Republic|Was picked by lot from among the citizens, as the old law demands.",
+      "Theocracy,Strange|Was found as a child bearing the holy marks, and raised for the role.",
+      "Returned from exile with a small army of loyal followers.",
+      "Oligarchy,Republic|Bought enough votes on the council, though nobody can prove it.",
+      "Monarchy|Came to the throne as a child, and ruled through a regent until coming of age.",
+      "Was raised to power by the people after saving the capital from a great fire."
     ],
     "style": [
       "Rules by charm, and by remembering every favour.",
@@ -661,7 +673,17 @@
       "Is generous in public and ruthless in private.",
       "Trusts nobody but an old nurse and a younger sibling.",
       "Makes every decision at night, alone, by candlelight.",
-      "Is loved in the countryside and laughed at in the capital."
+      "Is loved in the countryside and laughed at in the capital.",
+      "Holds court in the great hall every morning, and hears any petition.",
+      "Rules by the letter of the old laws, however harsh.",
+      "Spends more on feasts than on soldiers, and is loved for it.",
+      "Keeps spies in every tavern of the realm.",
+      "Settles disputes in person, and is famous for strange but fair judgements.",
+      "Is building a great temple, and taxing everyone to pay for it.",
+      "Rules through a trusted chancellor, and is rarely seen.",
+      "Is a soldier at heart, and runs the court like a camp.",
+      "Is pious to a fault, and never makes a decision without prayer.",
+      "Loves music and poetry, and leaves the dull work of ruling to others."
     ],
     "fear": [
       "Lies awake worrying about the succession.",
@@ -671,7 +693,17 @@
       "Suspects one of the council of plotting, and is right.",
       "Dreads the old prophecy about the realm, and pretends not to.",
       "Is afraid of being forgotten.",
-      "Has a secret heir nobody knows about, and fears for them."
+      "Has a secret heir nobody knows about, and fears for them.",
+      "Fears poison, and never eats without a food-taster.",
+      "Worries that the harvest will fail again.",
+      "Is afraid of the great lords, who are richer than the treasury.",
+      "Fears the temple more than any army.",
+      "Lies awake over an old debt to foreign bankers.",
+      "Fears that {they} will die without an heir.",
+      "Dreads the return of an exiled rival.",
+      "Worries that the army is loyal to its general, not to the realm.",
+      "Is afraid of the dark, and keeps a lamp burning all night.",
+      "Fears that the people will rise up, as they did once before."
     ],
     "before": [
       [
@@ -706,6 +738,52 @@
       ],
       [
         "a common soldier, then a captain, then a general"
+      ],
+      [
+        "a temple acolyte",
+        "keeper of the holy relics"
+      ],
+      [
+        "a royal consort from a distant realm"
+      ],
+      [
+        "master of the goldsmiths' guild",
+        "a wealthy wool merchant"
+      ],
+      [
+        "a rebel leader",
+        "an outlaw from the hills"
+      ],
+      [
+        "an apprentice of the old archmage",
+        "a hedge wizard from the marshes"
+      ],
+      [
+        "the old ruler's steward",
+        "a trusted adviser"
+      ],
+      [
+        "a cooper",
+        "a farmer from the hills",
+        "a ferryman"
+      ],
+      [
+        "a foundling raised by the temple"
+      ],
+      [
+        "an exile at a foreign court",
+        "a banished noble"
+      ],
+      [
+        "the richest merchant in the capital",
+        "a banker to three realms"
+      ],
+      [
+        "a child ruler under a regent"
+      ],
+      [
+        "a captain of the city watch",
+        "a master builder"
       ]
     ]
   },
@@ -715,14 +793,46 @@
       "Grown fat on trade, taxes and gossip.",
       "A walled city that has never been taken, though many have tried.",
       "Half palace, half market, all noise.",
-      "Built on the ruins of an older capital, which still has opinions."
+      "Built on the ruins of an older capital, which still has opinions.",
+      "Its cathedral bells can be heard a day's ride away.",
+      "A city of narrow lanes, tall houses and very old grudges.",
+      "The court moves in every spring and leaves every autumn, and the city holds its breath in between.",
+      "The river through its heart is crowded with barges from every corner of {short}.",
+      "Its walls have been rebuilt so often that no two towers match.",
+      "Every road in {short} leads here, and so does every complaint.",
+      "A city of guildhalls, where the guilds have more say than anyone admits.",
+      "Some say the old kings still walk the palace at night; the guards say nothing."
     ],
     "town": [
       "A market town on the road to {capital}.",
       "A quiet place that sends its best to {capital}, and its worst too.",
       "Famous in the realm for one thing, which locals will tell you about at length.",
       "A crossroads town where news arrives a day early.",
-      "A small town with a long memory and a short temper."
+      "A small town with a long memory and a short temper.",
+      "A wool town, rich on sheep and proud of it.",
+      "A river town where the ferrymen know everyone's business.",
+      "A walled town that still shuts its gates at dusk.",
+      "A mining town, black with coal dust and loud on payday.",
+      "A town of tanners and dyers; you can smell it before you see it.",
+      "A fishing town where every family has lost someone to the sea.",
+      "A pilgrim town that lives off the shrine on the hill.",
+      "A garrison town, full of soldiers and the people who sell things to soldiers.",
+      "A fair town that is quiet all year, then wild for one week in summer.",
+      "A bridge town that charges a toll to cross, and always has."
+    ],
+    "village": [
+      "A handful of farms around a green and a well.",
+      "A village of beekeepers, sweet-smelling and full of stings.",
+      "A hamlet so small that everyone is someone's cousin.",
+      "A village at the edge of the forest, where the woodcutters live.",
+      "A fishing village of upturned boats and drying nets.",
+      "A sleepy village with one inn, one church and one opinion.",
+      "A village that grows the best apples in {short}, and brews them too.",
+      "A village of shepherds, high on the hills and far from anywhere.",
+      "A village around a mill, where the miller is the richest person for miles.",
+      "A village that the tax collectors forget to visit, and likes it that way.",
+      "A crossroads village with a smithy that shoes every horse on the road.",
+      "A village built around the ruins of an old fort."
     ]
   },
   "landmarks": [
@@ -1110,13 +1220,21 @@
     },
     "ruler": {
       "rise": [
-        "Won a landslide election after a scandal finished the last government.",
+        "Republic,Federation,Monarchy,Collective|Won a landslide election after a scandal finished the last government.",
         "Took over after a long illness kept the last leader out of sight.",
-        "Rose through the party, one careful step at a time.",
-        "Seized power in a quiet coup that the news called a reshuffle.",
+        "Republic,Federation,Oligarchy,Collective,Monarchy|Rose through the party, one careful step at a time.",
+        "Dictatorship,Oligarchy|Seized power in a quiet coup that the news called a reshuffle.",
         "Was a famous athlete before going into politics.",
         "Inherited the office from a parent, as the constitution, oddly, allows.",
-        "Came to power promising change, and has delivered some of it."
+        "Came to power promising change, and has delivered some of it.",
+        "Republic,Federation|Won a run-off by a few thousand votes, and the result is still disputed.",
+        "Was a businessman who promised to run the country like a company.",
+        "Monarchy|Inherited the crown on the sudden death of a parent.",
+        "Dictatorship|Rose through the security services, and never really left them.",
+        "Republic,Federation,Collective|Was a judge who led the fight against corruption.",
+        "Collective,Federation,Oligarchy|Was chosen by the national assembly after weeks of deadlock.",
+        "Republic,Federation,Collective|Came out of the protest movement, and was swept into office on a wave of anger.",
+        "Republic,Federation|Was a television presenter whom everyone already knew."
       ],
       "style": [
         "Governs by press conference, and is very good at them.",
@@ -1125,7 +1243,15 @@
         "Signs everything personally, and reads very little of it.",
         "Travels constantly and is rarely at home.",
         "Is careful, dull and very hard to remove.",
-        "Loves a big project: bridges, towers, stadiums."
+        "Loves a big project: bridges, towers, stadiums.",
+        "Holds weekly televised question sessions, and enjoys them.",
+        "Governs by decree whenever parliament gets in the way.",
+        "Spends most weeks at summits abroad.",
+        "Rules through a powerful chief of staff.",
+        "Is famous for long speeches and short meetings.",
+        "Posts online at three in the morning.",
+        "Reads every report twice, and remembers all of it.",
+        "Prefers quiet deals to public announcements."
       ],
       "fear": [
         "Worries about the next election.",
@@ -1134,7 +1260,15 @@
         "Is afraid of the generals.",
         "Dreads a scandal from long ago.",
         "Worries the economy is about to crash.",
-        "Fears being remembered for one bad decision."
+        "Fears being remembered for one bad decision.",
+        "Fears the opinion polls more than any rival.",
+        "Worries about a cyber attack on the next election.",
+        "Is afraid of a general strike.",
+        "Dreads the next financial crisis.",
+        "Fears a former ally writing a memoir.",
+        "Worries that a neighbour is planning an invasion.",
+        "Fears that a health scare will become public.",
+        "Is afraid the coalition will collapse."
       ],
       "before": [
         [
@@ -1163,6 +1297,35 @@
           "a campaigner",
           "a newspaper editor",
           "a schoolteacher"
+        ],
+        [
+          "a regional governor",
+          "a senator"
+        ],
+        [
+          "a property developer",
+          "the head of a telecoms company"
+        ],
+        [
+          "the heir to the crown"
+        ],
+        [
+          "head of the intelligence service"
+        ],
+        [
+          "a high court judge",
+          "a public prosecutor"
+        ],
+        [
+          "speaker of the assembly",
+          "a trade union leader"
+        ],
+        [
+          "a protest leader",
+          "an environmental campaigner"
+        ],
+        [
+          "a television presenter"
         ]
       ]
     },
@@ -1171,13 +1334,37 @@
         "A city of glass towers and crowded trams.",
         "The seat of government, and of the traffic jams.",
         "Busy, loud and never quite finished.",
-        "Old palaces downtown, office towers everywhere else."
+        "Old palaces downtown, office towers everywhere else.",
+        "A capital of ministries, museums and endless roadworks.",
+        "Its old town is full of tourists; its suburbs are full of everyone else.",
+        "The stock exchange and the parliament face each other across the same square.",
+        "A sprawling city where the rush hour lasts most of the day.",
+        "Embassies line its avenues, and the cafés are full of people pretending not to listen.",
+        "A modern skyline rising behind a medieval cathedral."
       ],
       "town": [
         "A commuter town on the line to {capital}.",
         "A quiet place with one high street and a big supermarket.",
         "A factory town that is trying something new.",
-        "A seaside town that fills up every summer."
+        "A seaside town that fills up every summer.",
+        "A university town, busy in term and empty in summer.",
+        "A market town with a Thursday market and too many charity shops.",
+        "A former mining town with a museum where the pit used to be.",
+        "A port town of container cranes and lorry parks.",
+        "A spa town that has seen better days and still has lovely parks.",
+        "A new town of roundabouts and identical houses.",
+        "A tech town where the old warehouses are now offices.",
+        "A border town with two languages on every sign."
+      ],
+      "village": [
+        "A village with one pub, one shop and a church older than the country.",
+        "A commuter village that empties every morning on the early train.",
+        "A farming village where the tractors hold up the traffic.",
+        "A pretty village full of holiday homes, quiet out of season.",
+        "A fishing village with a lifeboat station and a chip shop.",
+        "A village whose post office closed long ago; the bus comes twice a day.",
+        "A hill village with a ski lift and a single hotel.",
+        "A village famous for its annual festival, and nothing else."
       ]
     },
     "landmarks": [
@@ -1608,7 +1795,10 @@
         "Wildfires burned a third of {realm}'s forests."
       ],
       "warBegan": [
-        "{war} began: {agg} against {def}."
+        "{war} began: {agg} against {def}.",
+        "{war} broke out: {agg} invaded {def}.",
+        "{agg} sent troops into {def}, and {war} began.",
+        "{war} began when {agg} attacked {def}."
       ],
       "battle": [
         "the shelling of {town}, which went on for months",
@@ -1659,78 +1849,146 @@
       "peace": [
         "{winner} won {war}. A treaty handed {took} to {winner}.",
         "{war} ended after {years} with a ceasefire; {loser} withdrew from {took}.",
-        "Peace talks ended {war}: {loser} gave up {took}."
+        "Peace talks ended {war}: {loser} gave up {took}.",
+        "{war} ended with a peace deal signed in a neutral capital. {loser} handed {took} to {winner}.",
+        "After {years}, {loser} accepted defeat in {war}; {took} is now governed by {winner}.",
+        "International mediators ended {war}. {winner} kept {took}.",
+        "A peace agreement ended {war}; {loser} formally ceded {took}."
       ],
       "draw": [
         "{war} ended in a ceasefire after {years}, with the front line where it started.",
-        "Both sides signed an armistice, and {war} froze where it stood."
+        "Both sides signed an armistice, and {war} froze where it stood.",
+        "{war} ended in a negotiated stalemate after {years}; both sides claimed victory on television.",
+        "An internationally brokered ceasefire froze {war} along the existing front line.",
+        "{war} ended with neither army able to advance; a demilitarised zone now runs between them.",
+        "After {years} of fighting, {war} ended in a truce that nobody expects to last."
       ],
       "war": [
         "{a} went to war with {b}, {why}.",
-        "Fighting broke out between {a} and {b}, {why}."
+        "Fighting broke out between {a} and {b}, {why}.",
+        "{a} launched an invasion of {b}, {why}.",
+        "Tensions boiled over as {a} sent troops into {b}, {why}.",
+        "{a} declared war on {b}, {why}."
       ],
       "ally": [
         "{a} and {b} signed a defence treaty.",
-        "{a} and {b} became allies after a summit in {a}."
+        "{a} and {b} became allies after a summit in {a}.",
+        "{a} and {b} signed a mutual defence pact.",
+        "{a} and {b} agreed to share intelligence and hold joint military exercises.",
+        "Leaders of {a} and {b} shook hands on a new security partnership.",
+        "{a} and {b} became allies after years of trade talks.",
+        "A treaty signed in {b} made {a} and {b} formal allies."
       ],
       "allianceNew": [
-        "{a} and {b} founded a new bloc: {alliance}."
+        "{a} and {b} founded a new bloc: {alliance}.",
+        "{a} and {b} launched {alliance}, a new defence and trade partnership.",
+        "At a summit in {b}, {a} and {b} signed the founding charter of {alliance}.",
+        "{alliance} was founded by {a} and {b}, with an open invitation to others."
       ],
       "allianceJoin": [
-        "{a} joined {alliance}."
+        "{a} joined {alliance}.",
+        "{a} signed the treaty to join {alliance}.",
+        "After a parliamentary vote, {a} became a member of {alliance}.",
+        "{a} was admitted to {alliance} at its annual summit.",
+        "{a} joined {alliance} after years of negotiations."
       ],
       "break": [
         "{a} and {b} cut diplomatic ties over a spying scandal.",
-        "Talks between {a} and {b} collapsed, and the old treaty lapsed."
+        "Talks between {a} and {b} collapsed, and the old treaty lapsed.",
+        "{a} expelled {b}'s ambassador after a hacking scandal.",
+        "A trade dispute between {a} and {b} escalated, and their alliance ended.",
+        "{a} withdrew from its defence pact with {b} after a change of government.",
+        "Leaked documents caused a rift between {a} and {b}, and the treaty was scrapped.",
+        "{a} recalled its diplomats from {b} after a border incident."
       ],
       "heir": [
         "{realm} held an election: {new} replaced {old} as {title}.",
         "{title} {old} of {realm} resigned, and {new} took office.",
-        "After a close vote, {new} became {title} of {realm}."
+        "After a close vote, {new} became {title} of {realm}.",
+        "{title} {old} of {realm} lost a vote of no confidence; {new} was sworn in.",
+        "{realm} went to the polls, and {new} defeated {title} {old} in a landslide.",
+        "{title} {old} of {realm} stepped down after a scandal, and {new} took over.",
+        "{title} {old} of {realm} retired after a long career; {new} succeeded them.",
+        "Following a snap election, {new} became {title} of {realm}."
       ],
       "invention": [
         "A company in {realm} launched {invention}, {use}.",
-        "{realm} unveiled {invention}, {use}."
+        "{realm} unveiled {invention}, {use}.",
+        "A start-up in {realm} released {invention}, {use}.",
+        "Scientists in {realm} announced {invention}, {use}.",
+        "Engineers in {realm} unveiled {invention}, {use}.",
+        "{invention} went on sale in {realm}, {use}."
       ],
       "flood": [
         "Floods along {river} forced thousands from their homes in {realm}.",
-        "{river} broke its levees, flooding towns across {realm}."
+        "{river} broke its levees, flooding towns across {realm}.",
+        "Torrential rain caused {river} to flood, and {realm} declared a state of emergency.",
+        "Thousands were evacuated as {river} reached record levels in {realm}.",
+        "{river} burst its banks after a week of storms, cutting roads and railways across {realm}.",
+        "Flash floods along {river} swept away cars and homes in {realm}."
       ],
       "plague": [
         "A new virus spread through {realm}, closing schools for a month.",
-        "An outbreak of flu filled the hospitals of {realm}."
+        "An outbreak of flu filled the hospitals of {realm}.",
+        "A measles outbreak spread through the schools of {realm}.",
+        "A bad flu season overwhelmed the hospitals of {realm}.",
+        "A stomach bug spread through the cruise ships and care homes of {realm}.",
+        "A new strain of flu kept thousands home from work across {realm}."
       ],
       "famine": [
         "Drought hit {realm}, and food prices doubled.",
-        "A failed harvest left {realm} relying on imports all year."
+        "A failed harvest left {realm} relying on imports all year.",
+        "A heatwave and drought ruined the crops of {realm}, and food banks ran out.",
+        "Crop disease hit the farms of {realm}, and prices at the supermarket soared.",
+        "A dry year left the reservoirs of {realm} low, and farmers lost their harvests.",
+        "{realm} imposed water rationing after the driest summer on record."
       ],
       "faith": [
         "{faith} gained a large following in {realm}.",
-        "{faith} opened new centres across {realm}."
+        "{faith} opened new centres across {realm}.",
+        "{faith} built its first megachurch in {realm}.",
+        "{faith} spread through the universities of {realm}.",
+        "A popular preacher brought {faith} to millions in {realm} through online sermons.",
+        "{faith} was officially recognised in {realm}, and its numbers grew fast."
       ],
       "took": [
         "the town of {town}",
         "the border region",
-        "a disputed strip of land"
+        "a disputed strip of land",
+        "the disputed province",
+        "the border towns",
+        "a strip of coastline",
+        "the town of {town} and its outskirts"
       ],
       "outbreak": [
         "A new virus, {disease}, was found in {realm}. Within weeks there were field hospitals on the edge of {capital}.",
         "Doctors in {capital} identified {disease}, and {realm} closed its schools and borders.",
-        "{disease} broke out in {realm}; the government set up quarantine centres and a research lab overnight."
+        "{disease} broke out in {realm}; the government set up quarantine centres and a research lab overnight.",
+        "Health officials in {realm} confirmed a new virus, {disease}, first seen in {capital}.",
+        "A cluster of cases of {disease} in {capital} put {realm} on high alert.",
+        "{disease} was traced to a market in {capital}; {realm} brought in masks and lockdowns."
       ],
       "spread": [
         "{disease} spread from {from} to {realm}, despite the border checks.",
         "Cases of {disease} were confirmed in {realm}, carried in by travellers from {from}.",
-        "{realm} reported its first cases of {disease}, traced to a flight from {from}."
+        "{realm} reported its first cases of {disease}, traced to a flight from {from}.",
+        "{realm} confirmed cases of {disease} brought in from {from}.",
+        "{disease} reached {realm} from {from}, despite airport screenings.",
+        "Health officials in {realm} traced their first cases of {disease} to {from}."
       ],
       "pandemic": [
         "With {disease} in {n} nations, it has been declared a pandemic.",
-        "{disease} is now a pandemic: {n} nations are fighting it at once."
+        "{disease} is now a pandemic: {n} nations are fighting it at once.",
+        "{disease} has spread to {n} nations; borders are closed and flights grounded.",
+        "The world is fighting {disease} in {n} nations, and the search for a vaccine is on."
       ],
       "outbreakEnd": [
         "{disease} is over: a vaccine made in {realm} brought it to an end.",
         "The last field hospital fighting {disease} in {realm} closed its doors.",
-        "{realm} declared {disease} beaten, and the quarantine centres were emptied."
+        "{realm} declared {disease} beaten, and the quarantine centres were emptied.",
+        "{realm} lifted its last restrictions as {disease} cases fell to zero.",
+        "A national vaccination campaign in {realm} brought {disease} to an end.",
+        "{disease} is officially over in {realm}; the field hospitals have been taken down."
       ]
     },
     "dwellers": {
@@ -2428,7 +2686,10 @@
       "An earthquake split the old road through {realm} in two."
     ],
     "warBegan": [
-      "{war} began: {agg} against {def}."
+      "{war} began: {agg} against {def}.",
+      "{war} broke out: {agg} marched on {def}.",
+      "{agg} raised its banners against {def}, and {war} began.",
+      "{war} began when {agg} crossed the border into {def}."
     ],
     "battle": [
       "the Battle of {town}, fought in a single bloody afternoon",
@@ -2566,63 +2827,122 @@
       "{winner} won {war}. {loser} gave up {took}.",
       "{war} ended after {years}: {loser} sued for peace and handed over {took}.",
       "The banners came down at last. {war} was over, and {took} now flies {winner}’s colours.",
-      "{loser} could fight no longer. {war} ended, and {winner} took {took}."
+      "{loser} could fight no longer. {war} ended, and {winner} took {took}.",
+      "{loser} sent its heralds under a white banner, and {war} ended. {winner} keeps {took}.",
+      "After {years} of burning fields, {war} was settled at a river ford: {took} went to {winner}.",
+      "{winner} rode home in triumph from {war}, with {took} added to its maps.",
+      "The bishops brokered a peace: {war} is over, and {loser} paid for it with {took}.",
+      "{war} ended with a royal marriage and a hard treaty. {loser} lost {took} to {winner}."
     ],
     "draw": [
       "{war} ended in an uneasy truce after {years}; neither side gave up an inch.",
-      "Both sides were exhausted, and {war} simply stopped. Nobody won."
+      "Both sides were exhausted, and {war} simply stopped. Nobody won.",
+      "{war} sputtered out after {years}. The border stands where it always stood, and both sides claim they won.",
+      "Winter, hunger and empty treasuries ended {war}; not a single field changed hands.",
+      "{war} ended when both sides ran out of soldiers willing to die for it.",
+      "A truce was sworn over {war}, more from weariness than goodwill."
     ],
     "war": [
       "{a} went to war with {b}, {why}.",
       "War broke out between {a} and {b}, {why}.",
-      "{a} marched on {b}, {why}."
+      "{a} marched on {b}, {why}.",
+      "{a} declared war on {b}, {why}.",
+      "The beacons were lit along the border as {a} attacked {b}, {why}.",
+      "{a} called its lords to arms and invaded {b}, {why}.",
+      "Raids turned to open war when {a} crossed into {b}, {why}."
     ],
     "ally": [
       "{a} and {b} swore an alliance.",
       "{a} and {b} signed a pact of friendship, sealed at a great feast.",
-      "Old enemies no longer, {a} and {b} became allies."
+      "Old enemies no longer, {a} and {b} became allies.",
+      "{a} and {b} sealed an alliance with an exchange of hostages and gifts.",
+      "A royal marriage bound {a} and {b} together as allies.",
+      "{a} and {b} swore on the old stones to stand by one another.",
+      "Envoys rode between {a} and {b} all summer, and came home with an alliance.",
+      "{a} and {b} agreed to fight side by side against any who threatened them."
     ],
     "allianceNew": [
-      "{a} and {b} swore an alliance and named it {alliance}."
+      "{a} and {b} swore an alliance and named it {alliance}.",
+      "{a} and {b} sealed a league with oaths and banners, and called it {alliance}.",
+      "Lords of {a} and {b} met at a border keep and founded {alliance}.",
+      "{alliance} was born when {a} and {b} swore to share their swords."
     ],
     "allianceJoin": [
-      "{a} joined {alliance}."
+      "{a} joined {alliance}.",
+      "{a} swore the oath of {alliance}.",
+      "Envoys of {a} knelt before the banners of {alliance}, and were welcomed in.",
+      "{a} added its swords to {alliance}.",
+      "After long talks, {a} was taken into {alliance}."
     ],
     "break": [
       "The friendship between {a} and {b} broke over an insult at court.",
       "{a} and {b} fell out over a border toll, and their alliance ended.",
-      "{a} left its alliance with {b}, and envoys stopped calling."
+      "{a} left its alliance with {b}, and envoys stopped calling.",
+      "{a} and {b} quarrelled over a marriage that never happened, and the alliance died with it.",
+      "An envoy from {a} was insulted in {b}'s hall, and the old friendship ended.",
+      "{a} accused {b} of sheltering outlaws, and broke their alliance.",
+      "A dispute over grazing rights soured {a} and {b}, and their treaty was torn up.",
+      "{b} refused to send soldiers when {a} asked, and that was the end of their friendship."
     ],
     "heir": [
       "{title} {old} of {realm} died, and {new} took the throne.",
       "{realm} mourned {title} {old}; {new} rules now.",
-      "{title} {old} of {realm} stepped aside in old age, and {new} was crowned."
+      "{title} {old} of {realm} stepped aside in old age, and {new} was crowned.",
+      "{title} {old} of {realm} died in the hunting field, and {new} took their place within the month.",
+      "The bells of {realm} tolled for {title} {old}; {new} leads now.",
+      "{title} {old} of {realm} died of a winter fever, and {new} took up the rule.",
+      "After a long illness, {title} {old} of {realm} passed away. {new} rules in their stead.",
+      "{title} {old} of {realm} gave up power to take holy orders, and {new} took over."
     ],
     "invention": [
       "{realm} built {invention}, {use}.",
-      "Inventors in {realm} unveiled {invention}, {use}."
+      "Inventors in {realm} unveiled {invention}, {use}.",
+      "The craftsmen of {realm} perfected {invention}, {use}.",
+      "{invention} was first made in {realm}, {use}.",
+      "A guild in {realm} began making {invention}, {use}.",
+      "Word spread from {realm} of {invention}, {use}."
     ],
     "flood": [
       "{river} burst its banks and flooded the farms of {realm}.",
-      "A spring flood on {river} swept away three bridges in {realm}."
+      "A spring flood on {river} swept away three bridges in {realm}.",
+      "Heavy rains sent {river} over its banks, drowning the fields of {realm}.",
+      "{river} flooded in the night, and whole villages in {realm} woke to water at their doors.",
+      "The thaw came all at once, and {river} spread across the lowlands of {realm}.",
+      "A great flood on {river} washed away the mills of {realm}, and bread was dear for a year."
     ],
     "plague": [
       "A fever swept through {realm}; the markets stood empty for a season.",
-      "Plague came to {realm} on a merchant ship, and the bells rang for weeks."
+      "Plague came to {realm} on a merchant ship, and the bells rang for weeks.",
+      "A sweating sickness swept through {realm}, and many did not live to see the spring.",
+      "Fever spread through the towns of {realm}; the healers' doors were never shut.",
+      "The coughing sickness came to {realm} with the autumn fogs, and stayed all winter.",
+      "Sickness broke out in the camps and towns of {realm}, and the roads were closed."
     ],
     "famine": [
       "The harvest failed in {realm}, and bread was dear all winter.",
-      "A long drought dried the fields of {realm}."
+      "A long drought dried the fields of {realm}.",
+      "Rain fell all summer in {realm}, and the grain rotted in the fields.",
+      "Locusts stripped the fields of {realm}, and the poor ate bark by spring.",
+      "A hard frost killed the harvest of {realm}, and people went hungry.",
+      "The granaries of {realm} ran empty before the new year, and there were bread riots."
     ],
     "faith": [
       "{faith} spread to {realm}, and its temples filled.",
-      "Preachers of {faith} won over {realm}."
+      "Preachers of {faith} won over {realm}.",
+      "The followers of {faith} built their first great temple in {realm}.",
+      "{faith} took root in {realm}, and pilgrims began to come.",
+      "Missionaries of {faith} preached in the markets of {realm}, and many listened.",
+      "The lords of {realm} turned to {faith}, and their people followed."
     ],
     "took": [
       "the town of {town}",
       "the village of {town}",
       "a strip of borderland",
-      "a wide stretch of the borderlands"
+      "a wide stretch of the borderlands",
+      "the river crossings",
+      "the hill forts along the border",
+      "the town of {town} and its fields",
+      "the old border marches"
     ],
     "ravage": {
       "dragon": [
@@ -2668,21 +2988,32 @@
     "outbreak": [
       "A sickness nobody had seen before, {disease}, broke out in {realm}. The sick were shut in their houses and the healers ran out of herbs.",
       "{disease} came to {realm} on a merchant ship, and the bells rang for weeks.",
-      "{disease} appeared in {capital}. The gates of {realm} were closed, and the markets stood empty."
+      "{disease} appeared in {capital}. The gates of {realm} were closed, and the markets stood empty.",
+      "{disease} came out of the marshes near {capital}, and {realm} shut its gates.",
+      "The first cases of {disease} were seen in the slums of {capital}. Within a month, all of {realm} feared it.",
+      "Sick sailors brought {disease} to {realm}; the harbour was closed, but too late."
     ],
     "spread": [
       "{disease} crossed the border from {from} into {realm}.",
       "Travellers carried {disease} out of {from}; now {realm} has it too.",
-      "Despite closed gates, {disease} reached {realm} from {from}."
+      "Despite closed gates, {disease} reached {realm} from {from}.",
+      "Refugees fleeing {from} brought {disease} with them into {realm}.",
+      "{disease} slipped past the guards of {realm}, carried by pilgrims from {from}.",
+      "Traders from {from} brought silks, spices and {disease} to {realm}."
     ],
     "pandemic": [
       "{disease} is in {n} realms now. People everywhere call it the Great Dying, and nobody travels who does not have to.",
-      "With {disease} raging in {n} realms at once, the whole world holds its breath."
+      "With {disease} raging in {n} realms at once, the whole world holds its breath.",
+      "{disease} is in {n} realms. Fields lie unharvested, and every road has its graves.",
+      "{n} realms suffer {disease} together. Priests say it is the end of days."
     ],
     "outbreakEnd": [
       "{disease} burned itself out at last. {realm} counts its dead and rings the bells again.",
       "The last case of {disease} recovered in {realm}, and the gates were opened.",
-      "{disease} faded away as strangely as it came; healers in {realm} still argue about why."
+      "{disease} faded away as strangely as it came; healers in {realm} still argue about why.",
+      "The healers of {realm} found that fire and clean water stopped {disease}, and the sickness ended.",
+      "{realm} gave thanks in every temple: {disease} is gone.",
+      "{disease} passed from {realm} with the cold of winter, and did not come back."
     ]
   },
   "knownSites": [
@@ -3434,12 +3765,35 @@
       "capital": [
         "The heart of {realm}, where every decision is made.",
         "Its towers grow a little taller every cycle.",
-        "It never sleeps, and never stops humming."
+        "It never sleeps, and never stops humming.",
+        "A city grown, not built, from living stone.",
+        "The great hive of {short}, where the queen sings to the city.",
+        "Its spires glow at night, and the light can be seen for miles.",
+        "A city of tunnels as deep as its towers are high.",
+        "The heart of {short}, wrapped around a lake of warm, still water.",
+        "Every mind in {short} can hear the hum of this city."
       ],
       "town": [
         "A small settlement on the road to {capital}.",
         "A farming colony among the spore-fields.",
-        "A mining outpost where the crystal is cut."
+        "A mining outpost where the crystal is cut.",
+        "A nesting town where the young are raised.",
+        "A garden town that grows food for {capital}.",
+        "A tunnel town, dug deep into the cliffs.",
+        "A town on the edge of the glowing marshes.",
+        "A trading town where swarms from every hive meet.",
+        "A watchtower town on the border, always listening.",
+        "A town of singing crystal, where nobody sleeps well."
+      ],
+      "village": [
+        "A cluster of pods around a warm spring.",
+        "A small hive in the roots of a giant tree.",
+        "A village of herders who tend the grazing beasts.",
+        "A burrow-village, almost hidden in the ground.",
+        "A fishing village of reed-pods on a still lake.",
+        "A village that grows the light-plants for its neighbours.",
+        "A lonely outpost where the old ones go to rest.",
+        "A village of spore-gatherers on the windy plains."
       ]
     },
     "ruler": {
@@ -3449,7 +3803,13 @@
         "Was grown for the role, cell by cell.",
         "Won the great singing, and the right to lead.",
         "Took power when the old mind went quiet.",
-        "Was the only one who could hear the stars."
+        "Was the only one who could hear the stars.",
+        "Survived the long trial of the deep tunnels, where all the others fell.",
+        "Was the first to wake after the long sleep.",
+        "Carried the hive's memory when the old mind died.",
+        "Was chosen by the great tree, which bloomed at a single touch.",
+        "Led the swarm to victory in the last war.",
+        "Was joined together from many smaller minds into one."
       ],
       "before": [
         [
@@ -3471,6 +3831,26 @@
         ],
         [
           "a listener at the Sky-Ear"
+        ],
+        [
+          "a tunnel-digger",
+          "a guardian of the deep chambers"
+        ],
+        [
+          "a sleeper in the cold chambers"
+        ],
+        [
+          "keeper of the hive-memory"
+        ],
+        [
+          "a tender of the great tree"
+        ],
+        [
+          "a swarm-leader",
+          "a warrior of the outer hive"
+        ],
+        [
+          "many minds, before the joining"
         ]
       ],
       "style": [
@@ -3478,13 +3858,25 @@
         "Decides everything in one long, slow thought.",
         "Is everywhere at once, or seems to be.",
         "Listens to every voice, then chooses alone.",
-        "Governs by numbers, and the numbers are always right."
+        "Governs by numbers, and the numbers are always right.",
+        "Rules through scent, and no one can disobey a scent.",
+        "Never leaves the heart of the hive; the hive comes to it.",
+        "Changes course with every season, and the hive follows.",
+        "Shares every thought with the whole hive, wanted or not.",
+        "Rules by dreams, which the hive obeys when it wakes.",
+        "Is patient beyond measure; one decision can take a generation."
       ],
       "fear": [
         "Fears the silence between the stars.",
         "Dreads the day the hive stops listening.",
         "Worries that the moons are drifting closer.",
-        "Fears the old ones will come back for what they left."
+        "Fears the old ones will come back for what they left.",
+        "Fears the rot in the deep gardens.",
+        "Dreads the swarms beyond the border.",
+        "Fears that a younger mind is growing stronger.",
+        "Worries that the warm springs are cooling.",
+        "Is afraid of the strange lights in the sky.",
+        "Fears forgetting the songs of the first ones."
       ]
     },
     "chronicle": {
@@ -3492,49 +3884,96 @@
         "{realm} grew from a single seed, carried on the wind.",
         "{realm} was founded where the first egg hatched.",
         "{realm} began when a lone singer found an empty sea.",
-        "{realm} was built around a fallen star."
+        "{realm} was built around a fallen star.",
+        "{realm} began as a single burrow, dug by a queen who would not stop digging.",
+        "Two swarms met on an empty plain and, for once, did not fight; {realm} grew where they settled.",
+        "{realm} was founded on the bones of a creature so large its ribs became the first walls.",
+        "{realm} grew around a spring of warm, glowing water that never runs dry.",
+        "{realm} was founded by a brood that fled a dying hive across the sea.",
+        "The first minds of {realm} woke together in a cave of singing crystal."
       ],
       "faith": [
         "{faith} began when a mind heard a voice from the stars.",
-        "{faith} spread from hive to hive in a single cycle."
+        "{faith} spread from hive to hive in a single cycle.",
+        "{faith} began with a hatchling who would not stop humming the same song.",
+        "{faith} teaches that every mind will one day join the great hive in the sky.",
+        "{faith} grew from the dreams the old ones had in their long sleep.",
+        "{faith} began when the sky went dark at noon and a whole hive fell silent at once.",
+        "{faith} was carried across the world in the spores of a single flower."
       ],
       "alliance": [
         "{alliance} was sealed by sharing a single thought.",
-        "{alliance} was sung into being over a hundred cycles."
+        "{alliance} was sung into being over a hundred cycles.",
+        "{alliance} was sealed when two queens laid their eggs in one chamber.",
+        "{alliance} began as a truce over a shared water-hole, and grew into a bond.",
+        "{alliance} was woven when two hives grew their roots together under the border.",
+        "{alliance} was formed to face a great swarm from the deep places, and never broke apart."
       ],
       "pastWar": [
         "{realm} and {other} fought the Long Swarming; {realm} won, and still sings of it.",
-        "{other} invaded {realm} across the {feature}, and was driven back."
+        "{other} invaded {realm} across the {feature}, and was driven back.",
+        "{realm} and {other} fought over the warm springs for a hundred cycles; neither hive remembers who struck first.",
+        "{other} poisoned the gardens of {realm}, and {realm} answered with fire. The ground between them is still bare.",
+        "{realm} and {other} fought the War of Silence, in which no song was sung for a generation.",
+        "{realm} drove the swarms of {other} back across the {feature}, and grew a wall of thorns behind them."
       ],
       "relic": [
         "{relic} fell from the sky over {realm}.",
         "{relic} was grown in the deepest garden of {realm}.",
-        "{relic} was found humming in the ruins of the first ones, in {realm}."
+        "{relic} was found humming in the ruins of the first ones, in {realm}.",
+        "{relic} was dug out of a cave of singing crystal in {realm}.",
+        "{relic} was left in {realm} by the first ones, before they went away.",
+        "{relic} grew in the heart of {realm}'s oldest tree, over a thousand cycles."
       ],
       "stolen": [
         "{relic} was taken from {realm} by raiders from {other}.",
-        "{relic} was carried off to {other}, which says it was theirs first."
+        "{relic} was carried off to {other}, which says it was theirs first.",
+        "A swarm from {other} slipped into {realm}'s deepest chamber and carried off {relic}.",
+        "{relic} was taken from {realm} during the War of Silence, and {other} has kept it ever since.",
+        "{relic} vanished from {realm}; it is said to hum now in the hives of {other}."
       ],
       "disaster": [
         "A blight swept through {realm}'s spore-gardens; the hives went hungry.",
         "The {feature} cracked open, and the sky was dark for a cycle.",
-        "A storm from the stars burned {realm}'s crops to glass."
+        "A storm from the stars burned {realm}'s crops to glass.",
+        "A swarm of hungry mites ate {realm}'s gardens to the roots.",
+        "The ground shook, and the deep burrows of {realm} fell in on the sleeping brood.",
+        "A fever of the mind spread through {realm}, and whole hives forgot their songs.",
+        "The {feature} boiled for a cycle, and nothing lives on its shore.",
+        "Ash hid the sun for a whole cycle, and {realm}'s light-plants died."
       ],
       "warBegan": [
-        "{war} began: {agg} against {def}."
+        "{war} began: {agg} against {def}.",
+        "{war} broke out: {agg} sent its swarms against {def}.",
+        "{agg} turned on {def}, and {war} began.",
+        "{war} began when the swarms of {agg} crossed into {def}."
       ],
       "battle": [
         "the Battle of {town}, fought in a single long night",
         "a siege of {town} that lasted a whole cycle",
-        "the burning of the spore-fields outside {town}"
+        "the burning of the spore-fields outside {town}",
+        "the Battle of {town}, fought in total silence",
+        "a swarm-war in the burrows under {town}",
+        "the Battle of the Thorn Wall outside {town}",
+        "the drowning of the tunnels beneath {town}",
+        "the battle in the glowing marsh near {town}",
+        "the long hunt through the crystal caves of {town}"
       ],
       "ending": [
         "It will end when one hive runs out of warriors.",
         "A shared thought could end it, if both minds would listen.",
-        "It will end when the moons say so."
+        "It will end when the moons say so.",
+        "It will end when one queen stops laying eggs.",
+        "The old minds say it will end when the warm springs run dry.",
+        "It will end when one hive forgets why it hates the other.",
+        "Only a joined song could end it, and neither hive will sing first.",
+        "It will end when the next long dark comes, as it always does."
       ],
       "invention": [
-        "{realm} grew {invention}, {use}."
+        "{realm} grew {invention}, {use}.",
+        "{realm} first coaxed {invention} out of the ground, {use}.",
+        "{invention} was grown in {realm}, {use}.",
+        "The breeders of {realm} shaped {invention}, {use}."
       ]
     },
     "wars": {
@@ -3577,65 +4016,135 @@
     "years": {
       "peace": [
         "{winner} won {war}. {loser} gave up {took}.",
-        "{war} ended after {years}: {loser} fell silent and handed over {took}."
+        "{war} ended after {years}: {loser} fell silent and handed over {took}.",
+        "{loser} withdrew its swarms from {war} and gave up {took} to {winner}.",
+        "{war} ended after {years}; {winner} grew its gardens over {took}.",
+        "The singing of {winner} drowned out {loser}, and {war} ended. {took} belongs to {winner} now.",
+        "{loser} offered {took} to {winner}, and {war} fell silent."
       ],
       "draw": [
-        "{war} ended in an uneasy quiet after {years}; neither hive gave up anything."
+        "{war} ended in an uneasy quiet after {years}; neither hive gave up anything.",
+        "{war} stopped when both hives ran out of warriors to hatch.",
+        "After {years}, {war} ended; the border was left as a scar of dead ground.",
+        "{war} faded as the swarms forgot why they fought.",
+        "Neither hive could win {war}, and both pulled back to tend their broods."
       ],
       "war": [
         "{a} went to war with {b}, {why}.",
-        "The swarms of {a} crossed into {b}, {why}."
+        "The swarms of {a} crossed into {b}, {why}.",
+        "{a} sent its swarms against {b}, {why}.",
+        "The hives of {a} rose against {b}, {why}.",
+        "{a} began a long war with {b}, {why}.",
+        "Spore-clouds rose over the border as {a} attacked {b}, {why}."
       ],
       "ally": [
         "{a} and {b} shared a thought, and became allies.",
-        "{a} and {b} sang together, and swore an alliance."
+        "{a} and {b} sang together, and swore an alliance.",
+        "{a} and {b} wove their roots together, and became allies.",
+        "{a} and {b} exchanged eggs as a sign of friendship.",
+        "The minds of {a} and {b} touched, and found no quarrel.",
+        "{a} and {b} sang a long song together, and the song bound them as allies.",
+        "{a} and {b} joined their swarms, and became allies."
       ],
       "allianceNew": [
-        "{a} and {b} joined minds and named it {alliance}."
+        "{a} and {b} joined minds and named it {alliance}.",
+        "{a} and {b} wove one great song together and called it {alliance}.",
+        "The minds of {a} and {b} grew into one bond: {alliance}.",
+        "{a} and {b} grew a shared garden on their border, and named their bond {alliance}."
       ],
       "allianceJoin": [
-        "{a} joined {alliance}."
+        "{a} joined {alliance}.",
+        "{a} joined its song to {alliance}.",
+        "The minds of {a} were welcomed into {alliance}.",
+        "{a} wove its roots into {alliance}.",
+        "After many cycles of listening, {a} joined {alliance}."
       ],
       "break": [
-        "The bond between {a} and {b} broke over a song neither would finish."
+        "The bond between {a} and {b} broke over a song neither would finish.",
+        "{a} and {b} fell out over a nesting ground, and their bond withered.",
+        "{b} stopped answering the songs of {a}, and their alliance faded.",
+        "A swarm from {a} fed in {b}'s gardens, and the friendship ended.",
+        "The minds of {a} and {b} drifted apart, and the bond broke.",
+        "{a} accused {b} of stealing its spores, and their alliance ended."
       ],
       "heir": [
         "{title} {old} of {realm} went quiet, and {new} rose in their place.",
-        "{old} returned to the soil, and {new} became {title} of {realm}."
+        "{old} returned to the soil, and {new} became {title} of {realm}.",
+        "{title} {old} of {realm} split into many, and the strongest, {new}, took their place.",
+        "{title} {old} of {realm} sank into the long sleep, and {new} woke in their place.",
+        "The hive of {realm} chose {new} as {title}, after {old} shed their final skin.",
+        "{title} {old} of {realm} grew too old to sing, and {new} took up the song.",
+        "{old} was absorbed back into the hive, and {new} became {title} of {realm}."
       ],
       "invention": [
-        "{realm} grew {invention}, {use}."
+        "{realm} grew {invention}, {use}.",
+        "The breeders of {realm} shaped {invention}, {use}.",
+        "In the deep gardens of {realm}, {invention} was coaxed into being, {use}.",
+        "{realm} hatched {invention}, {use}.",
+        "The thinkers of {realm} dreamed up {invention}, {use}."
       ],
       "flood": [
-        "{river} rose and drowned the spore-fields of {realm}."
+        "{river} rose and drowned the spore-fields of {realm}.",
+        "{river} swelled with the long rains and swept away the egg-chambers of {realm}.",
+        "A tide of warm water from {river} flooded the burrows of {realm}.",
+        "{river} burst its channels, and the low hives of {realm} were lost.",
+        "{river} rose for many cycles, and drowned the fungus-farms of {realm}."
       ],
       "famine": [
         "The gardens of {realm} withered, and the hives went hungry for a cycle.",
-        "A blight turned {realm}'s crops to dust."
+        "A blight turned {realm}'s crops to dust.",
+        "The spore-fields of {realm} failed, and the hives ate their stores.",
+        "A dry cycle withered the gardens of {realm}.",
+        "Pests swarmed the fungus-farms of {realm}, and there was little to eat.",
+        "The light-plants of {realm} would not bloom, and the hives starved."
       ],
       "faith": [
-        "{faith} spread to {realm}, and its towers began to sing."
+        "{faith} spread to {realm}, and its towers began to sing.",
+        "{faith} took root in {realm}, and its people began to hum its songs.",
+        "{faith} spread through the hives of {realm} like a slow song.",
+        "The singers of {faith} were welcomed in {realm}, and many listened.",
+        "The minds of {realm} turned to {faith}."
       ],
       "took": [
         "the settlement of {town}",
         "a field of singing crystal",
         "a strip of the border",
-        "the breeding grounds of the border"
+        "the breeding grounds of the border",
+        "the nesting grounds near {town}",
+        "a stretch of glowing marsh",
+        "the spore-fields along the border",
+        "the hive of {town}"
       ],
       "outbreak": [
         "A parasite, {disease}, spread through the hives of {realm}. Whole colonies sealed themselves off.",
-        "{disease} appeared in {capital}, and the gardens of {realm} were burned to stop it."
+        "{disease} appeared in {capital}, and the gardens of {realm} were burned to stop it.",
+        "{disease} rose out of the deep tunnels under {capital}, and {realm} sealed its chambers.",
+        "The brood of {capital} fell sick with {disease}, and all of {realm} went silent.",
+        "{disease} was found in the gardens of {realm}; the sick were sealed away."
       ],
       "spread": [
         "{disease} crossed from {from} into {realm}.",
-        "Swarms carried {disease} from {from} to {realm}."
+        "Swarms carried {disease} from {from} to {realm}.",
+        "{disease} slipped into {realm} on the wind from {from}.",
+        "Spore-clouds from {from} carried {disease} into {realm}.",
+        "{disease} crossed the border from {from}, hidden in a migrating swarm."
       ],
       "pandemic": [
-        "{disease} is in {n} realms now; every hive on the planet has sealed its doors."
+        "{disease} is in {n} realms now; every hive on the planet has sealed its doors.",
+        "{disease} has reached {n} realms. The planet hums with sickness.",
+        "With {disease} in {n} realms, the hives have stopped singing to each other."
       ],
       "outbreakEnd": [
         "{disease} burned itself out, and the hives of {realm} opened again.",
-        "{realm} found the cure for {disease} in its deepest garden."
+        "{realm} found the cure for {disease} in its deepest garden.",
+        "The hives of {realm} grew a fungus that ate {disease}, and the sickness ended.",
+        "{disease} left {realm}, and the hives sang again.",
+        "{realm} sealed its last sick chambers, and {disease} was gone."
+      ],
+      "plague": [
+        "A rot spread through the hives of {realm}, and many fell silent.",
+        "A sickness of the shell spread through {realm}; the sick were walled up in their chambers.",
+        "A wasting sickness spread through the brood of {realm}, and few hatchlings survived the season."
       ]
     },
     "dwellers": {
@@ -4163,7 +4672,10 @@
     ],
     "chronicle": [
       "The Ascension: the first arcology rose over {capital}, and within a lifetime the old world had become the new one.",
-      "The Ascension: {realm} launched the first station into orbit, and the rest of the world followed it into the sky."
+      "The Ascension: {realm} launched the first station into orbit, and the rest of the world followed it into the sky.",
+      "The Ascension: {realm} built the first fusion plant, and the age of cheap power began.",
+      "The Ascension: the first city on the moon was founded by {realm}, and the world turned its eyes upward.",
+      "The Ascension: thinking machines, first built in {realm}, began running the world's cities."
     ],
     "arcology": [
       "A whole city in a single tower: a million people who rarely need to go outside.",
@@ -4195,7 +4707,133 @@
       "A living station, grown in orbit from a single seed.",
       "A crystal lattice in orbit that sings when the sun touches it.",
       "A swarm of drones that hold together as one great station."
-    ]
+    ],
+    "years": {
+      "peace": [
+        "{war} ended when {loser}'s defence grid collapsed; {took} passed to {winner}.",
+        "A peace accord, signed by hologram, ended {war}. {winner} took {took}.",
+        "{loser} surrendered its drone fleets, and {war} ended. {took} is {winner}'s now.",
+        "After {years}, {war} ended at the negotiating table; {loser} ceded {took}."
+      ],
+      "draw": [
+        "{war} ended in a stalemate after {years}; both sides' orbital weapons were too costly to use.",
+        "An AI-mediated armistice froze {war} where the front lines stood.",
+        "{war} ended when neither side could break the other's shields."
+      ],
+      "war": [
+        "{a} launched drone strikes on {b}, {why}.",
+        "{a} went to war with {b}, {why}.",
+        "Orbital weapons came online as {a} attacked {b}, {why}."
+      ],
+      "ally": [
+        "{a} and {b} linked their defence grids.",
+        "{a} and {b} signed a pact to share their orbital stations.",
+        "{a} and {b} became allies after a summit on a space station.",
+        "{a} and {b} agreed to a joint space programme, and became allies."
+      ],
+      "allianceNew": [
+        "{a} and {b} launched {alliance}, a shared defence and space-travel pact.",
+        "{alliance} was founded by {a} and {b}, with a shared orbital fleet."
+      ],
+      "allianceJoin": [
+        "{a} connected its systems to {alliance}.",
+        "{a} was voted into {alliance}.",
+        "{a} joined {alliance} and handed over its satellite codes."
+      ],
+      "break": [
+        "{a} cut its data links to {b} after a cyber attack.",
+        "A dispute over mining rights in orbit ended the alliance between {a} and {b}.",
+        "{a} accused {b} of spying through its satellites, and broke off ties."
+      ],
+      "heir": [
+        "{title} {old} of {realm} lost the net-vote, and {new} took office.",
+        "{realm} elected {new} as {title}, replacing {old}.",
+        "{title} {old} of {realm} retired to an orbital colony, and {new} took over.",
+        "{title} {old} of {realm} was recalled by a citizens' vote; {new} was sworn in."
+      ],
+      "invention": [
+        "Labs in {realm} released {invention}, {use}.",
+        "An AI in {realm} designed {invention}, {use}.",
+        "{realm} began printing {invention}, {use}.",
+        "A {realm} arcology unveiled {invention}, {use}."
+      ],
+      "flood": [
+        "Rising seas and a superstorm sent {river} through the flood barriers of {realm}.",
+        "{river} overwhelmed {realm}'s climate walls, and whole districts were evacuated by drone.",
+        "Storm-surge water poured up {river}, flooding the lower arcology levels of {realm}."
+      ],
+      "plague": [
+        "A gene-edited bacterium escaped a lab in {realm}; the med-bots worked for months.",
+        "A nanite malfunction made thousands sick across {realm}.",
+        "A drug-resistant fever spread through the crowded arcologies of {realm}."
+      ],
+      "famine": [
+        "Blight hit the vertical farms of {realm}, and food had to be rationed.",
+        "A power failure killed the hydroponic crops of {realm}.",
+        "Crop-printers broke down across {realm}, and food ran short for months."
+      ],
+      "faith": [
+        "{faith} spread through the networks of {realm}.",
+        "{faith} found millions of followers in {realm}'s virtual worlds.",
+        "{faith} opened temples in every arcology in {realm}."
+      ],
+      "took": [
+        "the orbital lift at {town}",
+        "the border arcologies",
+        "the mining zone near {town}",
+        "the town of {town}"
+      ],
+      "outbreak": [
+        "A synthetic virus, {disease}, broke out in {capital}; {realm} sealed its arcologies.",
+        "{disease} was detected in the air filters of {capital}, and {realm} went into lockdown.",
+        "Med-scanners in {capital} picked up {disease}, and {realm} shut its spaceports."
+      ],
+      "spread": [
+        "{disease} reached {realm} on a shuttle from {from}.",
+        "Despite bio-scanners, {disease} crossed from {from} into {realm}."
+      ],
+      "pandemic": [
+        "{disease} is in {n} nations; every spaceport on the planet is closed.",
+        "{n} nations are fighting {disease}, and the orbital stations have cut themselves off."
+      ],
+      "outbreakEnd": [
+        "Nanomedicine developed in {realm} wiped out {disease}.",
+        "{realm} declared {disease} gone, and reopened its spaceports.",
+        "An AI-designed vaccine ended {disease} in {realm}."
+      ]
+    },
+    "places": {
+      "capital": [
+        "An arcology city where a million people never need to go outside.",
+        "Its towers are linked by skybridges, and the streets below are for drones.",
+        "The planetary government meets here, in a dome of smart glass.",
+        "A city run by a central AI that nobody quite trusts.",
+        "A spaceport capital: shuttles lift off every few minutes, day and night.",
+        "The old city lies under the new one, flooded and abandoned.",
+        "A green city of vertical gardens and clean air, for those who can afford it.",
+        "A capital of data centres, where the real power hums underground."
+      ],
+      "town": [
+        "A maglev town on the line to {capital}.",
+        "A company town where everyone works for the same corporation.",
+        "A town of automated factories and very few workers.",
+        "A desalination town on the coast, built around its water plant.",
+        "A research town with more scientists than shops.",
+        "A solar town surrounded by fields of panels.",
+        "A town where the old houses have been fitted with smart walls and drone ports.",
+        "A mining town that sends its ore straight up to orbit."
+      ],
+      "village": [
+        "A farming village of greenhouses and robot harvesters.",
+        "An off-grid village where people went to get away from the cities.",
+        "A village with one drone depot and one old café that refuses to change.",
+        "A village of retired spacers who like to watch the launches.",
+        "A village that lives by the old ways, and has no network at all.",
+        "A rewilded village, half swallowed by forest, by choice.",
+        "A village around a weather station on the hills.",
+        "A fishing village that now farms kelp."
+      ]
+    }
   },
   "more": {
     "note": "Read only by worlds made after the December 2026 names (world generation 2); older worlds never use these, so they are rebuilt exactly as they were.",
@@ -4422,11 +5060,20 @@
     ],
     "treaty": [
       "{treaty} ended the war between {realm} and {other}.",
-      "{realm} and {other} made peace at last, in {treaty}."
+      "{realm} and {other} made peace at last, in {treaty}.",
+      "{realm} and {other} ended their long war with {treaty}.",
+      "The fighting between {realm} and {other} stopped with {treaty}, signed at a river crossing.",
+      "{treaty} drew a new border between {realm} and {other}, and the war was over.",
+      "Exhausted, {realm} and {other} agreed to {treaty}."
     ],
     "treatyTurn": [
       "{treaty} was signed, and the war between {winner} and {loser} was over.",
-      "The peace was written down as {treaty}, and sealed by {winner} and {loser}."
+      "The peace was written down as {treaty}, and sealed by {winner} and {loser}.",
+      "Envoys of {winner} and {loser} met at a border chapel and signed {treaty}; the war was over.",
+      "{loser} put its seal to {treaty}, and the war with {winner} came to an end.",
+      "{treaty} ended the fighting between {winner} and {loser}, though few on either side were glad of it.",
+      "Under {treaty}, {loser} swore never again to raise arms against {winner}.",
+      "The war between {winner} and {loser} ended with {treaty}, read aloud in every market square."
     ],
     "rocket": [
       "{who} stands on the launch pad, fuelled and waiting.",
@@ -6186,10 +6833,34 @@
       "Asia": "dynasty"
     },
     "lines": {
-      "war": "Called up for the war: more under arms than in peacetime.",
-      "peace": "In peacetime, most go home to their farms and trades.",
-      "modern": "Active personnel, with reserves on top.",
-      "ruin": "What is left of the old army, holding the walls."
+      "war": [
+        "Called up for the war: more under arms than in peacetime.",
+        "Every able body has been called to the banners while the war lasts.",
+        "The barracks are full, and the farms are short of hands.",
+        "Swollen by the war: levies, volunteers and paid swords.",
+        "Mustered for the war, and drilled every day until it ends."
+      ],
+      "peace": [
+        "In peacetime, most go home to their farms and trades.",
+        "A small standing guard; the rest are called up only in need.",
+        "Kept sharp with drills each spring, and sent home each autumn.",
+        "Most of them have never seen a battle, and hope they never will.",
+        "Paid in peacetime to guard the roads and the borders.",
+        "A proud force, mostly on parade."
+      ],
+      "modern": [
+        "Active personnel, with reserves on top.",
+        "Professional troops, with a large reserve that trains at weekends.",
+        "Mostly volunteers, well equipped and well paid.",
+        "Conscripts serve a year, then join the reserves.",
+        "Small but modern, and spread across the borders."
+      ],
+      "ruin": [
+        "What is left of the old army, holding the walls.",
+        "Survivors with old weapons, guarding what is left.",
+        "Scavengers and volunteers who would rather not fight.",
+        "All that is left of the old army, holding the last safe streets."
+      ]
     }
   }
 }

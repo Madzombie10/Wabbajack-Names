@@ -203,6 +203,7 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 .w-qfact b{font:400 1.45rem/1.15 "Baskervville",Georgia,serif;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .w-qfact span{font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .w-qfact-wide{grid-column:span 3;align-items:flex-start;text-align:left;cursor:pointer}
+.w-qfact-wide :is(b,span){white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-overflow:clip}
 .w-qfact-wide b{font-size:1.02rem;order:2}.w-qfact-wide:hover{border-color:var(--accent)}
 .w-qfact-wide:nth-child(4):last-child{grid-column:span 6}
 .w-qfact-war b{color:#e2604c}.w-qfact-ally b{color:#4fae86}.w-qfact-sick b{color:#b9a43a}
