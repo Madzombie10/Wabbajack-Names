@@ -346,3 +346,5 @@ html[data-theme="light"] .w-hview{border-color:color-mix(in srgb,var(--text,#173
 .w-army-bar{position:absolute;left:2px;bottom:3px;height:3px;width:var(--w);border-radius:3px;background:color-mix(in srgb,var(--accent) 60%,transparent)}
 html[data-theme="light"] #world .w-army{border-color:color-mix(in srgb,var(--text) 22%,transparent)}
 .w-army-head strong{white-space:nowrap}.w-army-n{text-align:right}.w-army-u{min-width:0}
+/* A treasure named on a place's card: an accent link in the card's own type, never a plain grey button */
+.w-profile .tl-thing{display:inline;min-height:0;padding:0;border:0;background:none;color:var(--accent,var(--l-accent,#234d42));font:inherit;font-weight:700;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}

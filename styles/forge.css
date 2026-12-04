@@ -147,3 +147,11 @@ html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
 html[data-motion="reduce"] .bpf-hammer,html[data-motion="reduce"] .bp-forging circle{animation:none}
 html[data-motion="reduce"] .bpf-hammer{transform:rotate(-12deg)}
 @media (prefers-reduced-motion:reduce){.bpf-hammer,.bp-forging circle{animation:none}.bpf-hammer{transform:rotate(-12deg)}}
+
+/* Smooth changes: the overlay rises in, the anvil and then the finished sheet fade in (not with less motion) */
+@keyframes bpOverlayIn{from{opacity:0;transform:translateY(12px)}}
+@keyframes bpFadeIn{from{opacity:0;transform:translateY(6px)}}
+@media (prefers-reduced-motion:no-preference){
+ html:not([data-motion="reduce"]) .bp-forging{animation:bpFadeIn .35s ease-out both}
+ html:not([data-motion="reduce"]) #bpResult:not([hidden]){animation:bpFadeIn .4s ease-out}
+}

@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.134",
+  "date": "4 Dec 2026",
+  "title": "Smoother Forge, better treasures",
+  "changes": [
+   "Sending something to the Fable Forge is smooth now: the Forge waits until it is ready to show, rises in, shows the anvil with its hammer and sparks (they never appeared before, only faint words), then fades the finished sheet in. Going back fades the Forge away.",
+   "The bottom bar stays in view while a Forge sheet is open over World or a name list, so Back is always there.",
+   "A treasure's sheet now makes sense: the Forge writes its own fable (the same every time), In this world keeps to what matters for a treasure instead of the realm's wars and trade, and Where it is is no longer repeated.",
+   "A treasure named on a place's card is now an accent-coloured link in the card's own style instead of a plain grey button."
+  ]
+ },
+ {
   "version": "1.133",
   "date": "4 Dec 2026",
   "title": "Steadier World, people you can meet",
