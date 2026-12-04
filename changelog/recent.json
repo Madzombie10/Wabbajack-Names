@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.123",
+  "date": "4 Dec 2026",
+  "title": "Follow people indoors, more maps, smoother following",
+  "changes": [
+   "When you follow someone in a live town and they go into a building, the view now zooms into that building's floor plan and shows them in the room they are in, ringed, with everyone else who is there. When they leave, the plan shrinks back into the building and you see them walk out.",
+   "At home they are in the kitchen or the main room by day and the bedroom at night; at work they are at their post; visitors go where visitors go.",
+   "New detailed maps for the market, the keep or town hall, the gatehouse or depot, and people's homes. Every plan now has windows, and more furniture and details.",
+   "Following someone is much smoother: the town is drawn at a lighter size, only redrawn when the view moves, and left alone while you are looking inside a building.",
+   "Fixed: the line saying where the followed person is and what they do next stayed empty, and the town stopped moving, once they went indoors."
+  ]
+ },
+ {
   "version": "1.122",
   "date": "4 Dec 2026",
   "title": "People inside buildings, workshops and apprentices",
