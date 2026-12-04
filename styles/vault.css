@@ -227,3 +227,45 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-klist .vt-song{display:inline;min-height:0;padding:3px 0;border:0;background:none;color:#e0d7c4;font:inherit;text-align:left;cursor:pointer;text-decoration:underline dotted rgba(201,162,74,.7);text-underline-offset:4px}
 .vt-klist .vt-song[aria-expanded=true]{color:#c9a24a}
 .vt-songopen{margin:6px 0 10px}
+
+/* The vault follows the chosen theme: its brass, text, panels and cave colours come from the theme's own colours. */
+#vault{--vt-text:var(--text,#f1e6dc);--vt-sub:var(--sub,#c9b8ae);--vt-brass:var(--accent,#d9a85b);--vt-accent:var(--accent,#e2583f);--vt-glow:var(--accent,#7ae0d0);
+ --vt-panel:var(--surface,#17151d);--vt-panel2:var(--surface2,#2a2630);--vt-edge:var(--line,#5a5262);--vt-deep:var(--bg,#0b0c13);--vt-ink-on:var(--accent-ink,#1a0d0a)}
+html[data-page="vault"]{background:var(--bg,#06070a)}
+html[data-page="vault"] body{background:radial-gradient(90% 38% at 50% 0%,color-mix(in srgb,var(--accent,#7ae0d0) 16%,transparent),transparent 70%),radial-gradient(70% 40% at 50% 62%,color-mix(in srgb,var(--accent,#7ae0d0) 9%,transparent),transparent 72%),linear-gradient(color-mix(in srgb,var(--bg2,#10131c) 92%,#000),var(--bg,#0b0c13) 45%,color-mix(in srgb,var(--bg,#07080c) 82%,#000));background-attachment:fixed}
+.vt-search{background:color-mix(in srgb,var(--vt-panel) 92%,transparent);border-color:var(--vt-edge)}
+.vt-search:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--vt-brass) 28%,transparent)}
+.vt-results{background:var(--vt-panel);border-color:var(--vt-edge)}
+.vt-hit:hover,.vt-hit:focus-visible{background:var(--vt-panel2)}
+.vt-rope{background:linear-gradient(var(--vt-brass),color-mix(in srgb,var(--vt-brass) 45%,#000))}
+.vt-arch{background:radial-gradient(120% 90% at 50% 100%,var(--vt-panel2),var(--vt-deep) 75%);box-shadow:inset 0 0 40px #000,inset 0 0 0 6px var(--vt-panel2),0 0 0 3px var(--vt-panel),0 14px 30px #000b}
+.vt-shelf-w{background:radial-gradient(120% 90% at 50% 100%,var(--vt-panel2),var(--vt-deep) 78%);box-shadow:inset 0 0 70px #000,inset 0 0 0 5px var(--vt-panel2),0 0 40px color-mix(in srgb,var(--vt-brass) 14%,transparent)}
+.vt-shelf-c,.vt-shelf-b{background:linear-gradient(var(--vt-panel),var(--vt-deep));box-shadow:inset 0 0 28px #000,0 0 0 3px var(--vt-panel2)}
+.vt-rune,.vt-plate,.vt-rename input{background:var(--vt-panel)!important}
+.vt-plate{box-shadow:0 0 18px color-mix(in srgb,var(--vt-brass) 27%,transparent)}
+.vt-pill,.vt-x{background:var(--vt-panel);border-color:var(--vt-edge)}
+.vt-facts span{border-color:var(--vt-edge)}
+.vt-rows,.vt-box{background:color-mix(in srgb,var(--vt-panel) 88%,transparent);border-color:var(--vt-edge)}
+.vt-band,.vt-bb{background:linear-gradient(90deg,color-mix(in srgb,var(--vt-brass) 55%,#000),color-mix(in srgb,var(--vt-brass) 60%,#fff) 45%,color-mix(in srgb,var(--vt-brass) 55%,#000))}
+.vt-bb{background:linear-gradient(color-mix(in srgb,var(--vt-brass) 55%,#000),color-mix(in srgb,var(--vt-brass) 60%,#fff),color-mix(in srgb,var(--vt-brass) 55%,#000))}
+.vt-moving{outline-color:var(--vt-brass)}
+.vt-keephint,.vt-ks,.vt-kfrom{color:var(--vt-sub)}
+.vt-kp,.vt-klist,.vt-klist .vt-song{color:var(--vt-text)}
+.vt-klist li::marker{color:var(--vt-brass)}
+.vt-klist .vt-song{text-decoration-color:color-mix(in srgb,var(--vt-brass) 70%,transparent)}
+.vt-klist .vt-song[aria-expanded=true]{color:var(--vt-brass)}
+.vt-main{background:var(--vt-accent);color:var(--vt-ink-on)!important}
+.vt-realms li,.vt-moons li{border-bottom-color:color-mix(in srgb,var(--vt-text) 12%,transparent)}
+.vt-box-b li::before{color:var(--vt-brass)}
+/* Light themes: a pale, parchment cave with the rock only faintly drawn. */
+html[data-theme="light"][data-page="vault"]{background:var(--l-bg,#f4efe1)}
+html[data-theme="light"][data-page="vault"] body{background:radial-gradient(90% 38% at 50% 0%,color-mix(in srgb,var(--accent) 10%,transparent),transparent 70%),linear-gradient(var(--l-bg,#f4efe1),color-mix(in srgb,var(--l-bg,#f4efe1) 88%,var(--accent)))}
+html[data-theme="light"][data-page="vault"] body::before,html[data-theme="light"][data-page="vault"] body::after{opacity:.1}
+html[data-theme="light"] #vault{--vt-panel:var(--l-surface,#fffdf6);--vt-panel2:var(--l-surface2,#e4e2d4);--vt-edge:var(--l-line-strong,#a9ac92);--vt-deep:var(--l-surface2,#e4e2d4)}
+html[data-theme="light"] .vt-title{text-shadow:none}
+html[data-theme="light"] .vt-arch,html[data-theme="light"] .vt-shelf-w,html[data-theme="light"] .vt-shelf-c,html[data-theme="light"] .vt-shelf-b{box-shadow:inset 0 0 24px #0003,0 6px 14px #0002}
+html[data-theme="light"] .vt-scrim{background:#0007}
+.vt-sheet{background:linear-gradient(var(--vt-panel2),var(--vt-panel));border-color:var(--vt-edge)}
+.vt-newdoor{background:color-mix(in srgb,var(--vt-deep) 55%,transparent)}
+.vt-slot{border-color:color-mix(in srgb,var(--vt-brass) 25%,transparent)}
+html[data-theme="light"] .vt-newdoor{background:color-mix(in srgb,var(--vt-panel) 70%,transparent)}

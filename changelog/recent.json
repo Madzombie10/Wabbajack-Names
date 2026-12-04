@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.118",
+  "date": "4 Dec 2026",
+  "title": "The Vault follows your theme",
+  "changes": [
+   "The Vault's gold trim, text, panels, search, shelves and cave now take their colours from the chosen theme (Daedric Red, Graphite Gold, Rose Noir, Frost, a custom accent, or any light theme) instead of always being gold on dark blue.",
+   "In light themes the cave becomes a pale parchment one."
+  ]
+ },
+ {
   "version": "1.117",
   "date": "4 Dec 2026",
   "title": "Song words fit their titles",
