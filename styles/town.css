@@ -108,6 +108,8 @@ html.tl-locked .toast{z-index:70}
 .tl-folk{list-style:none;margin:4px 0 8px;padding:0}
 .tl-folk-row{display:flex;gap:10px;align-items:flex-start;padding:7px 8px;border-radius:10px;cursor:pointer}
 .tl-folk-row.on{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.tl-folk-more{display:none}
+.tl-folk-row.on .tl-folk-more{display:block;margin-top:4px}
 .tl-folk-dot{flex:none;width:12px;height:12px;margin-top:4px;border-radius:50%;border:1.5px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 .tl-room{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:8px;background:var(--surface);z-index:1}
 .tl-room[hidden]{display:none}

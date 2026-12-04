@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.133",
+  "date": "4 Dec 2026",
+  "title": "Steadier World, people you can meet",
+  "changes": [
+   "Opening Settings no longer brings up a Guide tip on top of it. Tips wait until Settings is closed.",
+   "Mountains on the World map are gentler on a phone's memory: pictures that are on screen are never thrown away and redrawn, old ones are freed straight away, and if the phone takes the globe's drawing away it is set up again. This should stop mountains flashing in and out and the slowdown with it.",
+   "Anything sent to the Fable Forge from a World (a town, a ruler, a treasure, a townsperson) now gives the same sheet every time you open it. Re-rolling a part still gives something new.",
+   "Inside a building, the people now move about: staff a few steps round their place of work, visitors around the room. Musicians and pupils stay put. Nothing moves with Reduce motion on.",
+   "Tap anyone in a building's Who's here list for a few lines about them: their age, their work and which room they're in. Grown-ups also get a Forge their sheet button. Children are never sent to the Forge.",
+   "In a live town, when the person you follow goes inside, everyone else in there is listed by name under the map. Tap one to see them on the plan and read about them."
+  ]
+ },
+ {
   "version": "1.132",
   "date": "4 Dec 2026",
   "title": "Phone check",
