@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.124",
+  "date": "4 Dec 2026",
+  "title": "Hobbies, and adventurers’ guilds",
+  "changes": [
+   "Townspeople now have hobbies: fishing, archery, the choir, dice at the tavern, a run before work, painting by the river, gaming at home and many more, different in every Age.",
+   "Each person keeps their hobby on two or three days of the week, before work, at lunch or in the evening, and on those days they really go there: down to the riverbank at dawn, to the fields to watch the stars, or they stay in. Follow someone to see their spare time and which days.",
+   "Fantasy and Medieval towns now have an adventurers’ guild (a bounty hall in the Futuristic Age), with a quest board of beasts to slay at real places in the realm, a reward and who may take the job. The board changes as the years pass.",
+   "Step inside to see the common hall, the quest board, the armoury, the guildmaster’s office and the training yard, with the staff and adventurers there.",
+   "Adventurers live in town: they sign in at the guild each morning, and on quest days set off through the gate into the wilds, coming back to the tavern by evening.",
+   "Medieval guilds hunt wolves, boars and outlaws rather than monsters."
+  ]
+ },
+ {
   "version": "1.123",
   "date": "4 Dec 2026",
   "title": "Follow people indoors, more maps, smoother following",

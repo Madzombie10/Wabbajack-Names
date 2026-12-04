@@ -2984,7 +2984,43 @@
      "Let them look. There is nothing here they understand."
     ]
    ]
-  }
+  },
+  "guild": [
+   [
+    "Anything worth taking on the board, {b}?",
+    "One job. Bad pay, worse odds."
+   ],
+   [
+    "You look worse than last time, {a}.",
+    "You should see the other one."
+   ],
+   [
+    "Pay’s poor for the danger.",
+    "Pay’s always poor for the danger."
+   ],
+   [
+    "Need another pair of hands on the north road?",
+    "Only if you can keep up."
+   ],
+   [
+    "Heard you came back with proof.",
+    "And all my fingers, this time."
+   ]
+  ],
+  "out": [
+   [
+    "Lovely morning for it, {b}.",
+    "Every morning’s lovely out here."
+   ],
+   [
+    "Any luck?",
+    "Not yet. That’s not the point, though."
+   ],
+   [
+    "Didn’t know you came out here, {b}.",
+    "Most days I can. Keeps me sane."
+   ]
+  ]
  },
  "staff": {
   "note": "Who works in and visits each kind of building, as [role, room number on its plan (from 0), 'v' if a visitor]. A role 'a|b' is a|b for men|women. All grown-ups; pupils and orphans are counted, not named.",
@@ -3173,6 +3209,44 @@
     [
      "customer",
      1,
+     "v"
+    ]
+   ],
+   "guild": [
+    [
+     "guildmaster|guildmistress",
+     3
+    ],
+    [
+     "quest clerk",
+     1
+    ],
+    [
+     "quartermaster",
+     2
+    ],
+    [
+     "serving hand",
+     0
+    ],
+    [
+     "adventurer",
+     0,
+     "v"
+    ],
+    [
+     "adventurer",
+     1,
+     "v"
+    ],
+    [
+     "sellsword",
+     4,
+     "v"
+    ],
+    [
+     "monster hunter",
+     4,
      "v"
     ]
    ]
@@ -3501,6 +3575,40 @@
      1,
      "v"
     ]
+   ],
+   "guild": [
+    [
+     "bounty broker",
+     3
+    ],
+    [
+     "contracts clerk",
+     1
+    ],
+    [
+     "armourer",
+     2
+    ],
+    [
+     "bounty hunter",
+     0,
+     "v"
+    ],
+    [
+     "bounty hunter",
+     1,
+     "v"
+    ],
+    [
+     "drone pilot",
+     4,
+     "v"
+    ],
+    [
+     "merc",
+     4,
+     "v"
+    ]
    ]
   },
   "alien": {
@@ -3772,5 +3880,662 @@
    "The doors open early and shut late; {owner} runs the place, {with}.",
    "Half the town has something here made or mended by {owner}, {with}."
   ]
+ },
+ "hobbies": {
+  "note": "Spare time, per Age: [doing, to (after \"for the river\"), where (tavern venue holy library market guild home friend water field), when (dawn, lunch, eve)]. Each person does theirs on two or three days a week.",
+  "fantasy": [
+   [
+    "fishing",
+    "to fish",
+    "water",
+    "dawn"
+   ],
+   [
+    "a swim before work",
+    "for a swim",
+    "water",
+    "dawn"
+   ],
+   [
+    "a morning run",
+    "for a run",
+    "field",
+    "dawn"
+   ],
+   [
+    "morning prayers",
+    "for morning prayers",
+    "holy",
+    "dawn"
+   ],
+   [
+    "sword practice",
+    "to practise with a sword",
+    "guild",
+    "dawn"
+   ],
+   [
+    "gathering herbs",
+    "to gather herbs",
+    "field",
+    "dawn"
+   ],
+   [
+    "archery",
+    "to practise archery",
+    "field",
+    "eve"
+   ],
+   [
+    "singing in the choir",
+    "to sing in the choir",
+    "holy",
+    "eve"
+   ],
+   [
+    "dice and cards",
+    "for dice and cards",
+    "tavern",
+    "eve"
+   ],
+   [
+    "swapping stories by the fire",
+    "to swap stories",
+    "tavern",
+    "eve"
+   ],
+   [
+    "arm-wrestling",
+    "to arm-wrestle",
+    "tavern",
+    "eve"
+   ],
+   [
+    "playing the fiddle",
+    "to play the fiddle",
+    "tavern",
+    "eve"
+   ],
+   [
+    "dancing",
+    "to dance",
+    "venue",
+    "eve"
+   ],
+   [
+    "reading",
+    "to read",
+    "library",
+    "lunch"
+   ],
+   [
+    "copying old maps",
+    "to copy old maps",
+    "library",
+    "eve"
+   ],
+   [
+    "hunting for curios",
+    "to hunt for curios",
+    "market",
+    "lunch"
+   ],
+   [
+    "feeding the birds",
+    "to feed the birds",
+    "market",
+    "lunch"
+   ],
+   [
+    "a game of chess",
+    "for a game of chess",
+    "tavern",
+    "lunch"
+   ],
+   [
+    "whittling",
+    "to whittle",
+    "home",
+    "eve"
+   ],
+   [
+    "embroidery",
+    "to embroider",
+    "home",
+    "eve"
+   ],
+   [
+    "brewing their own ale",
+    "to brew",
+    "home",
+    "eve"
+   ],
+   [
+    "tending their garden",
+    "to tend the garden",
+    "home",
+    "eve"
+   ],
+   [
+    "visiting an old friend",
+    "to visit an old friend",
+    "friend",
+    "eve"
+   ],
+   [
+    "painting the water",
+    "to paint",
+    "water",
+    "eve"
+   ],
+   [
+    "watching the stars",
+    "to watch the stars",
+    "field",
+    "eve"
+   ]
+  ],
+  "modern": [
+   [
+    "fishing",
+    "to fish",
+    "water",
+    "dawn"
+   ],
+   [
+    "an early swim",
+    "for a swim",
+    "water",
+    "dawn"
+   ],
+   [
+    "jogging",
+    "for a jog",
+    "field",
+    "dawn"
+   ],
+   [
+    "walking the dog",
+    "to walk the dog",
+    "field",
+    "dawn"
+   ],
+   [
+    "yoga",
+    "for yoga",
+    "field",
+    "dawn"
+   ],
+   [
+    "five-a-side football",
+    "for football",
+    "field",
+    "eve"
+   ],
+   [
+    "running club",
+    "for running club",
+    "field",
+    "eve"
+   ],
+   [
+    "the pub quiz",
+    "for the quiz",
+    "tavern",
+    "eve"
+   ],
+   [
+    "darts",
+    "for darts",
+    "tavern",
+    "eve"
+   ],
+   [
+    "open-mic nights",
+    "for open mic",
+    "venue",
+    "eve"
+   ],
+   [
+    "seeing a band",
+    "to see a band",
+    "venue",
+    "eve"
+   ],
+   [
+    "choir practice",
+    "for choir practice",
+    "holy",
+    "eve"
+   ],
+   [
+    "book club",
+    "for book club",
+    "library",
+    "eve"
+   ],
+   [
+    "reading",
+    "to read",
+    "library",
+    "lunch"
+   ],
+   [
+    "a lunchtime walk",
+    "for a walk",
+    "field",
+    "lunch"
+   ],
+   [
+    "browsing the shops",
+    "to browse the shops",
+    "market",
+    "lunch"
+   ],
+   [
+    "coffee with a friend",
+    "for coffee",
+    "market",
+    "lunch"
+   ],
+   [
+    "gaming",
+    "to play games",
+    "home",
+    "eve"
+   ],
+   [
+    "baking",
+    "to bake",
+    "home",
+    "eve"
+   ],
+   [
+    "learning the guitar",
+    "to practise guitar",
+    "home",
+    "eve"
+   ],
+   [
+    "knitting",
+    "to knit",
+    "home",
+    "eve"
+   ],
+   [
+    "seeing an old friend",
+    "to see an old friend",
+    "friend",
+    "eve"
+   ],
+   [
+    "photography",
+    "to take photos",
+    "water",
+    "eve"
+   ]
+  ],
+  "future": [
+   [
+    "swimming in the hydro-pool",
+    "for a swim",
+    "water",
+    "dawn"
+   ],
+   [
+    "running the skyway",
+    "for a run",
+    "field",
+    "dawn"
+   ],
+   [
+    "fishing the canal",
+    "to fish",
+    "water",
+    "dawn"
+   ],
+   [
+    "quiet meditation",
+    "to meditate",
+    "holy",
+    "dawn"
+   ],
+   [
+    "sim training",
+    "for sim training",
+    "guild",
+    "dawn"
+   ],
+   [
+    "drone racing",
+    "to race drones",
+    "field",
+    "eve"
+   ],
+   [
+    "holo-ball",
+    "for holo-ball",
+    "field",
+    "eve"
+   ],
+   [
+    "neon karaoke",
+    "for karaoke",
+    "tavern",
+    "eve"
+   ],
+   [
+    "card games",
+    "for cards",
+    "tavern",
+    "eve"
+   ],
+   [
+    "synth jams",
+    "to jam",
+    "venue",
+    "eve"
+   ],
+   [
+    "archive diving",
+    "to dig through the archive",
+    "library",
+    "lunch"
+   ],
+   [
+    "chess against the old AI",
+    "to play chess",
+    "library",
+    "eve"
+   ],
+   [
+    "street-food hunting",
+    "to hunt for street food",
+    "market",
+    "lunch"
+   ],
+   [
+    "VR racing",
+    "to race in VR",
+    "home",
+    "eve"
+   ],
+   [
+    "growing hydroponic bonsai",
+    "to tend the bonsai",
+    "home",
+    "eve"
+   ],
+   [
+    "rebuilding old robots",
+    "to tinker",
+    "home",
+    "eve"
+   ],
+   [
+    "visiting a friend",
+    "to see a friend",
+    "friend",
+    "eve"
+   ],
+   [
+    "watching the sky-traffic",
+    "to watch the lights",
+    "water",
+    "eve"
+   ]
+  ],
+  "alien": [
+   [
+    "floating in the pools",
+    "to float",
+    "water",
+    "dawn"
+   ],
+   [
+    "spore-gazing",
+    "to watch the spores",
+    "field",
+    "dawn"
+   ],
+   [
+    "humming in the hollow",
+    "to hum",
+    "holy",
+    "eve"
+   ],
+   [
+    "riddle games",
+    "for riddles",
+    "tavern",
+    "eve"
+   ],
+   [
+    "shell trading",
+    "to trade shells",
+    "market",
+    "lunch"
+   ],
+   [
+    "memory-sharing",
+    "to share memories",
+    "library",
+    "eve"
+   ],
+   [
+    "glow-weaving",
+    "to weave glow",
+    "home",
+    "eve"
+   ],
+   [
+    "visiting a hive-friend",
+    "to see a hive-friend",
+    "friend",
+    "eve"
+   ],
+   [
+    "drifting with the tide",
+    "to drift",
+    "water",
+    "eve"
+   ],
+   [
+    "chasing skimmers",
+    "to chase skimmers",
+    "field",
+    "eve"
+   ]
+  ]
+ },
+ "guild": {
+  "note": "Adventurers’ guilds (fantasy, medieval) and bounty halls (future): name, about, the quest board ({beast}, {where}: a real place in the realm or one of wilds, {gold}), and who goes on quests.",
+  "fantasy": {
+   "word": "Adventurers’ guild",
+   "names": [
+    "The {town} Adventurers’ Guild",
+    "The Guild of the Broken Blade",
+    "The Wyrmslayers’ Lodge",
+    "The Hall of the Open Road",
+    "The Lantern and Blade",
+    "The Free Company of {town}",
+    "The Guild of Wanderers",
+    "The Questing Hall",
+    "The Iron Oath Lodge"
+   ],
+   "about": [
+    "Where adventurers sign on for work: beasts to slay, roads to clear, things to find. Ranked by deeds, paid by the job.",
+    "A rowdy hall of sellswords and monster hunters, with a quest board by the door and a training yard out the back.",
+    "Founded after {realm}’s army could not guard every road. Farmers, merchants and the crown all post their troubles here."
+   ],
+   "beasts": [
+    "a wyvern",
+    "a troll",
+    "a pack of dire wolves",
+    "a basilisk",
+    "a giant spider",
+    "an ogre",
+    "a cave bear the size of a cart",
+    "a band of goblin raiders",
+    "a wraith",
+    "a manticore",
+    "a hydra",
+    "a griffin gone savage",
+    "a pack of ghouls",
+    "a swamp hag",
+    "a young dragon",
+    "a nest of giant rats",
+    "a werewolf",
+    "a stone giant",
+    "a sea serpent",
+    "a cockatrice"
+   ],
+   "quest": [
+    "Slay {beast} that haunts {where}",
+    "Hunt down {beast} seen near {where}",
+    "Drive {beast} out of {where}",
+    "Bring back proof you have killed {beast} at {where}",
+    "Clear {where} of {beast}",
+    "Guard a wagon train past {where}, where {beast} attacks travellers"
+   ],
+   "reward": [
+    "{gold} gold crowns",
+    "{gold} silver and a free bed at the guild",
+    "{gold} crowns, paid by the farmers of {town}",
+    "{gold} gold and whatever the beast hoards",
+    "{gold} crowns from the treasury of {realm}"
+   ],
+   "rank": [
+    "Open to any member",
+    "Silver rank or above",
+    "Gold rank only",
+    "Bring a healer",
+    "Teams of four or more",
+    "Not for beginners"
+   ],
+   "wilds": [
+    "the old forest",
+    "the hills",
+    "the marsh road",
+    "the northern pass",
+    "the abandoned mine"
+   ],
+   "who": [
+    "adventurer",
+    "sellsword",
+    "monster hunter",
+    "ranger"
+   ]
+  },
+  "medieval": {
+   "word": "Adventurers’ guild",
+   "names": [
+    "The {town} Company of Hunters",
+    "The Guild of Free Swords",
+    "The Wolfsbane Lodge",
+    "The Hall of the Open Road",
+    "The Brotherhood of the Road"
+   ],
+   "about": [
+    "Where hunters and sellswords sign on for work: wolves to hunt, roads to clear of outlaws, lost things to find.",
+    "A hall of hard folk who take the jobs the lord’s men will not, with a notice board by the door."
+   ],
+   "beasts": [
+    "a pack of wolves",
+    "a rogue bear",
+    "a giant boar",
+    "a band of outlaws",
+    "a wild lynx",
+    "a mad bull",
+    "a pack of wild dogs",
+    "a gang of highwaymen",
+    "a beast nobody has seen clearly",
+    "a man-eating wolf the villagers call the Grey Widow"
+   ],
+   "quest": [
+    "Hunt down {beast} seen near {where}",
+    "Rid {where} of {beast}",
+    "Track {beast} back to its den near {where}",
+    "Guard the wool carts past {where}, where {beast} lies in wait"
+   ],
+   "reward": [
+    "{gold} silver pennies",
+    "{gold} pennies and a side of beef",
+    "{gold} pennies from the lord of {town}",
+    "{gold} silver from the merchants of {town}"
+   ],
+   "rank": [
+    "Open to any member",
+    "Bring your own bow",
+    "Teams of three or more",
+    "Not for beginners"
+   ],
+   "wilds": [
+    "the old forest",
+    "the hills",
+    "the marsh road",
+    "the northern pass"
+   ],
+   "who": [
+    "sellsword",
+    "hunter",
+    "adventurer"
+   ]
+  },
+  "future": {
+   "word": "Bounty hall",
+   "names": [
+    "The {town} Bounty Hall",
+    "The Hunters’ Exchange",
+    "The Contract Board",
+    "Bounty Office Seven",
+    "The Free Hunters’ Union"
+   ],
+   "about": [
+    "Licensed hunters take contracts here: rogue machines, escaped creatures, things in the old tunnels. Paid on proof.",
+    "A neon-lit hall of bounty screens, gear lockers and a drone range, run by a broker who takes a cut of every job."
+   ],
+   "beasts": [
+    "a rogue combat drone",
+    "a mutated sewer-croc",
+    "a nest of rust-mites",
+    "a feral security mech",
+    "an escaped lab creature",
+    "a pack of cyber-hounds",
+    "a burrowing void-worm",
+    "a rogue AI in an old tank",
+    "a swarm of nanite locusts",
+    "a gang of bounty-jumpers"
+   ],
+   "quest": [
+    "Take down {beast} in {where}",
+    "Bring in {beast} from {where}, alive if possible",
+    "Neutralise {beast} spotted near {where}",
+    "Clear {where} of {beast}"
+   ],
+   "reward": [
+    "{gold} credits",
+    "{gold} credits and a new drone",
+    "{gold} credits from the {town} council",
+    "{gold} credits, paid on proof"
+   ],
+   "rank": [
+    "Licensed hunters only",
+    "Class B or above",
+    "Open to all",
+    "Bring your own drone"
+   ],
+   "wilds": [
+    "the old tunnels",
+    "the scrapyards",
+    "the dead zone",
+    "the flooded district"
+   ],
+   "who": [
+    "bounty hunter",
+    "merc",
+    "drone hunter"
+   ]
+  }
  }
 }
