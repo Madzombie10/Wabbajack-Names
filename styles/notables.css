@@ -20,3 +20,10 @@
 @media (prefers-reduced-motion:no-preference){html:not([data-motion=reduce]) .nt-node{transition:border-color .2s}}
 .nt-cap{margin:2px 0 4px;font:600 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub)}
 .nt-kid-note{margin:8px 0 0;color:var(--sub);font-size:.8rem;font-style:italic}
+/* What they carry: trauma from losses, wars and disasters. */
+.nt-scars{margin:10px 0 6px;padding:10px 12px;border-left:3px solid color-mix(in srgb,var(--accent) 60%,#6b5a8e);border-radius:10px;background:color-mix(in srgb,#6b5a8e 10%,transparent)}
+.nt-scars h5{margin:0 0 6px;font:700 .66rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.nt-scar{margin:0 0 6px;display:flex;flex-direction:column;gap:2px}
+.nt-scar:last-child{margin-bottom:0}
+.nt-scar-t{font:500 .88rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.nt-scar-s{font:italic 400 .82rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--sub)}

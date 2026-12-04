@@ -19009,5 +19009,66 @@
       ],
       "magic": []
     }
+  },
+  "trauma": {
+    "note": "Now and then (and always when the calling, family or setting points to it), a Forge character carries a trauma: what happened, how it shows, how they cope. Characters are all grown-ups.",
+    "callings": "soldier|veteran|knight|guard|marine|mercenary|medic|warrior|sellsword|captain|sergeant|ranger|gunner|pilot|firefighter|nurse|paramedic|survivor|refugee|widow",
+    "family": "died|dead|lost|killed|widow|grave|buried|passed away|never came home|drowned",
+    "setting": "war|apocalypse|zombie|ruin|plague|siege|wasteland|post-|battle",
+    "events": {
+      "war": [
+        "Served through a long war and came home when many did not.",
+        "Held a line for three days while the people around them fell.",
+        "Was the only one of their unit to walk away from an ambush.",
+        "Saw their home town burned in the fighting."
+      ],
+      "child": [
+        "Lost a child to a fever that came on in a single night.",
+        "Lost a son in an accident they still blame themselves for.",
+        "Lost a daughter who went missing and was never found."
+      ],
+      "partner": [
+        "Was widowed young, a year after the wedding.",
+        "Lost the love of their life to a long illness, and nursed them to the end.",
+        "Lost their partner in a fire they could not get back into."
+      ],
+      "pregnancy": [
+        "Lost a baby they were expecting, late on, and has never really spoken of it.",
+        "Went through a miscarriage that ended a marriage."
+      ],
+      "parent": [
+        "Lost both parents young and was raised by whoever would take them.",
+        "Found their father after he had taken his own life, and has carried it since."
+      ],
+      "violence": [
+        "Was attacked and badly hurt, and the one who did it was never caught.",
+        "Was held captive for months before they got away."
+      ],
+      "disaster": [
+        "Survived a flood that took half their street.",
+        "Was trapped for two days under a fallen building.",
+        "Was one of the few who lived when the ship went down."
+      ]
+    },
+    "shows": [
+      "Wakes in the night with their heart pounding.",
+      "Goes very still at loud, sudden noises.",
+      "Keeps everyone at arm's length, just in case.",
+      "Will not talk about it, and changes the subject fast.",
+      "Works far too hard so there is no time to think.",
+      "Checks the doors and windows twice before sleep.",
+      "Has a temper that comes out of nowhere, then shame after.",
+      "Laughs it off, and the laugh never reaches the eyes."
+    ],
+    "copes": [
+      "Writes letters to the ones they lost and never sends them.",
+      "Visits the grave on the same day every year.",
+      "Drinks more than they should on the bad nights.",
+      "Throws themselves into helping others who went through the same.",
+      "Talks to one trusted friend, and only that friend.",
+      "Prays, or something close to it, every morning.",
+      "Takes long walks alone until the feeling passes.",
+      "Is slowly learning to talk about it, a little at a time."
+    ]
   }
 }

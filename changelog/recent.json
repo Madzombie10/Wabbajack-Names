@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.120",
+  "date": "4 Dec 2026",
+  "title": "Medieval Age, armies, emblems, live towns and buildings",
+  "changes": [
+   "New Medieval Age in the World Workshop: kingdoms of people only, like the real middle ages, with no magic, monsters, elves or dragons.",
+   "Every realm's sheet now shows its army: how many troops, and kinds that fit its people (legions and war chariots, fire-lance and rocket troops, horse archers, longbowmen, war elephants and more). Modern nations show armed forces; future and alien ones have their own.",
+   "Fantasy and medieval realms have their own coat of arms (shaped by their people, with a line saying what it shows); far-future nations carry a glowing insignia and alien realms a glyph-seal.",
+   "Watching a town live opens a full-screen map with Back at the top left. You can follow anyone (tap a name or a dot), and the Out and about list no longer misses anyone setting off.",
+   "Tap a building's icon, or Step inside, to look around it on a floor plan: a library's history books and rare books, a treasure's vault with the lesser treasures beside it, and the rooms of taverns, temples and schools.",
+   "The map button now says what it will show (See the town, or See the tavern you have open), and special places and pins stand out more on maps.",
+   "Characters can carry trauma: lost children or partners, a lost pregnancy, a parent lost young, wars and disasters. It shows on World's notable people and sometimes on Forge sheets.",
+   "History and the planet name now show the current year. Light-theme fixes in the Vault (shelves, Back to cave) and the Workshop (new-world border, Latest and All history switch)."
+  ]
+ },
+ {
   "version": "1.119",
   "date": "4 Dec 2026",
   "title": "Vault background back, bars not taverns",
