@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.116",
+  "date": "4 Dec 2026",
+  "title": "Smoother falling names",
+  "changes": [
+   "The cover's falling names are moved and turned as one graphics-chip animation each, instead of two separate ones, so they should fall more smoothly on phones."
+  ]
+ },
+ {
   "version": "1.115",
   "date": "4 Dec 2026",
   "title": "Quick trips back to the cover",
