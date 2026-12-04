@@ -2985,5 +2985,792 @@
     ]
    ]
   }
+ },
+ "staff": {
+  "note": "Who works in and visits each kind of building, as [role, room number on its plan (from 0), 'v' if a visitor]. A role 'a|b' is a|b for men|women. All grown-ups; pupils and orphans are counted, not named.",
+  "fantasy": {
+   "tavern": [
+    [
+     "innkeeper",
+     0
+    ],
+    [
+     "cook",
+     5
+    ],
+    [
+     "serving hand",
+     2
+    ],
+    [
+     "kitchen hand",
+     5
+    ],
+    [
+     "regular",
+     2,
+     "v"
+    ],
+    [
+     "regular",
+     1,
+     "v"
+    ],
+    [
+     "traveller staying the night",
+     4,
+     "v"
+    ]
+   ],
+   "venue": [
+    [
+     "owner",
+     3
+    ],
+    [
+     "stagehand",
+     0
+    ],
+    [
+     "barkeep",
+     2
+    ],
+    [
+     "door keeper",
+     4
+    ],
+    [
+     "listener",
+     1,
+     "v"
+    ],
+    [
+     "listener",
+     1,
+     "v"
+    ]
+   ],
+   "holy": [
+    [
+     "priest|priestess",
+     0
+    ],
+    [
+     "acolyte",
+     3
+    ],
+    [
+     "bell-ringer",
+     4
+    ],
+    [
+     "worshipper",
+     1,
+     "v"
+    ],
+    [
+     "pilgrim",
+     2,
+     "v"
+    ]
+   ],
+   "school": [
+    [
+     "head teacher",
+     4
+    ],
+    [
+     "teacher",
+     0
+    ],
+    [
+     "teacher",
+     1
+    ],
+    [
+     "caretaker",
+     3
+    ]
+   ],
+   "magic": [
+    [
+     "archmage",
+     3
+    ],
+    [
+     "master of spells",
+     0
+    ],
+    [
+     "keeper of the books",
+     1
+    ],
+    [
+     "student",
+     0
+    ],
+    [
+     "student",
+     2
+    ],
+    [
+     "porter",
+     4
+    ]
+   ],
+   "orphan": [
+    [
+     "matron|matron",
+     4
+    ],
+    [
+     "carer",
+     0
+    ],
+    [
+     "cook",
+     3
+    ],
+    [
+     "carer",
+     2
+    ]
+   ],
+   "library": [
+    [
+     "librarian",
+     0
+    ],
+    [
+     "keeper of the special collection",
+     1
+    ],
+    [
+     "scribe",
+     2
+    ],
+    [
+     "reader",
+     0,
+     "v"
+    ]
+   ],
+   "treasure": [
+    [
+     "guard",
+     0
+    ],
+    [
+     "guard",
+     1
+    ],
+    [
+     "keeper of the treasury",
+     1
+    ]
+   ],
+   "workshop": [
+    [
+     "customer",
+     1,
+     "v"
+    ]
+   ]
+  },
+  "modern": {
+   "tavern": [
+    [
+     "bar manager",
+     0
+    ],
+    [
+     "chef",
+     5
+    ],
+    [
+     "bartender",
+     0
+    ],
+    [
+     "waiter|waitress",
+     2
+    ],
+    [
+     "regular",
+     2,
+     "v"
+    ],
+    [
+     "regular",
+     1,
+     "v"
+    ],
+    [
+     "guest",
+     4,
+     "v"
+    ]
+   ],
+   "venue": [
+    [
+     "promoter",
+     3
+    ],
+    [
+     "sound engineer",
+     1
+    ],
+    [
+     "bartender",
+     2
+    ],
+    [
+     "door staff",
+     4
+    ],
+    [
+     "fan",
+     1,
+     "v"
+    ],
+    [
+     "fan",
+     1,
+     "v"
+    ]
+   ],
+   "holy": [
+    [
+     "priest|priestess",
+     0
+    ],
+    [
+     "verger",
+     3
+    ],
+    [
+     "organist",
+     0
+    ],
+    [
+     "worshipper",
+     1,
+     "v"
+    ],
+    [
+     "visitor",
+     2,
+     "v"
+    ]
+   ],
+   "school": [
+    [
+     "head teacher",
+     4
+    ],
+    [
+     "teacher",
+     0
+    ],
+    [
+     "teacher",
+     1
+    ],
+    [
+     "caretaker",
+     3
+    ]
+   ],
+   "orphan": [
+    [
+     "home manager",
+     4
+    ],
+    [
+     "care worker",
+     0
+    ],
+    [
+     "cook",
+     3
+    ],
+    [
+     "care worker",
+     2
+    ]
+   ],
+   "library": [
+    [
+     "librarian",
+     0
+    ],
+    [
+     "archivist",
+     1
+    ],
+    [
+     "library assistant",
+     2
+    ],
+    [
+     "reader",
+     0,
+     "v"
+    ]
+   ],
+   "treasure": [
+    [
+     "security guard",
+     0
+    ],
+    [
+     "security guard",
+     1
+    ],
+    [
+     "curator",
+     1
+    ]
+   ],
+   "workshop": [
+    [
+     "customer",
+     1,
+     "v"
+    ]
+   ]
+  },
+  "future": {
+   "tavern": [
+    [
+     "bar owner",
+     0
+    ],
+    [
+     "synth-chef",
+     5
+    ],
+    [
+     "bartender",
+     0
+    ],
+    [
+     "drone tech",
+     6
+    ],
+    [
+     "regular",
+     2,
+     "v"
+    ],
+    [
+     "regular",
+     1,
+     "v"
+    ],
+    [
+     "guest",
+     4,
+     "v"
+    ]
+   ],
+   "venue": [
+    [
+     "promoter",
+     3
+    ],
+    [
+     "light rigger",
+     0
+    ],
+    [
+     "bartender",
+     2
+    ],
+    [
+     "door staff",
+     4
+    ],
+    [
+     "fan",
+     1,
+     "v"
+    ],
+    [
+     "fan",
+     1,
+     "v"
+    ]
+   ],
+   "holy": [
+    [
+     "priest|priestess",
+     0
+    ],
+    [
+     "keeper of the hall",
+     3
+    ],
+    [
+     "chanter",
+     0
+    ],
+    [
+     "worshipper",
+     1,
+     "v"
+    ],
+    [
+     "visitor",
+     2,
+     "v"
+    ]
+   ],
+   "school": [
+    [
+     "head teacher",
+     4
+    ],
+    [
+     "teacher",
+     0
+    ],
+    [
+     "teacher",
+     1
+    ],
+    [
+     "systems keeper",
+     3
+    ]
+   ],
+   "orphan": [
+    [
+     "home manager",
+     4
+    ],
+    [
+     "care worker",
+     0
+    ],
+    [
+     "cook",
+     3
+    ],
+    [
+     "care worker",
+     2
+    ]
+   ],
+   "library": [
+    [
+     "archivist",
+     0
+    ],
+    [
+     "data curator",
+     1
+    ],
+    [
+     "restorer",
+     2
+    ],
+    [
+     "reader",
+     0,
+     "v"
+    ]
+   ],
+   "treasure": [
+    [
+     "security officer",
+     0
+    ],
+    [
+     "security officer",
+     1
+    ],
+    [
+     "curator",
+     1
+    ]
+   ],
+   "workshop": [
+    [
+     "customer",
+     1,
+     "v"
+    ]
+   ]
+  },
+  "alien": {
+   "tavern": [
+    [
+     "brew-keeper",
+     0
+    ],
+    [
+     "fungus-cook",
+     5
+    ],
+    [
+     "pourer",
+     2
+    ],
+    [
+     "hollow-sweeper",
+     5
+    ],
+    [
+     "regular",
+     2,
+     "v"
+    ],
+    [
+     "regular",
+     1,
+     "v"
+    ],
+    [
+     "wanderer resting",
+     4,
+     "v"
+    ]
+   ],
+   "venue": [
+    [
+     "hollow-keeper",
+     3
+    ],
+    [
+     "sound-weaver",
+     0
+    ],
+    [
+     "pourer",
+     2
+    ],
+    [
+     "door-warden",
+     4
+    ],
+    [
+     "listener",
+     1,
+     "v"
+    ],
+    [
+     "listener",
+     1,
+     "v"
+    ]
+   ],
+   "holy": [
+    [
+     "hive-speaker",
+     0
+    ],
+    [
+     "chant-keeper",
+     3
+    ],
+    [
+     "bell-keeper",
+     4
+    ],
+    [
+     "worshipper",
+     1,
+     "v"
+    ],
+    [
+     "pilgrim",
+     2,
+     "v"
+    ]
+   ],
+   "school": [
+    [
+     "elder teacher",
+     4
+    ],
+    [
+     "teacher",
+     0
+    ],
+    [
+     "teacher",
+     1
+    ],
+    [
+     "yard-keeper",
+     3
+    ]
+   ],
+   "orphan": [
+    [
+     "nest-mother|nest-mother",
+     4
+    ],
+    [
+     "carer",
+     0
+    ],
+    [
+     "cook",
+     3
+    ],
+    [
+     "carer",
+     2
+    ]
+   ],
+   "library": [
+    [
+     "memory-keeper",
+     0
+    ],
+    [
+     "keeper of the deep glyphs",
+     1
+    ],
+    [
+     "glyph-scribe",
+     2
+    ],
+    [
+     "reader",
+     0,
+     "v"
+    ]
+   ],
+   "treasure": [
+    [
+     "warden",
+     0
+    ],
+    [
+     "warden",
+     1
+    ],
+    [
+     "hoard-keeper",
+     1
+    ]
+   ],
+   "workshop": [
+    [
+     "customer",
+     1,
+     "v"
+    ]
+   ]
+  }
+ },
+ "crafts": {
+  "note": "Trades that have their own workshop in town (for a famous person or one of their family, or a Forge character). match is a pattern for the job; word names the workshop by Age; kit is what stands in it (forge, oven, loom, bench, vats, shelves).",
+  "list": [
+   {
+    "match": "smith|farrier|armourer",
+    "kit": "forge",
+    "word": {
+     "fantasy": "Forge",
+     "modern": "Metalworks",
+     "future": "Fabrication Shop",
+     "alien": "Fire-hollow"
+    }
+   },
+   {
+    "match": "glass",
+    "kit": "forge",
+    "word": {
+     "fantasy": "Glass-house",
+     "modern": "Glass Studio",
+     "future": "Glass Studio",
+     "alien": "Singing Glass-house"
+    }
+   },
+   {
+    "match": "baker|miller",
+    "kit": "oven",
+    "word": {
+     "fantasy": "Bakery",
+     "modern": "Bakery",
+     "future": "Bakery",
+     "alien": "Bread-hollow"
+    }
+   },
+   {
+    "match": "weaver|tailor|spinner",
+    "kit": "loom",
+    "word": {
+     "fantasy": "Weaving Room",
+     "modern": "Textile Studio",
+     "future": "Textile Studio",
+     "alien": "Web-loom"
+    }
+   },
+   {
+    "match": "carpenter|cooper|wheelwright|shipwright|joiner|builder|stonemason",
+    "kit": "bench",
+    "word": {
+     "fantasy": "Workshop",
+     "modern": "Workshop",
+     "future": "Workshop",
+     "alien": "Shaping-hollow"
+    }
+   },
+   {
+    "match": "mechanic|electrician|plumber|engineer|inventor",
+    "kit": "bench",
+    "word": {
+     "fantasy": "Workshop",
+     "modern": "Garage",
+     "future": "Workshop",
+     "alien": "Shaping-hollow"
+    }
+   },
+   {
+    "match": "tanner|dyer",
+    "kit": "vats",
+    "word": {
+     "fantasy": "Tannery",
+     "modern": "Leather Works",
+     "future": "Leather Works",
+     "alien": "Soaking-pits"
+    }
+   },
+   {
+    "match": "brewer",
+    "kit": "vats",
+    "word": {
+     "fantasy": "Brewhouse",
+     "modern": "Brewery",
+     "future": "Brewery",
+     "alien": "Brew-pits"
+    }
+   },
+   {
+    "match": "herbalist|pharmacist|apothecary|moss-grower",
+    "kit": "shelves",
+    "word": {
+     "fantasy": "Apothecary",
+     "modern": "Pharmacy",
+     "future": "Pharmacy",
+     "alien": "Moss-store"
+    }
+   }
+  ],
+  "apprentice": {
+   "fantasy": "apprentice",
+   "modern": "trainee",
+   "future": "trainee",
+   "alien": "learner"
+  },
+  "about": [
+   "{owner} works here most days, {with}.",
+   "The doors open early and shut late; {owner} runs the place, {with}.",
+   "Half the town has something here made or mended by {owner}, {with}."
+  ]
  }
 }

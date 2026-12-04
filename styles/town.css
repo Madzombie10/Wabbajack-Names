@@ -101,3 +101,8 @@ html.tl-locked .toast{z-index:70}
 .tl-item-w .tl-thing{align-self:flex-start;text-align:left}
 .tl-item-s{font:600 .7rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
 .tl-item-a{font:400 .84rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--text);opacity:.85}
+
+.tl-folk{list-style:none;margin:4px 0 8px;padding:0}
+.tl-folk-row{display:flex;gap:10px;align-items:flex-start;padding:7px 8px;border-radius:10px;cursor:pointer}
+.tl-folk-row.on{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.tl-folk-dot{flex:none;width:12px;height:12px;margin-top:4px;border-radius:50%;border:1.5px solid rgba(255,255,255,.85);box-shadow:0 0 0 1px rgba(0,0,0,.35)}

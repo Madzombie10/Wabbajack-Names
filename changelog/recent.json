@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.122",
+  "date": "4 Dec 2026",
+  "title": "People inside buildings, workshops and apprentices",
+  "changes": [
+   "Every building you step into now shows who is there: its staff and a few visitors, each named, drawn as a dot in their room on the plan. Tap a name to find them on the plan, or tap a dot to find them in the list.",
+   "A town's famous people, their families and your Forge characters now work, teach and spend time in its buildings: an innkeeper behind the bar, a teacher in a classroom, a scribe at the library. A famous hero is a regular at the tavern, a peacemaker sits in the holy place, a healer looks in on the orphans.",
+   "Their children go to the town's school, listed with their parents (and a note when their mother or father teaches there).",
+   "Famous people and their families in a trade now have their own workshop in town (a forge, bakery, weaving room, tannery, brewhouse, apothecary and more), each with a floor plan, and an apprentice: their own grown son or daughter if they have one, or someone they took on.",
+   "In the live town, these known people walk to their work each day, drawn in gold with their name, and can be followed."
+  ]
+ },
+ {
   "version": "1.121",
   "date": "4 Dec 2026",
   "title": "Futuristic Age, better building plans, smoother live towns",
