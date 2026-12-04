@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.127",
+  "date": "4 Dec 2026",
+  "title": "Room to grow",
+  "changes": [
+   "Some fixed lists (the world regions for Real World names, and which picture a treasure gets in the Vault) now come from the names repository with the category list, instead of being built into the app.",
+   "The Fable Forge's and the Guide's longer pieces of text are fetched with the rest of the app's words when they are first needed, so the app itself is smaller. Nothing looks or works differently; this makes room for what comes next."
+  ]
+ },
+ {
   "version": "1.126",
   "date": "4 Dec 2026",
   "title": "Personalities, friends, rivals and weather",

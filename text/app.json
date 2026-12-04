@@ -34,6 +34,468 @@
   "the asteroid ",
   "the Institute"
  ],
+ "forgecore": [
+  "Alchemy Ingredient",
+  "Solar System",
+  "Post-Apocalyptic Nation",
+  "one of the lizardfolk",
+  "one of the fishfolk",
+  "one of the nephilim",
+  "loch monster",
+  "Older than the stars",
+  "looks exactly as old as you like",
+  "Older than the world",
+  ", the most there are",
+  "which nobody believes",
+  "in their prime",
+  "old enough to know better",
+  "though they look younger",
+  "and wiser for it",
+  "in their prime",
+  "getting on, for ",
+  "ancient, even for ",
+  [
+   "Place",
+   "City",
+   "Town"
+  ],
+  "very young for ",
+  "in their prime",
+  "getting on, for ",
+  "ancient, even for "
+ ],
+ "forgefolk": [
+  [
+   "Coastal",
+   "Inland",
+   "Elven",
+   "Dwarven"
+  ],
+  "from the woods around ",
+  "a {0}\na wanderer of the {1} folk"
+ ],
+ "forgegovernment": [
+  [
+   "Grand Duke",
+   "Grand Duchess"
+  ],
+  [
+   "Prince Regent",
+   "Princess Regent"
+  ],
+  [
+   "Fae King",
+   "Fae Queen"
+  ],
+  [
+   "Lich-King",
+   "Lich-Queen"
+  ],
+  [
+   "Lich-Lord",
+   "Lich-Lady"
+  ],
+  [
+   "High Priest",
+   "High Priestess"
+  ],
+  [
+   "Chairman",
+   "Chairwoman"
+  ],
+  [
+   "Grand Abbot",
+   "Grand Abbess"
+  ],
+  [
+   "Holy Father",
+   "Holy Mother"
+  ],
+  [
+   "Wizard",
+   "Necromancer",
+   "Seer",
+   "Druid",
+   "Warden"
+  ],
+  [
+   "Spacefarer",
+   "Cyberpunk"
+  ],
+  [
+   "United Kingdom",
+   "France",
+   "Germany",
+   "Italy",
+   "Spain",
+   "Poland",
+   "Brazil",
+   "Nigeria",
+   "Japan",
+   "India",
+   "Mexico",
+   "Sweden",
+   "Greece",
+   "Egypt",
+   "Iran",
+   "Kenya",
+   "Argentina",
+   "Türkiye"
+  ],
+  [
+   "Wizard",
+   "Necromancer",
+   "Seer",
+   "Druid",
+   "Warden"
+  ],
+  [
+   "Spacefarer",
+   "Cyberpunk"
+  ],
+  [
+   "United Kingdom",
+   "France",
+   "Germany",
+   "Italy",
+   "Spain",
+   "Poland",
+   "Brazil",
+   "Nigeria",
+   "Japan",
+   "India",
+   "Mexico",
+   "Sweden",
+   "Greece",
+   "Egypt",
+   "Iran",
+   "Kenya",
+   "Argentina",
+   "Türkiye"
+  ],
+  "Fae Queen|Fae King",
+  "Speaker of the Elements",
+  "Chief Engineer|First Scientist",
+  "the Algorithm",
+  "Chief Executive",
+  "the Senate of Minds",
+  "the Regent Intelligence",
+  "First Marshal|General-President",
+  "Beloved Leader|Eternal Leader",
+  "the Tribunal",
+  "the Assembly",
+  "the Triumvirs",
+  "the Parliament",
+  "the two Duumvirs",
+  "As a {type}, it is ruled by {meaning}"
+ ],
+ "forgekit": [
+  "Fable Forge: nothing to put in {",
+  "fire\nembers\nflame\nthe forge",
+  "frost\nice\nwinter\nthe snow",
+  "stone\niron\nthe mountain\ndeep rock",
+  "shadow\ndarkness\nthe night\nsilence",
+  "light\nthe dawn\nsunlight\nhope",
+  "death\nthe grave\nbone\nthe dead",
+  "the wild\nthe hunt\nbeasts\nthe pack",
+  "song\nmusic\nan echo\nthe old ballads",
+  "sand\nthe desert\ndust\nthe dunes",
+  "time\nthe ages\nthe hours\nmemory",
+  "sweets\nhoney\nthe bakery\nsugar",
+  "the old capital"
+ ],
+ "forgelandforms": [
+  "far to the north\non the edge of the old kingdom\nbeyond the last village\nbetween two rival realms\nat the end of the long road\nnot far from {0}"
+ ],
+ "forgelands": [
+  "Dwarven Names",
+  [
+   "American",
+   "Irish",
+   "United Kingdom",
+   "Australian",
+   "Italy",
+   "Germany"
+  ],
+  [
+   "Wizard",
+   "Elf",
+   "Dwarven Names",
+   "High Elf"
+  ],
+  "Ancient Greek",
+  [
+   "United Kingdom",
+   "France",
+   "Germany",
+   "Italy"
+  ],
+  "a wandering founder",
+  [
+   "Inland",
+   "Elven",
+   "Dwarven"
+  ],
+  "the old capital",
+  [
+   "American",
+   "Irish",
+   "Australian",
+   "Italy",
+   "Germany",
+   "France",
+   "Spain"
+  ],
+  "the high peak",
+  "a holy relic",
+  "Its wood {use}",
+  "Its sap {use}\nIts fruit {use}",
+  "herb\nwild herb\nlittle herb",
+  "whoever wears it",
+  "whoever sleeps beneath it",
+  "whoever tastes its fruit",
+  "whoever eats it",
+  "Old tales say it {t.power}"
+ ],
+ "forgetales": [
+  "a land no map remembers",
+  "whoever looks into it",
+  "whoever drinks from it",
+  "whoever plays it",
+  "whoever carries it",
+  "whoever carries it",
+  "whoever uses it",
+  "Dwarven Names",
+  "Dwarven Names",
+  "the warchief ",
+  "Arthurian Legend",
+  "the old capital",
+  [
+   "the pilgrim ",
+   "the abbess ",
+   "the hermit ",
+   "the healer ",
+   "the holy knight "
+  ],
+  [
+   "Arthurian Legend",
+   "Greek-Inspired",
+   "Norse-Inspired"
+  ],
+  [
+   "the duke ",
+   "the collector ",
+   "the widow ",
+   "the thief ",
+   "the heir "
+  ],
+  [
+   "United Kingdom",
+   "France",
+   "Italy"
+  ],
+  [
+   "Arthurian Legend",
+   "Greek-Inspired",
+   "Norse-Inspired"
+  ],
+  [
+   "the pilgrim ",
+   "the knight ",
+   "the hermit ",
+   "the healer ",
+   "the wandering saint "
+  ],
+  [
+   "Arthurian Legend",
+   "Greek-Inspired",
+   "Norse-Inspired"
+  ],
+  [
+   "the priest-kings of ",
+   "the sun-priests of ",
+   "the star-watchers of ",
+   "the first queen of ",
+   "the river-lords of "
+  ],
+  [
+   "Ur-Ashan",
+   "Tal Varesh",
+   "Kesh",
+   "Ombra",
+   "Nhamun",
+   "Zerath",
+   "Ilmarra",
+   "Sethara"
+  ],
+  [
+   "the buried city of Ur-Ashan",
+   "the jungle ruins of Tal Varesh",
+   "the desert tombs of Kesh",
+   "the drowned temples of Ombra",
+   "the mountain shrine of Ilmarra"
+  ],
+  [
+   "the archaeologist Ada Marsh",
+   "the tomb-robber Silas Crane",
+   "the museum curator Imogen Rook",
+   "the collector Tomas Velde",
+   "the explorer Kofi Mensah",
+   "the scholar Leonora Vance"
+  ],
+  "a forgotten smith",
+  "the old kingdom",
+  [
+   "Signs",
+   "Passed on by"
+  ],
+  [
+   "Medieval",
+   "Coastal",
+   "Rural",
+   "Mountainous"
+  ],
+  "the old town",
+  "a third|half|two thirds|nine-tenths",
+  "increased aggression and sudden rages",
+  "blood on open cuts",
+  "within hours of a bite",
+  "within a day of a bite",
+  "two to three days after infection",
+  "faster in the young and the strong"
+ ],
+ "forgewilds": [
+  [
+   "United Kingdom",
+   "Irish"
+  ],
+  "Dwarven Names",
+  [
+   "Italy",
+   "France",
+   "United Kingdom",
+   "Irish"
+  ],
+  [
+   "Germany",
+   "Belgium",
+   "Czechia",
+   "Irish",
+   "United Kingdom"
+  ],
+  [
+   "France",
+   "Italy",
+   "American",
+   "Spain"
+  ],
+  [
+   "United Kingdom",
+   "Irish",
+   "Australian"
+  ],
+  [
+   "United Kingdom",
+   "Irish",
+   "Portugal",
+   "Spain"
+  ],
+  "Dwarven Names",
+  [
+   "American",
+   "Irish",
+   "Australian"
+  ],
+  [
+   "Italy",
+   "France",
+   "Spain"
+  ],
+  "a very old innkeeper",
+  "Western Saloon",
+  "Dwarven Alehouse",
+  [
+   "Medieval",
+   "Rural",
+   "Coastal"
+  ],
+  "the old town",
+  "healing magic",
+  "shadow magic",
+  "nature magic",
+  "a forgotten archmage",
+  "a spell of their own making",
+  "an old rival",
+  "Signature spells",
+  [
+   "Rural",
+   "Medieval",
+   "Mountainous",
+   "Coastal"
+  ],
+  "the old village",
+  [
+   "United Kingdom",
+   "Irish",
+   "Germany"
+  ],
+  "dragged a whole fishing boat under\n",
+  "Signs it is near"
+ ],
+ "forgeworld": [
+  "the United States",
+  "the Democratic Republic of the Congo",
+  "the Republic of the Congo",
+  [
+   "United Kingdom",
+   "United States",
+   "United Arab Emirates",
+   "Netherlands",
+   "Philippines",
+   "Bahamas",
+   "Gambia",
+   "Maldives",
+   "Marshall Islands",
+   "Solomon Islands",
+   "Cook Islands",
+   "Central African Republic",
+   "Dominican Republic",
+   "Czech Republic",
+   "Seychelles",
+   "Comoros",
+   "Vatican City"
+  ],
+  "Ancient Greek",
+  [
+   "Athens",
+   "Corinth",
+   "Sparta",
+   "Thebes",
+   "Argos",
+   "Miletus"
+  ],
+  "{first} is known for {trait}",
+  "Helix Dynamics",
+  [
+   "Cyberpunk",
+   "Spacefarer",
+   "Android",
+   "Cyborg",
+   "Alien"
+  ],
+  [
+   "Cyberpunk",
+   "Spacefarer",
+   "Android",
+   "Cyborg",
+   "Alien"
+  ],
+  "being left out\nstrong smells\nbaths",
+  "being picked up\nthunder\nthe hoover"
+ ],
+ "guide": [
+  "The Guide could not be fetched. Check your connection."
+ ],
  "keeps": [
   "★ In the Vault",
   "Taken out of the Vault",
