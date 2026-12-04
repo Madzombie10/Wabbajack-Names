@@ -430,6 +430,22 @@
    "tip": "Pass ten or twenty years on the World Workshop, then open the same town again to see who is still there."
   },
   {
+   "id": "t-calendar",
+   "ch": "town",
+   "at": [
+    "live"
+   ],
+   "icon": "📅",
+   "title": "The town's calendar",
+   "steps": [
+    "Each town has a market day, when most people pop to the market during the day, and a holy day, when the devout (and a few others) go to a service before work.",
+    "Every few weeks there is a festival with its own name. Work ends early and the whole town spends the evening at the market. Some wake up late the next day, nursing a hangover.",
+    "Small things happen to people: someone is ill in bed all day, someone has a birthday and goes out that evening.",
+    "The line under the clock sums up the day: the calendar, who is out on a quest or resting a wound, who is ill and whose birthday it is."
+   ],
+   "tip": "Press Speed up to watch the days go by and see the calendar change."
+  },
+  {
    "id": "v-keep",
    "ch": "vault",
    "at": [

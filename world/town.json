@@ -2688,7 +2688,7 @@
   }
  },
  "talk": {
-  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), won and hurt (said to {b}, an adventurer back from a quest), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first.",
+  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), won and hurt (said to {b}, an adventurer back from a quest), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first. birthday (said to {b} on their birthday), fest (on a festival).",
   "any": [
    [
     "{b}! Haven't seen you in an age.",
@@ -3183,6 +3183,30 @@
    [
     "How’s the arm, {b}?",
     "Still attached. The thing that did it got away."
+   ]
+  ],
+  "birthday": [
+   [
+    "Happy birthday, {b}!",
+    "Don't remind me how old I am."
+   ],
+   [
+    "Another year, {b}? Let me buy you one.",
+    "I won't say no."
+   ]
+  ],
+  "fest": [
+   [
+    "Have you seen the stalls, {b}?",
+    "I've seen the ale tent, and that's enough for me."
+   ],
+   [
+    "Isn't it grand, {b}?",
+    "Ask me tomorrow when my head hurts."
+   ],
+   [
+    "Dance with me, {b}!",
+    "Only if nobody's watching."
    ]
   ]
  },
@@ -4974,5 +4998,72 @@
   "retired": "retired",
   "came": "Moved in {year}; before them, {gone}.",
   "age": "Aged {age}."
+ },
+ "calendar": {
+  "note": "Live town: each town's week has a market day and a holy day, and every few weeks a festival. Small things happen to people on a day: ill in bed, a birthday, a hangover. today: the words of the 'Today' line ({town}).",
+  "market": "market day",
+  "holy": {
+   "any": "holy day",
+   "modern": "Sunday service",
+   "future": "rest day",
+   "alien": "day of the brood-song"
+  },
+  "service": {
+   "any": "at the service",
+   "modern": "at church",
+   "future": "at the quiet hour",
+   "alien": "at the brood-song"
+  },
+  "fests": {
+   "fantasy": [
+    "the Lantern Fair",
+    "the Feast of First Frost",
+    "Dragon's Eve",
+    "the Moonbloom Dance",
+    "the Harvest Feast",
+    "the Night of Masks"
+   ],
+   "medieval": [
+    "the Saint's Day fair",
+    "Midsummer Eve",
+    "the Harvest Home",
+    "Plough Monday",
+    "the May Day dance",
+    "the Wool Fair"
+   ],
+   "modern": [
+    "the street fair",
+    "the summer music festival",
+    "the food market weekend",
+    "the town carnival",
+    "fireworks night",
+    "the farmers' fair"
+   ],
+   "future": [
+    "the Neon Night",
+    "Founders' Day",
+    "the Starfall Parade",
+    "the Drone Light Show",
+    "Reboot Day"
+   ],
+   "alien": [
+    "the Moulting Feast",
+    "the Night of Twin Moons",
+    "the Spore Bloom",
+    "the Chorus of the Deep"
+   ]
+  },
+  "festAt": "at {fest}",
+  "ill": "ill in bed",
+  "birthday": "celebrating a birthday",
+  "hangover": "nursing a hangover",
+  "today": {
+   "title": "Today in {town}",
+   "ill": "Ill",
+   "birthday": "Birthday",
+   "quest": "Out on quests",
+   "resting": "Resting wounds",
+   "fest": "Festival"
+  }
  }
 }

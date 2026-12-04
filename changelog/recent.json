@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.129",
+  "date": "4 Dec 2026",
+  "title": "The town's calendar",
+  "changes": [
+   "Every town now has a market day (most people pop to the market) and a holy day (the devout go to a service before work).",
+   "Every few weeks a festival, named for the Age (the Lantern Fair, Midsummer Eve, the street fair, Founders' Day…): work ends early and everyone spends the evening at the market. Some start late the next morning, nursing a hangover.",
+   "Small things happen: people fall ill and stay in bed, or have a birthday and go out in the evening, and others wish them well.",
+   "A line under the live clock sums up the day: the calendar, who is out on a quest or resting a wound, who is ill and whose birthday it is.",
+   "A new Guide topic: The town's calendar."
+  ]
+ },
+ {
   "version": "1.128",
   "date": "4 Dec 2026",
   "title": "Quests end, and the years move on",
