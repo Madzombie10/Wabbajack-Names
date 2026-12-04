@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.130",
+  "date": "4 Dec 2026",
+  "title": "Townsfolk and the Forge",
+  "changes": [
+   "Follow anyone in a live town and tap Forge their sheet: the Fable Forge writes their full character sheet, keeping their job, age, manner, spare time and friend, spouse or rival. Back takes you straight back to the town.",
+   "Forge characters placed in a World can be sent on quests: on their card, tap Send on quests when their town has a guild hall. They join the adventurers, head out every third day, and their quests end like anyone else's. Call back from quests undoes it.",
+   "A new Guide topic: Townsfolk and the Forge."
+  ]
+ },
+ {
   "version": "1.129",
   "date": "4 Dec 2026",
   "title": "The town's calendar",

@@ -446,6 +446,22 @@
    "tip": "Press Speed up to watch the days go by and see the calendar change."
   },
   {
+   "id": "t-forgelinks",
+   "ch": "town",
+   "at": [
+    "live",
+    "world"
+   ],
+   "icon": "🔗",
+   "title": "Townsfolk and the Forge",
+   "steps": [
+    "While following someone in a live town, tap Forge their sheet. The Fable Forge writes them a full character sheet that keeps what the town knows: their job, age, manner, spare time and friend, spouse or rival.",
+    "A Forge character you placed in a World can go adventuring. Open their card from the realm's Also here list; if their town has a guild hall, tap Send on quests.",
+    "Once sent, they sign in at the guild hall, head out through the gate every third day, and each quest ends like anyone else's. Tap Call back from quests to give them their old life back."
+   ],
+   "tip": "Back on the sheet takes you straight back to the live town."
+  },
+  {
    "id": "v-keep",
    "ch": "vault",
    "at": [

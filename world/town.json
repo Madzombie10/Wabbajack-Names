@@ -4624,7 +4624,7 @@
     "hurt": [
      "{who} came back on a cart, badly hurt; {beast} got away",
      "{who} wounded {beast} but limped home without it",
-     "{who} lost a fight with {beast} and two weeks to the healer"
+     "{who} lost a fight with {beast} and came home black and blue"
     ],
     "lost": [
      "{who} found no trace of {beast} and came back empty-handed",
