@@ -3437,6 +3437,158 @@
      4,
      "v"
     ]
+   ],
+   "healer": [
+    [
+     "healer|healer",
+     0
+    ],
+    [
+     "herbalist",
+     1
+    ],
+    [
+     "apprentice healer",
+     2
+    ],
+    [
+     "patient",
+     2,
+     "v"
+    ],
+    [
+     "patient",
+     2,
+     "v"
+    ],
+    [
+     "worried mother|worried father",
+     0,
+     "v"
+    ]
+   ],
+   "bath": [
+    [
+     "bathkeeper|bathkeeper",
+     0
+    ],
+    [
+     "attendant",
+     1
+    ],
+    [
+     "attendant",
+     2
+    ],
+    [
+     "bather",
+     1,
+     "v"
+    ],
+    [
+     "bather",
+     2,
+     "v"
+    ],
+    [
+     "merchant",
+     3,
+     "v"
+    ]
+   ],
+   "barracks": [
+    [
+     "sergeant",
+     3
+    ],
+    [
+     "cook",
+     1
+    ],
+    [
+     "soldier",
+     0
+    ],
+    [
+     "soldier",
+     2
+    ],
+    [
+     "soldier",
+     2
+    ],
+    [
+     "recruit",
+     2
+    ]
+   ],
+   "jail": [
+    [
+     "jailer|jailer",
+     0
+    ],
+    [
+     "guard",
+     0
+    ],
+    [
+     "prisoner",
+     1,
+     "v"
+    ],
+    [
+     "prisoner",
+     2,
+     "v"
+    ],
+    [
+     "visitor",
+     0,
+     "v"
+    ]
+   ],
+   "stables": [
+    [
+     "stablemaster|stablemistress",
+     0
+    ],
+    [
+     "stable hand",
+     1
+    ],
+    [
+     "farrier",
+     2
+    ],
+    [
+     "traveller",
+     0,
+     "v"
+    ]
+   ],
+   "harbour": [
+    [
+     "harbourmaster|harbourmistress",
+     1
+    ],
+    [
+     "dock hand",
+     0
+    ],
+    [
+     "dock hand",
+     2
+    ],
+    [
+     "sailor",
+     0,
+     "v"
+    ],
+    [
+     "fishwife|fisherman",
+     0,
+     "v"
+    ]
    ]
   },
   "modern": {
@@ -3598,6 +3750,117 @@
     [
      "customer",
      1,
+     "v"
+    ]
+   ],
+   "healer": [
+    [
+     "doctor",
+     0
+    ],
+    [
+     "nurse",
+     1
+    ],
+    [
+     "receptionist",
+     0
+    ],
+    [
+     "patient",
+     2,
+     "v"
+    ],
+    [
+     "patient",
+     0,
+     "v"
+    ]
+   ],
+   "bath": [
+    [
+     "lifeguard",
+     1
+    ],
+    [
+     "receptionist",
+     0
+    ],
+    [
+     "swimmer",
+     1,
+     "v"
+    ],
+    [
+     "swimmer",
+     1,
+     "v"
+    ]
+   ],
+   "barracks": [
+    [
+     "sergeant",
+     3
+    ],
+    [
+     "private",
+     0
+    ],
+    [
+     "private",
+     2
+    ],
+    [
+     "cook",
+     1
+    ]
+   ],
+   "jail": [
+    [
+     "desk sergeant",
+     0
+    ],
+    [
+     "police officer",
+     0
+    ],
+    [
+     "detective",
+     3
+    ],
+    [
+     "prisoner",
+     1,
+     "v"
+    ]
+   ],
+   "stables": [
+    [
+     "riding instructor",
+     0
+    ],
+    [
+     "groom",
+     1
+    ],
+    [
+     "rider",
+     2,
+     "v"
+    ]
+   ],
+   "harbour": [
+    [
+     "harbourmaster|harbourmistress",
+     1
+    ],
+    [
+     "deckhand",
+     0
+    ],
+    [
+     "skipper",
+     2,
      "v"
     ]
    ]
@@ -3797,6 +4060,100 @@
      4,
      "v"
     ]
+   ],
+   "healer": [
+    [
+     "medic",
+     0
+    ],
+    [
+     "med-tech",
+     1
+    ],
+    [
+     "patient",
+     2,
+     "v"
+    ]
+   ],
+   "bath": [
+    [
+     "spa host",
+     0
+    ],
+    [
+     "guest",
+     1,
+     "v"
+    ],
+    [
+     "guest",
+     2,
+     "v"
+    ]
+   ],
+   "barracks": [
+    [
+     "commander",
+     3
+    ],
+    [
+     "enforcer",
+     0
+    ],
+    [
+     "enforcer",
+     2
+    ],
+    [
+     "drone-tech",
+     1
+    ]
+   ],
+   "jail": [
+    [
+     "warden",
+     0
+    ],
+    [
+     "enforcer",
+     0
+    ],
+    [
+     "detainee",
+     1,
+     "v"
+    ]
+   ],
+   "stables": [
+    [
+     "bay chief",
+     0
+    ],
+    [
+     "mechanic",
+     1
+    ],
+    [
+     "pilot",
+     2,
+     "v"
+    ]
+   ],
+   "harbour": [
+    [
+     "port controller",
+     1
+    ],
+    [
+     "dock-tech",
+     0
+    ],
+    [
+     "captain",
+     2,
+     "v"
+    ]
    ]
   },
   "alien": {
@@ -3958,6 +4315,83 @@
     [
      "customer",
      1,
+     "v"
+    ]
+   ],
+   "healer": [
+    [
+     "mender",
+     0
+    ],
+    [
+     "mender",
+     1
+    ],
+    [
+     "hurt one",
+     2,
+     "v"
+    ]
+   ],
+   "bath": [
+    [
+     "pool-keeper",
+     0
+    ],
+    [
+     "bather",
+     1,
+     "v"
+    ]
+   ],
+   "barracks": [
+    [
+     "war-leader",
+     3
+    ],
+    [
+     "warrior",
+     0
+    ],
+    [
+     "warrior",
+     2
+    ]
+   ],
+   "jail": [
+    [
+     "pit-warden",
+     0
+    ],
+    [
+     "prisoner",
+     1,
+     "v"
+    ]
+   ],
+   "stables": [
+    [
+     "beast-keeper",
+     0
+    ],
+    [
+     "rider",
+     1,
+     "v"
+    ]
+   ],
+   "harbour": [
+    [
+     "tide-keeper",
+     1
+    ],
+    [
+     "boat-tender",
+     0
+    ],
+    [
+     "traveller",
+     2,
      "v"
     ]
    ]
@@ -5065,5 +5499,345 @@
    "resting": "Resting wounds",
    "fest": "Festival"
   }
+ },
+ "buildings": {
+  "note": "More buildings a town may have, each by chance for the size of place (chance: village, town, capital; coast: only by the sea). word, names and about per Age (fantasy is used where an Age has none; medieval where given). {town}, {realm}, {capital} and {title} are filled in. Their floor plans are in plans.json and their people in staff.",
+  "list": [
+   {
+    "type": "healer",
+    "icon": "🩺",
+    "chance": {
+     "village": 0.5,
+     "town": 0.9,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Healer’s house",
+     "medieval": "Infirmary",
+     "modern": "Clinic",
+     "future": "Med-centre",
+     "alien": "Mending pool"
+    },
+    "names": {
+     "fantasy": [
+      "The House of Mending",
+      "The {town} Healing House",
+      "The Green Hand",
+      "Mother Willow’s House of Cures",
+      "The Hall of Gentle Hands"
+     ],
+     "medieval": [
+      "The Infirmary of {town}",
+      "The Leper House",
+      "The Sisters’ Infirmary",
+      "The House of Saint Agnes"
+     ],
+     "modern": [
+      "{town} Medical Centre",
+      "{town} Community Clinic",
+      "St Luke’s Clinic",
+      "The Riverside Surgery"
+     ],
+     "future": [
+      "{town} Med-Centre",
+      "Regen Clinic Four",
+      "The Nanocare Hub",
+      "MediCore {town}"
+     ],
+     "alien": [
+      "The Mending Pools",
+      "The Pool of Soft Light",
+      "The Healing Hollow"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Herbs hang from every beam. The healer sets bones, stitches wounds and brews cures, and asks for payment only from those who can give it.",
+      "A quiet house that smells of lavender and boiled linen, with beds for the sick and a garden of herbs out the back."
+     ],
+     "medieval": [
+      "Run by a few nuns and one tired barber-surgeon: bleeding, bonesetting, prayers and broth.",
+      "A long hall of straw beds by the church, where the sick are washed, fed and prayed over."
+     ],
+     "modern": [
+      "A GP surgery with a small walk-in clinic and a pharmacy counter.",
+      "Busy every morning with coughs, sprains and repeat prescriptions."
+     ],
+     "future": [
+      "Diagnostic pods, a regen tank and a med-bot that hums lullabies to the nervous.",
+      "Most wounds are knitted in an hour here, if you can pay the fee."
+     ],
+     "alien": [
+      "Warm pools where the hurt float and the water slowly mends them.",
+      "Healers hum over the sick until wounds close in the glowing water."
+     ]
+    }
+   },
+   {
+    "type": "bath",
+    "icon": "🛁",
+    "chance": {
+     "village": 0,
+     "town": 0.45,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Bathhouse",
+     "medieval": "Bathhouse",
+     "modern": "Swimming baths",
+     "future": "Spa deck",
+     "alien": "Spawning pools"
+    },
+    "names": {
+     "fantasy": [
+      "The Steaming Kettle",
+      "The {town} Bathhouse",
+      "The Copper Tubs",
+      "The Bathhouse of the Seven Springs",
+      "The Warm Stones"
+     ],
+     "medieval": [
+      "The Stews of {town}",
+      "The Bathhouse by the Mill",
+      "The Hot Tubs"
+     ],
+     "modern": [
+      "{town} Leisure Centre",
+      "The Lido",
+      "{town} Swimming Baths"
+     ],
+     "future": [
+      "The Sky Spa",
+      "Hydro Deck {town}",
+      "The Steam Loft"
+     ],
+     "alien": [
+      "The Warm Pools",
+      "The Spawning Shallows"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Hot tubs, a plunge pool and a steam room. Half the town’s gossip starts here, and all of its deals.",
+      "Mineral water from a hot spring, a scrub for a copper and a soak for two."
+     ],
+     "medieval": [
+      "Wooden tubs of hot water, a barber for a shave, and a reputation the priest disapproves of."
+     ],
+     "modern": [
+      "An old Victorian pool with a new gym bolted on the side."
+     ],
+     "future": [
+      "Mineral jets, cold-plunge pods and a view over the whole city."
+     ],
+     "alien": [
+      "Warm, shallow pools where families soak together after the long day."
+     ]
+    }
+   },
+   {
+    "type": "barracks",
+    "icon": "🛡️",
+    "chance": {
+     "village": 0,
+     "town": 0.5,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Barracks",
+     "modern": "Army barracks",
+     "future": "Security garrison",
+     "alien": "Warrior hive"
+    },
+    "names": {
+     "fantasy": [
+      "The {town} Barracks",
+      "The Garrison House",
+      "The Shield Hall",
+      "The {title}’s Barracks"
+     ],
+     "modern": [
+      "{town} Barracks",
+      "Fort {town}",
+      "The Drill Hall"
+     ],
+     "future": [
+      "Garrison {town}",
+      "Security Station Nine",
+      "The Enforcer Barracks"
+     ],
+     "alien": [
+      "The Warrior Hive",
+      "The Spine Hall"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Home to the town’s garrison: bunks, a mess hall, a drill yard and a sergeant who never sleeps.",
+      "Soldiers of {realm} sleep, eat and drill here, and the town hears every word of the morning parade."
+     ],
+     "modern": [
+      "A small army base: a parade ground, rows of huts and a mess that serves curry on Fridays."
+     ],
+     "future": [
+      "Drones dock on the roof; enforcers sleep in pods below."
+     ],
+     "alien": [
+      "Warriors sleep hanging in rows, and wake as one at the drum."
+     ]
+    }
+   },
+   {
+    "type": "jail",
+    "icon": "🔒",
+    "chance": {
+     "village": 0,
+     "town": 0.6,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Jail",
+     "modern": "Police station",
+     "future": "Detention block",
+     "alien": "Holding pits"
+    },
+    "names": {
+     "fantasy": [
+      "The {town} Gaol",
+      "The Stocks House",
+      "The Lockup",
+      "The Old Tower Gaol"
+     ],
+     "modern": [
+      "{town} Police Station",
+      "The Station on High Street"
+     ],
+     "future": [
+      "Detention Block {town}",
+      "Holding Unit Six"
+     ],
+     "alien": [
+      "The Holding Pits",
+      "The Quiet Pits"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Four cells, a jailer, a ring of keys and a drunk who is back every week.",
+      "Damp cells under the watch-house, with the stocks outside for anyone to throw cabbages at."
+     ],
+     "modern": [
+      "A front desk, an interview room, three cells and a kettle that never stops."
+     ],
+     "future": [
+      "Force-field cells and a warden AI that is very polite and very firm."
+     ],
+     "alien": [
+      "Pits with smooth sides, too deep to climb."
+     ]
+    }
+   },
+   {
+    "type": "stables",
+    "icon": "🐎",
+    "chance": {
+     "village": 0.6,
+     "town": 0.8,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Stables",
+     "modern": "Riding stables",
+     "future": "Hover-bay",
+     "alien": "Beast pens"
+    },
+    "names": {
+     "fantasy": [
+      "The {town} Stables",
+      "The Horseshoe Yard",
+      "The Old Coaching Stables",
+      "The Saddle and Spur"
+     ],
+     "modern": [
+      "{town} Riding School",
+      "Meadow Farm Stables"
+     ],
+     "future": [
+      "Hover-Bay {town}",
+      "The Skiff Dock"
+     ],
+     "alien": [
+      "The Beast Pens",
+      "The Grazing Hollow"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Stalls for travellers’ horses, a smithy for shoes, and a stable-hand who knows every horse by name.",
+      "Where the mail coaches change horses. It smells of hay and leather and always will."
+     ],
+     "modern": [
+      "Lessons on Saturdays, livery for a few owners and a pony that bites."
+     ],
+     "future": [
+      "Racks of hover-skiffs for hire, charging in rows."
+     ],
+     "alien": [
+      "Pens for the great riding beasts, fed at dawn and at dusk."
+     ]
+    }
+   },
+   {
+    "type": "harbour",
+    "icon": "⚓",
+    "coast": true,
+    "chance": {
+     "village": 0.8,
+     "town": 1,
+     "capital": 1
+    },
+    "word": {
+     "fantasy": "Harbour",
+     "modern": "Harbour office",
+     "future": "Seaport",
+     "alien": "Tide docks"
+    },
+    "names": {
+     "fantasy": [
+      "The {town} Harbour",
+      "The Harbourmaster’s House",
+      "The Old Quay",
+      "The Salt Wharf"
+     ],
+     "modern": [
+      "{town} Harbour Office",
+      "The Marina"
+     ],
+     "future": [
+      "{town} Seaport",
+      "Pier Control"
+     ],
+     "alien": [
+      "The Tide Docks",
+      "The Shell Quay"
+     ]
+    },
+    "about": {
+     "fantasy": [
+      "Fishing boats and traders tie up along the quay; the harbourmaster takes a coin for every hull.",
+      "Nets drying, gulls screaming and barrels rolling: the busiest place in town before dawn."
+     ],
+     "modern": [
+      "Ferries, fishing boats and yachts, and a harbourmaster who knows every skipper."
+     ],
+     "future": [
+      "Cargo drones and hydrofoils come and go all day."
+     ],
+     "alien": [
+      "Living boats rest in the shallows, fed by their crews at low tide."
+     ]
+    }
+   }
+  ]
  }
 }

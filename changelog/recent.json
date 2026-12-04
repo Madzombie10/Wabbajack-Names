@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.131",
+  "date": "4 Dec 2026",
+  "title": "More buildings",
+  "changes": [
+   "Towns can now have a healer's house, a bathhouse, barracks, a jail and stables, and coastal towns a harbour, each named and described for its Age (a clinic or med-centre, a police station or detention block, and so on).",
+   "Each has its own floor plan with rooms that suit the Age, and its own people: healers and patients, bathkeepers and bathers, soldiers, jailers and prisoners, stable hands and farriers, harbourmasters and dock hands.",
+   "On the town map the harbour sits by the shore and the barracks and stables by a gate. In a live town, people who fall ill spend the day at the healer's house.",
+   "A new Guide topic: More buildings."
+  ]
+ },
+ {
   "version": "1.130",
   "date": "4 Dec 2026",
   "title": "Townsfolk and the Forge",

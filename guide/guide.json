@@ -462,6 +462,24 @@
    "tip": "Back on the sheet takes you straight back to the live town."
   },
   {
+   "id": "t-buildings",
+   "ch": "town",
+   "at": [
+    "town",
+    "building",
+    "live"
+   ],
+   "icon": "🏛️",
+   "title": "More buildings",
+   "steps": [
+    "Towns can now have a healer's house, a bathhouse, barracks, a jail and stables, and coastal towns a harbour. Bigger places have more of them; a village may only have a healer and stables.",
+    "Each one has the right name and feel for the Age: a healer's house becomes a clinic in the Modern Age and a med-centre in the future; a jail becomes a police station or a detention block.",
+    "Step inside to see its floor plan, its rooms and who works or visits there. On the town map, the harbour is by the shore and the barracks and stables near a gate.",
+    "In a live town, people who fall ill spend the day at the healer's house, if the town has one."
+   ],
+   "tip": "Tap a building's icon in the town's list to step straight inside."
+  },
+  {
    "id": "v-keep",
    "ch": "vault",
    "at": [
