@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.119",
+  "date": "4 Dec 2026",
+  "title": "Vault background back, bars not taverns",
+  "changes": [
+   "The Vault's cave background is back to its own dark look in every theme; only the Vault's controls, panels and trim follow the theme.",
+   "In light themes the Vault's panels, search and boxes are now properly light (no black patches), while text sitting on the cave stays light.",
+   "Modern and future towns now have bars, not taverns, and rumours are overheard at the bar. A modern town may keep one very old tavern, marked as such, that has stood for hundreds of years."
+  ]
+ },
+ {
   "version": "1.118",
   "date": "4 Dec 2026",
   "title": "The Vault follows your theme",
