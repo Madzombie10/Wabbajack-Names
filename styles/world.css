@@ -323,3 +323,10 @@ html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .
 .w-infolist{margin:8px 0 0}
 .w-info-h{margin:14px 0 4px;font:700 1rem "Baskervville",Georgia,serif;color:var(--accent)}
 .w-info-spark{display:inline-flex;margin-top:8px}
+/* 1.120: Latest | All history switch readable in every theme; firmer chip edges in light themes */
+.w-hview-b[aria-pressed="true"]{background:var(--accent,var(--l-accent));color:var(--accent-ink,var(--l-on,#fff))}
+html[data-theme="light"] #world .bp-chip{border-color:color-mix(in srgb,var(--text,#173e35) 38%,transparent);color:var(--text,#173e35)}
+html[data-theme="light"] #world .bp-chip[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 16%,transparent);font-weight:600}
+html[data-theme="light"] .w-hview{border-color:color-mix(in srgb,var(--text,#173e35) 30%,transparent)}
+.w-name-year{display:inline-block;margin-left:10px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font:600 .8rem "DM Sans",system-ui,sans-serif;letter-spacing:.02em;color:var(--sub);vertical-align:middle}
+.w-hist-now{margin:0 0 8px;padding:0 4px;font:700 .78rem "DM Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}

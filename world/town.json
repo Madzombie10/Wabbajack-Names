@@ -2465,5 +2465,226 @@
     "{feature} glows on the longest night."
    ]
   }
+ },
+ "inside": {
+  "library": {
+   "fantasy": {
+    "hist": [
+     "A History of the {event}",
+     "The Chronicle of {realm}, from the founding to the year {year}",
+     "The Lives of the {title}s of {realm}",
+     "Annals of {town}, kept by its scribes",
+     "The Siege Roll of {capital}",
+     "On the Borders of {realm}, with maps",
+     "The Deeds of {ruler}",
+     "A Herbal of the {town} Valley",
+     "The Book of Old Oaths",
+     "The Rolls of the Great Families of {realm}"
+    ],
+    "special": [
+     "a book of hours, gilded on every page",
+     "a bestiary drawn by someone who saw every beast in it",
+     "a sealed book nobody may open",
+     "a ledger written in a dead language",
+     "a book bound in dragon hide",
+     "a prophecy, half burnt"
+    ],
+    "shelf": [
+     "The chained shelves",
+     "The east gallery",
+     "The scriptorium",
+     "The long reading hall",
+     "The tower stair"
+    ],
+    "vault": "The locked alcove",
+    "note": [
+     "Copied by hand, about {n} years ago.",
+     "Bound in old leather, the spine mended twice.",
+     "Lent only to scholars with a letter from the {title}.",
+     "Its margins are full of notes by an old librarian.",
+     "Kept on a chain, like everything on this shelf."
+    ]
+   },
+   "modern": {
+    "hist": [
+     "{town}: A Social History",
+     "The {event}: An Oral History",
+     "{realm} Since the War",
+     "Two Hundred Years of the {town} Gazette (bound)",
+     "The {title}s of {realm}: A Biography",
+     "Maps of {realm}, 1700 to now",
+     "The Making of {capital}",
+     "Records of the Parish of {town}",
+     "A Field Guide to the {town} Coast",
+     "The Trade Unions of {realm}"
+    ],
+    "special": [
+     "a signed first edition, behind glass",
+     "a scrapbook from the town's founding families",
+     "a wartime codebook",
+     "an illuminated manuscript bought at auction",
+     "the town's first telephone directory",
+     "a cookbook annotated by a famous chef"
+    ],
+    "shelf": [
+     "Local history",
+     "The reading room",
+     "The stacks",
+     "The periodicals",
+     "The children's corner"
+    ],
+    "vault": "Rare books room",
+    "note": [
+     "Printed about {n} years ago.",
+     "Reference only: it cannot be borrowed.",
+     "Its pages are foxed but complete.",
+     "Donated by a family in town.",
+     "The most borrowed book in the building."
+    ]
+   },
+   "future": {
+    "hist": [
+     "The Archive of the {event}",
+     "{realm}: The Settlement Years",
+     "Ship Logs of the First Landing",
+     "The Founding Code of {realm}",
+     "Census of {town}, every cycle since landing",
+     "The Collected Broadcasts of {ruler}",
+     "A Survey of the Old Earth Seeds",
+     "Engineering Notes on {capital}"
+    ],
+    "special": [
+     "a paper book from Earth, sealed in nitrogen",
+     "a memory core no reader can open",
+     "the handwritten journal of a colonist",
+     "a printed map of Earth's cities",
+     "a child's drawing from the first ship, framed"
+    ],
+    "shelf": [
+     "The data stacks",
+     "The quiet pods",
+     "The holo-hall",
+     "The public terminals"
+    ],
+    "vault": "The cold archive",
+    "note": [
+     "Stored about {n} cycles ago.",
+     "Read-only: the core is sealed.",
+     "Mirrored in three other archives.",
+     "Restored from damaged storage.",
+     "Asked for more than any other record."
+    ]
+   },
+   "alien": {
+    "hist": [
+     "The Song-Record of the {event}",
+     "The Hatching-Lines of {realm}",
+     "The Long Count of {town}",
+     "The Ribbons of the {title}s",
+     "The Turning of {capital}",
+     "The Tide Tables of the Old Shore"
+    ],
+    "special": [
+     "a ribbon that hums when held",
+     "a crystal that remembers a voice",
+     "a shell carved with every star",
+     "a record nobody alive can read"
+    ],
+    "shelf": [
+     "The humming coils",
+     "The ribbon walls",
+     "The listening pools"
+    ],
+    "vault": "The sealed hollow",
+    "note": [
+     "Laid down about {n} turnings ago.",
+     "Only the keepers may touch it.",
+     "It changes its song now and then.",
+     "Brought here from the old hollow."
+    ]
+   }
+  },
+  "vault": {
+   "fantasy": {
+    "name": {
+     "capital": "The Royal Treasury of {capital}",
+     "town": "The strongroom under {town}'s guildhall",
+     "village": "The chest in the chapel at {town}"
+    },
+    "minor": [
+     "a silver chalice",
+     "a chest of old coins",
+     "a jewelled dagger",
+     "the seal of a forgotten lord",
+     "a tapestry of the founding",
+     "a gold torc",
+     "a reliquary with a saint's finger bone",
+     "a war banner, torn",
+     "a crown worn by a pretender",
+     "a set of ivory chessmen",
+     "a ring of office",
+     "a carved horn"
+    ],
+    "guard": "Two guards at the door, day and night.",
+    "empty": "An empty plinth, with a card saying where it went."
+   },
+   "modern": {
+    "name": {
+     "capital": "The National Museum vault, {capital}",
+     "town": "The {town} Museum strongroom",
+     "village": "The safe at the {town} town hall"
+    },
+    "minor": [
+     "a collection of old coins",
+     "a mayor's chain of office",
+     "a fossil found nearby",
+     "a silver tea service",
+     "the town's first fire bell",
+     "a box of wartime medals",
+     "an old ship's figurehead",
+     "a painting by a local artist",
+     "a gold pocket watch",
+     "a signed football"
+    ],
+    "guard": "Cameras, a code, and a guard who checks every bag.",
+    "empty": "An empty case, with a label saying where it went."
+   },
+   "future": {
+    "name": {
+     "capital": "The Archive Vault of {capital}",
+     "town": "The {town} secure store",
+     "village": "The locker at {town}'s depot"
+    },
+    "minor": [
+     "a box of Earth coins",
+     "a pressed flower from the first garden",
+     "a broken drone from the landing",
+     "a medal from the settlement wars",
+     "a hand-written ration card",
+     "a sealed letter from Earth",
+     "a meteor fragment",
+     "the first currency chit"
+    ],
+    "guard": "Sealed doors and a watchful AI.",
+    "empty": "An empty cradle, with a note of where it went."
+   },
+   "alien": {
+    "name": {
+     "capital": "The Hoard-Chamber of {capital}",
+     "town": "The hoard-hollow of {town}",
+     "village": "The keeping-pit at {town}"
+    },
+    "minor": [
+     "a polished shard of sky-metal",
+     "a coil of old ribbon",
+     "a hatchling's first shell",
+     "a crystal that glows when touched",
+     "a carved tooth",
+     "a dried star-flower"
+    ],
+    "guard": "Watchers in the walls, who never sleep.",
+    "empty": "An empty niche, still warm."
+   }
+  }
  }
 }
