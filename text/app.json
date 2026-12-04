@@ -814,6 +814,9 @@
   "Keep this creature",
   "{0} was kept here, until {1} took the place, {2}, and carried it off to {3}.",
   "{0} is said to be kept here still.",
+  "{0} is said to lie somewhere inside, still waiting to be found.",
+  "Locals swear {0} has never left this place.",
+  "If the old stories are true, {0} is hidden here.",
   [
    "a flat above a shop",
    "a terraced house near the station",
