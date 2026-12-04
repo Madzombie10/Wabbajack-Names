@@ -994,45 +994,6 @@
    "vatu"
   ],
   "Ancient Greek",
-  [
-   "Antigua and Barbuda",
-   "Bahamas",
-   "Barbados",
-   "Dominica",
-   "Grenada",
-   "Jamaica",
-   "Saint Kitts and Nevis",
-   "Saint Lucia",
-   "Saint Vincent and the Grenadines",
-   "Trinidad and Tobago",
-   "Cook Islands",
-   "Fiji",
-   "Kiribati",
-   "Marshall Islands",
-   "Micronesia",
-   "Nauru",
-   "Niue",
-   "Palau",
-   "Samoa",
-   "Solomon Islands",
-   "Tonga",
-   "Tuvalu",
-   "Vanuatu",
-   "Maldives",
-   "Mauritius",
-   "Comoros",
-   "Cape Verde",
-   "Seychelles",
-   "São Tomé and Príncipe",
-   "Sao Tome and Principe",
-   "Malta",
-   "Bahrain",
-   "Singapore",
-   "Brunei",
-   "Timor-Leste",
-   "Iceland",
-   "Cyprus"
-  ],
   "Humans, much like ",
   [
    "World",
@@ -1049,94 +1010,7 @@
    "Desert",
    "Plains"
   ],
-  [
-   "Goblin Clan",
-   "Rebel",
-   "Alliance"
-  ],
-  [
-   "Goblin",
-   "Merfolk",
-   "Fishfolk",
-   "Dragon",
-   "Giant",
-   "Troll"
-  ],
-  [
-   "Plague",
-   "Virus",
-   "Parasite"
-  ],
-  [
-   "Alien",
-   "Forest",
-   "Mountain",
-   "Swamp",
-   "Desert"
-  ],
-  [
-   "Werewolf",
-   "Ent",
-   "Wyvern",
-   "Witch",
-   "Hydra",
-   "Manticore"
-  ],
-  [
-   "Cyclops",
-   "Yokai",
-   "Chinese Creature",
-   "Kraken",
-   "Sea Serpent",
-   "Leviathan",
-   "Giant Squid"
-  ],
-  [
-   "Relic",
-   "Ancient Artifact",
-   "Enchanted",
-   "Elven",
-   "Dwarven",
-   "Orcish",
-   "Invention"
-  ],
   "Space Station",
-  [
-   "Amazonian",
-   "Barbarian",
-   "Dark Elf",
-   "Ghoul",
-   "Gorgon",
-   "Lamia"
-  ],
-  [
-   "Castle",
-   "Graveyard",
-   "Dungeon"
-  ],
-  [
-   "Library",
-   "Lighthouse",
-   "Mage Tower",
-   "Magic School"
-  ],
-  [
-   "Holy Artifact",
-   "Cursed Artifact"
-  ],
-  [
-   "Volcano",
-   "Ancient Civilisation",
-   "Canyon",
-   "Graveyard"
-  ],
-  [
-   "Necromancer",
-   "Shadowmancer",
-   "Seer",
-   "Pyromancer",
-   "Stormcaller"
-  ],
   [
    "Mountainous",
    "Medieval",
@@ -1186,6 +1060,10 @@
   "Merchant league",
   "the creature that lived there",
   "The Ruins of ",
+  [
+   "fillText",
+   "strokeText"
+  ],
   "What you tapped",
   "{0}{1} · {2}% of the land",
   "See everything",
@@ -1351,6 +1229,7 @@
   "World copied",
   "Could not copy",
   "Leave full screen",
+  "Turn north back to the top",
   "Back to your last world",
   "World Workshop"
  ]

@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.135",
+  "date": "4 Dec 2026",
+  "title": "Twist the map, follow rumours",
+  "changes": [
+   "In full screen you can twist the world with two fingers. Names, towns and mountains stay upright, dragging and tapping still follow your finger, and a round arrow button points north. Tap it to turn the map back. Leaving full screen also turns it back.",
+   "Tapping a place in a rumour now opens that place's own card, with a '‹ Back to …' link at the top that takes you to the town where you heard the rumour.",
+   "Some fixed lists moved out of the app's code into the names data, making room for more."
+  ]
+ },
+ {
   "version": "1.134",
   "date": "4 Dec 2026",
   "title": "Smoother Forge, better treasures",
