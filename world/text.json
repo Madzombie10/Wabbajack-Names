@@ -4858,5 +4858,1338 @@
         "Chief of the Merchant Council"
       ]
     }
+  },
+  "armies": {
+    "note": "Armies on a realm's sheet. Each style: units as [name, share of the troops, what they are counted in (blank for soldiers), soldiers per one of them]. Chosen by people, then by country, then by part of the world.",
+    "styles": {
+      "roman": [
+        [
+          "Legionaries",
+          0.5,
+          "",
+          0
+        ],
+        [
+          "Auxiliary archers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "War chariots",
+          0.06,
+          "chariots",
+          3
+        ],
+        [
+          "Cavalry wings",
+          0.14,
+          "riders",
+          1
+        ],
+        [
+          "Siege engineers",
+          0.05,
+          "ballistae",
+          8
+        ],
+        [
+          "Marines of the war galleys",
+          0.1,
+          "galleys",
+          120
+        ]
+      ],
+      "hellenic": [
+        [
+          "Hoplites",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Phalanx pikemen",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Chariots",
+          0.05,
+          "chariots",
+          3
+        ],
+        [
+          "Peltast skirmishers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Trireme crews",
+          0.15,
+          "triremes",
+          170
+        ]
+      ],
+      "dynasty": [
+        [
+          "Crossbowmen",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Fire-lance troops",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Rocket-arrow carts",
+          0.05,
+          "carts",
+          6
+        ],
+        [
+          "Halberdiers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Armoured cavalry",
+          0.15,
+          "riders",
+          1
+        ],
+        [
+          "Bombard crews",
+          0.05,
+          "bombards",
+          10
+        ],
+        [
+          "River fleet",
+          0.1,
+          "junks",
+          60
+        ]
+      ],
+      "islands": [
+        [
+          "Spear levies",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Mounted archers",
+          0.15,
+          "riders",
+          1
+        ],
+        [
+          "Sworn sword retainers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Matchlock gunners",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Warrior monks",
+          0.05,
+          "",
+          0
+        ],
+        [
+          "Coastal war boats",
+          0.1,
+          "boats",
+          40
+        ]
+      ],
+      "steppe": [
+        [
+          "Horse archers",
+          0.55,
+          "riders",
+          1
+        ],
+        [
+          "Heavy lancers",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Scouts and outriders",
+          0.1,
+          "riders",
+          1
+        ],
+        [
+          "Siege crews (taken from conquered towns)",
+          0.05,
+          "",
+          0
+        ],
+        [
+          "Baggage camels",
+          0.1,
+          "camels",
+          0.5
+        ]
+      ],
+      "northern": [
+        [
+          "Huscarls",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Shieldwall levies",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Axe-bearers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Longship raiders",
+          0.25,
+          "longships",
+          50
+        ]
+      ],
+      "knightly": [
+        [
+          "Mounted knights",
+          0.1,
+          "knights",
+          1
+        ],
+        [
+          "Men-at-arms",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Crossbowmen",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Pike squares",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Trebuchet crews",
+          0.05,
+          "trebuchets",
+          12
+        ],
+        [
+          "Handgunners",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "longbow": [
+        [
+          "Longbowmen",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Men-at-arms",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Mounted knights",
+          0.1,
+          "knights",
+          1
+        ],
+        [
+          "Axe-armed galloglass",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Cog ships",
+          0.1,
+          "cogs",
+          60
+        ]
+      ],
+      "iberian": [
+        [
+          "Pike-and-shot squares",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Arquebusiers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Light horse",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Caravel crews",
+          0.2,
+          "caravels",
+          40
+        ]
+      ],
+      "eastern": [
+        [
+          "Retinue warriors",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Steppe-riding cossacks",
+          0.25,
+          "riders",
+          1
+        ],
+        [
+          "Handgunners",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Boyar cavalry",
+          0.15,
+          "riders",
+          1
+        ],
+        [
+          "Militia with axes and spears",
+          0.25,
+          "",
+          0
+        ]
+      ],
+      "janissary": [
+        [
+          "Janissaries with muskets",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Sipahi cavalry",
+          0.3,
+          "riders",
+          1
+        ],
+        [
+          "Great bombards",
+          0.05,
+          "bombards",
+          20
+        ],
+        [
+          "Akinji raiders",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Galley fleet",
+          0.2,
+          "galleys",
+          150
+        ]
+      ],
+      "desert": [
+        [
+          "Camel riders",
+          0.25,
+          "camels",
+          1
+        ],
+        [
+          "Mamluk cavalry",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Archers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Naphtha throwers",
+          0.05,
+          "",
+          0
+        ],
+        [
+          "Slingers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Dhow fleet",
+          0.1,
+          "dhows",
+          30
+        ]
+      ],
+      "subcontinent": [
+        [
+          "War elephants",
+          0.08,
+          "elephants",
+          4
+        ],
+        [
+          "Archers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Cavalry",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Infantry with spear and shield",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Rocket troops",
+          0.07,
+          "",
+          0
+        ],
+        [
+          "River boats",
+          0.05,
+          "boats",
+          25
+        ]
+      ],
+      "southeast": [
+        [
+          "War elephants",
+          0.1,
+          "elephants",
+          4
+        ],
+        [
+          "Spearmen",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Royal guard with curved blades",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "River war-boats",
+          0.25,
+          "boats",
+          40
+        ],
+        [
+          "Archers",
+          0.15,
+          "",
+          0
+        ]
+      ],
+      "african": [
+        [
+          "Spear regiments",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Bowmen",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Mounted lancers",
+          0.15,
+          "riders",
+          1
+        ],
+        [
+          "Royal guard",
+          0.05,
+          "",
+          0
+        ],
+        [
+          "War canoes",
+          0.15,
+          "canoes",
+          20
+        ]
+      ],
+      "americas": [
+        [
+          "Eagle and jaguar warriors",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Slingers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Spear-thrower skirmishers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Club-and-shield infantry",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "War canoes",
+          0.1,
+          "canoes",
+          20
+        ],
+        [
+          "Runners and scouts",
+          0.05,
+          "",
+          0
+        ]
+      ],
+      "oceania": [
+        [
+          "War-canoe crews",
+          0.4,
+          "canoes",
+          30
+        ],
+        [
+          "Club warriors",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Spear throwers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Navigators",
+          0.05,
+          "",
+          0
+        ]
+      ],
+      "caucasus": [
+        [
+          "Mountain spearmen",
+          0.35,
+          "",
+          0
+        ],
+        [
+          "Armoured cavalry",
+          0.25,
+          "riders",
+          1
+        ],
+        [
+          "Archers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Fortress garrisons",
+          0.15,
+          "",
+          0
+        ]
+      ],
+      "plain": [
+        [
+          "Spearmen",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Archers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Cavalry",
+          0.15,
+          "riders",
+          1
+        ],
+        [
+          "Militia",
+          0.15,
+          "",
+          0
+        ]
+      ],
+      "elven": [
+        [
+          "Longbow wardens",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Glade riders",
+          0.2,
+          "riders",
+          1
+        ],
+        [
+          "Blade dancers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Tree-watchers and scouts",
+          0.2,
+          "",
+          0
+        ]
+      ],
+      "highelven": [
+        [
+          "Spear phalanx in silver",
+          0.35,
+          "",
+          0
+        ],
+        [
+          "Longbow wardens",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Griffin knights",
+          0.05,
+          "griffins",
+          1
+        ],
+        [
+          "Mage-guard",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Swan-ship crews",
+          0.2,
+          "swan-ships",
+          60
+        ]
+      ],
+      "darkelven": [
+        [
+          "Crossbow sentinels",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Shadow blades",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Spider riders",
+          0.1,
+          "spiders",
+          1
+        ],
+        [
+          "Slave-galley crews",
+          0.2,
+          "galleys",
+          100
+        ],
+        [
+          "Sorcery cabal",
+          0.05,
+          "",
+          0
+        ],
+        [
+          "Spearmen",
+          0.15,
+          "",
+          0
+        ]
+      ],
+      "dwarven": [
+        [
+          "Shieldwall hammerers",
+          0.35,
+          "",
+          0
+        ],
+        [
+          "Ironclad crossbows",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Siege engineers",
+          0.1,
+          "engines",
+          10
+        ],
+        [
+          "Tunnel fighters",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Ram riders",
+          0.1,
+          "rams",
+          1
+        ]
+      ],
+      "orcish": [
+        [
+          "Warbands",
+          0.5,
+          "",
+          0
+        ],
+        [
+          "Wolf riders",
+          0.2,
+          "wolves",
+          1
+        ],
+        [
+          "War-drum crews",
+          0.05,
+          "drums",
+          20
+        ],
+        [
+          "Boar chariots",
+          0.1,
+          "chariots",
+          3
+        ],
+        [
+          "Shamans",
+          0.03,
+          "",
+          0
+        ],
+        [
+          "Slingers",
+          0.12,
+          "",
+          0
+        ]
+      ],
+      "goblin": [
+        [
+          "Swarming spear-goblins",
+          0.55,
+          "",
+          0
+        ],
+        [
+          "Wolf riders",
+          0.15,
+          "wolves",
+          1
+        ],
+        [
+          "Trap-makers",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Fire-pot throwers",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Tamed cave trolls",
+          0.002,
+          "trolls",
+          1
+        ]
+      ],
+      "giant": [
+        [
+          "Giant warriors",
+          0.6,
+          "",
+          0
+        ],
+        [
+          "Boulder throwers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Mammoth riders",
+          0.1,
+          "mammoths",
+          1
+        ]
+      ],
+      "lizard": [
+        [
+          "Swamp spearmen",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Blowpipe hunters",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Raptor riders",
+          0.15,
+          "raptors",
+          1
+        ],
+        [
+          "River raiders",
+          0.15,
+          "boats",
+          15
+        ]
+      ],
+      "fae": [
+        [
+          "Thorn-knights",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Will-o'-wisp archers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Moth riders",
+          0.1,
+          "moths",
+          1
+        ],
+        [
+          "Glamour-weavers",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Hob infantry",
+          0.2,
+          "",
+          0
+        ]
+      ],
+      "vampire": [
+        [
+          "Thralls",
+          0.6,
+          "",
+          0
+        ],
+        [
+          "Blood knights",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Bat swarms",
+          0.15,
+          "swarms",
+          50
+        ],
+        [
+          "Ghoul packs",
+          0.15,
+          "",
+          0
+        ]
+      ],
+      "werewolf": [
+        [
+          "Packs",
+          0.6,
+          "packs",
+          8
+        ],
+        [
+          "Human skirmishers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Alpha guard",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "wolfkin": [
+        [
+          "Pack hunters",
+          0.5,
+          "",
+          0
+        ],
+        [
+          "Howlers and scouts",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Tooth-and-axe raiders",
+          0.3,
+          "",
+          0
+        ]
+      ],
+      "catkin": [
+        [
+          "Prowler blades",
+          0.4,
+          "",
+          0
+        ],
+        [
+          "Rooftop archers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Night scouts",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Desert riders",
+          0.1,
+          "riders",
+          1
+        ]
+      ],
+      "harpy": [
+        [
+          "Dive raiders",
+          0.6,
+          "",
+          0
+        ],
+        [
+          "Rock droppers",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Storm-callers",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "troll": [
+        [
+          "Troll bruisers",
+          0.7,
+          "",
+          0
+        ],
+        [
+          "Bridge-keepers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Stone-throwers",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "ogre": [
+        [
+          "Ogre maulers",
+          0.6,
+          "",
+          0
+        ],
+        [
+          "Gut-cooks and drummers",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "Hired goblin spears",
+          0.3,
+          "",
+          0
+        ]
+      ],
+      "amazon": [
+        [
+          "Hoplite sisters",
+          0.35,
+          "",
+          0
+        ],
+        [
+          "Mounted archers",
+          0.25,
+          "riders",
+          1
+        ],
+        [
+          "War chariots",
+          0.1,
+          "chariots",
+          2
+        ],
+        [
+          "Javelin skirmishers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Temple guard",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "barbarian": [
+        [
+          "Berserkers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Axe warbands",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Hunters with bows",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "War-hounds",
+          0.15,
+          "hounds",
+          0.5
+        ]
+      ],
+      "modern": [
+        [
+          "Infantry",
+          0.55,
+          "",
+          0
+        ],
+        [
+          "Tank crews",
+          0.1,
+          "tanks",
+          4
+        ],
+        [
+          "Artillery",
+          0.1,
+          "guns",
+          8
+        ],
+        [
+          "Air force",
+          0.12,
+          "aircraft",
+          60
+        ],
+        [
+          "Navy",
+          0.1,
+          "ships",
+          250
+        ],
+        [
+          "Special forces",
+          0.03,
+          "",
+          0
+        ]
+      ],
+      "future": [
+        [
+          "Infantry in powered armour",
+          0.45,
+          "",
+          0
+        ],
+        [
+          "Mech walkers",
+          0.1,
+          "walkers",
+          6
+        ],
+        [
+          "Drone swarms",
+          0.1,
+          "drones",
+          0.05
+        ],
+        [
+          "Orbital marines",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Gunships",
+          0.1,
+          "gunships",
+          12
+        ],
+        [
+          "Cyber-warfare corps",
+          0.1,
+          "",
+          0
+        ]
+      ],
+      "alien": [
+        [
+          "Brood warriors",
+          0.5,
+          "",
+          0
+        ],
+        [
+          "Spine-throwers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Burrow beasts",
+          0.1,
+          "beasts",
+          3
+        ],
+        [
+          "Hive-ships",
+          0.1,
+          "hive-ships",
+          400
+        ],
+        [
+          "Mind-singers",
+          0.1,
+          "",
+          0
+        ]
+      ]
+    },
+    "people": {
+      "Elves": "elven",
+      "High elves": "highelven",
+      "Dark elves": "darkelven",
+      "Dwarves": "dwarven",
+      "Orcs": "orcish",
+      "Goblins": "goblin",
+      "Giants": "giant",
+      "Lizardfolk": "lizard",
+      "Fae": "fae",
+      "Vampires and their thralls": "vampire",
+      "Werewolf clans": "werewolf",
+      "Wolfkin packs": "wolfkin",
+      "Catkin": "catkin",
+      "Harpy flocks": "harpy",
+      "Trolls": "troll",
+      "Ogres": "ogre",
+      "Amazonians": "amazon",
+      "Barbarian tribes": "barbarian",
+      "Eastern islanders": "islands",
+      "Folk of the eastern dynasties": "dynasty"
+    },
+    "country": {
+      "Italy": "roman",
+      "Malta": "roman",
+      "San Marino": "roman",
+      "Vatican City": "roman",
+      "Greece": "hellenic",
+      "Cyprus": "hellenic",
+      "Ancient Greek": "hellenic",
+      "North Macedonia": "hellenic",
+      "Albania": "hellenic",
+      "China": "dynasty",
+      "Taiwan": "dynasty",
+      "Vietnam": "dynasty",
+      "North Korea": "dynasty",
+      "South Korea": "dynasty",
+      "Singapore": "dynasty",
+      "Japan": "islands",
+      "Mongolia": "steppe",
+      "Kazakhstan": "steppe",
+      "Kyrgyzstan": "steppe",
+      "Turkmenistan": "steppe",
+      "Uzbekistan": "steppe",
+      "Tajikistan": "steppe",
+      "Norway": "northern",
+      "Sweden": "northern",
+      "Denmark": "northern",
+      "Iceland": "northern",
+      "Finland": "northern",
+      "Estonia": "northern",
+      "United Kingdom": "longbow",
+      "Irish": "longbow",
+      "Spain": "iberian",
+      "Portugal": "iberian",
+      "Andorra": "iberian",
+      "Russia": "eastern",
+      "Ukraine": "eastern",
+      "Belarus": "eastern",
+      "Serbia": "eastern",
+      "Bulgaria": "eastern",
+      "Romania": "eastern",
+      "Moldova": "eastern",
+      "Lithuania": "eastern",
+      "Latvia": "eastern",
+      "Türkiye": "janissary",
+      "Armenia": "caucasus",
+      "Georgia": "caucasus",
+      "Azerbaijan": "caucasus",
+      "Egypt": "desert",
+      "Libya": "desert",
+      "Tunisia": "desert",
+      "Algeria": "desert",
+      "Morocco": "desert",
+      "Sudan": "desert",
+      "Western Sahara": "desert",
+      "Mauritania": "desert",
+      "India": "subcontinent",
+      "Pakistan": "subcontinent",
+      "Bangladesh": "subcontinent",
+      "Nepal": "subcontinent",
+      "Sri Lanka": "subcontinent",
+      "Bhutan": "subcontinent",
+      "Afghanistan": "subcontinent",
+      "Thailand": "southeast",
+      "Cambodia": "southeast",
+      "Myanmar": "southeast",
+      "Laos": "southeast",
+      "Malaysia": "southeast",
+      "Indonesia": "southeast",
+      "Philippines": "southeast",
+      "Brunei": "southeast",
+      "Timor-Leste": "southeast"
+    },
+    "region": {
+      "Europe": "knightly",
+      "Middle East": "desert",
+      "Africa": "african",
+      "Americas": "americas",
+      "Oceania": "oceania",
+      "Asia": "dynasty"
+    },
+    "lines": {
+      "war": "Called up for the war: more under arms than in peacetime.",
+      "peace": "In peacetime, most go home to their farms and trades.",
+      "modern": "Active personnel, with reserves on top.",
+      "ruin": "What is left of the old army, holding the walls."
+    }
   }
 }
