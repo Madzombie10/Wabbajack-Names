@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.132",
+  "date": "4 Dec 2026",
+  "title": "Phone check",
+  "changes": [
+   "Checked everything new on a phone-sized screen, in dark and light themes: the live town, the Today line, the follow card, the guild hall and the new buildings all fit with nothing spilling sideways.",
+   "In a live town, when two people share a first name, the Follow someone row now adds the first letter of their family name, so you can tell them apart."
+  ]
+ },
+ {
   "version": "1.131",
   "date": "4 Dec 2026",
   "title": "More buildings",
