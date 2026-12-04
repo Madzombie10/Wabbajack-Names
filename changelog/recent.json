@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.115",
+  "date": "4 Dec 2026",
+  "title": "Quick trips back to the cover",
+  "changes": [
+   "Going back to the cover while it is still zooming away now ends the zoom at once and shows the whole cover. Before, it zoomed back while its background was being redrawn, which flickered along the bottom edge."
+  ]
+ },
+ {
   "version": "1.114",
   "date": "3 Dec 2026",
   "title": "No pop at the cover's bottom edge",
