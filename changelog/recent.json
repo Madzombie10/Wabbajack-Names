@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.136",
+  "date": "4 Dec 2026",
+  "title": "Places stay the same",
+  "changes": [
+   "A town, capital, village, river, mountain or sea now says the same thing every time you open it. Before, its description was written afresh on each tap."
+  ]
+ },
+ {
   "version": "1.135",
   "date": "4 Dec 2026",
   "title": "Twist the map, follow rumours",
