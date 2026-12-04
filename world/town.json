@@ -2688,7 +2688,7 @@
   }
  },
  "talk": {
-  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first.",
+  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), won and hurt (said to {b}, an adventurer back from a quest), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first.",
   "any": [
    [
     "{b}! Haven't seen you in an age.",
@@ -3159,6 +3159,30 @@
    [
     "Ever wonder what's past the hills?",
     "More hills, {a}."
+   ]
+  ],
+  "won": [
+   [
+    "They say you killed it, {b}!",
+    "I did. Ask me again after another drink."
+   ],
+   [
+    "Well done out there, {b}.",
+    "It was close. Closer than I’ll say."
+   ],
+   [
+    "Drinks on you tonight, {b}?",
+    "Just the one round. Rewards don’t go far."
+   ]
+  ],
+  "hurt": [
+   [
+    "{b}, you look awful.",
+    "Nothing a week in bed won’t mend."
+   ],
+   [
+    "How’s the arm, {b}?",
+    "Still attached. The thing that did it got away."
    ]
   ]
  },
@@ -4489,7 +4513,7 @@
   ]
  },
  "guild": {
-  "note": "Adventurers’ guilds (fantasy, medieval) and bounty halls (future): name, about, the quest board ({beast}, {where}: a real place in the realm or one of wilds, {gold}), and who goes on quests.",
+  "note": "Adventurers’ guilds (fantasy, medieval) and bounty halls (future): name, about, the quest board ({beast}, {where}: a real place in the realm or one of wilds, {gold}), and who goes on quests. done: how a quest ended ({who}: who took it, {beast}): won, hurt (came back hurt, the beast got away) and lost (nothing to show, or worse).",
   "fantasy": {
    "word": "Adventurers’ guild",
    "names": [
@@ -4565,7 +4589,25 @@
     "sellsword",
     "monster hunter",
     "ranger"
-   ]
+   ],
+   "done": {
+    "won": [
+     "{who} brought back {beast}’s head and was paid in full",
+     "{who} slew {beast}; the bards are already getting it wrong",
+     "Done: {who} killed {beast} and drank the reward the same night",
+     "{who} cornered {beast} at dawn and finished it"
+    ],
+    "hurt": [
+     "{who} came back on a cart, badly hurt; {beast} got away",
+     "{who} wounded {beast} but limped home without it",
+     "{who} lost a fight with {beast} and two weeks to the healer"
+    ],
+    "lost": [
+     "{who} found no trace of {beast} and came back empty-handed",
+     "{who} went after {beast}, got lost in the fog for a week, and came back with nothing",
+     "{who} gave up on {beast} after a week in the rain"
+    ]
+   }
   },
   "medieval": {
    "word": "Adventurers’ guild",
@@ -4620,7 +4662,24 @@
     "sellsword",
     "hunter",
     "adventurer"
-   ]
+   ],
+   "done": {
+    "won": [
+     "{who} dealt with {beast} and claimed the bounty",
+     "{who} brought {beast} down; the village rang its bell for them",
+     "{who} came back with proof: {beast} is no more"
+    ],
+    "hurt": [
+     "{who} came home with a torn arm; {beast} is still out there",
+     "{who} was thrown and hurt, and {beast} slipped away",
+     "{who} limped back without {beast}, cursing"
+    ],
+    "lost": [
+     "{who} searched for a fortnight and found nothing of {beast}",
+     "{who} rode out after {beast} and came back a month later, thinner and empty-handed",
+     "{who} took half the coin up front and drank it before ever finding {beast}"
+    ]
+   }
   },
   "future": {
    "word": "Bounty hall",
@@ -4675,7 +4734,24 @@
     "bounty hunter",
     "merc",
     "drone hunter"
-   ]
+   ],
+   "done": {
+    "won": [
+     "{who} neutralised {beast}; payment cleared",
+     "{who} brought in {beast}, proof logged",
+     "Contract closed: {who} took down {beast}"
+    ],
+    "hurt": [
+     "{who} came back in a med-pod; {beast} is still loose",
+     "{who} lost a drone and most of an arm to {beast}; contract open",
+     "{who} pulled out hurt and {beast} went dark"
+    ],
+    "lost": [
+     "{who} lost the trail of {beast}; contract void",
+     "{who} went after {beast}; tracker went silent for days, then pinged from a bar",
+     "{who} was outbid by a rival crew and came back with nothing"
+    ]
+   }
   }
  },
  "traits": [
@@ -4864,5 +4940,39 @@
     2
    ]
   ]
+ },
+ "lives": {
+  "note": "Live town: townsfolk get older as the years pass, and each place in the town passes to someone new every few decades. gone: why the one before left ({who}: their name, {age}, {city}: another town in the realm). retired: their job now.",
+  "gone": {
+   "any": [
+    "{who} died, aged {age}",
+    "{who} moved away to {city}",
+    "{who} retired to the country",
+    "{who} left to live with family in {city}",
+    "{who} sold up and moved to {city}",
+    "{who} died in their sleep, aged {age}"
+   ],
+   "fantasy": [
+    "{who} left on one last adventure",
+    "{who} took holy vows and went away"
+   ],
+   "medieval": [
+    "{who} died of a winter fever, aged {age}",
+    "{who} went on pilgrimage and never came back"
+   ],
+   "future": [
+    "{who} moved off-world",
+    "{who} took a long-haul contract and left",
+    "{who} died, aged {age}, at the med-centre"
+   ],
+   "alien": [
+    "{who} went back to the brood world",
+    "{who} returned to the deep spawning pools"
+   ]
+  },
+  "married": "married to {who}",
+  "retired": "retired",
+  "came": "Moved in {year}; before them, {gone}.",
+  "age": "Aged {age}."
  }
 }

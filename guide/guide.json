@@ -412,6 +412,24 @@
    "tip": "Follow someone to see their manner, their friend or rival, and their spare time."
   },
   {
+   "id": "t-lives",
+   "ch": "town",
+   "at": [
+    "live",
+    "building",
+    "town"
+   ],
+   "icon": "⏳",
+   "title": "Quests and passing years",
+   "steps": [
+    "A town with a guild hall has a few adventurers. Each one takes a job from the quest board and heads out through the gate every third day.",
+    "Every quest ends one way or another: the beast is slain, the adventurer comes back hurt (and spends the next day in bed), or they come back with nothing. Follow an adventurer to see how their last quest went; people congratulate them, or ask after their wounds.",
+    "Step into the guild hall to see who took each job on this year's board, and how last year's jobs ended.",
+    "Townsfolk have an age. When you pass the years, they grow older: the old retire, friends marry and share a home, and newcomers take over from those who died or moved away. A newcomer's card says who lived there before them."
+   ],
+   "tip": "Pass ten or twenty years on the World Workshop, then open the same town again to see who is still there."
+  },
+  {
    "id": "v-keep",
    "ch": "vault",
    "at": [
