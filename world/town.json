@@ -2686,5 +2686,304 @@
     "empty": "An empty niche, still warm."
    }
   }
+ },
+ "talk": {
+  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply].",
+  "any": [
+   [
+    "{b}! Haven't seen you in an age.",
+    "I've been about. You just never look up."
+   ],
+   [
+    "{b}! Did you hear the news?",
+    "Only half of it. Tell me the rest."
+   ],
+   [
+    "You look tired, {b}.",
+    "Long day, and it isn't over."
+   ],
+   [
+    "Still owe me for last time, {b}.",
+    "And you'll have it. Soon. Probably."
+   ],
+   [
+    "Nice weather for once.",
+    "Don't say it out loud, you'll spoil it."
+   ],
+   [
+    "How's the family?",
+    "Loud. Hungry. Well, all told."
+   ],
+   [
+    "Is it me, or is everyone in a hurry today?",
+    "Everyone's always in a hurry. You've just stopped."
+   ],
+   [
+    "Have you seen my cousin about?",
+    "Not today. Try the market."
+   ],
+   [
+    "Mind if I sit a moment?",
+    "Sit. I was going to ask you the same."
+   ],
+   [
+    "Any work going, {b}?",
+    "Ask me tomorrow. Today's a mess."
+   ]
+  ],
+  "market": [
+   [
+    "What's good today?",
+    "Nothing at that price, I'll tell you that."
+   ],
+   [
+    "You'll never guess what they want for eggs now.",
+    "I can guess. I just won't pay it."
+   ],
+   [
+    "{b}, hold this a moment, would you?",
+    "Is it going to bite? Last thing you gave me bit."
+   ],
+   [
+    "Busy today.",
+    "Busiest all week. Mind your purse."
+   ],
+   [
+    "Have you tried the stall at the end?",
+    "Once. Never again."
+   ],
+   [
+    "I'm only looking.",
+    "That's what you said last time, and you left with a goat."
+   ],
+   [
+    "Did you get my order?",
+    "Half of it. The other half's coming. Supposedly."
+   ],
+   [
+    "Fresh in today?",
+    "Fresher than yesterday's, anyway."
+   ]
+  ],
+  "tavern": [
+   [
+    "Your round, {b}.",
+    "It's always my round when you're about."
+   ],
+   [
+    "Long day?",
+    "The longest. Pour me whatever's cheapest."
+   ],
+   [
+    "Heard a story you'll like.",
+    "Is it true?"
+   ],
+   [
+    "Who's the stranger in the corner?",
+    "Nobody knows. That's the interesting part."
+   ],
+   [
+    "One more and then home.",
+    "You said that two drinks ago."
+   ],
+   [
+    "Sing us something, {b}.",
+    "Not till I've had another."
+   ],
+   [
+    "The usual?",
+    "Make it a double. You won't believe my day."
+   ],
+   [
+    "Anyone sitting here?",
+    "You are now."
+   ]
+  ],
+  "holy": [
+   [
+    "Come to pray, {b}?",
+    "Come to sit somewhere quiet, mostly."
+   ],
+   [
+    "Did you light one for your mother?",
+    "Every week. She'd haunt me otherwise."
+   ],
+   [
+    "The roof's leaking again.",
+    "Then pray for dry weather."
+   ],
+   [
+    "Peace be with you.",
+    "And with you. Mostly with you."
+   ],
+   [
+    "You don't come often.",
+    "Neither does good luck."
+   ],
+   [
+    "Quiet in here today.",
+    "That's rather the point of the place."
+   ]
+  ],
+  "library": [
+   [
+    "Shh.",
+    "I didn't say anything!"
+   ],
+   [
+    "Find what you were after?",
+    "Found three things I wasn't after instead."
+   ],
+   [
+    "Is that one any good?",
+    "Haven't the faintest. I like the cover."
+   ],
+   [
+    "They've moved the old maps again.",
+    "Of course they have."
+   ],
+   [
+    "You're back early.",
+    "Ran out of things to read at home."
+   ],
+   [
+    "Mind if I borrow that after you?",
+    "Join the queue."
+   ]
+  ],
+  "school": [
+   [
+    "Lessons going well?",
+    "Ask me when they've stopped shouting."
+   ],
+   [
+    "Who left the door open?",
+    "The same one as always."
+   ],
+   [
+    "Did you mark the papers?",
+    "Half. The other half are under my bed."
+   ],
+   [
+    "{b}, have you seen the chalk?",
+    "Someone ate it. Don't ask."
+   ],
+   [
+    "Long day?",
+    "They found out it's a holiday next week. Nobody's listening."
+   ],
+   [
+    "The new one's clever.",
+    "The new one's trouble. Clever trouble."
+   ]
+  ],
+  "work": [
+   [
+    "Back to it, then.",
+    "Back to it. Again."
+   ],
+   [
+    "Who's in charge today?",
+    "Whoever shouts loudest."
+   ],
+   [
+    "You're late, {b}.",
+    "I'm early for tomorrow."
+   ],
+   [
+    "Did you finish the job from yesterday?",
+    "Finished it twice. They changed their minds."
+   ],
+   [
+    "Help me with this?",
+    "Only if you help me with mine."
+   ],
+   [
+    "Quiet shift.",
+    "Don't say that. It's never quiet after you say that."
+   ],
+   [
+    "Anything need doing?",
+    "Everything. Pick one."
+   ],
+   [
+    "Break soon?",
+    "Not soon enough."
+   ]
+  ],
+  "visit": [
+   [
+    "Come in, come in. Mind the step.",
+    "Every time. Every time I forget the step."
+   ],
+   [
+    "You didn't have to bring anything.",
+    "I didn't. I ate it on the way."
+   ],
+   [
+    "Sit, I'll put something on.",
+    "Something hot, if you've got it."
+   ],
+   [
+    "You heard what happened?",
+    "Why do you think I came round?"
+   ]
+  ],
+  "era": {
+   "modern": [
+    [
+     "Did you see the game last night?",
+     "Don't. Just don't."
+    ],
+    [
+     "Your phone's ringing.",
+     "Let it ring. It's my boss."
+    ],
+    [
+     "Coffee?",
+     "Please. Two, if they'll let me."
+    ],
+    [
+     "Traffic was murder this morning.",
+     "Took the back roads. Worse."
+    ]
+   ],
+   "future": [
+    [
+     "Your feed's flashing.",
+     "Let it flash. I'm off the grid for ten minutes."
+    ],
+    [
+     "Did the new update fix the lifts?",
+     "It made them faster. And angrier."
+    ],
+    [
+     "Seen the launch schedule?",
+     "Twice. Still can't afford a seat."
+    ],
+    [
+     "Drone nearly took my hat off.",
+     "Report it. They'll send a drone to apologise."
+    ]
+   ],
+   "alien": [
+    [
+     "Your colours are bright today, {b}.",
+     "The tide is turning. One feels it."
+    ],
+    [
+     "Did the hive call you too?",
+     "Twice. I pretended to be asleep."
+    ],
+    [
+     "Spores are thick this cycle.",
+     "Good for the young. Bad for my breathing."
+    ],
+    [
+     "The sky-ships came over again.",
+     "Let them look. There is nothing here they understand."
+    ]
+   ]
+  }
  }
 }

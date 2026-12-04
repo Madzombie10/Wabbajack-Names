@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.121",
+  "date": "4 Dec 2026",
+  "title": "Futuristic Age, better building plans, smoother live towns",
+  "changes": [
+   "Futuristic is now an Age in the World Workshop (next to Modern), not a State. A futuristic world can now also be Ruined. Saved worlds and old share codes still build the same world.",
+   "Fixed the thick grey bars that hung below some mountain peaks on the World map.",
+   "Coming back to the app with the World map in full screen no longer redraws all the mountains from scratch.",
+   "Building plans are redrawn as proper floor plans: walled rooms with doors, furniture that fits each room (desks and a board in classrooms, pews in the nave, beds in the dormitory, a stage and seats in a music venue), names on the plan, and every room numbered.",
+   "Following someone in a live town is much smoother: the town map is no longer repainted every moment, and the rest of the app rests while the town is open.",
+   "Following someone, the list below shows only what they do (setting off, arriving) and what they say when they meet someone."
+  ]
+ },
+ {
   "version": "1.120",
   "date": "4 Dec 2026",
   "title": "Medieval Age, armies, emblems, live towns and buildings",

@@ -55,6 +55,7 @@
 .tl-rm-heard{display:block;color:var(--sub);font-size:.78rem;font-style:italic;margin:3px 0 6px}
 /* Watching a town live: full screen, with Back at the top left. */
 html.tl-locked,html.tl-locked body{overflow:hidden}
+html.tl-locked body>:not(.tl-full):not(.toast){content-visibility:hidden}
 .tl-full{position:fixed;inset:0;z-index:63;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif}
 .tl-full-top{flex:none;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 10px;border-bottom:1px solid var(--line);background:var(--bg)}
 .tl-back{display:inline-flex;align-items:center;gap:4px;min-height:38px;padding:0 14px 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}
@@ -74,6 +75,10 @@ html.tl-locked,html.tl-locked body{overflow:hidden}
 .tl-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}
 .tl-box .tl-follow-now{margin:2px 0 6px;padding:8px 10px;border-left:3px solid var(--accent);border-radius:8px;background:color-mix(in srgb,var(--accent) 10%,transparent);font:500 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--text)}
 .tl-box .tl-feed li.tl-feed-me{color:var(--accent);font-weight:600}
+.tl-box .tl-feed li.tl-talk{padding:6px 0 6px 10px;border-left:2px solid var(--accent)}
+.tl-talk-t{display:block;font:600 .72rem/1.2 "DM Sans",system-ui,sans-serif;color:var(--sub);margin-bottom:2px}
+.tl-talk p{margin:1px 0;font:italic 400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.tl-talk b{font-style:normal;font-weight:700;color:var(--accent)}
 .sm-open-ic{margin-right:6px;opacity:.85}
 html[data-theme="light"] .tl-full{--bg:var(--l-bg,#f7f3e9);--surface:var(--l-surface,#fffdf6);--line:var(--l-line,#d9cfb8);--text:var(--l-text,#173e35);--sub:var(--l-sub,#5b6b63);--accent:var(--l-accent,#234d42);--accent-ink:var(--l-on,#fff)}
 html.tl-locked .toast{z-index:70}
