@@ -788,7 +788,11 @@
   " Spare time: {0}, {1}.",
   "The skies over ",
   "The depths of ",
+  "No one aboard",
   "Research team aboard",
+  "tl-speed tl-forge",
+  "Forge their sheet →",
+  "Lives aboard",
   "the orphanage",
   "after both parents died",
   "after the family could no longer keep the child",
@@ -1060,10 +1064,6 @@
   "Merchant league",
   "the creature that lived there",
   "The Ruins of ",
-  [
-   "fillText",
-   "strokeText"
-  ],
   "What you tapped",
   "{0}{1} · {2}% of the land",
   "See everything",
@@ -1228,7 +1228,6 @@
   "World copied",
   "Could not copy",
   "Leave full screen",
-  "Turn north back to the top",
   "Back to your last world",
   "World Workshop"
  ]

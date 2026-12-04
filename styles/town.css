@@ -35,6 +35,7 @@
 .tl-hg{color:var(--sub);font-size:.8rem}
 .tl-hr{font-style:italic}
 .tl-crew{list-style:none;margin:4px 0;padding:0}.tl-box .tl-crew li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--sub)}.tl-crew li:last-child{border-bottom:0}.tl-crew b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
+.tl-crew .tl-crew-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}.tl-crew .tl-crew-tap>b::after{content:" ›";color:var(--sub);font-weight:400}.tl-crew .tl-crew-tap[aria-expanded="true"]>b::after{content:" ⌄"}.tl-crew .tl-folk-more:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px}
 .tl-live{margin-top:8px}
 .tl-stage{position:relative;width:100%;aspect-ratio:1;margin:4px 0 8px;border-radius:12px;overflow:hidden}
 .tl-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -59,6 +60,8 @@ html.tl-locked,html.tl-locked body{overflow:hidden}
 html.tl-locked:not([data-forge="overlay"]) body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble){content-visibility:hidden}
 html.tl-locked[data-forge="overlay"] .tl-full{visibility:hidden}
 html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble),html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble) *{animation-play-state:paused!important}
+/* A Forge sheet opened from a town view sits over it and must still play its way in (paused, it stayed see-through and caught every tap) */
+html.tl-locked[data-forge="overlay"] #blueprint,html.tl-locked[data-forge="overlay"] #blueprint *{animation-play-state:running!important}
 .tl-full{position:fixed;inset:0;z-index:63;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif}
 .tl-full-top{flex:none;display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 10px) 12px 10px;border-bottom:1px solid var(--line);background:var(--bg)}
 .tl-back{display:inline-flex;align-items:center;gap:4px;min-height:38px;padding:0 14px 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}

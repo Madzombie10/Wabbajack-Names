@@ -1,5 +1,30 @@
 [
  {
+  "version": "1.140",
+  "date": "4 Dec 2026",
+  "title": "Computers, songs and smoother towns",
+  "changes": [
+   "On a computer, every page now looks like the phone version, only bigger: the larger the screen, the larger the page is drawn (the world view itself stays as it was). Backgrounds stay full-screen behind it.",
+   "On a computer, the side bar and the Settings button sit right beside the page instead of at the screen's edges, and Settings opens as a drawer down the right side.",
+   "The World Workshop's planets are bigger on a computer.",
+   "On wide and ultrawide screens, World uses more of the width, so the globe is much bigger.",
+   "Removed turning the world with two fingers (and the north button). Pinching only zooms now.",
+   "Zooming right in on someone in a live town view is much smoother.",
+   "The town clock now says 'Weather: Sleet' (or rain, sun...) instead of just 'Sleet'.",
+   "Town menus use the nation's or realm's own money, and every realm card now shows its money.",
+   "Opening a song closes any other song that was open.",
+   "Songs are far more varied: about five times as many verses and choruses, and alien worlds now have their own love songs, drinking songs, sea songs, laments, war songs and ghost songs.",
+   "Fixed songs titled after a person (like 'Bonny Ada') showing a stray code word in the chorus.",
+   "Fixed 'Forge their sheet' freezing the app when tapped on someone in a town.",
+   "You can now forge the people aboard a space station: tap a crew member to see their age and a Forge button.",
+   "Town and station headings say what their number means ('13 places', '6 people') instead of a bare number.",
+   "Tapping a town, ruler, person or landmark inside a nation or realm now flies the map there and zooms in, without moving the page. Back returns the map to the nation.",
+   "Tapping a nation on the map while the News tab is open now switches back to Nations.",
+   "The Breaking line in Modern news no longer gets cut off on narrow screens.",
+   "Moons on the Vault's globes no longer pass over the globe next to them."
+  ]
+ },
+ {
   "version": "1.139",
   "date": "4 Dec 2026",
   "title": "A once-over before release",

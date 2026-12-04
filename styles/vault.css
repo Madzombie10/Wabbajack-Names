@@ -69,6 +69,11 @@ html[data-motion="reduce"] .vt-mini i,html[data-saver="on"] .vt-mini i{animation
 .vt-floor{position:absolute;left:0;right:0;bottom:0;height:46px;background:radial-gradient(70% 100% at 50% 100%,#3a3446,#1c1a24 70%);border-radius:50% 50% 0 0/60% 60% 0 0;pointer-events:none}
 .vt-ring{position:absolute;left:50%;bottom:12px;width:min(300px,84%);height:54px;transform:translateX(-50%);border-radius:50%;border:2px solid #7ae0d0aa;box-shadow:0 0 26px #7ae0d066,inset 0 0 26px #7ae0d044;pointer-events:none}
 .vt-globes{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 4px;justify-items:center}
+/* On the shelf each globe and its moons keep to their own space: the globe shrinks a little on narrow screens, and the moons' paths reach no further than half the space between globes, so they never pass over a neighbour. */
+.vt-globes{container-type:inline-size;--half:calc((100cqw - 12px) / 8)}
+.vt-globes .vt-orb{--d:min(66px,calc(var(--half) * 2 - 22px))!important}
+.vt-globes .vt-orb .vt-ball{width:var(--d)!important;height:var(--d)!important}
+.vt-globes .vt-track,.vt-globes .vt-moon{--rx:calc(var(--d) / 2 + var(--s) / 2 + 1px + var(--k) * (var(--half) - var(--d) / 2 - var(--s) - 2px))!important}
 .vt-w{display:flex;flex-direction:column;align-items:center;width:100%;min-width:0;padding:4px 0}
 .vt-ball{display:block;border-radius:50%;box-shadow:0 0 22px #8fd0ff55,0 8px 16px #000c}
 .vt-ball-plain{background:radial-gradient(circle at 35% 30%,#ffffff55,transparent 40%),radial-gradient(circle at 60% 60%,#3f8f5a,#2c6e8f 60%)}

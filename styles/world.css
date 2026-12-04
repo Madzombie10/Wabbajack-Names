@@ -102,6 +102,7 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-turn-list li::marker{color:var(--accent,var(--l-accent,#234d42))}
 .w-intro{display:flex;flex-direction:column;align-items:center;text-align:center;margin:0 0 6px}
 .w-system{position:relative;width:min(380px,96vw,calc(30vh * 36 / 17));aspect-ratio:36/17;margin:0 auto}
+@media (min-width:900px) and (min-aspect-ratio:5/4){.w-system{width:min(520px,96vw,calc(36vh * 36 / 17))}}
 .w-sys-back,.w-sys-front{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
 .w-sys-front{z-index:2}
 .w-sun{position:absolute;left:50%;top:50%;z-index:1;width:22%;aspect-ratio:1;min-height:0;padding:0;transform:translate(-50%,-50%);border:0;border-radius:12px;cursor:pointer;display:grid;place-items:center;background:none;
@@ -271,7 +272,7 @@ html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .
 .w-site-tab{flex:none;min-height:42px;padding:0 9px;border:0;border-bottom:3px solid transparent;background:none;font:700 .82rem "DM Sans",system-ui,sans-serif;color:#51565f;cursor:pointer}
 .w-site-tab.on{color:#d4261c;border-bottom-color:#d4261c}
 #world .w-site .w-site-tab{color:#51565f}#world .w-site .w-site-tab.on{color:#d4261c}
-.w-site-tick{display:flex;align-items:center;gap:8px;background:#d4261c;color:#fff;font-size:.78rem;font-weight:600;padding:6px 14px;overflow:hidden;white-space:nowrap}
+.w-site-tick{display:flex;align-items:baseline;gap:8px;background:#d4261c;color:#fff;font-size:.78rem;font-weight:600;line-height:1.35;padding:6px 14px;overflow-wrap:anywhere}
 .w-site-tick span{flex:none;background:#fff;border-radius:3px;padding:0 6px;font-size:.66rem;font-weight:800;letter-spacing:.06em;color:#d4261c}
 #world .w-site .w-site-tick{color:#fff}#world .w-site .w-site-tick span{color:#d4261c}
 .w-site-img{position:relative;height:150px;overflow:hidden}
@@ -349,5 +350,3 @@ html[data-theme="light"] #world .w-army{border-color:color-mix(in srgb,var(--tex
 /* A treasure named on a place's card: an accent link in the card's own type, never a plain grey button */
 .w-profile .tl-thing{display:inline;min-height:0;padding:0;border:0;background:none;color:var(--accent,var(--l-accent,#234d42));font:inherit;font-weight:700;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .w-step-back{display:block;min-height:36px;margin:-4px 0 6px;font-weight:600;text-decoration:none}
-.w-north{top:calc(66px + env(safe-area-inset-top,0px));font:700 1.25rem/1 "DM Sans",system-ui,sans-serif}
-.w-north[hidden]{display:none}
