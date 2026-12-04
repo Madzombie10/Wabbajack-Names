@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.117",
+  "date": "4 Dec 2026",
+  "title": "Song words fit their titles",
+  "changes": [
+   "A song's verse and chorus now fit its title: a title that has its own written chorus sings it, and every other title gets words on its theme (love, the road, ghosts, drink, battle, the sea, a lament or a place) with the title as the refrain.",
+   "In a kept character in the Vault, the Story hooks now line up with the rest of the sheet's text."
+  ]
+ },
+ {
   "version": "1.116",
   "date": "4 Dec 2026",
   "title": "Smoother falling names",

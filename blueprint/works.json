@@ -754,5 +754,365 @@
     }
    }
   }
+ },
+ "themes": {
+  "re": {
+   "ghost": "\\b(ghosts?|haunt\\w*|witch|crows?|gallows|bridge|grave|dead|bury|signal lost|hull breach|low oxygen|shedding|backup memory)\\b",
+   "love": "\\b(love|hearts?|rose|wife|daughter|wedding|bride|dress|kisses|romance|joining|hearts)\\b",
+   "fight": "\\b(siege|swords?|king|crown|dragon|war|knights?|fire|wildfire|fusion|spire|saints|battle|kings)\\b",
+   "drink": "\\b(ale|drink|supper|sing|diner|coffee|bar|motel|fair|reel|dance|rooftop|loud|party|neighbours)\\b",
+   "road": "\\b(roads?|train|ride|hills?|highway|drivers?|ship|orbit|wander\\w*|swim|long|return|home|rover|drive|airlock|last|leave|fare thee well|overtime)\\b",
+   "place": "\\{(town|capital|realm)\\}|\\b(winter|summer|lights|avenue|ocean|mill|pond|oak|under|glass|tide|rain|moons?|sky|stone|hum|sun|night|bloom|shell|blue|static)\\b"
+  },
+  "text": {
+   "fantasy": {
+    "ghost": {
+     "choruses": [
+      "{t}, {t},\nthe candle gutters low;\nthe old folk tell it by the fire\nand dare not let it go.",
+      "They say it walks at midnight,\nit walks at the turn of the tide;\nwe sing {t} to keep it away,\nbut it listens at our side."
+     ],
+     "verses": [
+      "The lane was cold and empty\nand the moon was in the mist,\nand something stood beside the road\nthat I had never missed.",
+      "My grandam saw it twice, she said,\nand never told a lie,\nthe pale thing in the gateway\nwith a stare that passed her by."
+     ]
+    },
+    "love": {
+     "choruses": [
+      "Oh, {t}, my darling,\nwait for me by the door;\nI’ll come home when the snow is gone\nand never leave you more.",
+      "{t}, {t},\nI’d give you all I own;\na ribbon and a copper ring\nand a heart that’s yours alone."
+     ],
+     "verses": [
+      "I met her at the harvest\nwhen the barley fields were gold,\nand I danced with her till the lanterns died\nand I never felt so bold.",
+      "He sent a note by a drover\nwith a sprig of rosemary,\nand it said, I’ll wait for you, my love,\nuntil the end of the sea."
+     ]
+    },
+    "fight": {
+     "choruses": [
+      "Raise a cheer for {t},\nraise it to the sky;\nfor the ones who rode and the ones who fell\nand the banners flying high.",
+      "{t}, {t},\nthe tale is long and grim;\nthe iron rang and the fires burned\nand the bards remember him."
+     ],
+     "verses": [
+      "The horns came down the valley\nwhen the frost was on the glen,\nand the shields went up on the hillside\nand we stood like proper men.",
+      "They say the blade was broken\nand the field was red with rain,\nbut the singers sing of glory\nand they sing it all again."
+     ]
+    },
+    "drink": {
+     "choruses": [
+      "So fill your cup for {t},\nand pass the jug around;\nthere’s ale in the barrel and bread on the board\nand the fiddler’s in the town.",
+      "Hey, {t}, hey, {t},\nwe’ll sing it till we’re hoarse;\nthe landlord’s on the table\nand the dog’s drunk, of course."
+     ],
+     "verses": [
+      "The miller brought his daughter\nand the smith brought his old drum,\nand the whole damn village gathered\nwhen they heard the singing hum.",
+      "There’s a barrel in the cellar\nthat the priest says isn’t there,\nbut he’s the first to pour a mug\nwhen the fiddles fill the air."
+     ]
+    },
+    "road": {
+     "choruses": [
+      "Oh, {t}, {t},\nthe road is long and grey;\nbut I’ll keep walking, singing low,\nuntil the break of day.",
+      "So sing it, sing {t},\nas the road rolls on ahead;\na sack of bread and a worn-out boot\nand a song to fill my head."
+     ],
+     "verses": [
+      "I left at the first light\nwith a loaf and a borrowed knife,\nand I told them I’d be back by spring\nand I’ve walked the best of my life.",
+      "The carter gave me a lift\nas far as the old stone cross,\nand he said, you’ll find it harder to go back\nthan you’d find it to be lost."
+     ]
+    },
+    "place": {
+     "choruses": [
+      "Oh, {t}, {t},\nthere’s no place quite so fair;\nthe wind is soft, the water’s clear,\nand there’s a song in the air.",
+      "They sing of {t}\nwhen the evening’s coming in;\nand the old ones hum it low\nwhere the long grey shadows begin."
+     ],
+     "verses": [
+      "The fields lie wide and golden\nunder a sky of grey,\nand the shepherd whistles to his dog\nat the closing of the day.",
+      "There’s a path by the old stone wall\nwhere the hawthorn’s in the bloom,\nand every child knows the way to go\nwhen they’re sent to fetch the broom."
+     ]
+    },
+    "plain": {
+     "choruses": [
+      "Sing it low, sing {t},\nsing it when the day is done;\nfor the old songs keep us company\nuntil the rising sun.",
+      "So here’s to {t},\nand the tale that it tells;\nsing it loud and sing it long\nwhile the evening bell tolls."
+     ],
+     "verses": [
+      "My mother sang it softly\nwhen the fire burned low,\nand her mother sang it to her\nlong ago, long ago.",
+      "A fiddler in the corner\ngave the tune its start,\nand every voice in the tavern\ntook the tune to heart."
+     ]
+    },
+    "sea": {
+     "choruses": [
+      "Haul away, {t},\nthe wind is in the sail;\nthere’s salt on the rope and salt on the lip\nand the ship has never failed.",
+      "Oh, {t}, {t},\nthe tide will bring me home;\nI’ve a girl on the quay and a coin in my shoe\nand the whole wide sea to roam."
+     ],
+     "verses": [
+      "We cleared the harbour wall at dawn\nwith the gulls all wheeling round,\nand the bosun sang the old shanty\nand the deck began to sound.",
+      "The mate was seasick Tuesday\nand the cook was lost by Friday,\nbut the captain, bless him, kept us on\nthe long and salty highway."
+     ]
+    },
+    "lament": {
+     "choruses": [
+      "{t}, {t},\nsing it soft and low;\nfor the ones who went and never came back\nand the years that come and go.",
+      "Ring the bell for {t},\nlay the candle on the stone;\nthe wind is cold, the fire’s out,\nand we’ve all been left alone."
+     ],
+     "verses": [
+      "They carried her at evening\nthrough the gate of the old wall,\nand the whole town stood in silence\nwhile the bell began to fall.",
+      "The harvest came in empty\nand the winter came in fast,\nand we sang for those we’d lost\nand we sang until the last."
+     ]
+    },
+    "war": {
+     "choruses": [
+      "March on, {t},\nwith the banner and the drum;\nthe road is long, the foe is near,\nbut the morning’s going to come.",
+      "{t}, {t},\nthe horns are on the hill;\nstand your ground and hold the line\nand we will hold it still."
+     ],
+     "verses": [
+      "The sergeant roused us before dawn\nwith a voice like breaking stone,\nand we marched into the valley\nwith our courage and our own.",
+      "They gave me a pike and a shilling\nand a coat that didn’t fit,\nand they told me, boy, you’ll learn it quick\nor you’ll learn it a bit."
+     ]
+    }
+   },
+   "modern": {
+    "ghost": {
+     "choruses": [
+      "{t}, {t},\nI see it in the rain;\nI hear it in the radio\nand I can’t turn it off again.",
+      "There’s a ghost in the car park,\nthere’s a ghost on the stairs;\nthey’re all singing {t},\nand I’m the only one who cares."
+     ],
+     "verses": [
+      "I drove past your house on Sunday\nand the lights were all turned off,\nand I swear I saw you standing there\nwith that old familiar cough.",
+      "The streetlight on the corner\nhas been flickering for years,\nand every time it dims I think\nof you, and then the tears."
+     ]
+    },
+    "love": {
+     "choruses": [
+      "It’s {t}, baby, {t},\nI can’t sleep for the thought;\nI’d give you every song I’ve got\nand every one I’ve bought.",
+      "Oh, {t}, oh, {t},\nI’ll wait up for your call;\nI’ve been staring at the telephone\nsince the evening of the fall."
+     ],
+     "verses": [
+      "We met outside the laundrette\non a Tuesday in the rain,\nand you lent me your umbrella\nand I never gave it back again.",
+      "You wrote your number on my hand\nin a pen that ran in the sink,\nand I memorised it in the shower\nbefore I’d had time to think."
+     ]
+    },
+    "fight": {
+     "choruses": [
+      "It’s {t}, {t},\nwe’re burning down the night;\nturn up the guitars till the speakers break\nand the whole town’s in the fight.",
+      "{t}, {t},\nwe’re not backing down;\nwe’ll raise our voices to the roof\nand tear the whole thing down."
+     ],
+     "verses": [
+      "The landlord wanted us out by nine\nbut we played until the dawn,\nand the neighbours banged the walls and shouted\nand we played them one more song.",
+      "They said we’d never make it\nwith a van and half a plan,\nbut we’ve got an amp and a drummer\nand a very loud fan."
+     ]
+    },
+    "drink": {
+     "choruses": [
+      "Pour me another, {t},\nit’s the end of a long week;\nI’ll sing along to the jukebox\nwith the cold beer on my cheek.",
+      "{t}, {t},\nplay it one more time;\nthe bar’s about to close but the night’s\nstill young and mine."
+     ],
+     "verses": [
+      "The bartender knows my name\nand he knows what I’ll pour,\nand he leaves the lights on low for me\nwhen I stumble through the door.",
+      "There’s a booth in the corner\nwhere I always like to sit,\nwith a plate of cold chips and a song\nthat I won’t ever quit."
+     ]
+    },
+    "road": {
+     "choruses": [
+      "It’s {t}, it’s {t},\nI’m rolling down the line;\nwith the windows down and the radio loud\nI’ll be fine, I’ll be fine.",
+      "{t}, {t},\nI’m going far away;\nI packed a bag and a cheap guitar\nand I’m leaving you today."
+     ],
+     "verses": [
+      "The gas gauge is on empty\nand the road is wide and long,\nand the only thing that’s keeping me\nis the radio’s sad song.",
+      "I left my keys on the counter\nand a note beside the phone,\nand I drove until the morning\nand I didn’t go back home."
+     ]
+    },
+    "place": {
+     "choruses": [
+      "Oh, {t}, {t},\nyou were always on my mind;\nthe lights come on at dusk again\nand I leave it all behind.",
+      "Take me back to {t},\nwhere the summer never ends;\nwhere the streets are full of laughter\nand the stranger’s a friend."
+     ],
+     "verses": [
+      "The bus stops at the corner\nwhere the old café still stands,\nand I walk along the river\nwith a coffee in my hands.",
+      "There’s a mural on the brickwork\nthat the kids painted last spring,\nand the colours haven’t faded\nand the whole street likes to sing."
+     ]
+    },
+    "plain": {
+     "choruses": [
+      "Turn it up, {t},\nplay it loud and play it long;\nthere’s nothing in the whole wide world\nlike singing a good song.",
+      "So here’s to {t},\nthe tune I can’t forget;\nit’s stuck inside my head again\nand I haven’t stopped it yet."
+     ],
+     "verses": [
+      "I heard it on the radio\nwhile I was washing up,\nand I sang it with the dishes\nand a half-forgotten cup.",
+      "My brother learned it on guitar\nfrom a video online,\nand he played it for the whole street\nuntil we were feeling fine."
+     ]
+    },
+    "sea": {
+     "choruses": [
+      "{t}, {t},\nthe tide is coming in;\nthere’s salt in the air and a gull on the wire\nand the night’s about to begin.",
+      "Oh, {t}, {t},\nI’ll meet you on the pier;\nthe ferry’s running late again\nbut I’ll be waiting here."
+     ],
+     "verses": [
+      "My father worked the trawlers\nout of the harbour in the dark,\nand he came home smelling of the sea\nand a dozen kinds of bark.",
+      "We watched the container ships\ngo sliding past the bay,\nand we dreamed about the places\nthey were taking far away."
+     ]
+    },
+    "lament": {
+     "choruses": [
+      "{t}, {t},\nplay it slow and low;\nfor the things we had and the things we lost\nand the places we can’t go.",
+      "Turn it down for {t},\nlet the room go quiet now;\nthere’s nothing left to say tonight\nand nothing to allow."
+     ],
+     "verses": [
+      "I found your coat on the hallway hook\nand it still smelled like your hair,\nand I stood there in the kitchen light\nwith no one anywhere.",
+      "The funeral was on Thursday\nand the sky was grey and flat,\nand they played the song you loved the most\nand I couldn’t get past that."
+     ]
+    },
+    "war": {
+     "choruses": [
+      "March on, {t},\nwith a rifle and a pack;\nthe road is long, the night is cold,\nbut we’ll be coming back.",
+      "{t}, {t},\nthe sirens in the street;\nhold on to the one you love tonight\nand keep your steady beat."
+     ],
+     "verses": [
+      "They called us up on Monday\nand we shipped out Wednesday night,\nand the whole street came to wave us off\nin the pale morning light.",
+      "I write a letter every day\nand I fold it in my shoe,\nand I keep it there for luck until\nI can send it home to you."
+     ]
+    }
+   },
+   "scifi": {
+    "ghost": {
+     "choruses": [
+      "{t}, {t},\nthe signal’s on the line;\nthere’s a voice in the static\nthat sounds a lot like mine.",
+      "Something’s moving in the corridor,\nsomething in the vent;\nthey all sing {t}\nuntil the oxygen’s spent."
+     ],
+     "verses": [
+      "The cameras on Deck Three\nshow an empty hall at night,\nbut the motion sensors trip themselves\nand the logs won’t say it right.",
+      "I heard my name on the intercom\nin a voice that wasn’t there,\nand the station AI told me\nit was only recycled air."
+     ]
+    },
+    "love": {
+     "choruses": [
+      "Oh, {t}, {t},\nI’ll find you in the stars;\nwe’ll meet where the rings of Saturn\nturn silver in the dark.",
+      "{t}, {t},\nthree light-years is no great span;\nI’ll send you my heartbeat on a beam\nas fast as I can."
+     ],
+     "verses": [
+      "We met in the hydroponics\namong the tomato vines,\nand you handed me a ripe one\nand I knew you were mine.",
+      "Your messages take eleven days\nto cross the dark between,\nbut I read each one a hundred times\non the viewing deck, unseen."
+     ]
+    },
+    "fight": {
+     "choruses": [
+      "Fire the engines, {t},\nburn it through the night;\nthe fleet is out beyond the moon\nand the stars are burning bright.",
+      "{t}, {t},\nhold the line, hold fast;\nthe shields are low, the hull is cracked,\nbut we’re not going to be last."
+     ],
+     "verses": [
+      "The sirens woke the barracks\nwith the enemy in range,\nand the pilots ran for the hangar\nwith a smile gone strange.",
+      "They said the last stand’s coming\nat the edge of the system’s rim,\nand we’d better hold the line there\nuntil the light grows dim."
+     ]
+    },
+    "drink": {
+     "choruses": [
+      "Raise a glass to {t},\nsynth-whisky’s on the house;\nthe band is tuning up their rigs\nand the dock’s a roaring rouse.",
+      "{t}, {t},\nplay it for the crew;\nthe rec hall’s full of music\nand the night is only new."
+     ],
+     "verses": [
+      "The bar on the lower ring\nhas a bartender made of tin,\nand he’ll pour you anything you like\nif you’re in or if you’re in.",
+      "We’ve been out ten months on a freighter\nand the beer is all we’ve got,\nso we’re singing in the corridor\nand we’re giving it all we’ve got."
+     ]
+    },
+    "road": {
+     "choruses": [
+      "It’s {t}, it’s {t},\nthe long way round the sun;\nthere’s a cargo hold of dreams on board\nand the journey’s just begun.",
+      "Fly on, fly on, {t},\nthrough the dark and through the dust;\nthe fuel is low, the course is set,\nand the stars are all we trust."
+     ],
+     "verses": [
+      "The captain checked the charts again\nand the engines gave a sigh,\nand we turned the nose toward nothing\nin the great black empty sky.",
+      "I left the colony at dawn\non a ship that’s barely sound,\nand I’ve been running on the hope\nof the next port I’ve not found."
+     ]
+    },
+    "place": {
+     "choruses": [
+      "Oh, {t}, {t},\nthe lights are on tonight;\nthe domes glow gold on the horizon\nand everything’s all right.",
+      "Sing it for {t},\nwhere the artificial sun\nrises on a hundred gardens\nwhen the working day’s begun."
+     ],
+     "verses": [
+      "The tram runs round the ring road\nat a quarter past the hour,\nand the kids wave at the window\nof the observation tower.",
+      "There’s a garden on the rooftop\nthat the grandmothers all keep,\nwith a bench beneath the apple tree\nwhere the lonely ones can sleep."
+     ]
+    },
+    "plain": {
+     "choruses": [
+      "So sing it, sing {t},\nsing it to the stars;\nit travels in the void and rings\nfrom here to distant Mars.",
+      "Hum it, hum {t},\nwhen the shift is done;\nthere’s a tune in every airlock\nfor everyone."
+     ],
+     "verses": [
+      "My mother sang it softly\nin the cargo bay at night,\nand the echo made the whole ship hum\nwith a quiet, golden light.",
+      "The engineer is whistling\nas he checks the pressure seals,\nand the tune goes down the corridor\nand sings along the keels."
+     ]
+    },
+    "sea": {
+     "choruses": [
+      "Haul away, {t},\nthrough the black and through the cold;\nthere’s a cargo in the hold of the ship\nand a story to be told.",
+      "{t}, {t},\nthe solar tide is high;\nride the wind of a thousand suns\nacross the empty sky."
+     ],
+     "verses": [
+      "We cleared the dock at the ring road\nwith the engines in full burn,\nand the pilot sang a shanty\nfor the long way to return.",
+      "The cook is brewing something\nthat the crew is calling tea,\nand it tastes a lot like rocket fuel\nbut it’s warm at least to me."
+     ]
+    },
+    "lament": {
+     "choruses": [
+      "{t}, {t},\nsing it for the lost;\nfor the ones who drifted into the dark\nand the oxygen’s cost.",
+      "Ring the bell for {t},\nlet the lights go down;\nthe stars don’t care and the void is wide\nbut we remember them around."
+     ],
+     "verses": [
+      "We held the vigil in the bay\nwhere the shuttle never came,\nand we read out all the names aloud\nof the ones who left the frame.",
+      "The garden on the ring has died\nand the soil is turning grey,\nbut we planted something in the dark\nto remember them today."
+     ]
+    },
+    "war": {
+     "choruses": [
+      "March on, {t},\nthrough the void and through the flame;\nthe fleet is out beyond the ring\nand we will not feel the shame.",
+      "{t}, {t},\nhold the line out there;\nthe shields are low, the hull is cracked,\nbut we’ve got courage to spare."
+     ],
+     "verses": [
+      "The alarm went off at midnight\nand the pilots hit the deck,\nand the captain gave the order\nwith a steady, level neck.",
+      "They sent us out to the border\nwith a rifle and a helm,\nand the only thing between us\nand the dark is a thin film."
+     ]
+    }
+   },
+   "alien": {
+    "road": {
+     "choruses": [
+      "{t}, {t},\nthe long way through the deep;\nwe carry our young in the warm-wet dark\nwhere the old currents sleep.",
+      "Sing it, sing {t},\nuntil the far shore calls;\nthe brood-songs rise in the rock-wind\nand the whole nest answers all."
+     ],
+     "verses": [
+      "We left the shell-hall at the first rain\nwhen the two moons both were high,\nand the elders hummed the path to us\nin the low, slow lullaby.",
+      "The wanderers have a map in their throats\nthat the rest of us can’t read,\nbut we follow the sound of their singing\nwhere the long tide leads."
+     ]
+    },
+    "fight": {
+     "choruses": [
+      "{t}, {t},\nthe clicking drums of war;\nthe hives are rising from the stone\nand they’ll not rise any more.",
+      "Sound it, sound {t},\nup from the throat of the pit;\nthe shell-guard stand in a ring of spears\nand they will not quit."
+     ],
+     "verses": [
+      "The scouts came back with silent claws\nand a smell of burning wax,\nand the hive-mother raised her song\nand the whole brood stood to attack.",
+      "We clicked the old war-rhythm\non the hollow of the stone,\nand every shell in the valley\ntook the beat as its own."
+     ]
+    },
+    "place": {
+     "choruses": [
+      "{t}, {t},\nwarm and slow and deep;\nthe stones hold the sun like a mother\nwhile the quiet creatures sleep.",
+      "They hum it, hum {t},\nwhen the moons come over the hill;\nand the whole slow world is listening\nand the whole slow world is still."
+     ],
+     "verses": [
+      "The red sky holds the evening\nlike a breath held for a while,\nand the lichen on the cliff-face\nglows a slow and gentle smile.",
+      "The water by the shell-grove\nis as warm as the first rain,\nand it hums at the turning of the tide\nand it hums at the end of pain."
+     ]
+    },
+    "plain": {
+     "choruses": [
+      "Hum it, hum {t},\nthe song the old ones knew;\nit moves from throat to throat in the dark\nlike a tide of silver dew.",
+      "Sing it low, {t},\nthe whole nest sings along;\nthe young ones learn it in the shell\nand carry on the song."
+     ],
+     "verses": [
+      "The eldest taught it to the young\nin the warm and humming hall,\nand now the new brood sings it\nwith a clicking, quiet call.",
+      "It’s older than the shell-halls\nand older than the stone,\nand it keeps the nest together\nwhen the dark comes down alone."
+     ]
+    }
+   }
+  }
  }
 }
