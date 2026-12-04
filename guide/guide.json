@@ -396,6 +396,22 @@
    "tip": "Days differ, so look in again tomorrow."
   },
   {
+   "id": "t-people",
+   "ch": "town",
+   "at": [
+    "live"
+   ],
+   "icon": "🎭",
+   "title": "Personalities, friends and weather",
+   "steps": [
+    "Everyone has a manner or a habit: early riser, night owl, hard worker, homebody, devout, tavern regular, gossip, shy, cheerful, grumpy, a worrier or a dreamer. It changes when they get up, when they finish and where they spend the evening.",
+    "Most people have a friend and spend evenings in the same place; some have a rival and keep apart. You can tell from what they say when they meet.",
+    "People remember the day: they mention where they saw each other earlier. Gossips pass on the town's rumours, and while the realm is at war, people talk about it.",
+    "Each day has its own weather, shown by the clock. Rain stops outdoor hobbies; a storm sends some people home early."
+   ],
+   "tip": "Follow someone to see their manner, their friend or rival, and their spare time."
+  },
+  {
    "id": "v-keep",
    "ch": "vault",
    "at": [

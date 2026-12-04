@@ -2688,7 +2688,7 @@
   }
  },
  "talk": {
-  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply].",
+  "note": "Live town: what two people say when the one being followed meets someone. {a} is the first speaker's first name, {b} the other's, {place} where they are. Pairs: [first line, reply]. friend, rival, gossip ({news}: a rumour), memory ({seen}: where the other was earlier), wet ({sky}), war ({foe}), and trait lines (cheerful, grumpy, worrier, dreamer) with {a} speaking first.",
   "any": [
    [
     "{b}! Haven't seen you in an age.",
@@ -3019,6 +3019,146 @@
    [
     "Didn’t know you came out here, {b}.",
     "Most days I can. Keeps me sane."
+   ]
+  ],
+  "friend": [
+   [
+    "There you are, {b}! Same as always?",
+    "Same as always. Sit down."
+   ],
+   [
+    "{b}! I was hoping you'd be here.",
+    "Where else would I be?"
+   ],
+   [
+    "You look tired, {b}.",
+    "You'd look tired too. Pull up a chair."
+   ],
+   [
+    "Did you ever fix that roof?",
+    "Don't start, {a}."
+   ],
+   [
+    "Same time tomorrow?",
+    "Wouldn't miss it."
+   ]
+  ],
+  "rival": [
+   [
+    "Oh. It's you.",
+    "Don't let me keep you, {a}."
+   ],
+   [
+    "Still telling people you're the best in town, {b}?",
+    "Only because it's true."
+   ],
+   [
+    "I'll sit over there, then.",
+    "Good."
+   ],
+   [
+    "You owe me an apology, {b}.",
+    "I owe you nothing."
+   ],
+   [
+    "Fine weather. Shame about the company.",
+    "For once we agree."
+   ]
+  ],
+  "gossip": [
+   [
+    "Have you heard? {news}",
+    "Never! Who told you that?"
+   ],
+   [
+    "Don't tell anyone, but… {news}",
+    "My lips are sealed. Mostly."
+   ],
+   [
+    "{news} That's what I heard, anyway.",
+    "You hear everything, {a}."
+   ]
+  ],
+  "memory": [
+   [
+    "Weren't you at {seen} earlier, {b}?",
+    "I was. Busy day."
+   ],
+   [
+    "Saw you at {seen} this morning.",
+    "Spying on me now, {a}?"
+   ],
+   [
+    "How was {seen}?",
+    "Don't ask."
+   ]
+  ],
+  "wet": [
+   [
+    "{sky} again. Typical.",
+    "At least it's dry in here."
+   ],
+   [
+    "You're soaked, {b}!",
+    "It's {sky} out there, what did you expect?"
+   ],
+   [
+    "Nobody's going far in this {sky}.",
+    "Suits me."
+   ]
+  ],
+  "war": [
+   [
+    "Any word from the front?",
+    "They say {foe} won't give an inch."
+   ],
+   [
+    "My cousin was called up to fight {foe}.",
+    "I hope they come home soon."
+   ],
+   [
+    "Prices are up again. It's the war.",
+    "Everything's the war these days."
+   ]
+  ],
+  "cheerful": [
+   [
+    "Lovely day, isn't it, {b}?",
+    "If you say so, {a}."
+   ],
+   [
+    "Cheer up, {b}! Could be worse.",
+    "It could always be worse."
+   ]
+  ],
+  "grumpy": [
+   [
+    "Don't talk to me before I've eaten.",
+    "Wasn't going to, {a}."
+   ],
+   [
+    "Too many people in here.",
+    "You could always leave, {a}."
+   ]
+  ],
+  "worrier": [
+   [
+    "Do you think it'll be all right, {b}?",
+    "It always is, {a}."
+   ],
+   [
+    "I left the fire burning, I'm sure of it.",
+    "You say that every day."
+   ]
+  ],
+  "dreamer": [
+   [
+    "One day I'm going to leave this town, {b}.",
+    "You say that every week, {a}."
+   ],
+   [
+    "Ever wonder what's past the hills?",
+    "More hills, {a}."
    ]
   ]
  },
@@ -4537,5 +4677,192 @@
     "drone hunter"
    ]
   }
+ },
+ "traits": [
+  [
+   "an early riser",
+   -0.8
+  ],
+  [
+   "a night owl",
+   0.5,
+   0,
+   1.2
+  ],
+  [
+   "a hard worker",
+   -0.3,
+   1.3
+  ],
+  [
+   "a homebody",
+   0,
+   0,
+   -0.5,
+   "home"
+  ],
+  [
+   "devout",
+   0,
+   0,
+   0,
+   "holy"
+  ],
+  [
+   "a tavern regular",
+   0,
+   0,
+   0.8,
+   "tavern"
+  ],
+  [
+   "a gossip",
+   0,
+   0,
+   0,
+   null,
+   2
+  ],
+  [
+   "shy",
+   0,
+   0,
+   -0.3,
+   null,
+   0
+  ],
+  [
+   "cheerful",
+   0,
+   0,
+   0,
+   null,
+   1,
+   "cheerful"
+  ],
+  [
+   "grumpy",
+   0,
+   0.2,
+   0,
+   null,
+   1,
+   "grumpy"
+  ],
+  [
+   "a worrier",
+   0,
+   0,
+   -0.4,
+   null,
+   1,
+   "worrier"
+  ],
+  [
+   "a dreamer",
+   0.3,
+   -0.2,
+   0.4,
+   null,
+   1,
+   "dreamer"
+  ]
+ ],
+ "weather": {
+  "note": "The day's sky in a live town: [word, wet] (0 dry, 1 wet: no outdoor hobbies, 2 stormy: some go home early). winter is used from December to February.",
+  "any": [
+   [
+    "Clear",
+    0
+   ],
+   [
+    "Sunny",
+    0
+   ],
+   [
+    "Cloudy",
+    0
+   ],
+   [
+    "Windy",
+    0
+   ],
+   [
+    "Fog",
+    0
+   ],
+   [
+    "Hot",
+    0
+   ],
+   [
+    "Drizzle",
+    1
+   ],
+   [
+    "Rain",
+    1
+   ],
+   [
+    "Storm",
+    2
+   ]
+  ],
+  "winter": [
+   [
+    "Frost",
+    0
+   ],
+   [
+    "Clear and cold",
+    0
+   ],
+   [
+    "Grey",
+    0
+   ],
+   [
+    "Fog",
+    0
+   ],
+   [
+    "Snow",
+    1
+   ],
+   [
+    "Sleet",
+    1
+   ],
+   [
+    "Blizzard",
+    2
+   ]
+  ],
+  "alien": [
+   [
+    "Twin suns",
+    0
+   ],
+   [
+    "Glow-tide",
+    0
+   ],
+   [
+    "Still air",
+    0
+   ],
+   [
+    "Spore-fall",
+    1
+   ],
+   [
+    "Acid drizzle",
+    1
+   ],
+   [
+    "Magnetic storm",
+    2
+   ]
+  ]
  }
 }

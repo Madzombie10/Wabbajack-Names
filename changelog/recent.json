@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.126",
+  "date": "4 Dec 2026",
+  "title": "Personalities, friends, rivals and weather",
+  "changes": [
+   "People in a live town now have a manner or a habit: early risers, night owls, hard workers, homebodies, the devout, tavern regulars, gossips, the shy, the cheerful, the grumpy, worriers and dreamers. It changes when they get up, when they finish work, where they spend their evenings and how much they talk.",
+   "Most people have a friend, and friends spend their evenings in the same place. Some have a rival they keep away from, and it shows when they meet.",
+   "Conversations are richer: people mention where they saw each other earlier in the day, gossips pass on the town's real rumours, and while the realm is at war, people talk about it.",
+   "Each day has its own weather, shown beside the clock. Rain stops outdoor hobbies, and a storm sends some people home early.",
+   "Follow someone to see their manner, their friend or rival, and their spare time. The Guide has a new part about all of this."
+  ]
+ },
+ {
   "version": "1.125",
   "date": "4 Dec 2026",
   "title": "The Guide",
