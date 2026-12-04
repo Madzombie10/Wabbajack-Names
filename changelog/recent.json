@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.139",
+  "date": "4 Dec 2026",
+  "title": "A once-over before release",
+  "changes": [
+   "Fixed a memory problem: each name category's moving background kept running after you left it, so after opening many categories or Forge sheets the app could slow down and close itself on a phone. Old backgrounds are now cleared properly.",
+   "Town floor plans and live town views stop drawing when they are off screen or the app is in the background, so phones stay cooler.",
+   "The Vault's spinning globes only move when you can see them.",
+   "Settings no longer re-checks the page title every time anything changes on screen, which removes a small slowdown on busy pages.",
+   "The floating bar is now solid, so text underneath no longer shows through it.",
+   "Settings no longer draws a box around its title when it opens.",
+   "Live town views say 'her home' or 'his home' instead of always 'their home'.",
+   "Placing a character in a Modern or Futuristic world now asks you to pick a nation, not a realm.",
+   "Tapping Copy or Shuffle in the Forge before a sheet is made no longer causes an error."
+  ]
+ },
+ {
   "version": "1.138",
   "date": "4 Dec 2026",
   "title": "A sturdier start",

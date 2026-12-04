@@ -1222,7 +1222,7 @@
   "Call back from quests",
   "Send on quests at ",
   "{0} hangs up their sword",
-  "Where does {0} live? Tap a realm in the list.",
+  "Where does {0} live? Tap a {1} in the list.",
   "In orbit: {0}, a {1}. {2}",
   "World code (build it in Wabbajack's World Workshop): {0}",
   "World copied",
