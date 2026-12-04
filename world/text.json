@@ -4800,5 +4800,63 @@
       "back": "Older sheets",
       "quiet": "Nothing new. Still here. Still waiting."
     }
+  },
+  "medieval": {
+    "note": "The Medieval Age: like the real middle ages, with no magic or monsters.",
+    "dwellers": {
+      "outlaws": [
+        "Outlaws hide out here: {band}.",
+        "{band} hold up travellers on the road below and sleep here.",
+        "{band} have scratched their mark over the old door."
+      ],
+      "hermit": [
+        "A hermit lives here: {person}, who prays and wants to be left alone.",
+        "{person} keeps a cell here, and pilgrims bring bread."
+      ],
+      "cult": [
+        "A forbidden sect meets here by night: {cult}.",
+        "{cult} hide here from the bishops, who would burn them.",
+        "Monks of {cult} keep a secret chapel here."
+      ]
+    },
+    "governments": [
+      "Monarchy",
+      "Monarchy",
+      "Monarchy",
+      "Monarchy",
+      "Monarchy",
+      "Monarchy",
+      "Theocracy",
+      "Republic",
+      "Oligarchy"
+    ],
+    "rulers": {
+      "Monarchy": [
+        "King|Queen",
+        "King|Queen",
+        "Duke|Duchess",
+        "Grand Duke|Grand Duchess",
+        "Prince|Princess",
+        "Count|Countess",
+        "Emperor|Empress",
+        "High King|High Queen"
+      ],
+      "Republic": [
+        "Doge",
+        "Podestà",
+        "Lord Mayor|Lady Mayor"
+      ],
+      "Theocracy": [
+        "Prince-Bishop",
+        "Abbot|Abbess",
+        "Patriarch|Matriarch",
+        "Grand Master"
+      ],
+      "Oligarchy": [
+        "First Magnate",
+        "Master of the Exchange|Mistress of the Exchange",
+        "Chief of the Merchant Council"
+      ]
+    }
   }
 }
