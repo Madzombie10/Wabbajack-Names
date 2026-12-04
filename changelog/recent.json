@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.138",
+  "date": "4 Dec 2026",
+  "title": "A sturdier start",
+  "changes": [
+   "The app's own files now download while the name list is still on its way, so the cover is ready sooner on a slow connection.",
+   "Tapping Explore before the app has finished loading is no longer lost: the button dims, and Wabbajack opens as soon as everything is in.",
+   "If the connection stalls, the cover now says so after 20 seconds and offers Try again, instead of waiting forever.",
+   "If part of the app fails to load, it says so and offers Try again, instead of opening half-working.",
+   "The check for a newer version only reloads while you are still on the cover, never in the middle of using the app."
+  ]
+ },
+ {
   "version": "1.137",
   "date": "4 Dec 2026",
   "title": "World codes work",
