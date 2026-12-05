@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.145",
+  "date": "5 Dec 2026",
+  "title": "A smoother book",
+  "changes": [
+   "Choose your path: you can now swipe anywhere on the page to turn the book, not just on the book itself, and a swipe that starts a little up or down still turns it.",
+   "The move from the cover to the book is smoother: the app no longer measures page titles in the middle of it, and the book is laid out ahead of time while the cover is up."
+  ]
+ },
+ {
   "version": "1.144",
   "date": "5 Dec 2026",
   "title": "A steadier sky",

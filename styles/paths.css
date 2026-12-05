@@ -94,3 +94,5 @@ span.pt-go{box-sizing:border-box;min-height:44px;display:flex;align-items:center
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:1150px){.pt-stage{zoom:1.35}}
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:1300px){.pt-stage{zoom:1.2}}
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:1600px){.pt-stage{zoom:1.4}}
+
+#paths.pt-warm{position:fixed!important;inset:0;visibility:hidden!important;pointer-events:none!important;z-index:-5;overflow:hidden}
