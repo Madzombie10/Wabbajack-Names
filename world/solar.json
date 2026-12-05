@@ -379,5 +379,61 @@
    "After circling the star for longer than anyone remembered, {rock} came down. The winter that followed lasted a generation.",
    "{rock} finally hit. Fire swept the land, ash hid the sun for years, and the world that had been was gone."
   ]
+ },
+ "missions": {
+  "note": "Rockets and probes sent out from a world as the years pass. Futuristic worlds launch crewed rockets from their spaceports (mine, colony, expedition); modern worlds send probes from their launch sites, years apart, which take years to arrive (orbit, land, scan). landed: what the people of a living world see when one of these comes down on them. Slots: {realm}, {rocket}, {port}, {target}, {years}, {probe}.",
+  "mine": [
+   "{realm} launched the {rocket} from {port}. Its crew set up a mining base on {target}, and the first ore is already on its way home.",
+   "A {realm} rocket, the {rocket}, lifted off from {port} for {target}. Drills went down within the month: {target} now has a mine.",
+   "{realm} staked a claim on {target}: the {rocket} landed a crew and their machines, and the mine there runs day and night."
+  ],
+  "colony": [
+   "The {rocket} left {port} with the first settlers for {target}. {realm} now has a domed colony there.",
+   "{realm} founded a colony on {target}. The {rocket} carried its first families up from {port}.",
+   "A ring of domes went up on {target}: a colony of {realm}, settled by the crew of the {rocket}."
+  ],
+  "expedition": [
+   "{realm} sent the {rocket} from {port} to {target}, a living world. Its crew landed, and their first message home was a single word: people.",
+   "An expedition from {realm} reached {target}. The {rocket} came down beside a town whose people had never seen a ship of fire.",
+   "The {rocket}, out of {port}, landed on {target}. {realm} is the first to set foot on another living world in this system."
+  ],
+  "probeLaunch": [
+   "{realm} launched the probe {probe} towards {target}. It will take about {years} to get there.",
+   "After years of work, {realm} sent {probe} on its way to {target}: about {years} out, if all goes well.",
+   "{probe}, built in {realm}, rode a rocket off the launch pad, bound for {target}. The trip will take about {years}."
+  ],
+  "probeOrbit": [
+   "{probe} of {realm} reached {target} and settled into orbit. The first pictures are already back.",
+   "After its long trip, {probe} is circling {target}, mapping it from end to end for {realm}."
+  ],
+  "probeLand": [
+   "{probe} of {realm} touched down on {target} and sent home its first picture: dust, stones and a black sky.",
+   "{realm}'s lander {probe} reached the ground on {target}. It is digging, and listening."
+  ],
+  "probeScan": [
+   "{probe} of {realm} flew past {target} and sent back pictures of seas, clouds and, on its night side, what might be the lights of cities.",
+   "{probe} reached {target} and turned its instruments on it. {realm}'s scientists say there is life there, and perhaps more than life."
+  ],
+  "probeLost": [
+   "Nothing more was heard from {probe}. {realm} says it was lost on the way to {target}.",
+   "{probe} went silent just short of {target}. In {realm}, they are already building the next one."
+  ],
+  "post": {
+   "mine": "Mining base",
+   "colony": "Colony",
+   "expedition": "Expedition",
+   "orbit": "Probe in orbit",
+   "land": "Lander",
+   "scan": "Probe (passed by)"
+  },
+  "landed": [
+   "A ship came down from the sky here, roaring and burning. The strangers who stepped out of it say they come from {from}, a world that circles the same star.",
+   "Here a ship of fire landed. Its crew, from {from}, have made camp beside it, and come and go with gifts and questions.",
+   "Where the field was scorched, a vessel from {from} stands on its legs. Its crew study everything, and are studied in turn."
+  ],
+  "fell": [
+   "Something made of metal fell out of the sky here and sits in the crater it made, ticking. Some say it is watching.",
+   "A small machine with folded wings came down here, sent by people of {from}. It still blinks."
+  ]
  }
 }
