@@ -174,25 +174,23 @@ button.rb-node{cursor:pointer}
 .rb-hol p{margin:.25em 0}
 .rb-feast .rb-hol-b{display:inline;min-height:0}
 
-/* Deeper sections: houses and guilds, legends, journeys, threads */
-.rb-house,.rb-tale,.rb-annals,.rb-journey,.rb-thread{margin:0 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface2)}
+/* Deeper sections: houses and guilds, legends, journeys */
+.rb-house,.rb-tale,.rb-annals,.rb-journey{margin:0 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface2)}
 .rb-house h5,.rb-tale h5,.rb-annals h5,.rb-journey h5{margin:0 0 6px;font-size:.95rem}
 .rb-badge{display:inline-block;margin:-2px 0 6px;padding:1px 8px;border-radius:999px;background:var(--accent);color:#fff;font-size:.68rem;letter-spacing:.04em;text-transform:uppercase}
 .rb-facts{margin:0;display:grid;gap:3px}
 .rb-facts div{display:flex;gap:10px;align-items:baseline;font-size:.84rem}
 .rb-facts dt{flex:none;width:5.2em;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em}
 .rb-facts dd{margin:0}
-.rb-guild,.rb-annal,.rb-tale-t,.rb-told,.rb-j-far,.rb-j-way,.rb-j-fear,.rb-j-from,.rb-thread p,.rb-j-stops p{margin:.3em 0;font-size:.86rem;line-height:1.5}
+.rb-guild,.rb-annal,.rb-tale-t,.rb-told,.rb-j-far,.rb-j-way,.rb-j-fear,.rb-j-from,.rb-j-stops p{margin:.3em 0;font-size:.86rem;line-height:1.5}
 .rb-annal b{color:var(--accent)}
 .rb-told{color:var(--muted);font-style:italic;font-size:.78rem}
 .rb-saying{font-style:italic;font-size:.95rem}
 .rb-song b{display:block;margin-bottom:2px;font-size:.88rem}
 .rb-song p{margin:0;font-style:italic;font-size:.86rem;line-height:1.5}
 .rb-j-row{margin:0 0 8px}
-.rb-j-row h6,.rb-thread h6{margin:0 0 4px;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.rb-j-row h6{margin:0 0 4px;font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .rb-j-row .rb-hol-b{background:var(--surface2);border:1px solid var(--line);color:var(--text)}
 .rb-j-row .rb-hol-b[aria-expanded=true]{background:var(--accent);border-color:var(--accent);color:#fff}
 .rb-j-bad{color:#d2553f}
-.rb-thread-list{display:flex;flex-wrap:wrap;gap:5px}
-.rb-house .w-chron-place,.rb-tale .w-chron-place,.rb-annals .w-chron-place,.rb-journey .w-chron-place,.rb-thread .w-chron-place{margin:0 1px;vertical-align:baseline}
-.rb-thread .w-link{min-height:28px}
+.rb-house .w-chron-place,.rb-tale .w-chron-place,.rb-annals .w-chron-place,.rb-journey .w-chron-place{margin:0 1px;vertical-align:baseline}

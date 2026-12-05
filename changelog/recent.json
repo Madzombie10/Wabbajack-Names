@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.169",
+  "date": "5 Dec 2026",
+  "title": "Realm card trimmed",
+  "changes": [
+   "Removed the Follow a thread section from realm cards. The other seven sections are unchanged."
+  ]
+ },
+ {
   "version": "1.168",
   "date": "5 Dec 2026",
   "title": "Deeper realms: great houses, legends, journeys and threads to follow",
