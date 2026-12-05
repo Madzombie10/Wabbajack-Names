@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.165",
+  "date": "5 Dec 2026",
+  "title": "Atmospherics: lights at night, auroras, great storms, mist and smoke",
+  "changes": [
+   "The globe at night now shows the lights of every capital, town and village: dim torchlight in old ages, bright sprawl in modern and future ones.",
+   "An aurora plays over the poles on the night side, and one or two great spiral storms turn slowly over the world.",
+   "Clouds are softer and cast shadows on the land and sea, and the day side has a thin blue rim of air. Cloud shadows are skipped with Battery saver.",
+   "Live towns gain morning mist that burns off, chimney smoke at breakfast and supper that leans with the wind, and rings on the streets when it rains.",
+   "Planet cards show their weather: lightning in the storms of giants, an aurora at the poles of worlds with air, and dust storms crossing dry ones.",
+   "Background sound follows a live town's weather: rain when it rains, thunder in a storm, a quiet night after dark.",
+   "Each realm's news opens with a line of weather for the season, different every year.",
+   "A whole-app bug sweep now exists (every page, theme and setting, name rolls, the Forge, ten worlds and random taps, at desktop and phone size). It found no faults this time."
+  ]
+ },
+ {
   "version": "1.164",
   "date": "5 Dec 2026",
   "title": "Languages, money and trade, sound, and the model look everywhere",

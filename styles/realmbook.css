@@ -161,3 +161,5 @@ button.rb-node{cursor:pointer}
 :is(.rb-tongue,.rb-market) .rb-kv i,:is(.rb-tongue,.rb-market) .rb-kv b{text-align:right}
 .rb.rb .rb-trade-l{margin:5px 0 0}
 .rb.rb .rb-trade-n{margin:6px 0 0;font-size:.82rem;opacity:.8}
+.rb.rb .rb-weather{margin:0 0 10px;padding:6px 10px;border-left:3px solid var(--line);font-size:.86rem;opacity:.92}
+.rb-weather b{margin-right:6px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
