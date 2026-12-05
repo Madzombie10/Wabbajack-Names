@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.152",
+  "date": "5 Dec 2026",
+  "title": "Inside every realm",
+  "changes": [
+   "World: each realm's card now has three sections you can fold open: its news, its Culture and its Government.",
+   "Fantasy and medieval realms get the Guild Gazette, the adventurers' paper. Tap Contracts posted to see every guildhall in the realm, each with its own board of quests. Tap a quest for the full notice: who posted it, the reward, the rank needed and who took it on.",
+   "Modern and futuristic nations get their own news website, with Top, Politics, World, Tech, Sport and Culture tabs and older stories. Ruined and alien realms keep their own notice sheets.",
+   "Culture: a traveller's leaflet for fantasy realms (manners, a few words to say, feast days and food), travel advice for modern nations, and an entry permit for futuristic ones.",
+   "Government: a chart of the ruler and their council. Tap a person to open them in the Fable Forge. Nations with elections also show their parliament, seat by seat.",
+   "The main menu now has Realms and History. History is the whole world's story, newest first, with Pass the years at the top. Each realm's own news is in its card.",
+   "Pass the years from inside a realm's news and the realm stays open, with the new stories in it."
+  ]
+ },
+ {
   "version": "1.151",
   "date": "5 Dec 2026",
   "title": "Reading the news",

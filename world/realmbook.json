@@ -1,0 +1,213 @@
+{
+ "note": "Realm card sections (realmbook.js): the Guild Gazette and its Contracts Posted page (fantasy), each nation's news website (modern, futuristic), Culture as a traveller's leaflet (fantasy), travel advice (modern) or an entry permit (futuristic), and Government (the chart, and a parliament for elected nations). Placeholders: {realm} short name, {capital}, {town}, {faith}, {enemy}, {what}, {feast}, {ruler}, {known}, {money}, {lang}. Every person named here is a grown-up.",
+ "gazette": {
+  "mast": "The Guild Gazette",
+  "crest": "Adventurers' Guild · {capital} Chapter",
+  "price": ["Price: one copper, or a good rumour", "Price: one copper, paid at the door", "Free to members in good standing", "Price: two coppers, or a map", "Read it here; do not take it to the tavern", "Price: one copper, or a song"],
+  "issue": "Issue",
+  "first": "First issue",
+  "back": "Back issues",
+  "contracts": "Contracts posted",
+  "seeAll": "See all {n} contracts in {halls} ›",
+  "ranks": "Ranks & Rolls",
+  "front": "From the Front",
+  "tavern": "Tavern Talk",
+  "fallen": "Fallen",
+  "more": "Also in the news",
+  "quiet": ["A quiet season. The guild's adventurers have taken to arguing about maps.", "Nothing stirring. Even the rats in the guildhall cellar are bored.", "A slow season for the guild. Three members have taken up knitting.", "No monsters, no floods, no wars worth the name. The quartermaster is counting arrows again."],
+  "rankUp": ["{who} raised to {rank} rank, for this: {deed}.", "The guild has raised {who} to {rank} rank. {Deed}.", "{who} now wears the {rank} badge. {Deed}, and the whole hall knows it."],
+  "noRanks": ["No promotions this season. The guildmaster says standards are standards.", "The rolls are unchanged. Two new members signed on; both say they've fought a dragon."],
+  "warLine": ["The guild will not take contracts on either side of the war with {enemy}. Members who do so will lose their badge.", "The guild stays out of the quarrel with {enemy}. Escort work on the roads behind the lines is still posted.", "War with {enemy}. The guild offers to guide those fleeing the border, and nothing else."],
+  "peaceLine": ["No war on our borders this season. The guild's swords are for monsters only.", "Peace holds. The guild reminds members that brawling is not a contract."],
+  "tavernLine": ["They say {known} isn't all it's made out to be. They say a lot of things.", "Word in the taproom is that someone has been asking about {relic}.", "A pilgrim swears they saw lights over {town} three nights running.", "The cook at the guildhall has a new stew. Nobody will say what is in it.", "They say a map to an old vault is going round {town}. They say it costs a fortune and is probably fake.", "A bard in {capital} claims to have outsung a siren. Witnesses disagree."],
+  "fallenLine": ["Remembered at the Hearth: {who}, lost on a contract near {town}.", "The guild mourns {who}, who did not come back from {what}."],
+  "noFallen": ["No names added to the Hearth this season. May it stay that way."]
+ },
+ "halls": {
+  "word": ["Lantern", "Claw", "Tankard", "Anvil", "Compass", "Shield", "Raven", "Antler", "Horn", "Key", "Ember", "Oak", "Hound", "Lantern-Moth", "Broken Sword", "Crossed Keys", "Ninth Life", "Long Road", "Green Door", "Iron Kettle", "Wandering Star", "Last Coin", "Old Map", "Copper Bell", "Salt Barrel", "Grey Stag"],
+  "pattern": ["The {a} & {b}", "The {a}", "The {a} Hall", "The House of the {a}"],
+  "sign": ["🏮", "🛡", "🍺", "⚒", "🧭", "🗝", "🐾", "🦌", "🔔", "🔥", "🌳", "🐺", "⚔", "🚪", "⭐", "🪙", "🗺"],
+  "master": "Guildmaster"
+ },
+ "ranks": ["Copper", "Silver", "Gold", "Starsteel"],
+ "status": {"open": "Open", "taken": "Taken", "done": "Done", "lost": "Failed"},
+ "quests": {
+  "beast": [
+   {"t": "Slay the {what} troubling {town}", "d": "It has been seen on the hills above {town}. Proof of its death to be brought to the guildhall.", "ic": "🐉", "rank": 2, "pay": [250, 600]},
+   {"t": "Drive the {what} away from {town}", "d": "No need to kill it. Just make it go somewhere that isn't here.", "ic": "🐾", "rank": 1, "pay": [60, 150]},
+   {"t": "Find the lair of the {what}", "d": "Map the way in. Do not wake it. Do not take anything shiny.", "ic": "🗺", "rank": 1, "pay": [80, 200]}
+  ],
+  "disaster": [
+   {"t": "Clear the ruins in {town}", "d": "Dig out what can be saved after the {what}. Strong backs wanted more than swords.", "ic": "⛏", "rank": 0, "pay": [15, 40]},
+   {"t": "Guard the road to {town}", "d": "After the {what}, looters have been seen on the road. Keep the carts moving.", "ic": "🛡", "rank": 0, "pay": [20, 45]},
+   {"t": "Find out what caused the {what}", "d": "The council wants an answer it can believe. Bring proof, not guesses.", "ic": "🔎", "rank": 1, "pay": [50, 120]}
+  ],
+  "war": [
+   {"t": "Escort refugees away from the border", "d": "Families are leaving the villages near {enemy}. Take them safely to {town}. The guild takes no side.", "ic": "🧳", "rank": 1, "pay": [40, 90]},
+   {"t": "Carry letters to {town}", "d": "The war has closed the usual roads. Find another way.", "ic": "✉", "rank": 0, "pay": [15, 35]},
+   {"t": "Bring back the wounded from the front", "d": "Healers wanted, and anyone with a cart. No fighting.", "ic": "✚", "rank": 0, "pay": [25, 50]}
+  ],
+  "theft": [
+   {"t": "Track down the thief of {town}", "d": "Something precious was taken. The owner offers a reward and no questions.", "ic": "🗝", "rank": 1, "pay": [80, 220]},
+   {"t": "Recover what was stolen", "d": "The trail leads out of {town}. Bring it back whole.", "ic": "💍", "rank": 2, "pay": [150, 400]}
+  ],
+  "sickness": [
+   {"t": "Fetch the healing herb for {town}", "d": "It only grows on the high slopes, and only at dawn. Hurry.", "ic": "🌿", "rank": 0, "pay": [20, 60]},
+   {"t": "Escort the healer to {town}", "d": "The healer must arrive alive. That is the whole job.", "ic": "✚", "rank": 1, "pay": [40, 90]}
+  ],
+  "feast": [
+   {"t": "Keep the peace at {feast}", "d": "Crowds, drink and fireworks. Stand where you're told and smile.", "ic": "🎉", "rank": 0, "pay": [10, 25]},
+   {"t": "Fetch what the feast needs", "d": "{feast} is coming and the cooks are short of everything. A list will be provided.", "ic": "🧺", "rank": 0, "pay": [12, 30]}
+  ],
+  "everyday": [
+   {"t": "Clear the rats from the cellars of {town}", "d": "Big ones. Bring a lantern and a strong stomach.", "ic": "🐀", "rank": 0, "pay": [8, 20]},
+   {"t": "Escort a merchant to {town}", "d": "One wagon, two mules and a merchant who talks too much.", "ic": "🐴", "rank": 0, "pay": [20, 45]},
+   {"t": "Clear the road of bandits", "d": "The road out of {town} has had three robberies this month.", "ic": "⚔", "rank": 1, "pay": [60, 140]},
+   {"t": "Map the caves near {town}", "d": "The guild needs a proper map. Previous maps were drawn by optimists.", "ic": "🗺", "rank": 1, "pay": [40, 100]},
+   {"t": "Find the lost bell of {town}", "d": "It went missing on a feast night. Nobody remembers why.", "ic": "🔔", "rank": 0, "pay": [15, 30]},
+   {"t": "Deliver a sealed letter to {capital}", "d": "Do not open it. Do not lose it. Do not ask.", "ic": "✉", "rank": 0, "pay": [10, 25]},
+   {"t": "Guard the treasury of {capital}", "d": "Night watch, four weeks. The pay is good because it is boring.", "ic": "🪙", "rank": 0, "pay": [25, 50]},
+   {"t": "Hunt the wolves above {town}", "d": "They have taken sheep from three farms. The shepherds will show you where.", "ic": "🐺", "rank": 1, "pay": [40, 90]},
+   {"t": "Search the old watchtower near {town}", "d": "Lights have been seen in it. Find out whose.", "ic": "🏚", "rank": 1, "pay": [35, 80]}
+  ],
+  "posters": ["the council of {realm}", "{ruler}", "the reeve of {town}", "a merchant of {town}", "the temple of {faith}", "the farmers of {town}", "the guild itself", "an anonymous patron", "the millers' company of {town}"],
+  "companies": ["The {a} Company", "The {a}s", "The Order of the {a}", "The {a} Band"],
+  "noticeWhere": "{town}, and the country round it",
+  "labels": {"posted": "Posted by", "hall": "Hall", "where": "Where", "reward": "Reward", "rank": "Rank", "status": "Status", "taker": "Taken by", "orAbove": "{rank} or above", "since": "since {year}", "back": "‹ Back to the Gazette", "backBoard": "‹ Back to the contracts", "boardTitle": "Contracts Posted", "boardSub": "The Guild Gazette · {year}"}
+ },
+ "news": {
+  "names": ["{realm} News Exchange", "{realm} Broadcasting", "The {capital} Wire", "{realm} 24", "{realm} Public Television", "The {realm} Herald", "Channel One {realm}", "{capital} Daily"],
+  "future": ["{realm} Datastream", "{capital} Holo", "{realm} Live Feed", "NetCast {realm}", "{realm} Signal Network", "The {capital} Stream"],
+  "tabs": {"top": "Top", "politics": "Politics", "world": "World", "tech": "Tech", "sport": "Sport", "culture": "Culture"},
+  "cats": {"politics": "POLITICS", "world": "WORLD", "tech": "TECH", "sport": "SPORT", "culture": "CULTURE", "disaster": "DISASTER", "health": "HEALTH", "business": "BUSINESS", "news": "NEWS"},
+  "live": "LIVE",
+  "more": "MORE STORIES",
+  "archive": "ARCHIVE",
+  "none": "No stories yet.",
+  "quiet": ["A slow news day in {realm}. The weather led the bulletin.", "Nothing much happened in {realm}. A cat was rescued from a tree in {town}."],
+  "footer": "© {name} · {realm}'s news, every hour",
+  "mascot": ["Harbour", "United", "Rovers", "City", "Athletic", "Wanderers", "Lions", "Comets", "Mariners", "Rangers", "Falcons", "Miners"],
+  "sport": ["{a} beat {b} {s1}–{s2} to win the {realm} Cup.", "{a} and {b} draw {s1}–{s1} in a bad-tempered derby.", "{a} top the {realm} League after beating {b} {s1}–{s2}.", "Late goal sends {a} past {b}, {s1}–{s2}, and into the final."],
+  "futureSport": ["{a} win the {realm} Grav-League, beating {b} {s1}–{s2}.", "{a} and {b} tie {s1}–{s1} in the zero-g derby.", "Drone-racing: {a} take the {realm} Circuit by four seconds."],
+  "culture": ["{feast} draws record crowds in {capital}.", "Tickets for {feast} sell out in an hour.", "A new museum opens in {town}, all about {known}.", "Film made in {town} wins the {realm} Prize."]
+ },
+ "culture": {
+  "welcome": "Welcome to {realm}",
+  "manners": "Mind your manners",
+  "say": "Say",
+  "when": "When to come",
+  "eat": "Eat",
+  "seasons": ["Spring", "Summer", "Autumn", "Winter"],
+  "sayings": ["The road home is always shorter.", "A guest's cup is never empty.", "Measure twice, then ask your grandmother.", "Quiet hands, quick feet.", "The gods are listening, so speak kindly.", "Bread before argument.", "Every wall was once a quarrel.", "Count the coins, then count the friends.", "The well remembers who was thirsty.", "Light a lamp before you curse the dark.", "Never trust a bridge you haven't crossed twice.", "Old boots know the way."],
+  "mannersAll": ["Greet the host before the hearth", "Take off your hat indoors", "Accept the first cup you are offered", "Leave a crumb for the house spirits", "Never whistle after dark", "Pay your tab before you sing", "Bow to anyone older than you", "Never count someone else's coins aloud", "Wipe your boots on every threshold", "Never point at the moon"],
+  "mannersGov": {
+   "Theocracy": ["Stop talking when the temple bell rings", "Cover your head in holy places", "Never swear by {faith}"],
+   "Monarchy": ["Bow when the royal banner passes", "Never sit while a noble stands", "Speak of {ruler} with respect, even in jest"],
+   "Republic": ["Shake hands with everyone at the table", "Vote, or be teased about it for a year", "Speak your mind at the town meeting"],
+   "Oligarchy": ["Settle every deal with a handshake and a coin", "Never haggle on a holy day", "Always ask who owns the inn"],
+   "Collective": ["Share your bread with the table", "Help with the harvest if you stay a week", "Never boast about what you own"],
+   "Federation": ["Learn which province you are in", "Toast each province at dinner", "Never mix up the provinces' flags"],
+   "Dictatorship": ["Carry your papers everywhere", "Never joke about {ruler}", "Stand when the anthem plays"],
+   "Magical": ["Never touch a mage's staff", "Ask before reading any book aloud", "Leave the circles in the square unbroken"],
+   "Strange": ["Walk only on the left side of a bridge", "Answer every question with a question on the first day of the month", "Never wear yellow in the capital"]
+  },
+  "taboo": ["Never speak ill of the dead in {capital}", "Never refuse bread", "Never cut your hair at a new moon", "Never sit with your back to the door", "Never mention {enemy} at dinner"],
+  "foods": {
+   "coast": ["smoked fish on barley", "crab stew", "seaweed bread", "salted herring", "oysters roasted in the shell"],
+   "land": ["honeyed oat cakes", "roast boar with apples", "mushroom pie", "barley soup", "goat's cheese and flatbread", "spiced lentils", "pork and plum pie"],
+   "drink": ["warm milk", "cider", "mead", "spiced wine", "pine-needle tea", "dark ale", "plum brandy"]
+  },
+  "feasts": {
+   "all": ["the Lantern Fair", "the Feast of First Frost", "Harvest Home", "the Night of Bells", "Founders' Day", "the Spring Market", "the Midsummer Bonfires", "the Long Night", "the Apple Wake", "the Ploughing Feast"],
+   "gov": {
+    "Theocracy": ["the Feast of {faith}", "the Night of Vigil", "the Pilgrims' Walk"],
+    "Monarchy": ["the King's Birthday", "Crown Day", "the Royal Hunt"],
+    "Republic": ["Charter Day", "the Vote Fair"],
+    "Oligarchy": ["the Great Market", "Ledger Day"],
+    "Collective": ["the Shared Harvest", "the Day of Many Hands"],
+    "Federation": ["Union Day", "the Provinces' Fair"],
+    "Dictatorship": ["Victory Parade", "the Leader's Day"],
+    "Magical": ["the Night of Falling Stars", "the Festival of Lights"],
+    "Strange": ["Upside-Down Day", "the Silent Fair"]
+   },
+   "coast": ["the Blessing of the Boats", "the Tide Feast"],
+   "what": ["lanterns in every window", "bonfires on the hills", "dancing in the square", "a parade through {capital}", "a day without work", "music until dawn", "the market stays open all night", "pies, a great many pies"]
+  },
+  "words": {"hello": "Hello", "thanks": "Thank you", "inn": "Where is the inn?", "health": "Good health!", "cost": "How much?", "station": "Where is the station?"},
+  "modern": {
+   "title": "Travel advice",
+   "levels": ["Level 1 · Normal care", "Level 2 · Take care near the {enemy} border", "Level 3 · Avoid the border with {enemy}", "Level 4 · Do not travel"],
+   "health": "Health: {what} is spreading. Check before you go.",
+   "customs": "Local customs",
+   "phrases": "Phrases",
+   "phrasesReal": "Language: {lang}. Most people in {capital} also speak some of the world's common tongue.",
+   "know": "Good to know",
+   "money": "Money",
+   "tipping": "Tipping",
+   "mustTry": "Must try",
+   "holidays": "Holidays",
+   "tips": ["Round up", "About a tenth", "Not expected", "Already on the bill", "Only in restaurants"],
+   "customList": ["Shoes off indoors", "Tea before business", "Queues are sacred", "Shake hands firmly", "Don't talk about money at dinner", "Arrive on time, to the minute", "Arrive a little late to parties", "Bring flowers if invited home", "Never eat while walking", "Bargain at markets, never in shops", "Stand on the right on escalators", "Greet shop staff when you walk in"],
+   "dishes": ["{town} flatbread", "fish stew", "grilled sausages", "dumplings", "spiced rice", "street-corner noodles", "{capital}-style pie", "cheese buns", "roast corn with chilli"],
+   "holidayList": ["New Year", "Founders' Day", "Harvest Fair", "Independence Day", "Lighthouse Day", "Cup Final", "Spring Festival", "Remembrance Day", "Unity Day", "Midsummer"]
+  },
+  "future": {
+   "title": "Entry permit",
+   "classes": ["class A visitor", "class B visitor", "class C transit", "class B worker"],
+   "where": "{capital} Arcology",
+   "protocol": "Protocol",
+   "restricted": "Restricted",
+   "translator": "Translator",
+   "feasts": "Cycle feasts",
+   "protocols": ["Bow at airlocks", "No real meat in public", "Keep your ID chip visible", "No flying below the third tier", "Silence in the data gardens", "Recycle everything, even arguments", "Greet the city's AI by name", "No unregistered drones", "Wait for the green light before crossing a skybridge", "Always leave the maglev by the left door"],
+   "restrictedList": ["Old-world fuels", "Unlicensed memories", "Paper money", "Wild plants", "Personal weather machines", "Music without a licence after midnight"],
+   "feastList": ["Founding Day", "Blackout Hour", "Launch Night", "the Long Uplink", "Grid Day", "Recycling Week", "the Festival of Lights"]
+  }
+ },
+ "gov": {
+  "title": "Government",
+  "chosen": "Chosen by",
+  "council": {
+   "Monarchy": ["the Privy Council", "the Royal Council", "the Crown Council"],
+   "Republic": ["the Senate", "the Assembly", "the Council of Citizens"],
+   "Dictatorship": ["the Inner Circle", "the Supreme Council", "the Committee of Order"],
+   "Theocracy": ["the Council of Vestments", "the Synod", "the Holy Conclave"],
+   "Oligarchy": ["the Council of Merchants", "the Guild Council", "the Board of Trade"],
+   "Collective": ["the Common Council", "the People's Assembly", "the Moot"],
+   "Federation": ["the Federal Council", "the Council of Provinces", "the Union Assembly"],
+   "Magical": ["the Circle of Mages", "the Arcane Conclave", "the Tower Council"],
+   "Strange": ["the Council of Masks", "the Assembly of the Third Bell", "the Quiet Council"],
+   "modern": ["the Cabinet", "the Council of Ministers", "the Government"],
+   "future": ["the Executive Board", "the Directorate", "the Central Council"]
+  },
+  "councilSub": {"fantasy": "{n} members · advise the ruler", "modern": "{n} ministers", "future": "{n} directors"},
+  "offices": {
+   "fantasy": ["Treasurer", "Marshal", "Chancellor", "Spymaster", "Steward", "Master of Roads", "Keeper of the Seal"],
+   "Theocracy": ["High Confessor", "Keeper of Relics"],
+   "Magical": ["Archmage", "Keeper of the Library"],
+   "Oligarchy": ["Master of Coin", "Harbourmaster"],
+   "coast": ["Admiral"],
+   "modern": ["Minister of Finance", "Minister of Defence", "Foreign Minister", "Minister of the Interior", "Minister of Health", "Minister of Transport", "Minister of Education"],
+   "Dictatorship": ["Minister of State Security", "Minister of Information"],
+   "future": ["Director of Orbital Affairs", "Chief of Data", "Minister of Climate", "Defence Executive", "Director of Robotics", "Chief of the Grid"]
+  },
+  "chosenBy": {
+   "Monarchy": ["The eldest heir takes the crown when the ruler dies.", "The crown passes by blood, and the council blesses it."],
+   "Republic": ["Elected by the people every {term} years.", "Chosen by the assembly every {term} years."],
+   "Dictatorship": ["Took power and has not let it go.", "Named by the last ruler, and kept by the army."],
+   "Theocracy": ["The council chooses a new head from among themselves when one dies.", "Chosen by signs and omens, read by the priests."],
+   "Oligarchy": ["Chosen by the richest families, behind closed doors.", "Whoever holds the most shares in the great companies."],
+   "Collective": ["Chosen by everyone, by show of hands, every {term} years.", "Whoever the communes agree on, for as long as they agree."],
+   "Federation": ["Elected by the provinces every {term} years.", "Chosen by the federal assembly every {term} years."],
+   "Magical": ["Whoever passes the Trial of the Tower.", "The most powerful mage, until someone proves otherwise."],
+   "Strange": ["Chosen by drawing lots on the longest night.", "Whoever the old tortoise in the palace garden walks towards."]
+  },
+  "parliament": {"modern": "Parliament", "fantasy": "The Assembly", "future": "The Grid Assembly", "seats": "{n} seats", "governing": "Governing: {parties} ({n} of {total})", "alone": "Governing: {parties}, alone ({n} of {total})", "next": "Next election", "cabinet": "Cabinet"},
+  "parties": {
+   "pattern": ["{a} Party", "{a} League", "Party of {b}", "{a} Alliance", "{realm} First", "{a} Front", "{b} Movement"],
+   "a": ["Harbour", "Workers'", "Green", "Liberal", "Farmers'", "People's", "Progress", "Unity", "Northern", "Coastal", "Democratic", "Reform", "Civic", "Free", "Social"],
+   "b": ["Progress", "the Common Good", "Tomorrow", "Order", "Freedom", "Labour", "the Land", "Justice", "Renewal"],
+   "colours": ["#2f7bd8", "#d88a2f", "#3da35d", "#c94a4a", "#8a5cc2", "#d6b43a", "#2fb3b3", "#888888"]
+  }
+ }
+}
