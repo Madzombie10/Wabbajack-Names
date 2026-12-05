@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.168",
+  "date": "5 Dec 2026",
+  "title": "Deeper realms: great houses, legends, journeys and threads to follow",
+  "changes": [
+   "Every realm has four new sections under Government. Open only the ones you want; they stay folded otherwise.",
+   "Great houses and guilds: the ruling house and its rivals, each with a seat, a head, its wealth, its words and how it stands. Below them, what the houses and guildhalls have been up to over the last few years: feuds, weddings, lawsuits and fortunes. Pass the years and the story moves on. Modern and future worlds have families, firms and combines instead.",
+   "Legends and folklore: tales told about the realm's own rivers, mountains, woods and ruins, the beast people fear, a hero's story, the relic, a local saying and a song.",
+   "Journeys: pick a town or a neighbouring capital and see how far it is, how long it takes by the means of the age, what you pass on the way, where you can stop, and what to fear. A war closes the border.",
+   "Follow a thread: the ruler, friends and enemies, people to know, places with a story and the land itself, all as links. Tap a realm to open it, or a place to fly to it on the map.",
+   "Every place named in these sections is a button that takes you there."
+  ]
+ },
+ {
   "version": "1.167",
   "date": "5 Dec 2026",
   "title": "Tap a holiday to read about it",
