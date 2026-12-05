@@ -52,6 +52,9 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-profile-sub{margin-top:-4px;color:var(--sub);font-size:.8rem}
 .w-profile-line{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub)}
 .w-profile-text{margin:0;font:.95rem/1.5 "Baskervville",Georgia,serif}
+.w-moon-h{margin:6px 0 2px;font:600 .74rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+.w-moon-posts{margin:0;padding-left:18px;font:.92rem/1.45 "Baskervville",Georgia,serif}
+.w-moon-posts li{margin:2px 0;padding:2px 0;font-size:inherit;border:0}
 .w-profile-acts{display:flex;flex-direction:column;gap:8px}
 .w-profile-close{align-self:flex-end;min-height:36px;padding:6px 14px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--sub);font:.85rem "DM Sans",system-ui,sans-serif;cursor:pointer}
 .w-globe.w-zoomed{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}

@@ -1,5 +1,5 @@
 {
- "note": "Works: books, poems, plays and songs by characters whose calling is writing or music, each with a short extract. Read by works.js.",
+ "note": "Works: books, poems, plays and songs by characters whose calling is writing or music, each with a short extract. Read by works.js. A song is sung in full: a verse, the chorus, a second verse, the chorus, a bridge and the chorus to end. bridges: the bridge, by Age, and for sea, war and lament songs their own ({t} is the song's title, {place} a place).",
  "notes": {
   "novel": [
    "their best known",
@@ -289,6 +289,11 @@
        "The cook could boil a boot\nand make it taste of beef,\nand the bosun swore he’d marry her\nif we ever cleared the reef.",
        "We saw a whale off the starboard bow\nas big as the church at home,\nand it sang to us for a night and a day\nand then dived into the foam.",
        "The harbour lights of {place}\nare the finest in the land,\nand there’s a girl beneath the third one\nwith my ring upon her hand."
+      ],
+      "bridges": [
+       "Haul away, haul away,\nthe wind is in the west;\nthe sea will have the strongest men\nand the sea will have the best.",
+       "Oh, the lantern swings and the timbers groan\nand the harbour's far behind;\nbut a sailor carries home with him\nas long as he keeps it in mind.",
+       "Down below the waves, they say,\nthe drowned men sing it too;\nso sing it loud on the rolling deck\nand they'll sing it back to you."
       ]
      },
      "war": {
@@ -304,6 +309,11 @@
        "We camped beside the river\nwith the enemy across,\nand both sides sang the same old songs\nand both sides counted the cost.",
        "My mother sewed my name\ninto the lining of my coat,\nso if I fall at {place}\nthey’ll know who wrote her note.",
        "We took the bridge at sunrise\nand we lost it before noon,\nand the general called it victory\nand promised more of them soon."
+      ],
+      "bridges": [
+       "Left foot, right foot, down the long road,\nbanners in the rain;\nthe ones who march away in spring\ndon't all come home again.",
+       "Beat the drum and sound the horn\nand keep the column tight;\nwe'll sing it in the morning\nif we live to see the night.",
+       "The captain says it's glory\nand the king says it's the crown;\nbut we march for the ones beside us\nand we never let them down."
       ]
      },
      "lament": {
@@ -319,9 +329,26 @@
        "The children used to play here\nin the lane behind the inn,\nand now the nettles grow so high\nthat the light can’t get in.",
        "We buried them by the ford\nwhere the willows bend and weep,\nand every year we bring them bread\nand sing them back to sleep.",
        "{name} kept the last light burning\nin the window, every night,\nfor anyone still coming home,\nbut nobody came in sight."
+      ],
+      "bridges": [
+       "The candles burn, the candles fade,\nthe hall is cold and still;\nI set a place for you each night,\nand I suppose I always will.",
+       "Lay a stone upon the hill\nand a flower on the stone;\nthe song goes on without you,\nbut it never sounds like home.",
+       "Oh, the bell tolls once for the morning\nand it tolls once for the night,\nand it tolls once more for the ones we lost\nbefore the dawn was light."
       ]
      }
-    }
+    },
+    "bridges": [
+     "And if the road runs out of road\nand the candle burns too low,\nI'll find my way by the old song\nthat my grandmother used to know.",
+     "Oh, the winters come and the winters go,\nand the river finds the sea;\nbut whatever the years may carry off,\nthey won't take this from me.",
+     "Hush now, hush now, let the fiddle rest,\nlet the drum fall still;\none more time before we go,\none more time, we will.",
+     "There's a light in the window, a fire in the hall,\nand a door that's never barred;\nso come in from the rain, whoever you are,\nthe singing isn't hard.",
+     "The bells of {place} were ringing\nthe night I heard it first;\nI've sung it now a thousand times\nand never sung it worse.",
+     "Some sing for gold and some for bread\nand some to pass the night;\nbut I sing for the ones who sang before\nand left the words just right.",
+     "When the stars come out on the hill tonight\nand the shepherds count their sheep,\nhum it soft, hum it slow,\nand hum yourself to sleep.",
+     "So raise your cup, and raise it high,\nto the ones who are not here;\nthey'd want the song sung all the way\nand the last line sung clear.",
+     "Oh, I've been to the edge of the kingdom\nand I've been to the edge of the sea,\nbut there's no place in all the wide world\nlike the place this song takes me.",
+     "Slow it down now, slow it down,\nlet the last fire burn;\nevery road that leads away\nis a road that can return."
+    ]
    }
   },
   "modern": {
@@ -578,6 +605,11 @@
        "We drank in the Anchor Bar\ntill the landlord rang the bell,\nand a sailor sang a song in Greek\nthat he didn’t know too well.",
        "The ferry to the island\ngoes twice a day in spring,\nand you were on the second one\nwith someone else’s ring.",
        "There’s a lighthouse on the headland\nthat they turned off years ago,\nbut some nights it still comes on,\nand nobody wants to know."
+      ],
+      "bridges": [
+       "Out past the harbour wall,\nout where the trawlers go,\nthe radio plays it soft and low\nto the men who work below.",
+       "Salt on the window, salt in my hair,\na ferry horn in the fog;\nI wrote these words on a paper cup\nand the sea wrote the rest of the song.",
+       "Haul it in and haul it in,\nthe nets are full tonight;\nwe'll sell it on the dock at dawn\nand sing it in the light."
       ]
      },
      "war": {
@@ -592,6 +624,11 @@
        "They closed the airport Friday\nand the trains on Saturday,\nand on Sunday all the church bells rang\nand nobody knew what to say.",
        "I knit a scarf for a soldier\nI will never get to meet,\nand I wonder if he wears it\nwhen he’s sleeping in the street.",
        "We watched it on the telly\nin the pub on Christmas Eve,\nand the landlord turned the volume down\nand nobody wanted to leave."
+      ],
+      "bridges": [
+       "Boots on the tarmac, letters home,\na photo in my sleeve;\nthey told us it'd be over soon\nand we wanted to believe.",
+       "Somebody's son and somebody's daughter\non the evening news;\nturn it off, turn it off,\nthere's nothing left to lose.",
+       "We sang it in the barracks\nand we sang it on the train;\nand the ones who made it home again\ndon't sing it quite the same."
       ]
      },
      "lament": {
@@ -606,9 +643,26 @@
        "I found your old guitar\nin the rubble by the door,\nand it still had one string on it,\nand I played it, and I swore.",
        "There used to be a market\nwhere the car park is today,\nand my nan sold eggs and flowers there\nbefore it went away.",
        "The radio still plays\nin the kitchen of the flat,\nthough there’s nobody to hear it now\nexcept the neighbour’s cat."
+      ],
+      "bridges": [
+       "Your coat's still on the hook by the door,\nyour mug's still in the sink;\nI play this song when the house is quiet\nso I don't have to think.",
+       "The phone still has your number,\nI can't bring myself to clear it;\nsome songs you play out loud\nand some you just can't bear to hear it.",
+       "And the town goes on without you,\nthe buses run on time;\nbut every corner that we knew\nis missing half a line."
       ]
      }
-    }
+    },
+    "bridges": [
+     "And maybe it's the radio,\nor maybe it's the rain,\nbut every time I hear this song\nI'm nineteen again.",
+     "Turn it up, turn it up,\nroll the windows down;\nwe've got one more hour of summer\nand one more ride through town.",
+     "I don't need the bright lights,\nI don't need the crowd;\nI just need a cheap guitar\nand a room to play it loud.",
+     "So call me when the city sleeps,\ncall me when it's late;\nI'll be standing by the neon sign\noutside the station gate.",
+     "We were kids on the rooftop\ncounting satellites,\nmaking plans we never kept\non those long July nights.",
+     "Oh, the money comes and the money goes\nand the rent is always due,\nbut nobody can bill me\nfor the hours I spend with you.",
+     "Everybody's got a song\nthey can't get out of their head;\nthis one's mine, and I'll be singing it\nlong after I'm in bed.",
+     "Stop the track, stop the track,\njust the drums and me;\nthis is the part where the whole room sings\nand nobody's off-key.",
+     "From the back of the van to the back of the bar\nto a stage with a broken light,\nwe played this song in {place}\nand the whole town sang that night.",
+     "And when the lights come up at the end\nand they're sweeping up the floor,\nI'll still be humming this on the bus\nall the way to my front door."
+    ]
    }
   },
   "scifi": {
@@ -769,6 +823,11 @@
        "The solar sails were tattered\nand the engines barely ran,\nbut the captain sang the old songs\nlike only a captain can.",
        "There’s an ocean on the third moon\nthat nobody has swum,\nand the sailors say it’s singing\nand it wants us all to come.",
        "{name2} works the cargo lift\nand sings the whole shift through,\nand every crate that goes up high\nhas a verse that goes with it too."
+      ],
+      "bridges": [
+       "Under the ice of a frozen moon\nthe deep-boats drift and turn;\nwe sing it to the dark below\nand the dark sings in return.",
+       "Tide comes in on a world with two suns,\nthe water's warm and green;\nwe built the docks on the alien shore\nand sang it in between.",
+       "Haul the line from the deep sea rig,\nthe pressure's holding fast;\nsing it once for the ones on watch\nand once for the ones who passed."
       ]
      },
      "war": {
@@ -783,6 +842,11 @@
        "The recruiter came to {place}\nwith a smile and a shiny pin,\nand promised every one of us\na planet if we’d win.",
        "We dug in on a frozen moon\nwith nothing much to eat,\nand someone found a music box\nand played it on repeat.",
        "My mother sends me messages\nthat take a year to reach,\nand she always says the garden’s fine\nand she’s planting me a peach."
+      ],
+      "bridges": [
+       "Drop pods falling through the cloud,\nthe sky is full of fire;\nwe sing it on the comm line\nto keep the morale higher.",
+       "They gave us armour, gave us guns,\nand a planet we'd never seen;\nwe sang it in the troop bay\nto remember where we'd been.",
+       "Count off by the numbers,\nsound off down the line;\nthe ones who sing the loudest\nare the ones who come back fine."
       ]
      },
      "lament": {
@@ -797,9 +861,26 @@
        "We buried them in starlight\nas the old ones used to do,\nand we sent them toward the nearest sun\nand we sang the whole night through.",
        "The garden on Deck Seven\ndied the year the power failed,\nand the only thing still growing\nis the ivy on the rail.",
        "There’s a message on a loop\nfrom a colony long gone,\nand it says that all is well there,\nand it plays on, and on."
+      ],
+      "bridges": [
+       "Your name's still on the crew list,\nyour bunk is still made up;\nI play this on the night watch\nand I raise an empty cup.",
+       "The beacon blinks where you went down,\na light on a frozen world;\nI'll sing this every time we pass,\nfor as long as stars are whirled.",
+       "And the airlock cycled, and you were gone,\nand the stars didn't even blink;\nI've sung it now on a hundred worlds,\nand it's harder than you'd think."
       ]
      }
-    }
+    },
+    "bridges": [
+     "Ten thousand miles of empty dark\nbetween the ship and home,\nbut a song can cross the distance\nthat no one else has known.",
+     "Run the engines, run them hot,\nand let the station fade;\nwe're riding out past the last light\nthat anybody made.",
+     "Static on the long-range band,\na voice I almost know;\nit's singing this, the old song,\nfrom a world of long ago.",
+     "Turn the lights down in the hab,\nlet the viewport fill with stars;\nwe're a long way from the cities\nand a long way from the bars.",
+     "Count the jumps and count the days\nand count the cargo too;\nbut I lost count of the nights I spent\nsinging this for you.",
+     "And the colony bells were ringing\nwhen the first ship came down;\nthey sing it every year since then\nin every dome in town.",
+     "Plug me in and play it loud,\nlet the circuits hum;\nthe machines don't know the words\nbut they keep time with the drum.",
+     "Out past the last relay,\nwhere the maps all end,\nthe only thing that travels with you\nis a song from a friend.",
+     "Oh, the air is canned and the food is grey\nand the gravity's not right,\nbut we sang it in {place}\nand the whole deck lit up that night.",
+     "When the long sleep takes us\nand the cold fills every hall,\nput this song on the ship's speakers\nso we hear it when we fall."
+    ]
    }
   }
  },

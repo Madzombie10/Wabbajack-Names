@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.148",
+  "date": "5 Dec 2026",
+  "title": "Rockets, rocks and fuller songs",
+  "changes": [
+   "World: solar systems now have an asteroid belt, named asteroids and comets whose tails grow as they near the star. Tap any of them to read about it.",
+   "Very rarely, a rock whose path crosses your world can strike it. If it does, no one lives through it, and every city, town and village is left a ruin. A rock coming close shows in the night sky as a bright star that grows.",
+   "New kinds of alien worlds: ocean worlds, almost all sea, whose peoples live in and under the water, and arid worlds, dry from pole to pole with desert peoples.",
+   "Futuristic worlds send rockets from their spaceports as the years pass: mines and colonies on moons and bare planets, and expeditions to other living worlds. Modern worlds send probes, years apart, that take years to arrive.",
+   "Visit a world that one of those rockets or probes reached, and you'll find where it came down on the map, with a line in its history.",
+   "Cities in orbit have maps of their own: a spinning ring, a long cylinder or a cluster of pods. Tap See on the city's card.",
+   "When you go back to a world or visit another, it now says Loading and the world's name.",
+   "Songs are now sung in full: a verse, the chorus, a second verse, the chorus again, a bridge and a last chorus. Sea songs, marching songs and laments have bridges of their own.",
+   "Worlds you saved before this update come out exactly as they did."
+  ]
+ },
+ {
   "version": "1.147",
   "date": "5 Dec 2026",
   "title": "Moons in their places",
