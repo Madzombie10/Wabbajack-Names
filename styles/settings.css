@@ -53,9 +53,6 @@ html[data-motion="reduce"] .set-group-body{transition:none}
 .ca-dots{display:flex;flex-wrap:wrap;gap:9px;margin:10px 0}
 .ca-dot{width:26px;height:26px;min-height:0;padding:0;border:0;border-radius:50%;background:var(--c);cursor:pointer}
 .ca-dot[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}
-.ca-hue{display:block;width:100%;height:18px;margin:6px 0 14px;-webkit-appearance:none;appearance:none;border-radius:9px;background:linear-gradient(90deg,#ff5a5a,#f2c94c,#7bd389,#3fd1b8,#4aa8ff,#9b8cff,#ff6fa8,#ff5a5a);min-height:0;padding:0;border:0}
-.ca-hue::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--c);box-shadow:0 1px 4px #0006}
-.ca-hue::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--c)}
 .ca-hex{display:flex;align-items:center;gap:10px}
 .ca-sw{flex:none;width:34px;height:34px;border-radius:9px;background:var(--c)}
 .ca-hex label{font-size:.85rem;opacity:.75}

@@ -1,5 +1,22 @@
 [
  {
+  "version": "1.142",
+  "date": "5 Dec 2026",
+  "title": "Computer screen fixes",
+  "changes": [
+   "Settings: removed the colour slider above the hex box. Pick a theme or type a hex colour.",
+   "Cover: more names fall across the whole width on wide screens, and the settings and changelog buttons sit closer in.",
+   "The index tabs sit a little further left so they no longer cover the book, and the book is larger on computers.",
+   "Fable Forge on a computer: the sheet no longer squashes into a narrow strip over a name list. Opening a heading now just extends that box downwards; nothing jumps to the other column.",
+   "World on a computer: mountains sit as close together as on a phone, the grey lines beside them are gone, and you can zoom in one step further to read small signs.",
+   "Leaving full screen in World shows the whole planet again straight away.",
+   "Going to a town on a computer no longer zooms in so far, and the town maps and the live view are drawn sharply on big screens.",
+   "Following someone in a town: what they are doing now comes first under the map, with who else is in there below it.",
+   "Building plans: numbered markers no longer cover the names of the rooms.",
+   "Fantasy and Medieval towns have no music venues any more. Bards, pipers and other musicians play in the taverns instead."
+  ]
+ },
+ {
   "version": "1.141",
   "date": "4 Dec 2026",
   "title": "Fuller history, truer worlds",

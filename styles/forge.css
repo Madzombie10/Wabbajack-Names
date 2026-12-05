@@ -15,8 +15,8 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-roman{font-size:.65rem;letter-spacing:.15em;color:var(--sub)}
 .bp-emblem{color:var(--accent);line-height:0}
 .bp-tarot-name{font:.85rem/1.15 "Baskervville",Georgia,serif}
-.bp-who{display:flex;flex-direction:column;gap:7px;min-width:0}
-#bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:anywhere;text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
+.bp-who{flex:1 1 auto;display:flex;flex-direction:column;gap:7px;min-width:min(12rem,100%)}
+#bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:break-word;text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
 .bp-facts{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .bp-facts span{padding:3px 10px;border:1px solid var(--line);border-radius:12px;color:var(--sub);background:color-mix(in srgb,var(--bg) 70%,transparent);font-size:.82rem}
 .bp-quote{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub);text-shadow:0 0 8px var(--bg),0 0 3px var(--bg)}
@@ -24,6 +24,7 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-rows{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:0 0 4px;padding-bottom:10px;border-bottom:1px dashed var(--line);font-size:.9rem}
 .bp-rows dt{color:var(--sub)}
 .bp-rows dd{margin:0}
+.bp-col{display:contents}
 .bp-box{display:grid;grid-template-columns:1fr auto;align-items:start;column-gap:10px;padding:8px 0 10px;border-bottom:1px solid var(--line2)}
 .bp-box-head{margin:0;font:inherit}
 .bp-toggle{display:flex;align-items:center;gap:6px;width:100%;min-height:36px;padding:0;border:0;background:none;color:var(--accent);font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-align:left;cursor:pointer}
@@ -124,10 +125,13 @@ html[data-theme="light"][data-forge="overlay"] #blueprint{background:var(--l-bg,
 }
 #world.w-bench .w-count .bp-chip{min-height:36px;padding:0 11px;font-size:.88rem;white-space:nowrap;flex:none}
 html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
-/* Wide screens: a sheet's boxes in two columns, each box whole (as a newspaper lays out its columns). */
+/* Wide screens: a sheet's boxes in two fixed columns; a box opening only pushes down the boxes under it. */
 @media (min-width:900px) and (min-aspect-ratio:5/4){
- #bpBoxes{column-count:2;column-gap:28px}
- #bpBoxes>.bp-box{break-inside:avoid}
+ /* A sheet over a list or World sits where the page does, beside the rail and as wide as a Forge page. The page is
+    drawn larger on big screens (--z), so the gaps are worked out at screen size and then scaled back. */
+ html[data-forge="overlay"] #blueprint{--ow:min(66rem * var(--z),100vw - var(--pad) - 16px);padding-left:calc((var(--pad) + max(0px,(100vw - var(--pad) - var(--ow)) / 2)) / var(--z));padding-right:calc(max(16px,(100vw - var(--pad) - var(--ow)) / 2) / var(--z))}
+ #bpBoxes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:28px;align-items:start}
+ #bpBoxes>.bp-col{display:flex;flex-direction:column;min-width:0}
 }
 
 /* Waiting for the Forge: the hammer comes down on the anvil and sparks fly */
