@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.147",
+  "date": "5 Dec 2026",
+  "title": "Moons in their places",
+  "changes": [
+   "World: moons, satellites and stations now have real orbits in space. Turning the planet takes you round them too, so you can turn to see a moon that was hidden behind it."
+  ]
+ },
+ {
   "version": "1.146",
   "date": "5 Dec 2026",
   "title": "Swipes in Kindroid, a lighter sky",
