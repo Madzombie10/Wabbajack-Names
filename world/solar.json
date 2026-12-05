@@ -1,0 +1,341 @@
+{
+ "note": "Solar systems in World. stars: each with its look (rgb core, glow), how big it shows, how many planets, where the living zone sits (as a share of the orbits) and lines about it. kinds: the other planets. Words only; the app draws them.",
+ "stars": [
+  {
+   "k": "red",
+   "label": "Red dwarf",
+   "w": 3,
+   "rgb": [
+    255,
+    132,
+    92
+   ],
+   "glow": [
+    255,
+    86,
+    52
+   ],
+   "size": 0.62,
+   "n": [
+    4,
+    7
+   ],
+   "zone": [
+    0.15,
+    0.36
+   ],
+   "year": 0.45,
+   "about": [
+    "A small, cool star that burns slowly and will outlast almost everything.",
+    "A dim red star. Its planets huddle close to keep warm.",
+    "A quiet ember of a star, prone to sudden flares."
+   ]
+  },
+  {
+   "k": "yellow",
+   "label": "Yellow star",
+   "w": 4,
+   "rgb": [
+    255,
+    240,
+    196
+   ],
+   "glow": [
+    255,
+    208,
+    120
+   ],
+   "size": 1,
+   "n": [
+    5,
+    8
+   ],
+   "zone": [
+    0.25,
+    0.5
+   ],
+   "year": 1,
+   "about": [
+    "A steady, middle-aged star, warm and kind to its planets.",
+    "A bright yellow star with a long, calm life ahead of it.",
+    "A sun much like any other: warm days, cold nights, and seasons."
+   ]
+  },
+  {
+   "k": "blue",
+   "label": "Blue giant",
+   "w": 1,
+   "rgb": [
+    196,
+    220,
+    255
+   ],
+   "glow": [
+    120,
+    160,
+    255
+   ],
+   "size": 1.7,
+   "n": [
+    3,
+    5
+   ],
+   "zone": [
+    0.55,
+    0.72
+   ],
+   "year": 2.2,
+   "about": [
+    "A huge, fierce blue star. Its inner worlds were scorched long ago.",
+    "A blinding blue giant that will not live long, as stars go.",
+    "A furious star. Life only holds on far out, where its glare softens."
+   ]
+  },
+  {
+   "k": "white",
+   "label": "White dwarf",
+   "w": 1,
+   "rgb": [
+    236,
+    242,
+    255
+   ],
+   "glow": [
+    196,
+    214,
+    255
+   ],
+   "size": 0.4,
+   "n": [
+    3,
+    5
+   ],
+   "zone": [
+    0.12,
+    0.28
+   ],
+   "year": 0.35,
+   "about": [
+    "The small, hot core of a star that has already died. What lives here lives on borrowed time.",
+    "A dead star's bright ember, slowly cooling. Its outer worlds were stripped bare when it fell.",
+    "A white dwarf: once a great sun, now a hard white spark."
+   ]
+  },
+  {
+   "k": "twin",
+   "label": "Twin suns",
+   "w": 1.5,
+   "rgb": [
+    255,
+    228,
+    170
+   ],
+   "rgb2": [
+    255,
+    160,
+    112
+   ],
+   "glow": [
+    255,
+    190,
+    120
+   ],
+   "size": 0.9,
+   "n": [
+    4,
+    7
+   ],
+   "zone": [
+    0.3,
+    0.55
+   ],
+   "year": 1.3,
+   "about": [
+    "Two suns circling each other: every day has two sunrises and two sunsets.",
+    "A golden star and its smaller orange twin, never far apart.",
+    "Twin suns. Shadows come in pairs here."
+   ]
+  }
+ ],
+ "kinds": {
+  "scorched": {
+   "label": "Scorched world",
+   "rgb": [
+    196,
+    120,
+    80
+   ],
+   "about": [
+    "Too close to the star: rock that glows red on its day side.",
+    "A cracked, burning world under a sky with no air.",
+    "Lead would melt on its surface. Nothing lives here."
+   ]
+  },
+  "rock": {
+   "label": "Barren rock",
+   "rgb": [
+    150,
+    140,
+    128
+   ],
+   "about": [
+    "Grey stone and old craters, with no air to speak of.",
+    "A small dead world, pocked by a billion years of falling stones.",
+    "Dust plains and cliffs. Quiet, cold and empty."
+   ]
+  },
+  "frozen": {
+   "label": "Frozen world",
+   "rgb": [
+    200,
+    220,
+    232
+   ],
+   "about": [
+    "Ice from pole to pole, with a dark ocean far beneath it.",
+    "A white world of glaciers under a faint sun.",
+    "Snow that never melts, on a world that never warms."
+   ]
+  },
+  "gas": {
+   "label": "Gas giant",
+   "rgb": [
+    214,
+    170,
+    120
+   ],
+   "about": [
+    "A vast ball of cloud and storm with no ground at all.",
+    "Banded clouds the size of worlds, and a storm older than any kingdom.",
+    "A giant of gas, wrapped in moons and lightning.",
+    "Cloud all the way down. Anything that falls in is crushed long before it reaches the bottom."
+   ]
+  },
+  "ice": {
+   "label": "Ice giant",
+   "rgb": [
+    140,
+    196,
+    220
+   ],
+   "about": [
+    "A cold blue giant of ice and gas, tipped on its side.",
+    "Winds faster than any storm on a living world, on a pale blue giant.",
+    "A distant giant, blue-green and very cold."
+   ]
+  },
+  "living": {
+   "label": "Living world",
+   "rgb": [
+    90,
+    150,
+    120
+   ],
+   "about": [
+    "Seas, land and air: a world where life took hold.",
+    "Another living world. Its people may never have heard of yours.",
+    "Green land and blue sea under the same sun."
+   ]
+  },
+  "ocean": {
+   "label": "Ocean world",
+   "rgb": [
+    40,
+    110,
+    170
+   ],
+   "about": [
+    "Water from pole to pole, and something alive moving in the deep.",
+    "An ocean world: no continents, only scattered islands, with strange life under the waves.",
+    "A blue world of endless sea. Its life never had a reason to climb out."
+   ]
+  }
+ },
+ "nozoom": "No landing here: a gas giant has no ground, only cloud getting thicker until it crushes whatever falls.",
+ "seasons": [
+  "Spring",
+  "Summer",
+  "Autumn",
+  "Winter"
+ ],
+ "why": {
+  "hot": "Too close to the star: far too hot for anything to live, the seas boiled away long ago.",
+  "cold": "Too far from the star: far too cold for anything to live, even the air freezes.",
+  "zone": "In the living zone, warm enough for water, but too small or too bare to hold on to life."
+ },
+ "outposts": {
+  "note": "Futuristic worlds reach out into their solar system. [kind, line]: {name} the outpost, {planet} where it is, {realm} who runs it.",
+  "gas": [
+   [
+    "Station",
+    "{name}, a station in orbit round {planet}, run by {realm}."
+   ],
+   [
+    "Refinery",
+    "{name}, a cloud refinery skimming fuel from the upper air of {planet} for {realm}."
+   ],
+   [
+    "Shipyard",
+    "{name}, a shipyard in high orbit over {planet}, where {realm} builds its long-haul ships."
+   ]
+  ],
+  "ice": [
+   [
+    "Station",
+    "{name}, a station in orbit round {planet}, run by {realm}."
+   ],
+   [
+    "Harvesters",
+    "{name}, ice harvesters drawing water from the moons of {planet} for {realm}."
+   ]
+  ],
+  "rings": [
+   [
+    "Ring mine",
+    "{name}, a mining operation working the rings of {planet}, cutting ice and ore for {realm}."
+   ],
+   [
+    "Ring mine",
+    "{name}, drill-rigs anchored in the rings of {planet}, owned by {realm}."
+   ]
+  ],
+  "rock": [
+   [
+    "Mining colony",
+    "{name}, a mining colony dug into {planet}, run by {realm}."
+   ],
+   [
+    "Dome city",
+    "{name}, a domed settlement on {planet}, the furthest home {realm} has built."
+   ]
+  ],
+  "frozen": [
+   [
+    "Ice mine",
+    "{name}, a mine bored through the ice of {planet}, run by {realm}."
+   ],
+   [
+    "Research base",
+    "{name}, a research base on {planet}, studying the ocean under its ice for {realm}."
+   ]
+  ],
+  "scorched": [
+   [
+    "Solar foundry",
+    "{name}, a foundry on the night side of {planet}, built by {realm} to use the star's heat."
+   ]
+  ],
+  "ocean": [
+   [
+    "Sea station",
+    "{name}, a floating research station on {planet}, sent by {realm} to study the life below."
+   ]
+  ],
+  "living": [
+   [
+    "Embassy",
+    "{name}, an embassy {realm} keeps in orbit over {planet}."
+   ]
+  ]
+ }
+}

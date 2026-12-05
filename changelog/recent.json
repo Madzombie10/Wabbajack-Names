@@ -1,5 +1,24 @@
 [
  {
+  "version": "1.143",
+  "date": "5 Dec 2026",
+  "title": "Stars, seasons and solar systems",
+  "changes": [
+   "World: every world now circles a star: a red dwarf, a yellow star, a blue giant, a white dwarf or twin suns. Tap the clock under the planet to see its whole solar system.",
+   "Day and night: the side of the planet facing its star is lit and the other side is dark, with towns glowing at night. Spinning the planet only turns your view; the light stays where the star is.",
+   "The star shows in the background where it really is: beside the planet, glowing round its edge from behind, or lighting the screen from your side. It moves as the day turns and as the planet travels round its orbit.",
+   "Seasons: where the planet is on its orbit gives the season, with snow spreading in winter. Each world's year lasts a few weeks.",
+   "The solar system view shows every planet on its orbit today: scorched worlds near the star, frozen ones far out, barren rock, and gas and ice giants you can look at but not land on.",
+   "Planets too near the star are too hot for life, and those too far out too cold. Around a blue giant or a white dwarf the living zone is thin.",
+   "Some systems have a second living world, or an ocean world with alien life under its seas. Tap Visit to go there, and come back the same way.",
+   "Futuristic worlds reach out into their system: stations orbiting the gas giants, mines in planet rings, colonies and research bases, each run by one of its nations.",
+   "Weather: each town's sky follows its climate and season. Deserts stay dry, coasts are wetter and the far north gets snow. The town card shows its time, weather and season.",
+   "Live towns: night falls with lamps and windows glowing, dusk and dawn warm the map, and rain or snow falls when it is due. The clock is the town's own hour.",
+   "Planet weather: storm systems drift over the globe, with lightning now and then.",
+   "Settings has a new Privacy section: nothing you make is ever sent out, and only names, words, styles and pictures are downloaded, from a public GitHub repository at a fixed version."
+  ]
+ },
+ {
   "version": "1.142",
   "date": "5 Dec 2026",
   "title": "Computer screen fixes",
