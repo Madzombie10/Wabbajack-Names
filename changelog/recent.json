@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.166",
+  "date": "5 Dec 2026",
+  "title": "Trade you can see, weather that matters, and louder sound",
+  "changes": [
+   "Zoom in on the globe and every pair of realms with dealings now has traffic between their capitals: ships at sea, caravans, lorries or goods trains on land, one going each way.",
+   "Tap a ship or caravan to see where it is from, where it is bound and what it carries. The cargo matches what that realm sells.",
+   "A war shuts the route between the two realms: the line turns red, the traffic stops, and a red cross marks it.",
+   "Some years now bring a drought, flood, hard winter, great storm or bumper harvest. It shows in the realm's news, changes the price of food, and can mean a crop fails or goes cheap.",
+   "Background sound is about four times louder, with a limiter so it never turns harsh.",
+   "The Vault no longer makes a double beep: its water drops are now soft splashes, and it has an airy hush a phone speaker can actually play. Odd beeps were also removed from the night, hall and space sounds."
+  ]
+ },
+ {
   "version": "1.165",
   "date": "5 Dec 2026",
   "title": "Atmospherics: lights at night, auroras, great storms, mist and smoke",
