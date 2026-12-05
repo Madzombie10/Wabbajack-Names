@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.151",
+  "date": "5 Dec 2026",
+  "title": "Reading the news",
+  "changes": [
+   "World: the number of wars is no longer repeated under the world's name. It's already shown in the boxes above the Realms.",
+   "While you read the Herald (Latest or All history), the New world, Save and Share buttons are tucked away. They come back when you return to the Realms.",
+   "Pass the years now sits inside the Herald, just under the Latest and All history switch, so you can read the news and move time on without scrolling to the bottom. On the Realms tab it stays under the list."
+  ]
+ },
+ {
   "version": "1.150",
   "date": "5 Dec 2026",
   "title": "Room to orbit",

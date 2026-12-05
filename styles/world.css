@@ -221,6 +221,10 @@ html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .
 .w-yearsbar{display:flex;justify-content:stretch;margin:0 0 12px}
 .w-yearsbar .w-years-btn{width:100%;margin:0;padding:0 18px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-ink)}
 .w-yearsbar .w-years-btn svg{color:currentColor}
+/* Reading the Herald or All history: New world, Save and Share step aside until you are back at the Realms, and Pass
+   the years sits inside the Herald, under its Latest | All history switch. */
+#world.w-reading:not(.w-bench) .w-acts{display:none}
+.w-herald .w-yearsbar-in{margin:0 0 12px}
 /* History: the Chronicle as a timeline */
 .w-tabbed .w-chron-list{position:relative;padding-left:34px;margin:0}
 .w-tabbed .w-chron-item{position:relative}
