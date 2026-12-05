@@ -183,7 +183,7 @@ html[data-motion="reduce"] .vt-moon,html[data-saver="on"] .vt-moon{translate:var
 .vt-banner.vt-hasflag .vt-flag{--fw:54px}
 html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:none}
 
-.vt-delwrap{display:grid;gap:6px}
+.vt-delwrap{display:grid;gap:6px;scroll-margin-bottom:calc(104px + env(safe-area-inset-bottom))}
 .vt-warn{margin:0;padding:0 4px;font:500 .78rem/1.35 "DM Sans",system-ui,sans-serif;color:#ff9a8a}
 /* Kept things: books in a bookcase, records and song sheets, little houses, treasures under glass, trophy plaques. */
 .vt-keephint{margin:22px 4px 6px;color:#8d8576;font:400 .82rem/1.45 "DM Sans",system-ui,sans-serif}

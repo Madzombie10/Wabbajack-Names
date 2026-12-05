@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.144",
+  "date": "5 Dec 2026",
+  "title": "A steadier sky",
+  "changes": [
+   "World: sliding the planet now moves you around it. The stars behind it turn with your view, and day and night stay fixed on the land where the star is shining.",
+   "The clock now shows the planet's own hour, so it no longer jumps about as the globe turns. It sits just above Wars, Alliances and Outbreaks.",
+   "Speed up, beside the clock, makes an hour pass every minute so you can watch day turn to night. Real time puts it back in step with your device.",
+   "Years last a little longer (about seven weeks), and clouds drift more slowly.",
+   "Satellites, stations and moons orbit much more slowly.",
+   "Lightning in storms is now small soft flashes instead of white patches moving across the globe.",
+   "Settings: a custom colour that would be hard to read on your background now shows a warning, with the clearer shade Wabbajack will use instead.",
+   "Vault: tapping Delete now brings the button and its warning up above the bottom bar, so nothing is cut off."
+  ]
+ },
+ {
   "version": "1.143",
   "date": "5 Dec 2026",
   "title": "Stars, seasons and solar systems",
