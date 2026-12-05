@@ -149,3 +149,15 @@ button.rb-node{cursor:pointer}
 .rb-parl .rb-kv span{color:var(--sub)}
 /* A person's name on a notice or a guildhall's board: a link that opens them in the Fable Forge. */
 .rb-who{font-style:inherit;display:inline;min-height:0;font-weight:600}
+/* The language block under Culture, and the Money & trade section. */
+.rb-tongue,.rb-market{margin-top:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font-size:.88rem;line-height:1.42}
+.rb-market{margin-top:0}
+.rb-tongue h5{margin:0 0 4px;font-size:.95rem}
+.rb.rb :is(.rb-tongue,.rb-market) p{margin:0 0 6px}
+.rb-phrases{margin-top:8px}
+.rb-phrases h6{margin:0 0 3px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
+:is(.rb-tongue,.rb-market) .rb-kv{border-bottom:1px dotted var(--line)}
+:is(.rb-tongue,.rb-market) .rb-kv span{color:inherit;opacity:.8}
+:is(.rb-tongue,.rb-market) .rb-kv i,:is(.rb-tongue,.rb-market) .rb-kv b{text-align:right}
+.rb.rb .rb-trade-l{margin:5px 0 0}
+.rb.rb .rb-trade-n{margin:6px 0 0;font-size:.82rem;opacity:.8}

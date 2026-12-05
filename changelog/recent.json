@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.164",
+  "date": "5 Dec 2026",
+  "title": "Languages, money and trade, sound, and the model look everywhere",
+  "changes": [
+   "Every realm with its own language now shows it under Culture: how it is written and sounds, a longer phrasebook, and what the place names mean.",
+   "New Money & trade section on each realm: its coin and small change, what things cost, what it sells and buys, and who it trades with. Prices rise in wartime, and a closed border means smugglers.",
+   "Background sound, off unless you switch it on in Settings under Extras: wind over the world, drips in the Vault, a fire, the sea, the hum of space. It is made on your device, so nothing is downloaded.",
+   "The model look is now everywhere: the sun in the World sky, moons with real phases, Vault globes with a day and night side, and rocky asteroids and comets.",
+   "Other planets have a visitor's notes on their card: the ground, the sky, the danger, and what it would take to live there.",
+   "Towns say more about who is about: heroes and villains of legend, mages and their spells, gardens, and cats and dogs.",
+   "Screen readers now describe the solar system map and planet pictures, and one small button is easier to tap.",
+   "New checks before each release: the live town view's speed, and icon contrast in every theme."
+  ]
+ },
+ {
   "version": "1.163",
   "date": "5 Dec 2026",
   "title": "Three redrawn icons",

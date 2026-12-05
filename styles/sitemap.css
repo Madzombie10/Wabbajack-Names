@@ -23,7 +23,7 @@ span.sm-pin{color:var(--text);text-decoration:none;cursor:default}
 .sm-pop-go{border:0;background:var(--accent);color:#fff}
 .sm-pop-x{border:1px solid var(--line);background:none;color:var(--text)}
 .sm-hint{flex:1;min-width:0;margin-left:4px;color:var(--sub);font-size:.76rem;line-height:1.3}
-.sm-find{padding:0;border:0;background:none;color:var(--sub);font:inherit;text-align:left;cursor:pointer;min-height:0}
+.sm-find{padding:4px 0;border:0;background:none;color:var(--sub);font:inherit;text-align:left;cursor:pointer;min-height:28px}
 .sm-places{display:grid;grid-template-columns:1fr;gap:2px;margin:8px 0 0;padding:0;list-style:none}
 .sm-place{display:flex;align-items:center;gap:8px;width:100%;min-height:34px;padding:4px 2px;border:0;background:none;color:var(--text);font:500 .88rem/1.25 "DM Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
 .sm-dot{flex:none;width:12px;height:12px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
