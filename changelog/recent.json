@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.158",
+  "date": "5 Dec 2026",
+  "title": "Sharper mountains, tidier worlds",
+  "changes": [
+   "Mountains are redrawn: each peak has a crooked ridge inked down it, a lit face and a hatched, shaded face, and ragged snow that turns blue in the shade. The rock takes its colour from the land it stands in: grey stone, warm sandstone in dry country, violet on alien worlds, ash in ruined ones.",
+   "New worlds have tidier ranges: far fewer stray little peaks dotted over the high ground, none that have slipped down onto the lowland or the shore, and more open room round every capital, town and landmark.",
+   "New worlds are tidied once built. A landmark that ended up crowding a capital, a town or another landmark moves to open ground in the same realm; bridges and dams stand on rivers; fewer landmarks sit up on bare rock; and spacing near the poles is measured truly, so northern towns no longer bunch together.",
+   "Where a town or landmark stands just below a capital, the realm's ribbon now goes above the capital instead of covering it.",
+   "Saved and shared worlds keep every mountain and place where it was (they only get the new mountain drawing). New share codes start with WAB9."
+  ]
+ },
+ {
   "version": "1.157",
   "date": "5 Dec 2026",
   "title": "A living storybook map",
