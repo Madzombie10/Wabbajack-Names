@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.154",
+  "date": "5 Dec 2026",
+  "title": "Matching icons",
+  "changes": [
+   "World: a realm's news and Culture sections now have plain one-colour icons (a pen nib and a fleur-de-lis) to match Government's scales, instead of colour emoji."
+  ]
+ },
+ {
   "version": "1.153",
   "date": "5 Dec 2026",
   "title": "Names you can tap",
