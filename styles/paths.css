@@ -1,7 +1,7 @@
 /* Styles for Choose your path (the spellbook after Explore), fetched when it is first needed (ensureStyle, in lazy.js).
    Type: Cinzel Decorative and EB Garamond (fonts/, SIL Open Font License), loaded by paths.js as "WJ Cinzel" and
    "WJ Garamond"; without them the app's own serif is used. */
-#paths{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:calc(100svh - 110px);overflow-x:clip}
+#paths{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:calc(100svh - clamp(18px,5vw,40px) - 96px);overflow-x:clip}
 #paths[hidden]{display:none}
 #paths h1{margin-bottom:4px}
 .pt-sub{margin:0;color:var(--sub,var(--l-sub))}
@@ -87,7 +87,7 @@ span.pt-go{box-sizing:border-box;min-height:44px;display:flex;align-items:center
 .pt-strip{will-change:transform}
 /* Computers and wide tablets: the book is drawn larger, as much as the screen's height allows (pages are already drawn
    larger on tall screens, --z in settings.css, so the steps here allow for that). */
-@media (min-width:900px) and (min-aspect-ratio:5/4){.pt-stage{zoom:1.2}#paths{min-height:calc((100svh - 40px) / var(--z,1))}}
+@media (min-width:900px) and (min-aspect-ratio:5/4){.pt-stage{zoom:1.2}#paths{min-height:calc(100svh / var(--z,1) - 48px)}}
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:760px){.pt-stage{zoom:1.4}}
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:880px){.pt-stage{zoom:1.3}}
 @media (min-width:900px) and (min-aspect-ratio:5/4) and (min-height:1000px){.pt-stage{zoom:1.2}}
