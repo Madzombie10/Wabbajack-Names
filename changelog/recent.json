@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.160",
+  "date": "5 Dec 2026",
+  "title": "Named stars, model planets, richer maps",
+  "changes": [
+   "The star at the heart of a solar system now has a name of its own, from the Star names list, and the system is called after it (\"The Ross 438 system\"). Every world of the same system agrees on it.",
+   "A better solar system view. A real night sky behind it with soft clouds of colour, a star with rays, a bright rim and (on red and yellow stars) drifting spots, a green band showing the living zone, and a fading trail behind each planet showing which way it goes. You can now zoom in up to eight times (the + and − buttons, a pinch, or the mouse wheel) and drag the view around. Tapping the star tells you more about it.",
+   "Planets and suns in the solar system view are now real models, like the globe in the World view. Each planet is a turning ball lit from its star's side, with a true day and night edge, a thin shell of air on its rim and a map of its own wrapped round it: seas, coasts, forests, deserts, ice caps and drifting cloud on living worlds; curling belts and a great storm on the giants; craters on bare rock; cracked ice; and glowing seams on scorched worlds that shine on their night side. The world you are standing on shows its real map, sea glint and all. Rings are now several bands with gaps. Each sun is a ball too, white hot in the middle and deepening to its own colour at the edge, with a seething face and dark spots on the cooler stars.",
+   "Every place map is drawn in more detail. Towns and villages: aged paper, shadows under every building, roofs with a lit and a shaded side, chimneys, kitchen gardens, market stalls under striped awnings round a well, a walk along the top of the walls, a great hall and banner in the keep, a graveyard by the temple, orchards, stooks of corn and hedges in the fields, a windmill, reeds along the river, a beach, surf and deepening water at the coast, and boats at the piers and out at sea.",
+   "Modern street plans gain building shadows, roof details, road markings, cars, parks with paths and ponds, and furrowed fields; fallen cities have cracked roads and craters. Alien cities glow along their streets.",
+   "Caves have close hatching round their walls, darker floors under the rock, stalagmites, mushrooms, crystals, ripples on the pools and the ashes of somebody's fire. Crypts have doors with torches burning beside them, cracked flagstones, cobwebs, burial niches, urns, pillars on bases and candles round the tomb. Cities in orbit hang over the curve of their world, with running lights and a ship coming in to dock. Every map has a proper compass rose.",
+   "In the live town view, people now walk along the streets and through the gates instead of straight over the rooftops and walls, and so do the passers-by.",
+   "Townsfolk now keep a day of rest. On the town's holy day most people do not work: a slow morning, out to the fields or the water if it is dry, home to eat, the afternoon at a friend's, and the evening as they like it. Priests, guards, healers and those who keep the taverns still work.",
+   "None of this moves anything: worlds, towns and maps you have saved or shared are laid out exactly as before."
+  ]
+ },
+ {
   "version": "1.159",
   "date": "5 Dec 2026",
   "title": "Ink icons",

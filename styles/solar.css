@@ -3,7 +3,7 @@
 .sol-back{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:inherit;font:600 .9rem system-ui,sans-serif;cursor:pointer;max-width:45vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .sol-title h3{margin:0;font:600 1.1rem Georgia,serif;color:#ffd690}
 .sol-sub{font-size:.8rem;opacity:.75}
-.sol-canvas{width:100%;height:100%;min-height:0;display:block;cursor:pointer;touch-action:manipulation}
+.sol-stage{position:relative;min-height:0;min-width:0;overflow:hidden}.sol-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:none}.sol-zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:8px}.sol-zb{width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.24);background:rgba(12,15,28,.78);color:inherit;font:600 1.15rem system-ui,sans-serif;cursor:pointer}.sol-zb:disabled{opacity:.35;cursor:default}.sol-zb[hidden]{display:none}
 .sol-side{padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px));max-height:42vh;overflow:auto;background:rgba(10,12,22,.82);border-top:1px solid rgba(255,255,255,.1)}
 .sol-side h4{margin:0;font:600 1.05rem Georgia,serif;color:#ffd690}
 .sol-kind{display:block;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin:2px 0 6px}
