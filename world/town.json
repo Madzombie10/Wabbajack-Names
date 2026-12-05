@@ -6040,6 +6040,8 @@
   "birthday": "celebrating a birthday",
   "hangover": "nursing a hangover",
   "rest": "on their day of rest",
+  "visit": "sitting with {who}, who is ill",
+  "guest": "out for {who}\u2019s birthday",
   "today": {
    "title": "Today in {town}",
    "ill": "Ill",
@@ -6389,6 +6391,7 @@
    }
   ]
  },
+ "trades": {"note": "Shops and trades a town may have, shown in a list on its card (they are not put on the map, so nothing moves). Each is by chance for the size of place and takes its name from a name list: from gives [section, list] per Age (medieval where given; an Age left out has none). A list of lists means the realm has one of them (its favourite sport). {key} in a word is that list's name.", "list": [{"id": "smith", "chance": {"village": 0.8, "town": 1, "capital": 1}, "word": {"any": "Blacksmith"}, "from": {"fantasy": ["Building", "Blacksmith"], "medieval": ["Building", "Blacksmith"]}}, {"id": "books", "chance": {"village": 0, "town": 0.6, "capital": 1}, "word": {"any": "Bookshop", "fantasy": "Bookseller", "medieval": "Bookseller"}, "from": {"fantasy": ["Building", "Bookstore"], "medieval": ["Building", "Bookstore"], "modern": ["Building", "Bookstore"], "future": ["Building", "Bookstore"]}}, {"id": "magic", "chance": {"village": 0.1, "town": 0.45, "capital": 0.9}, "word": {"any": "Magic shop"}, "from": {"fantasy": ["Building", "Magic Shop"]}}, {"id": "potion", "chance": {"village": 0.3, "town": 0.7, "capital": 1}, "word": {"any": "The apothecary’s best seller"}, "from": {"fantasy": ["Alchemy", "Potion"], "medieval": ["Alchemy", "Potion"]}}, {"id": "bank", "chance": {"village": 0, "town": 0.8, "capital": 1}, "word": {"any": "Bank"}, "from": {"modern": ["Bank", "Commercial"], "future": ["Bank", "Commercial"]}}, {"id": "coop", "chance": {"village": 0.5, "town": 0.4, "capital": 0.3}, "word": {"any": "Credit union"}, "from": {"modern": ["Bank", "Cooperative"], "future": ["Bank", "Cooperative"]}}, {"id": "eat", "chance": {"village": 0.3, "town": 0.9, "capital": 1}, "word": {"any": "Restaurant"}, "from": {"modern": ["Tavern", "Restaurant"], "future": ["Tavern", "Cyberpunk Restaurant"]}}, {"id": "casino", "chance": {"village": 0, "town": 0.15, "capital": 0.7}, "word": {"any": "Casino"}, "from": {"modern": ["Tavern", "Casino"], "future": ["Tavern", "Casino"]}}, {"id": "work", "chance": {"village": 0.2, "town": 0.7, "capital": 1}, "word": {"any": "Biggest employer"}, "from": {"modern": ["Company", "Industrial"], "future": ["Company", "Technology"]}}, {"id": "sport", "chance": {"village": 0.2, "town": 0.8, "capital": 1}, "word": {"any": "Home side ({key})"}, "from": {"modern": ["Sport", ["Soccer", "American Football", "Basketball", "Baseball", "Ice Hockey", "Rugby"]], "future": ["Sport", ["Soccer", "Basketball", "Ice Hockey", "Rugby"]]}}]},
  "genres": {
   "Country": {
    "sound": "steel guitar, fiddle and a voice full of dust",

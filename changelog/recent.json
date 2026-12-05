@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.162",
+  "date": "5 Dec 2026",
+  "title": "Livelier townsfolk, shops and trades, quicker maps",
+  "changes": [
+   "Townsfolk now react to each other. If a friend is ill, people stop on the way home from work to sit with them (at the healer's house if the town has one). If it is a friend's birthday, they go out with them in the evening. On a festival day everyone who is not on duty gathers at the market at midday as well as in the evening, and nobody runs errands out of doors in the rain.",
+   "Fixed: on festival days and quest days some people's evenings ran on past midnight, which could leave them standing in the wrong place; a lunchtime hobby could also be taken out of order. Everyone's day now runs in order.",
+   "Towns have shops and trades, listed on the town's card and named from the name lists: a blacksmith, a bookseller, a magic shop and the apothecary's best-selling potion in older ages; a bank or credit union, a restaurant, a casino, the biggest employer and the home side (each realm has a favourite sport) in modern and future ones. They are a list on the card only, so nothing on any map has moved. They are kept with a town saved to the Vault.",
+   "Place maps are much quicker to drag and zoom. The map is painted once and that picture is moved about, instead of the whole town being drawn again for every frame; a moment after you stop zooming it is painted once more, sharp.",
+   "Solar system view: a planet's name is never hidden behind a bigger planet passing in front, and the sun (and any planet) stays smooth and sharp when you zoom right in.",
+   "Seven kinds of government and the space station list have moved from the old plain backgrounds to newer scenes.",
+   "Behind the scenes: releases now run the World tests by themselves first and stop if any fails."
+  ]
+ },
+ {
   "version": "1.161",
   "date": "5 Dec 2026",
   "title": "Calmer suns",
