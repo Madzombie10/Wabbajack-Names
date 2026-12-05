@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.150",
+  "date": "5 Dec 2026",
+  "title": "Room to orbit",
+  "changes": [
+   "World: moons, space stations and satellites now circle further out from their planet, so they no longer hug its surface. On a phone, the furthest ones drift off the edge of the screen for a moment and come back round.",
+   "In the solar system view, outposts sit further from the planet they circle.",
+   "Choose your path: the dark bars at the sides of the book are gone. Its glow now fades evenly to the edges of the screen.",
+   "Coming back to Choose your path from Names, the Fable Forge, World Workshop or the Vault, the book now shrinks back into place and the title fades in."
+  ]
+ },
+ {
   "version": "1.149",
   "date": "5 Dec 2026",
   "title": "New sounds, bigger giants",
