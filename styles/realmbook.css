@@ -21,7 +21,7 @@
 .rb-sect{font:700 .62rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid rgb(0 0 0/.25);margin:10px 0 4px;padding-bottom:2px}
 .rb-contracts{margin:0;padding-left:16px;font-size:.88rem;line-height:1.4}
 .rb-contracts li{font-size:inherit;border:0;margin:0 0 2px;padding:0}
-.rb-qlink,.rb-seeall{padding:0;border:0;background:none;color:#7a1f12;font:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
+.rb-qlink,.rb-seeall,.rb-who{padding:0;border:0;background:none;color:#7a1f12;font:inherit;text-decoration:underline;text-underline-offset:2px;cursor:pointer;text-align:left}
 .rb-seeall{display:block;margin:6px 0 0;font-weight:700;font-size:.88rem}
 .rb-cols{columns:2 150px;column-gap:14px;column-rule:1px solid rgb(0 0 0/.22);margin-top:10px;padding-top:8px;border-top:1px solid rgb(0 0 0/.22)}
 .rb-item{margin:0 0 8px;font-size:.84rem;line-height:1.38;break-inside:avoid}
@@ -147,3 +147,5 @@ button.rb-node{cursor:pointer}
 .rb-legend i{display:inline-block;width:10px;height:10px;margin-right:4px;border-radius:50%;vertical-align:-1px}
 .rb-govline{margin:4px 0;text-align:center;font-size:.8rem;color:var(--sub)}
 .rb-parl .rb-kv span{color:var(--sub)}
+/* A person's name on a notice or a guildhall's board: a link that opens them in the Fable Forge. */
+.rb-who{font-style:inherit;display:inline;min-height:0;font-weight:600}

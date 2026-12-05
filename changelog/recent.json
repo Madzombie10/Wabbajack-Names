@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.153",
+  "date": "5 Dec 2026",
+  "title": "Names you can tap",
+  "changes": [
+   "World: the people on a guild contract are now links. Tap the guildmaster, the ruler who posted it or whoever took it on to open them in the Fable Forge. The guildmaster at the top of each guildhall's board is a link too.",
+   "Back on the bottom bar now takes you straight back to where you were, scrolled to the same place: the same contract, board or council, not the top of the page. This works for anything opened in the Fable Forge from World or a name list."
+  ]
+ },
+ {
   "version": "1.152",
   "date": "5 Dec 2026",
   "title": "Inside every realm",
