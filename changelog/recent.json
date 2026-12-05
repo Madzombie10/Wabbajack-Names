@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.167",
+  "date": "5 Dec 2026",
+  "title": "Tap a holiday to read about it",
+  "changes": [
+   "In a realm's Culture section, every holiday and feast is now a button. Tap one to read how it began, when it is kept, for how long, and what people do. Tap it again to close.",
+   "This works in all three styles: the old-world leaflet, the modern travel advice and the future entry permit.",
+   "Seasonal holidays now fall in the right season: the Midsummer Bonfires in summer, the Long Night in winter, harvest feasts in autumn.",
+   "Under the bonnet: mountain pictures already on screen are kept while you move around a mountainous area, instead of sometimes being dropped and painted again."
+  ]
+ },
+ {
   "version": "1.166",
   "date": "5 Dec 2026",
   "title": "Trade you can see, weather that matters, and louder sound",

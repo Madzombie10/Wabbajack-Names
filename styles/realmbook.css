@@ -163,3 +163,13 @@ button.rb-node{cursor:pointer}
 .rb.rb .rb-trade-n{margin:6px 0 0;font-size:.82rem;opacity:.8}
 .rb.rb .rb-weather{margin:0 0 10px;padding:6px 10px;border-left:3px solid var(--line);font-size:.86rem;opacity:.92}
 .rb-weather b{margin-right:6px;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+
+/* Holidays you can tap, and the box that tells of the one tapped */
+.rb-hol-b{font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted currentColor;padding:3px 0;min-height:28px;cursor:pointer;text-align:inherit}
+.rb-hol-b[aria-expanded=true]{font-weight:700;border-bottom-style:solid}
+.rb-chips .rb-hol-b{padding:3px 10px;border-radius:999px;background:#e3ebf6;border:0;font-size:.74rem}
+.rb-chips .rb-hol-b[aria-expanded=true]{background:#c9d9ee}
+.rb-hol{margin:8px 0 2px;padding:6px 10px;border-left:3px solid currentColor;font-size:.82rem;line-height:1.45;text-align:left}
+.rb-hol b{display:block;margin-bottom:2px}
+.rb-hol p{margin:.25em 0}
+.rb-feast .rb-hol-b{display:inline;min-height:0}
