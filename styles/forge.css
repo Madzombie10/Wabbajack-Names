@@ -17,6 +17,8 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-tarot-name{font:.85rem/1.15 "Baskervville",Georgia,serif}
 .bp-who{flex:1 1 auto;display:flex;flex-direction:column;gap:7px;min-width:min(12rem,100%)}
 #bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:break-word;text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
+/* The settings button sits over the top right of the page: the first line of a long name wraps short of it, not under it. */
+#bpTitle::before{content:"";float:right;width:50px;height:46px;margin-top:-10px}
 .bp-facts{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .bp-facts span{padding:3px 10px;border:1px solid var(--line);border-radius:12px;color:var(--sub);background:color-mix(in srgb,var(--bg) 70%,transparent);font-size:.82rem}
 .bp-quote{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub);text-shadow:0 0 8px var(--bg),0 0 3px var(--bg)}

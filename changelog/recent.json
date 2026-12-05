@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.155",
+  "date": "5 Dec 2026",
+  "title": "Cards that read right",
+  "changes": [
+   "Fable Forge: a sheet opened from your saved list straight after starting the app no longer shows a card with a blank middle. Its symbol is drawn as soon as the Forge is ready.",
+   "The Roman numeral at the top of a card is the thing's age, and very old things had long ones (MDCCCXLVIII for 1,848 years). Long numerals are now rounded so they read at a glance (MDCCC, 1,800), on new cards and saved ones alike, in the Forge and the Vault.",
+   "A long name at the top of a Fable Forge sheet now wraps before the settings button instead of running underneath it."
+  ]
+ },
+ {
   "version": "1.154",
   "date": "5 Dec 2026",
   "title": "Matching icons",
