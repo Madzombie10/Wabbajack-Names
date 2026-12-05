@@ -361,8 +361,8 @@ html:is([data-motion="reduce"],[data-saver="on"]) #wStars .tw{animation:none}
 html:not([data-page="world"]) #wStars,html[data-theme="light"] #wStars{display:none}
 html[data-page="world"][data-theme="dark"] body{background:transparent}
 html[data-page="world"][data-theme="dark"] .category-scene{display:none}
-#wSky{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;zoom:calc(1 / var(--z))}
-html:not([data-page="world"]) #wSky,#world.w-bench #wSky{display:none}
+#wSky,#wSkyStars{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;zoom:calc(1 / var(--z))}
+html:not([data-page="world"]) :is(#wSky,#wSkyStars),#world.w-bench :is(#wSky,#wSkyStars),#wSkyStars[hidden]{display:none}
 .w-clockrow{display:flex;gap:6px;align-items:center;margin:0 0 8px;max-width:100%}
 .w-fast{min-height:32px;padding:4px 12px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 78%,transparent);color:var(--text);font:600 .76rem/1.15 system-ui,sans-serif;cursor:pointer;backdrop-filter:blur(6px);white-space:nowrap}
 .w-fast[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}

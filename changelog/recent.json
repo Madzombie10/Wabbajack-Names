@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.146",
+  "date": "5 Dec 2026",
+  "title": "Swipes in Kindroid, a lighter sky",
+  "changes": [
+   "Choose your path: swiping the book now works inside the Kindroid app. A page turn used to lose track of your finger as the page was redrawn under it.",
+   "World runs lighter: the star's glow and the stars are drawn on separate layers, and each is drawn again only when it actually changes. The twinkle updates just the twinkling stars instead of the whole sky.",
+   "The planet's slow spin by itself now uses half the work. Dragging and flinging are as smooth as before."
+  ]
+ },
+ {
   "version": "1.145",
   "date": "5 Dec 2026",
   "title": "A smoother book",
