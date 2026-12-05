@@ -1,6 +1,6 @@
 # Wabbajack Names
 
-Name data for **Wabbajack**, a name generator app for Kindroid. The app fetches these files the first time
+Name and world data for **Wabbajack**, a world generator app for Kindroid. The app fetches these files the first time
 they are needed, so the app itself stays small. Everything here is plain data (JSON); nothing in it is run as code.
 
 ## What is here
