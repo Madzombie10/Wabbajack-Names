@@ -42,6 +42,7 @@ html:not([data-page="landing"]) .cog:not(.log-button){position:absolute}
 html[data-motion="reduce"] .set-group-body{transition:none}
 .seg{flex:none;display:flex;gap:2px;padding:3px;border:1px solid var(--line,var(--l-sub,#7f9385));border-radius:99px;background:var(--surface2,var(--l-surface2,#e4e2d4))}
 .seg button{min-height:30px;padding:0 14px;border:0;border-radius:99px;background:none;color:var(--text,var(--l-text,#173e35));font:600 .85rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.seg-ui button{padding:0 9px}
 .seg button[aria-checked="true"]{background:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-surface,#fffdf6))}
 .swatches{display:flex;flex-wrap:wrap;gap:6px 4px;padding:2px 0 12px}
 .swatch{display:flex;flex-direction:column;align-items:center;gap:5px;width:62px;min-height:0;padding:4px 0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
