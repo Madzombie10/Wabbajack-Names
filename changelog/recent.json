@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.159",
+  "date": "5 Dec 2026",
+  "title": "Ink icons",
+  "changes": [
+   "The little pictures used as icons all through Wabbajack (town buildings, guild contracts, treasures and artifacts, Vault creatures, pets, the Guide and more) are now line drawings in ink instead of emojis: about 115 of them, from crowns and tankards to krakens and owls.",
+   "They look the same on every phone, and they take the colour of the text around them, so they follow whichever theme you have chosen.",
+   "Nothing else changes: copying text and screen readers still get the same words and symbols as before."
+  ]
+ },
+ {
   "version": "1.158",
   "date": "5 Dec 2026",
   "title": "Sharper mountains, tidier worlds",
