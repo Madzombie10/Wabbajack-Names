@@ -1000,6 +1000,11 @@
   "wk-cover wk-"
  ],
  "world": [
+  "Parts of this card",
+  "Hide the side buttons",
+  "Show the side buttons",
+  "The part before",
+  "The next part",
   [
    "Religion",
    "Faith",
@@ -1170,6 +1175,7 @@
   "Delete from the Vault for good?",
   "Saved to the Vault, with its notable people",
   "Saved to the Vault",
+  "Notable people",
   "A mountain range",
   "The forge could not be lit. Check your connection and try again.",
   "Found in {0}, {1} of {2}.",
