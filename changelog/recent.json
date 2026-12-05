@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.157",
+  "date": "5 Dec 2026",
+  "title": "A living storybook map",
+  "changes": [
+   "World maps are drawn in a new storybook style. Castles, towns, villages and landmarks are inked little pictures with coloured roofs, lit windows, shaded walls and a shadow on the ground; capitals fly a flag. Alien worlds get their own look (pale violet buildings, glowing lights, pod villages), and futuristic capitals are a spire with a ring. Trees and mountain ranges are as they were.",
+   "Each capital now names its realm on a ribbon in the realm's colour, with the capital's own name underneath. Old-age towns stand inside a ring of wall.",
+   "Names no longer pile up. A name is never written across a castle, a town or a landmark: it moves below, to the side, or waits until you zoom in. Names of woods, lakes and rivers give way too.",
+   "More life on the map: stone bridges where a road crosses a river, sailing ships (freighters in modern worlds) on the sea lanes and off the harbours, striped fields round towns and villages, and birds over some mountain ranges.",
+   "Richer land. A realm's colour now lies lightly over its ground, strongest in a band along its borders like an atlas, so forests, sands, marshes and grassland show through. Alien land has its own colours (violet woods, teal grass, rust sands) and no longer looks like the sea.",
+   "The night side of a world is brighter when you zoom in, so a realm can be read at any hour. From far out, night is still night.",
+   "New worlds place things more carefully: capitals on open low ground instead of up among the peaks, towns, villages and landmarks further apart and off bare rock, and rounded hills on the high ground. Worlds you have already saved or shared keep every place exactly where it was (they only get the new drawing style); new share codes start with WAB8."
+  ]
+ },
+ {
   "version": "1.156",
   "date": "5 Dec 2026",
   "title": "A quicker cover",
