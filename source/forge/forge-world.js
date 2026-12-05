@@ -699,6 +699,8 @@ Nothing that falls into it has ever come back`]}
     const s = SCIFI[key] || SCIFI.Spacefarer;
     Object.assign(ctx, s, {city: nameFrom('City', 'Futuristic') || 'Neon City', ship: () => (nameFrom('Sci Fi', 'Starship') || 'Wayfarer').replace(/^The /, ''),
       corp, cap: () => 'Captain ' + (nameFrom('Sci Fi', 'Spacefarer') || 'Okafor'), serial: () => pick(['A', 'K', 'R', 'X', 'Z']) + '-' + (100 + Math.floor(Math.random() * 900))});
+    // A moon of a world made in World circles that world, not one picked at random.
+    if (ctx.given?.round) ctx.round = ctx.given.round;
     // People keep one role through the whole story (shown on the card as their calling).
     if (s.role && ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key)) ctx.role = ctx.calling = FORGE.fill(pick(FORGE.lines(s.role)), ctx);
     // After the first sentence, people go by their first name: "Nokar Graft is a street medic ... Nokar once ran ...".

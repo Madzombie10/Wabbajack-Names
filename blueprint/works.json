@@ -1,5 +1,5 @@
 {
- "note": "Works: books, poems, plays and songs by characters whose calling is writing or music, each with a short extract. Read by works.js. A song is sung in full: a verse, the chorus, a second verse, the chorus, a bridge and the chorus to end. bridges: the bridge, by Age, and for sea, war and lament songs their own ({t} is the song's title, {place} a place).",
+ "note": "Works: books, poems, plays and songs by characters whose calling is writing or music, each with a short extract. Read by works.js. A song is sung in full: a verse, the chorus, a second verse, the chorus, a bridge and the chorus to end. bridges: the bridge, by Age, and for sea, war and lament songs their own ({t} is the song's title, {place} a place). genres: lyrics for the newer band genres (country, hip hop, jazz, blues, folk, reggae, soul, electronic): a song by a band or singer of that genre is sung from these ({t} is its title), whatever its Age.",
  "notes": {
   "novel": [
    "their best known",
@@ -1958,6 +1958,284 @@
      ]
     }
    }
+  }
+ },
+ "genres": {
+  "Country": {
+   "verses": [
+    "Daddy's truck still smells like diesel\nand the radio only gets one station,\nbut I drove it to the edge of town tonight\nlike it was some kind of vacation.",
+    "She left a note on the kitchen table\nunderneath the salt and pepper,\nsaid she's gone to chase the city lights\nand that the dog is mine forever.",
+    "There's a church on the hill and a bar by the creek\nand a road that runs between them,\nand I've walked that road a thousand times\nand I still can't choose between them.",
+    "Grandpa's hands were rough as fence posts,\nhe could fix most anything with wire;\nhe taught me how to bait a hook\nand how to sit beside a fire.",
+    "The cornfield's gold in late September\nand the combine's running slow,\nand Mama's waving from the porch\nlike she did when I was five years old.",
+    "I got a dollar and a dream\nand a guitar with a busted string,\nand a girl two counties over\nwho's still wearing my class ring.",
+    "The Friday lights are on at the high school field\nand the whole town's in the stands,\nand the boy who threw the winning pass\nis working at the feed store with his hands.",
+    "Rain on the tin roof, coffee on the stove,\nnothing much to do today;\nthe hay's all in and the bills are paid,\nso I reckon I'll just stay.",
+    "I took the backroads home from the funeral,\ndidn't want to see the town,\njust me and a cassette of his old songs\nand the sun going down.",
+    "We carved our names in the water tower\nthe summer we were seventeen;\nthe paint's all peeled and the names are gone,\nbut I still know what they mean.",
+    "There's a dance hall out on Route Nine\nwhere the floor is worn to shine,\nand every Saturday night I go\nand pretend that you're still mine.",
+    "My boots have walked through mud and money,\nthey've walked through better days;\nthey've walked me out of trouble\nand they've walked me back again."
+   ],
+   "choruses": [
+    "So turn it up, {t},\nroll the windows down;\nthere ain't no place I'd rather be\nthan this old dirt-road town.",
+    "Oh, {t},\nlike a slow sunset in the rear-view;\nI keep driving and I keep thinking\nevery mile leads back to you.",
+    "{t}, {t},\nraise a glass and say amen;\nwe'll be dancing in the gravel\ntill the sun comes up again.",
+    "And it's {t}\nthat keeps me up at night,\nwith a cold one in my hand\nand a porch with one dim light.",
+    "Hey, {t},\nthat's the story of my life:\na tank of gas, a heart of gold\nand a pickup and a knife.",
+    "Sing it with me, {t},\nfrom the hollow to the hill;\nthe world keeps turning faster\nbut this town is standing still.",
+    "Lord, {t},\nI never meant to roam;\nbut every road I ever took\nwas just the long way home.",
+    "So here's to {t},\nand the ones who never left;\nwe ain't rich, we ain't famous,\nbut we're doing just our best.",
+    "{t}, darling,\nmeet me by the river bend;\nwe'll be young and wild and foolish\none more summer, my old friend.",
+    "Ain't nothing like {t}\non a Saturday night,\nwith a fiddle and a two-step\nand the fireflies alight."
+   ],
+   "bridges": [
+    "And if heaven's got a back porch\nI hope there's room for one more chair,\nso when my time comes rolling round\nyou'll be sitting waiting there.",
+    "Mama said don't trust a man\nwho won't get dirt beneath his nails;\nI've been dirty all my life, Mama,\nand I've never once been jailed.",
+    "Steel guitar, cry for me,\nfiddle, hold the note;\nI've got more heart than money\nand more songs than I ever wrote.",
+    "The city's got its towers\nand its lights that never sleep,\nbut I'll take a sky full of stars\nand a promise I can keep.",
+    "One more round, one more song,\none more spin across the floor;\ntomorrow's for the working,\ntonight we're asking for more.",
+    "I've buried friends and I've buried dogs\nand I've buried half my pride,\nbut I never buried the love I had\nfor the girl who rode beside."
+   ]
+  },
+  "Hip Hop": {
+   "verses": [
+    "Came up on the fourth floor, elevator broke,\nMama working doubles just to keep us afloat;\nI was writing rhymes on the back of the bills,\nnow I'm paying 'em off with the same old skills.",
+    "Corner store light flickering like a strobe,\nwe was kids in the cold with a dream and a coat;\nnow the coat got a name and the dream got a deal,\nbut I never forget what was real.",
+    "Pen to the pad like a surgeon at work,\nevery bar that I drop is a seed in the dirt;\nthey said I'd never grow, I said watch me bloom,\nnow I'm filling up every room.",
+    "Grandma told me hold my head up high,\nsaid the block is a block, but it ain't the sky;\nso I climbed on the roof with a notebook and pen\nand I wrote till the city was quiet again.",
+    "Subway rumble is my metronome,\nheadphones on and I'm finding my own;\nevery stop is a story, every face is a verse,\nand I'm living it first, then I'm writing it worse.",
+    "Started with a beat on a lunch-room table,\nfive of us rapping as loud as we're able;\nteacher said hush, but we just kept going,\nnow the whole world knows what we were knowing.",
+    "They want the flash and they want the chain,\nbut I want the truth and I want the rain\nthat washes off the street when the summer's too hot,\nI want everything they said I'm not.",
+    "Two jobs, one dream, no sleep, still smiling,\nbus pass in my pocket and my bars keep piling;\nevery no that I heard was a step on the stair,\nnow look at me standing up there.",
+    "I remember the cypher outside the laundromat,\nthe old heads nodding and the young ones rapping back;\nthat was the school that they never could close,\nthat's where every one of us rose.",
+    "Little brother watching every move I make,\nso I'm careful with the choices and the chances that I take;\nI'm building him a ladder out of every single word,\nso he'll fly a little higher than the bird.",
+    "The beat goes knock like it's at my door,\nopportunity calling like never before;\nI picked up the phone and I said I'm here,\nbeen practising this for a hundred years.",
+    "Neon on the puddles where the streetlights cry,\nmidnight in the city and I'm wondering why\nevery dream I chase got a price on the tag,\nbut I'm paying in full, no bag."
+   ],
+   "choruses": [
+    "{t}, yeah,\nthat's the anthem for the block;\nturn it up until the windows shake\nand the whole street rocks.",
+    "We on {t},\nhands high, never low;\nfrom the bottom to the top floor,\neverybody know.",
+    "It's {t},\nsay it louder for the back;\nwe came from nothing, now we're something,\nand we're never going back.",
+    "{t}, {t},\nhear the bass hit hard;\nwe was dreaming on the pavement,\nnow we're living off the bars.",
+    "This is {t},\nfor my people on the grind;\nkeep your head up, keep your feet down,\nkeep the future on your mind.",
+    "Ayo, {t},\nlet the city hear it ring;\nevery kid on every corner\nknows the words to everything.",
+    "Say {t}\nlike you mean it from your chest;\nwe ain't stopping, we ain't sleeping,\nwe ain't taking any rest.",
+    "{t}, one time,\nfor the ones who held me down;\nall the love from my old neighbourhood\nin every single sound.",
+    "Run it back, {t},\none more time for the crowd;\nif you came up from the bottom\nput your hands up, say it loud.",
+    "Yeah, it's {t},\nno handouts, no breaks;\nwe built it brick by brick\nand we'll keep what it takes."
+   ],
+   "bridges": [
+    "Pause the beat for a second, let me talk to you straight:\nif you're down, you ain't out, and it's never too late;\nI was you, I was there, I was broke, I was tired,\nnow I'm lit like a fire.",
+    "Drop it down, let the bass breathe,\nlet the kick drum talk;\nthis is for the ones who couldn't run\nso they learned how to walk.",
+    "Mama, look, I made it out,\nbut I'm coming back with a key;\nevery door they closed on us\nis open now for free.",
+    "Hands up if you remember\nwhen we didn't have a thing;\nnow look at all these people\nand listen to them sing.",
+    "No label, no stage,\njust a mic and a dream;\nthe truest thing that I ever said\nwas louder than a scream.",
+    "Let the record scratch,\nlet the people breathe;\nthis ain't just a song,\nit's the life we lead."
+   ]
+  },
+  "Jazz": {
+   "verses": [
+    "The rain came down on the avenue,\nthe neon spelled your name,\nI ordered two and drank for one\nand watched the door all the same.",
+    "You wore that dress the colour of wine,\nyou laughed at the piano man;\nhe played it slow and played it sweet,\nthe way that only lovers can.",
+    "The clock says two and the band plays on,\nthe candles burning low,\nthere's nobody left but the waiter and me\nand a song I used to know.",
+    "I met you on a Tuesday\nwhen the trains were running late;\nyou borrowed my umbrella\nand you borrowed my whole fate.",
+    "The saxophone is sighing\nlike it knows the way I feel,\nand the bass is walking slowly\nlike a heart about to heal.",
+    "Your perfume's on my collar\nand your number's on a match,\nand I've been playing this old tune\never since you left the latch.",
+    "The city's dressed in silver\nand the moon's a dime in the sky,\nand every window's playing\nsome sweet song of goodbye.",
+    "There's a table in the corner\nwhere we used to sit for hours;\nnow they've put a lamp there\nand a vase of paper flowers.",
+    "I'll take my coffee black tonight,\nmy memories with cream,\nand dance across the empty floor\ninside an old, old dream.",
+    "The trumpet player knows my name,\nhe plays our song on cue;\nhe doesn't know you've gone away,\nand I don't tell him true.",
+    "Snow is falling on the rooftops\nand the radiator hums;\nI'm humming too, a little tune,\nwaiting till the morning comes.",
+    "Brushes on the snare drum\nlike rain against the glass,\nand every bar I hear tonight\nis something from the past."
+   ],
+   "choruses": [
+    "Oh, {t},\nplay it soft and play it low;\nthe night is long and the lights are dim\nand I've got nowhere to go.",
+    "{t},\nlike moonlight in a glass;\nI'll hold it close and sip it slow\nbefore the moment's passed.",
+    "And it's {t}\nall night long, my dear;\nthe band can play till the morning\nas long as you are here.",
+    "So swing it, {t},\nlet the horns go round;\nthe best of us are dancing\nwhen the rest have all sat down.",
+    "Sweet {t},\nyou're the only song I know;\nevery other tune is just a way\nof saying hello.",
+    "{t}, {t},\nwhispered in the dark;\na little smoke, a little blue,\na little bit of spark.",
+    "Darling, {t}\nis the sound the city makes\nwhen the last train's gone and the lamps are on\nand everybody's awake.",
+    "Hum along to {t},\nit's an easy kind of tune;\nit goes with rain and coffee\nand an empty afternoon."
+   ],
+   "bridges": [
+    "Take a solo, take your time,\nlet the bass walk on;\nthe best things in the world, my love,\nare slow and then they're gone.",
+    "One more chorus, maestro,\none more turn around;\nI'm not ready for the morning\nor the dawn without the sound.",
+    "Scat a little, swing a little,\nlet the drummer drop a bomb;\nthis whole room is breathing\nlike a single, happy song.",
+    "If I could bottle midnight\nI would pour a glass for you,\nand we'd drink to every chorus\nthat we never quite got through.",
+    "The piano's out of tune a little,\nand so am I tonight,\nbut put the two of us together\nand it comes out almost right.",
+    "Let the cymbals shimmer,\nlet the horn section rest;\nthis is the part of the evening\nthat I always like the best."
+   ]
+  },
+  "Blues": {
+   "verses": [
+    "Woke up this morning, my baby was gone,\nwoke up this morning and my baby was gone;\nshe left me a note and a half-empty bottle\nand an old sad song.",
+    "The landlord's knocking and the rent is due,\nthe landlord's knocking and the rent is due;\nI got two dollars and a broken guitar,\nand I'm singing it to you.",
+    "Down at the crossroads at the middle of the night,\ndown at the crossroads at the middle of the night,\nI made me a bargain I can't take back,\nand it don't feel right.",
+    "The river is rising and the levee won't hold,\nthe river is rising and the levee won't hold;\nI lost my house and I lost my mule\nand I'm losing my soul.",
+    "Been working the mill from the dawn to the dark,\nworking the mill from the dawn to the dark;\nthe foreman don't know my name\nbut he knows how to bark.",
+    "My shoes got holes and my hat's got rain,\nmy shoes got holes and my hat's got rain;\nbut I'm walking down to the juke joint\nto play it all again.",
+    "Mama told me son, stay away from that town,\nMama told me son, stay away from that town;\nbut the lights were too pretty\nand they drug me down.",
+    "The train goes by at a quarter past four,\nthe train goes by at a quarter past four;\nshe was on it last Tuesday\nand she won't come back no more.",
+    "I got a hound dog and he's my only friend,\nI got a hound dog and he's my only friend;\nhe don't ask me for money\nand he don't care where I've been.",
+    "Playing slide on a bottle neck by the light of the moon,\nplaying slide on a bottle neck by the light of the moon;\nthe whole porch is listening,\nand the crickets hum the tune.",
+    "I had a good job, but they let me go,\nI had a good job, but they let me go;\nnow I'm sitting by the window\nwatching the snow.",
+    "Sunday morning and the church bells ring,\nSunday morning and the church bells ring;\nI'm too ashamed to go inside,\nbut out here I sing."
+   ],
+   "choruses": [
+    "I got {t},\nLord, I got 'em bad;\nthe worst old feeling\nthat a man ever had.",
+    "Oh, {t},\nwon't you leave me be;\nyou been following me down the road\nsince I was twenty-three.",
+    "{t}, {t},\ndeep down in my bones;\nI can sing it in a crowd\nbut I feel it all alone.",
+    "That's {t},\nplay it slow and low;\nwhen the bottle's empty\nit's the only place to go.",
+    "Yeah, {t},\nall night long;\nthe only thing that makes it better\nis a sad old song.",
+    "Sing it, {t},\nhear that guitar cry;\nI got a reason to be lonesome\nand a reason to get by.",
+    "Lord have mercy, {t},\nrolling like the train;\nI keep on moving\nbut I'm standing in the rain.",
+    "Well it's {t},\nand it's mine to keep;\nI can't shake it in the daytime\nand I can't lose it in my sleep."
+   ],
+   "bridges": [
+    "Let the harp play, let it moan,\nlet it say what I can't say;\nsome troubles you can talk about\nand some you play away.",
+    "Stomp your foot and clap your hands,\nwe're gonna boogie down the blues;\nyou can take my money, baby,\nbut you'll never take these shoes.",
+    "Slide it up and slide it down,\nlet the strings tell the tale;\nI've been rich and I've been broke\nand I've been to the county jail.",
+    "When I'm gone, don't you cry,\nput my guitar in the ground;\nand on a quiet night by the river\nyou'll still hear the sound.",
+    "One more drink and one more song\nand one more lonesome night;\nthe blues ain't nothing but a good man\nwho can't get his life right.",
+    "Some day the sun will find my door,\nsome day the wind will change;\ntill then I'll sit right here and play\nand let the world stay strange."
+   ]
+  },
+  "Folk": {
+   "verses": [
+    "I was born in a cottage by the water\nwhere the willow bends low to the stream;\nmy mother sang songs while she worked at the loom,\nand I carried them into my dreams.",
+    "The miller had a daughter\nwith her hair as dark as rain;\nshe walked out with a sailor\nand was never seen again.",
+    "Come gather round the hearth tonight\nand pass the cider round;\nthe snow is deep on the hill road\nand the frost is on the ground.",
+    "My grandfather built this fiddle\nfrom a maple by the barn;\nhe played it at every wedding\nfrom the valley to the farm.",
+    "The swallows left on Monday\nand the geese went Tuesday night;\nby Wednesday all the fields were bare\nand the hills were turning white.",
+    "I walked the old road to the market\nwith a basket on my arm,\nand I met a lad with a whistle\nwho could charm the birds from the farm.",
+    "There's a lighthouse on the headland\nwith a keeper old and grey;\nhe's kept the lamp for forty years\nand he'll keep it one more day.",
+    "We planted the barley in April\nand we prayed for the sun and the rain;\nby August the fields were golden\nand we gathered them in again.",
+    "Down by the ford where the alders grow\nthere's a stone with a name worn away;\nnobody knows who lies beneath,\nbut we leave a flower each May.",
+    "The kettle's on and the door is wide,\nthe lamp is in the sill;\nwhoever's walking home tonight\nwill find us waiting still.",
+    "I had a coat my mother sewed\nwith buttons made of horn;\nI've worn it out on every road\nsince the morning I was born.",
+    "The wren is the smallest of all the birds,\nbut she sings the loudest song;\nso don't you mind if you're little, love,\njust sing it all along."
+   ],
+   "choruses": [
+    "So sing {t},\nsing it high and sing it clear;\nthe old songs keep us company\nthrough every passing year.",
+    "And it's {t},\nover the hills and away;\nwe'll walk until the evening\nand we'll sing until the day.",
+    "Oh, {t},\ncarry me home on the wind;\nI've been long on the roads of the wide world\nand I'm ready to come in.",
+    "Hey ho, {t},\npass the jug around;\nwe'll dance upon the barn floor\ntill the rafters come down.",
+    "{t}, {t},\nthe river runs to the sea;\nand whatever's taken from us, love,\ncomes back to you and me.",
+    "Lay your head down, {t},\nthe fire's burning slow;\nthe stars are out above the hill\nand the frost is on the snow.",
+    "Come all you weary, {t},\nset your burdens on the floor;\nthere's bread and there's a blanket\nand there's room for one more.",
+    "Sing {t}\nas our mothers sang before;\nthe words are worn like river stones\nand we love them all the more."
+   ],
+   "bridges": [
+    "The world is wide and the world is cold\nand the world is full of strife,\nbut a song can light a little room\nand a room can save a life.",
+    "Fiddler, play us one more reel,\npiper, fill the hall;\nwe'll dance the old year out tonight\nand dance the new one in for all.",
+    "I'll plant a tree for every friend\nwho ever walked this way,\nand in a hundred years a forest\nwill be singing what we say.",
+    "Rise up, rise up, the morning's come,\nthe cockerel's on the wall;\nthe night was long but it's over now\nand the sun is over all.",
+    "Hush now, the baby's sleeping,\nhush now, the wind is low;\nwe'll sing the last verse softly\nso the little one won't know.",
+    "Some songs are made for singing\nand some are made for keeping;\nthis one's for the fireside\nwhen all the house is sleeping."
+   ]
+  },
+  "Reggae": {
+   "verses": [
+    "Wake up in the morning and the sun is on the sea,\nfisherman are singing and the breeze is blowing free;\nI don't need no money and I don't need no crown,\njust a little music in my own small town.",
+    "They build their walls so high, they build them out of stone,\nbut every wall will crumble and the people find their home;\nso hold your brother's hand and hold your sister too,\nthe morning's coming, and the morning's coming through.",
+    "Grandmother's garden full of mango and lime,\nshe tells me, child, everything comes in its time;\nso I'm sitting in the shade and I'm tuning my guitar,\nand the riddim takes me far.",
+    "The city's loud and the city's hot,\nthey're chasing after what they've not got;\nbut I take it easy, I take it slow,\nthere's only one way that the river can go.",
+    "Down by the harbour where the old boats lie,\nI see the children with the stars in their eyes;\nthey got no shoes, but they got a song,\nand they sing it all day long.",
+    "Mama said, son, don't you fight with your fist,\nfight with your mind and fight with your wits;\nso I picked up a pen and I picked up a mic,\nand I sing about the things that I don't like.",
+    "Rain come down on the zinc roof tonight,\nbut inside the yard there's a fire burning bright;\nthe bass is deep and the drum is slow,\nand everybody knows where the good feeling go.",
+    "Out on the hills where the green trees grow,\nthe farmer works and the rivers flow;\nwe don't ask for much and we don't ask for more,\njust peace on the land and a song on the shore.",
+    "Them say the system is fair to all,\nbut the poor man's children are the first to fall;\nso we sing it loud and we sing it strong,\ntill the right comes along.",
+    "Feel the riddim in your feet and feel it in your soul,\nthe bass line is the heartbeat and the heartbeat makes you whole;\nso skank a little left and skank a little right,\nwe're gonna be dancing all night.",
+    "I met a girl by the coconut tree,\nshe had a smile like the sun on the sea;\nshe said, come walk with me down the shore,\nand I don't need nothing more.",
+    "Every little sorrow and every little pain\nwashes off your shoulders in the warm, warm rain;\nso lift your face up to the open sky,\nand let the bad times pass you by."
+   ],
+   "choruses": [
+    "{t},\nfeel it in your heart;\nwe're all one people\nand we'll never be apart.",
+    "So rise up, {t},\nlet the music play;\nevery dark night\nturns into day.",
+    "{t}, {t},\nsing it with me now;\nwe don't need no reason,\nwe don't need to know how.",
+    "It's {t},\nsteady, steady rocking;\nopen up your heart, my friend,\nthe music's come a-knocking.",
+    "Oh, {t},\nfree up your mind;\nleave all the worries\nand the troubles behind.",
+    "Lift your voice for {t},\nfrom the mountain to the sea;\nwhen the people sing together\nthe people will be free.",
+    "Easy now, {t},\nno need to rush;\nthe sun will set when it wants to\nand the waves will hush.",
+    "{t},\none heart, one sound;\nfrom the hills to the harbour\nlove go round and round."
+   ],
+   "bridges": [
+    "Bass line, take me down,\ndrum, keep the time;\nevery man and every woman\ngot a right to shine.",
+    "Selector, run it back,\none more time for the yard;\nlife is sweet and life is short\nand life is sometimes hard.",
+    "Down, down, deep in the dub,\nlet the echo roll;\nlet the reverb carry\nevery trouble from your soul.",
+    "We are the children of the sun,\nwe are the children of the rain;\nwhatever they take from us\nwe will grow again.",
+    "Put down your weapons, put down your hate,\nit's never too late;\nthe door of love is open wide,\ncome in and celebrate.",
+    "Hear the horns come in now,\nhear the people sing;\nthis is the sound of freedom\nand freedom is a beautiful thing."
+   ]
+  },
+  "Soul": {
+   "verses": [
+    "Baby, when you walked into the room tonight\nthe whole band missed a beat;\nthe drummer dropped his sticks and the singer lost her place,\nand I lost both my feet.",
+    "I've been working all week at the factory line,\nmy hands are tired and my back is sore,\nbut when Friday comes and I see your face\nI can't remember what I'm tired for.",
+    "Mama sang in the choir every Sunday morning,\nher voice could lift the roof right off the hall;\nshe told me, child, if you've got a feeling,\ndon't you hide it, give it all.",
+    "You left your coat on the back of my chair\nand your lipstick on my cup;\nI've been staring at that coffee for an hour, baby,\nand I can't drink it up.",
+    "The rain keeps falling on the city street,\nthe radio's playing our song;\nI keep telling myself I'm over you,\nbut I've been telling myself wrong.",
+    "We were young and we were broke\nand we danced in the kitchen light;\nwe didn't have a thing in the world\nexcept each other every night.",
+    "I bought a ring with my last pay cheque,\nit isn't diamond, it isn't gold,\nbut it's the truest thing that I could find\nand it's yours to have and hold.",
+    "They say that love is a losing game,\nthey say that hearts are made to break,\nbut I'd lose it all a hundred times\nfor one more chance at our mistake.",
+    "Sugar in the morning, honey in the night,\nyou're the sweetest thing I know;\nevery time you smile at me, baby,\nI feel the river overflow.",
+    "Late night, low light, slow dance,\njust the two of us and the old record player;\nthe needle's jumping on the scratch we made\nthe night I learned to stay.",
+    "Said I'd never beg and I'd never plead,\nsaid I'd never get down on my knees,\nbut here I am in the pouring rain,\nbaby, please, oh, please.",
+    "Grandpa played the organ at the corner church,\nhis feet were dancing on the pedals all night;\nhe said the devil's got the blues, son,\nbut the Lord has got the light."
+   ],
+   "choruses": [
+    "Oh, {t},\ncan't you feel it in your soul;\nevery time you hold me close, baby,\nI lose all self-control.",
+    "{t},\nsweet as honey in the rain;\nI'd go through every heartache\njust to feel this way again.",
+    "Say it, {t},\nsay it like you mean it now;\nI don't need a reason, darling,\nand I don't need to know how.",
+    "{t}, {t},\nlift me higher, lift me up;\nfill my heart with loving, baby,\nlike the sugar in my cup.",
+    "Ooh, {t},\nyou're the fire in my chest;\nof all the loves I ever had\nyou're the one I love the best.",
+    "It's {t},\nhold on, hold on tight;\nthe world can turn its back on us,\nbut we'll be fine tonight.",
+    "Sing it, {t},\nlet the horns come in;\nthis is where the heartache ends\nand where the joys begin.",
+    "And it's {t}\nall over again;\nmy lover and my sweetheart\nand my very best friend."
+   ],
+   "bridges": [
+    "Can I get a witness?\nCan I get an amen?\nI've been down so long, baby,\nI'm finally rising again.",
+    "Horns, take it home,\nlet the organ sing;\nI never knew a love like this\ncould do such a thing.",
+    "Hold on, hold on,\nsomebody's coming through;\nwhen the night is darkest, baby,\nthe light comes looking for you.",
+    "Let me hear you, church,\nlet me hear you, choir;\nthis little love of mine\nhas set my heart on fire.",
+    "Break it down now,\njust the bass and the drum;\nI've been waiting all my life, baby,\nfor you to come.",
+    "Everybody clap your hands,\neverybody stamp your feet;\nthe world is full of trouble, but tonight\nthe world is sweet."
+   ]
+  },
+  "Electronic": {
+   "verses": [
+    "City lights are blinking\nlike a heartbeat on a screen,\nand I'm moving through the static\nlooking for the in-between.",
+    "Four in the morning and the bass won't stop,\nthe warehouse ceiling's dripping from the heat;\nI don't know your name but I know your eyes,\nand I know you feel the beat.",
+    "Headphones on and the world goes quiet,\nall I hear is the kick and the snare;\nI'm floating up above the traffic\nlike there's nothing in the air.",
+    "We were strangers in the queue outside,\nnow we're holding hands inside the sound;\nthe strobe light makes a picture of us\nthat will never touch the ground.",
+    "Signal lost and signal found,\nyour voice is breaking through the noise;\nI've been scanning every frequency\nlooking for a choice.",
+    "Electric rain on the window glass,\nthe synth line rising like the sun;\nwe've been dancing since the doors were open\nand we've only just begun.",
+    "Every pulse is a word I can't say,\nevery drop is a door to the light;\nI've been waiting all week for the weekend\nand the weekend starts tonight.",
+    "The machine is breathing in the dark,\nthe lasers cutting through the haze;\nI can't tell where my body ends\nand where the music plays.",
+    "Night bus, window seat, the city flowing past,\nthe last track from the club still looping in my head;\nI'm tired and I'm happy and I'm halfway home\nand I'm not ready for bed.",
+    "I built a song from a thousand sounds,\na door, a train, a whispered name;\nI looped it till it learned to fly,\nand now it's never the same.",
+    "Feel the floor begin to shake,\nfeel the speakers start to glow;\nthe DJ lifts a hand to the sky\nand everybody knows.",
+    "Zeros and ones in a sea of blue,\na thousand people moving as one;\nif this is a dream, don't wake me up\nuntil we're done."
+   ],
+   "choruses": [
+    "{t},\ntake me higher;\nwe're burning bright\nlike a live wire.",
+    "{t}, {t},\nfeel the pulse, feel it now;\nhands up to the ceiling,\nwe don't need to know how.",
+    "Oh, {t},\nlost inside the light;\nhold on to me, don't let go,\nwe're dancing through the night.",
+    "This is {t},\nlet the bass line drop;\nwe've been waiting for this moment\nand we're never gonna stop.",
+    "{t},\nmove, move, move;\nevery heart in the room\nis locked into the groove.",
+    "Turn it up, {t},\nlet it fill the air;\nwhen the beat comes back around\nI'll meet you there.",
+    "And it's {t},\nshining in the dark;\nall it took was one small sound\nto start a spark.",
+    "Higher, {t},\nhigher than the sky;\nwe were made for nights like these,\ndon't ask me why."
+   ],
+   "bridges": [
+    "Breathe in, breathe out,\nlet the build-up rise;\nthree, two, one,\nopen up your eyes.",
+    "Strip it back to the kick,\njust the heartbeat in the room;\nwhen the synth comes in again\nthe whole place is gonna bloom.",
+    "Silence for a second,\nthe crowd is holding still;\nand then the drop comes crashing down\nlike water from a hill.",
+    "I can hear your heartbeat\nunderneath the bass;\nin a thousand faces\nyours is the only face.",
+    "Lights down, hands up,\nlet the sound take over;\nwe're not going home tonight,\nwe're never getting older.",
+    "Echo, echo, echo,\nfading into blue;\nevery song I ever loved\nwas a song that led to you."
+   ]
   }
  }
 }

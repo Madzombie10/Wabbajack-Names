@@ -955,6 +955,126 @@ Their fans travel to every show in battered {colour} jackets covered in patches`
       end: `Off stage they are known for being extremely gentle and fond of gardening
 They once played a show in a thunderstorm and the crowd swore the band made it
 Their next album is a double, about {t.noun}, and three years late`},
+    Country: {
+      start: `{name} started out playing for tips at a roadside diner outside {city}
+{name} met at a county fair, in the line for the last funnel cake
+{name} began as a family band, playing every church social within fifty miles of {city}`,
+      core: `Their songs are about {t.noun}, small towns and the ones who left them
+Their sound is steel guitar, fiddle and a voice that sounds like a long drive home
+They write every song on the back porch of the same old farmhouse`,
+      mark: `Their biggest hit is played at every wedding, every funeral and every county fair
+They tour in a converted school bus painted {colour}
+Their fans throw {colour} cowboy hats onto the stage at the end of every show`,
+      trouble: `Their lead singer once forgot the words to their own anthem in front of twenty thousand people
+They spent a whole tour arguing over whose truck the song was really about`,
+      end: `They still play the diner where they started, once a year, for tips
+Every album ends with a song for the singer's grandmother
+Their next record was made in a barn, with the cows listening`},
+    'Hip Hop': {
+      start: `{name} started rapping in a stairwell in {city}, because the echo was free
+{name} met at a lunch-room freestyle battle that nobody officially won
+{name} began with one borrowed microphone and a beat made on a school computer`,
+      core: `Their rhymes are fast, clever and about {t.noun} and growing up in {city}
+Their beats are built from old records, street noise and the sound of trains
+They write every verse on their phones on the night bus home`,
+      mark: `Their first mixtape was copied hand to hand until the whole of {city} knew it
+Their crew all wear {colour} on stage, down to the shoelaces
+Every show ends with the crowd shouting the last line back at them`,
+      trouble: `Two of them have been feuding in their lyrics for a year, and the fans love it
+Their best verse was nearly lost when a phone fell in a puddle`,
+      end: `They run free workshops for kids in the neighbourhood where they grew up
+They still record in the same tiny studio above a laundrette
+Their next album is a love letter to {city}, block by block`},
+    Jazz: {
+      start: `{name} began as the house band of a basement club in {city} that never closes before three
+{name} met at music school and left before graduating, to play every night instead
+{name} started as a trio and grew one player at a time, like a good stew`,
+      core: `They play long, winding tunes about {t.noun} and the hours after midnight
+Their sound is brushed drums, a walking bass and a horn that sounds like it is telling a secret
+No two of their shows have ever been the same`,
+      mark: `Their best record was made in a single take, with the rain audible on the roof
+They always play in {colour} suits, however hot the room
+Their pianist hums along so loudly it is on every recording`,
+      trouble: `Their saxophonist once wandered off stage mid-solo and came back with a sandwich
+They have argued for eight years about whether to play the old standards`,
+      end: `The club where they started has a plaque by the stage
+They end every night with the same slow ballad, and the room always goes quiet
+Their next album is a suite about {t.noun}, in four long movements`},
+    Blues: {
+      start: `{name} started on a back porch outside {city}, with a cigar-box guitar and a harmonica
+{name} learned their trade in the juke joints along the river road
+{name} began when an old bluesman sold one of them his guitar for a dollar and a promise`,
+      core: `Their songs are about {t.noun}, hard luck and the trains that never stop
+Their sound is slide guitar, a stomping foot and a voice like gravel in honey
+They play every song a little slower than you expect, and it works`,
+      mark: `Their guitarist plays slide with the neck of an old {colour} bottle
+They have played the same juke joint every Friday for twenty years
+Their first record was cut in a hotel room in {city}, and you can hear the traffic`,
+      trouble: `Their singer swears the old guitar is cursed, and won't play anything else
+They once lost every instrument in a flood and played the whole tour on borrowed ones`,
+      end: `Young players come from all over to learn their licks
+They still finish every night with the first song the old bluesman taught them
+Their next album is about {t.noun}, recorded live on a riverboat`},
+    Folk: {
+      start: `{name} started singing old songs around a kitchen table in a cottage outside {city}
+{name} met at a folk festival in a muddy field, sharing the only dry tent
+{name} began as a family of fiddlers, and gathered friends along the way`,
+      core: `They sing about {t.noun}, the turning of the seasons and the people who came before
+Their sound is acoustic guitars, a banjo, a fiddle and close harmonies
+They collect old songs from grandparents and sing them back to their towns`,
+      mark: `Their album covers are always hand-drawn by one of their mothers
+They play in {colour} jumpers knitted by their fans
+Every show ends with everyone singing, band and audience, with no microphones at all`,
+      trouble: `Their banjo player went missing for a week and turned up having learned forty new songs
+They nearly split up over whether to add a drummer`,
+      end: `They have helped save a dozen old songs from being forgotten
+They walk between the villages on their spring tour, carrying everything they need
+Their next record is a book of songs about {t.noun}, with the words printed inside`},
+    Reggae: {
+      start: `{name} started playing on the harbour wall in {city}, with a borrowed bass and a lot of patience
+{name} grew out of a neighbourhood sound system that ran every weekend for ten years
+{name} began in a church youth group and took the harmonies out into the streets`,
+      core: `Their songs are about {t.noun}, unity and standing up for the people
+Their sound is offbeat guitar, deep bass and sweet three-part harmonies
+They play slow and steady, and the whole crowd sways like the sea`,
+      mark: `Their stage is always hung with {colour}, gold and green flags
+Their bass player's speaker cabinet is older than the band
+Their biggest song is sung at every protest and every party in {city}`,
+      trouble: `They once played for six hours straight because nobody wanted to go home
+Their singer gives away so many tickets that the shows never make money`,
+      end: `They run a free music school by the harbour
+They finish every show with a song for the fishermen
+Their next album is about {t.noun}, recorded in a shack by the sea`},
+    Soul: {
+      start: `{name} started in the choir of a little church in {city}, and never stopped singing
+{name} met on a factory line, harmonising over the noise of the machines
+{name} began as a vocal group singing on street corners for whoever would listen`,
+      core: `Their songs are about {t.noun}, heartbreak and the kind of love that lasts
+Their sound is a horn section, a tight groove and voices that can make a room cry
+They rehearse their dance steps as hard as their songs`,
+      mark: `They always perform in matching {colour} suits and dresses
+Their lead singer can hold a note for so long that audiences start to worry
+Their records are played at every wedding in {city}`,
+      trouble: `Their organ player and their drummer have been in love for years, and pretend not to be
+They once sang an encore so long that the venue's lights were turned off around them`,
+      end: `They still sing at the little church on the first Sunday of every month
+Their old songs are being found by a whole new generation
+Their next album is about {t.noun}, and the horn section is twice as big`},
+    Electronic: {
+      start: `{name} began as one person with a laptop, in a bedroom in {city}, at three in the morning
+{name} started throwing parties in an empty warehouse in {city} that the landlord forgot about
+{name} met at a club where they were the last two people dancing when the lights came up`,
+      core: `Their tracks are built from {t.noun}, field recordings and a kick drum that never lets up
+Their sound is synthesizers, pounding bass and a drop that shakes the floor
+Their live shows are improvised from a wall of blinking machines`,
+      mark: `Their light shows turn the whole room {colour}
+They play behind masks, and nobody knows what they look like
+Their longest set lasted eleven hours, and the crowd stayed for all of it`,
+      trouble: `A power cut once ended a festival set, and they finished it with a single battery speaker
+They spent a year making an album, then lost it, and made a better one in a month`,
+      end: `Their tracks are played in clubs on every continent
+They still put out a free track every full moon
+Their next album is about {t.noun}, made only from sounds recorded in {city}`},
     Soccer: {
       start: `{name} were founded by the workers of the town's mill, who wanted something to do on Saturdays
 {name} began in a pub back room, with a borrowed ball and a set of {colour} shirts

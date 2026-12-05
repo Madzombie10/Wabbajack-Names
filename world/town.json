@@ -1,5 +1,5 @@
 {
- "note": "Life in World's towns: musicians, set lists, menus, libraries, holy places, schools, orphanages, illnesses, specialities and treasures. Read as data by the app (townlife.js); {slots} are filled in there.",
+ "note": "Life in World's towns: musicians, set lists, menus, libraries, holy places, schools, orphanages, illnesses, specialities and treasures. Read as data by the app (townlife.js); {slots} are filled in there. genres: the newer band genres (since generation 7): their sound, the Ages they play in, their solo acts and their own songs for set lists (their lyrics are in blueprint/works.json, genres).",
  "solo": {
   "fantasy": {
    "kinds": [
@@ -309,7 +309,15 @@
   "Pop": "big choruses and bright lights",
   "Alternative": "jangling guitars and quiet-loud songs",
   "Synthwave": "synthesisers and drum machines",
-  "Metal": "heavy guitars and thunder drums"
+  "Metal": "heavy guitars and thunder drums",
+  "Country": "steel guitar, fiddle and a voice full of dust",
+  "Hip Hop": "heavy beats, samples and fast rhymes",
+  "Jazz": "brass, upright bass and brushed drums",
+  "Blues": "slide guitar, harmonica and a stomping foot",
+  "Folk": "acoustic guitars, banjo and voices in harmony",
+  "Reggae": "offbeat guitar, deep bass and sweet harmonies",
+  "Soul": "a horn section, a tight groove and a voice to stop your heart",
+  "Electronic": "pounding kick drums, synths and a drop that shakes the floor"
  },
  "songs": {
   "fantasy": [
@@ -6379,5 +6387,275 @@
     }
    }
   ]
+ },
+ "genres": {
+  "Country": {
+   "sound": "steel guitar, fiddle and a voice full of dust",
+   "eras": [
+    "modern"
+   ],
+   "solo": [
+    "country singer",
+    "steel guitar player",
+    "bluegrass fiddler"
+   ],
+   "songs": [
+    "Gravel Road Home",
+    "Whiskey on the Windowsill",
+    "Last Dance in {town}",
+    "Pickup Truck Prayer",
+    "Mama's Kitchen Table",
+    "Dust on the Dashboard",
+    "Cold Beer, Warm Heart",
+    "The County Line",
+    "Boots by the Door",
+    "Small Town Saturday",
+    "Rodeo Queen",
+    "Fence Posts and Fireflies",
+    "She Took the Dog",
+    "Tailgate Moon",
+    "Ten Miles Past {town}",
+    "Gone to Seed",
+    "Honky Tonk Halo",
+    "The Long Way to {capital}",
+    "Sweet Tea and Sorrow",
+    "Hay Bale Heartbreak"
+   ]
+  },
+  "Hip Hop": {
+   "sound": "heavy beats, samples and fast rhymes",
+   "eras": [
+    "modern",
+    "future"
+   ],
+   "solo": [
+    "rapper",
+    "beatmaker",
+    "freestyle rapper"
+   ],
+   "songs": [
+    "Concrete Dreams",
+    "Corner Store Kings",
+    "Paper Kites Over {town}",
+    "Started on the Block",
+    "Mic Check",
+    "Rooftop Freestyle",
+    "No Days Off",
+    "Gold on My Mind",
+    "Subway Sermon",
+    "Built From Nothing",
+    "Late Night Cypher",
+    "Crown Heavy",
+    "Southside Anthem",
+    "Grind and Shine",
+    "Elevator Music",
+    "Ten Toes Down",
+    "{capital} on My Mind",
+    "Bassline Gospel",
+    "Grandma's Prayers",
+    "Victory Lap"
+   ]
+  },
+  "Jazz": {
+   "sound": "brass, upright bass and brushed drums",
+   "eras": [
+    "modern",
+    "future"
+   ],
+   "solo": [
+    "jazz singer",
+    "saxophonist",
+    "trumpet player"
+   ],
+   "songs": [
+    "Blue Hour",
+    "Midnight in {capital}",
+    "Smoke and Satin",
+    "Lullaby for a Late Train",
+    "Brushes on the Snare",
+    "Moonlight Stroll",
+    "Gin and Velvet",
+    "The Last Set",
+    "Sugar Hill Swing",
+    "Rain on the Skylight",
+    "The Scenic Route",
+    "Waltz for Nobody",
+    "Cool Water Blues",
+    "Lamplight Serenade",
+    "After Hours",
+    "Basement Bop",
+    "Slow Cigarette",
+    "The Night Owl Shuffle",
+    "Little Sweet",
+    "Dark Room Dance"
+   ]
+  },
+  "Blues": {
+   "sound": "slide guitar, harmonica and a stomping foot",
+   "eras": [
+    "modern"
+   ],
+   "solo": [
+    "blues singer",
+    "slide guitarist",
+    "harmonica player"
+   ],
+   "songs": [
+    "Midnight Fork in the Road",
+    "Muddy Water Woman",
+    "Hard Luck Train",
+    "Two Dollar Shoes",
+    "Down at the Juke Joint",
+    "Rent Is Due Blues",
+    "Bottleneck Moan",
+    "Mean Old Landlord",
+    "River Rising",
+    "Cotton Field Holler",
+    "My Baby Left {town}",
+    "Whiskey and Rain",
+    "Back Porch Boogie",
+    "Old Dog Howl",
+    "Smokehouse Shuffle",
+    "Sunday Morning Sorrow",
+    "Sweeping Out the Blues",
+    "Graveyard Shift",
+    "Can't Buy a Break",
+    "Long Gone Lonesome"
+   ]
+  },
+  "Folk": {
+   "sound": "acoustic guitars, banjo and voices in harmony",
+   "eras": [
+    "modern"
+   ],
+   "solo": [
+    "folk singer",
+    "banjo player",
+    "fiddler"
+   ],
+   "songs": [
+    "The Willow by the Water",
+    "Harvest Moon Rising",
+    "Little Wren",
+    "Hedgerow Hymn",
+    "The Miller's Daughter",
+    "Kettle On",
+    "Roads Out of {town}",
+    "Barley in the Wind",
+    "Grandfather's Fiddle",
+    "The Lighthouse Keeper",
+    "Bramble and Rose",
+    "Winter Hearth",
+    "Wild Thyme Waltz",
+    "Walking to {capital}",
+    "Driftwood Lullaby",
+    "The Lamplighter",
+    "Seven Swallows",
+    "Old Mill Stream",
+    "Hazel and Ash",
+    "Come All You Weary"
+   ]
+  },
+  "Reggae": {
+   "sound": "offbeat guitar, deep bass and sweet harmonies",
+   "eras": [
+    "modern"
+   ],
+   "solo": [
+    "reggae singer",
+    "dub selector",
+    "roots singer"
+   ],
+   "songs": [
+    "Harbour Lights",
+    "Roots and Culture",
+    "Higher Ground",
+    "Sunrise Riddim",
+    "Island Time",
+    "Rise Up, Children",
+    "Sweet Water",
+    "Bamboo Shade",
+    "Lion Heart",
+    "Easy Skanking in {town}",
+    "Morning Mist on the Hills",
+    "Sound System Saturday",
+    "Coconut Moon",
+    "Morning Light",
+    "Freedom Train",
+    "Let the Rain Fall Easy",
+    "Walls Come Down",
+    "Green Hills Calling",
+    "People Moving",
+    "Steady Rocking"
+   ]
+  },
+  "Soul": {
+   "sound": "a horn section, a tight groove and a voice to stop your heart",
+   "eras": [
+    "modern",
+    "future"
+   ],
+   "solo": [
+    "soul singer",
+    "gospel singer",
+    "organ player"
+   ],
+   "songs": [
+    "Velvet Heartache",
+    "Sweet Honey Love",
+    "Midnight Sugar",
+    "Wide River Love",
+    "Champagne Tears",
+    "Groove Me Gently",
+    "Sunday in {capital}",
+    "Satin Sheets",
+    "Paradise Is You",
+    "Diamond Ring",
+    "Hold On, Baby",
+    "Lobby of the Grand",
+    "Golden Hour Love",
+    "Rain on My Window",
+    "Silk and Thunder",
+    "Porch Light On",
+    "Moonlight Testimony",
+    "Your Love Lifts Me",
+    "Pride and Pearls",
+    "Dancing in the Kitchen"
+   ]
+  },
+  "Electronic": {
+   "sound": "pounding kick drums, synths and a drop that shakes the floor",
+   "eras": [
+    "modern",
+    "future"
+   ],
+   "solo": [
+    "DJ",
+    "producer",
+    "live-looping artist"
+   ],
+   "songs": [
+    "Strobe Heart",
+    "Afterglow",
+    "Binary Sunrise",
+    "Subzero",
+    "Pulse",
+    "Lost in the Waveform",
+    "4am in {capital}",
+    "Prism",
+    "Kinetic",
+    "Phase Shift",
+    "Echo Chamber",
+    "Nova",
+    "Bassline Theory",
+    "Night Bus Euphoria",
+    "Signal to Noise",
+    "Infrared",
+    "Hyperdrive",
+    "Loop Me In",
+    "Quantum Kiss",
+    "Warehouse Church"
+   ]
+  }
  }
 }

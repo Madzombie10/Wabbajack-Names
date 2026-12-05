@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.149",
+  "date": "5 Dec 2026",
+  "title": "New sounds, bigger giants",
+  "changes": [
+   "Eight new kinds of band in the Names book: country, hip hop, jazz, blues, folk, reggae, soul and electronic. Each has its own names and its own Fable Forge story.",
+   "World: towns in new modern and futuristic worlds now have bands and singers in these genres too. Each genre has its own sound and its own songs on the set list.",
+   "Tap one of their songs and it's sung in that genre's own style: country songs about dirt roads and porches, hip hop about the block, jazz about the small hours, reggae about rising up, and so on. Every genre has many verses, choruses and bridges of its own.",
+   "Planets now come in very different sizes. Gas giants can be enormous, up to about thirteen times as wide as a world like yours, while some rocky worlds are only a third as wide. Each planet's card says how wide it is and how it compares with your world.",
+   "Worlds you saved before this update keep the music they had."
+  ]
+ },
+ {
   "version": "1.148",
   "date": "5 Dec 2026",
   "title": "Rockets, rocks and fuller songs",

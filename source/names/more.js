@@ -47,6 +47,40 @@ Object.assign(catalog.Band, {
 Object.assign(catalog.Band.Synthwave, {displayName: 'Synthwave Band', aliases: 'band bands music group synth synthwave retrowave outrun 80s eighties electronic', scene: 'neon'});
 Object.assign(catalog.Band.Metal, {displayName: 'Metal Band', aliases: 'band bands music group metal heavy metal doom thrash', scene: 'stage'});
 
+// Country, hip hop, jazz, blues, folk, reggae, soul and electronic (5 Dec 2026). Invented names only, checked against well-known acts.
+catalog.Band['Country'] = Object.assign(titles('The Dusty|Whiskey|Tumbleweed|Copper Creek|Gravel Road|Red Dirt|Pickup Truck|Lonesome|Barn Door|Prairie|Cottonwood|Long Haul|Rattlesnake|Silver Spur|Front Porch|Dry County',
+  'Ramblers|Drifters|Outlaws|Sweethearts|Ropers|Pickers|Roadhouse Band|Mavericks|Cowhands|Revival|Hollow Boys|Daughters|Brothers|Wranglers', ' ',
+  'Country bands sound like the open road and the small town: dirt roads, whiskey, porches and pickup trucks, with a gang of ramblers or sweethearts to finish.'),
+  {displayName: 'Country Band', aliases: 'band bands music group country western honky tonk nashville cowboy twang bluegrass americana', scene: 'goldplain'});
+catalog.Band['Hip Hop'] = Object.assign(titles('Concrete|Block|Southside|Gold Tooth|Midnight|Boombox|Corner Store|Uptown|Brick City|Stereo|Paper Plane|Velvet Rope|Subway|Rooftop|High Rise|Crown',
+  'Prophets|Collective|Syndicate|Kings|Poets|Mob|Assembly|Society|Dynasty|Crew|Cartel|Order|Republic|Theory', ' ',
+  'Hip hop crews name themselves after the block that raised them: concrete, corners, subways and crowns, with a collective, a crew or a dynasty to finish.'),
+  {displayName: 'Hip Hop Crew', aliases: 'band bands music group hip hop hiphop rap rapper rappers crew mc emcee beats', scene: 'backstreet'});
+catalog.Band['Jazz'] = Object.assign(titles('Blue Note|Midnight|Velvet|Smoky|Moonlight|Brass Lantern|Late Hour|Cool Water|Downtown|Satin|Blue Room|After Hours|Copper|Lamplight|Sugar Hill|Basement',
+  'Quartet|Quintet|Trio|Orchestra|Sextet|Big Band|Ensemble|Swingtet|Combo|Serenaders|Syncopators|Rhythm Kings|Club|Night Owls', ' ',
+  'Jazz groups are named for the hour and the room they play in, smoky, blue and after midnight, and then counted off: trio, quartet, quintet or big band.'),
+  {displayName: 'Jazz Band', aliases: 'band bands music group jazz swing bebop big band quartet quintet trio combo lounge', scene: 'velvetmoon'});
+catalog.Band['Blues'] = Object.assign(titles('Muddy River|Crossroads|Hound Dog|Mississippi|Delta|Rusty Nail|Low Down|Jukebox|Bottleneck|Hard Luck|Midnight Train|Cotton Field|Back Porch|Two Dollar|Gravel|Smokehouse',
+  'Shakers|Kings|Hounds|Rollers|Revue|Blues Band|Howlers|Mojo Men|Rounders|Ramblers|Juke Band|Prowlers|Moaners|Boogie Men', ' ',
+  'Blues bands carry the river and the railroad in their names: crossroads, deltas, hard luck and midnight trains, with a gang of howlers or shakers.'),
+  {displayName: 'Blues Band', aliases: 'band bands music group blues delta chicago slide guitar harmonica juke joint', scene: 'riverbend'});
+catalog.Band['Folk'] = Object.assign(titles('The Willow|Hearth|Lantern|Wild Thyme|Harvest|Hedgerow|Bramble|Little Wren|Rowan|Kettle|Fiddlehead|Old Mill|Meadowlark|Driftwood|Hazel|Barley',
+  'Collective|Family|Choir|String Band|Company|Kin|Sisters|Gathering|Union|Parish|Society|Revival|Fellowship|Assembly', ' ',
+  'Folk bands name themselves after hedgerows, hearths and small birds, then call themselves a family, a choir or a string band, as if anyone might join.'),
+  {displayName: 'Folk Band', aliases: 'band bands music group folk acoustic fiddle banjo traditional ballad indie folk', scene: 'greentree'});
+catalog.Band['Reggae'] = Object.assign(titles('Island|Roots|Sunrise|Coconut|Harbour|Riddim|Lion Heart|Sweet Water|Higher Ground|Easy Skank|Natural|Bamboo|Green Hills|Sound System|Tide|Rainbow',
+  'Messengers|Rockers|Vibration|Movement|Selectors|Foundation|Sound|Collective|Prophets|Rebels|Unity|Crew|Children|Band', ' ',
+  'Reggae bands speak of islands, roots and higher ground, and of what they carry: a message, a movement, a vibration or a sound.'),
+  {displayName: 'Reggae Band', aliases: 'band bands music group reggae ska dub roots dancehall island riddim', scene: 'tideline'});
+catalog.Band['Soul'] = Object.assign(titles('Velvet|Sweet|Golden|Silk|Sugar|Honey|Midnight|Satin|Heartbreak|Diamond|Crystal|Moonlight|Champagne|Sunday|Royal|Paradise',
+  'Tones|Delights|Sensations|Soulmates|Harmonies|Emotions|Charmers|Soul Revue|Groove|Devotions|Moods|Tempos|Sisters|Ambassadors', ' ',
+  'Soul groups sound sweet and expensive, velvet, honey and satin, and promise what they bring: delights, sensations or harmonies.'),
+  {displayName: 'Soul Group', aliases: 'band bands music group soul rnb r&b motown funk gospel groove', scene: 'lanternnight'});
+catalog.Band['Electronic'] = Object.assign(titles('Pulse|Circuit|Binary|Prism|Hyper|Subzero|Strobe|Quantum|Echo|Vector|Waveform|Phase|Afterglow|Nova|Kinetic|Infra',
+  'Theory|Machine|System|Protocol|Signal|Frequency|Loop|Collective|Engine|Sequence|Array|Mode|State|Lab', ' ',
+  'Electronic acts sound like the gear they play: circuits, pulses and waveforms, then a system, a signal or a loop.'),
+  {displayName: 'Electronic Act', aliases: 'band bands music group electronic edm techno house trance dance dj rave club', scene: 'datagrid'});
+
 // ---------- Sports teams ----------
 // Invented towns, so no team name is a real club's.
 {
