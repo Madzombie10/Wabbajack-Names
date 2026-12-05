@@ -1,2233 +1,663 @@
 {
-  "note": "Realm card sections (realmbook.js): the Guild Gazette and its Contracts Posted page (fantasy), each nation's news website (modern, futuristic), Culture as a traveller's leaflet (fantasy), travel advice (modern) or an entry permit (futuristic), and Government (the chart, and a parliament for elected nations). Placeholders: {realm} short name, {capital}, {town}, {faith}, {enemy}, {what}, {feast}, {ruler}, {known}, {money}, {lang}. Every person named here is a grown-up.",
-  "gazette": {
-    "mast": "The Guild Gazette",
-    "crest": "Adventurers' Guild · {capital} Chapter",
-    "price": [
-      "Price: one copper, or a good rumour",
-      "Price: one copper, paid at the door",
-      "Free to members in good standing",
-      "Price: two coppers, or a map",
-      "Read it here; do not take it to the tavern",
-      "Price: one copper, or a song"
-    ],
-    "issue": "Issue",
-    "first": "First issue",
-    "back": "Back issues",
-    "contracts": "Contracts posted",
-    "seeAll": "See all {n} contracts in {halls} ›",
-    "ranks": "Ranks & Rolls",
-    "front": "From the Front",
-    "tavern": "Tavern Talk",
-    "fallen": "Fallen",
-    "more": "Also in the news",
-    "quiet": [
-      "A quiet season. The guild's adventurers have taken to arguing about maps.",
-      "Nothing stirring. Even the rats in the guildhall cellar are bored.",
-      "A slow season for the guild. Three members have taken up knitting.",
-      "No monsters, no floods, no wars worth the name. The quartermaster is counting arrows again."
-    ],
-    "rankUp": [
-      "{who} raised to {rank} rank, for this: {deed}.",
-      "The guild has raised {who} to {rank} rank. {Deed}.",
-      "{who} now wears the {rank} badge. {Deed}, and the whole hall knows it."
-    ],
-    "noRanks": [
-      "No promotions this season. The guildmaster says standards are standards.",
-      "The rolls are unchanged. Two new members signed on; both say they've fought a dragon."
-    ],
-    "warLine": [
-      "The guild will not take contracts on either side of the war with {enemy}. Members who do so will lose their badge.",
-      "The guild stays out of the quarrel with {enemy}. Escort work on the roads behind the lines is still posted.",
-      "War with {enemy}. The guild offers to guide those fleeing the border, and nothing else."
-    ],
-    "peaceLine": [
-      "No war on our borders this season. The guild's swords are for monsters only.",
-      "Peace holds. The guild reminds members that brawling is not a contract."
-    ],
-    "tavernLine": [
-      "They say {known} isn't all it's made out to be. They say a lot of things.",
-      "Word in the taproom is that someone has been asking about {relic}.",
-      "A pilgrim swears they saw lights over {town} three nights running.",
-      "The cook at the guildhall has a new stew. Nobody will say what is in it.",
-      "They say a map to an old vault is going round {town}. They say it costs a fortune and is probably fake.",
-      "A bard in {capital} claims to have outsung a siren. Witnesses disagree."
-    ],
-    "fallenLine": [
-      "Remembered at the Hearth: {who}, lost on a contract near {town}.",
-      "The guild mourns {who}, who did not come back from {what}."
-    ],
-    "noFallen": [
-      "No names added to the Hearth this season. May it stay that way."
-    ]
-  },
-  "halls": {
-    "word": [
-      "Lantern",
-      "Claw",
-      "Tankard",
-      "Anvil",
-      "Compass",
-      "Shield",
-      "Raven",
-      "Antler",
-      "Horn",
-      "Key",
-      "Ember",
-      "Oak",
-      "Hound",
-      "Lantern-Moth",
-      "Broken Sword",
-      "Crossed Keys",
-      "Ninth Life",
-      "Long Road",
-      "Green Door",
-      "Iron Kettle",
-      "Wandering Star",
-      "Last Coin",
-      "Old Map",
-      "Copper Bell",
-      "Salt Barrel",
-      "Grey Stag"
-    ],
-    "pattern": [
-      "The {a} & {b}",
-      "The {a}",
-      "The {a} Hall",
-      "The House of the {a}"
-    ],
-    "sign": [
-      "🏮",
-      "🛡",
-      "🍺",
-      "⚒",
-      "🧭",
-      "🗝",
-      "🐾",
-      "🦌",
-      "🔔",
-      "🔥",
-      "🌳",
-      "🐺",
-      "⚔",
-      "🚪",
-      "⭐",
-      "🪙",
-      "🗺"
-    ],
-    "master": "Guildmaster"
-  },
-  "ranks": [
-    "Copper",
-    "Silver",
-    "Gold",
-    "Starsteel"
+ "note": "Realm card sections (realmbook.js): the Guild Gazette and its Contracts Posted page (fantasy), each nation's news website (modern, futuristic), Culture as a traveller's leaflet (fantasy), travel advice (modern) or an entry permit (futuristic), and Government (the chart, and a parliament for elected nations). Placeholders: {realm} short name, {capital}, {town}, {faith}, {enemy}, {what}, {feast}, {ruler}, {known}, {money}, {lang}. Every person named here is a grown-up.",
+ "gazette": {
+  "mast": "The Guild Gazette",
+  "crest": "Adventurers' Guild · {capital} Chapter",
+  "price": ["Price: one copper, or a good rumour", "Price: one copper, paid at the door", "Free to members in good standing", "Price: two coppers, or a map", "Read it here; do not take it to the tavern", "Price: one copper, or a song"],
+  "issue": "Issue",
+  "first": "First issue",
+  "back": "Back issues",
+  "contracts": "Contracts posted",
+  "seeAll": "See all {n} contracts in {halls} ›",
+  "ranks": "Ranks & Rolls",
+  "front": "From the Front",
+  "tavern": "Tavern Talk",
+  "fallen": "Fallen",
+  "more": "Also in the news",
+  "quiet": ["A quiet season. The guild's adventurers have taken to arguing about maps.", "Nothing stirring. Even the rats in the guildhall cellar are bored.", "A slow season for the guild. Three members have taken up knitting.", "No monsters, no floods, no wars worth the name. The quartermaster is counting arrows again."],
+  "rankUp": ["{who} raised to {rank} rank, for this: {deed}.", "The guild has raised {who} to {rank} rank. {Deed}.", "{who} now wears the {rank} badge. {Deed}, and the whole hall knows it."],
+  "noRanks": ["No promotions this season. The guildmaster says standards are standards.", "The rolls are unchanged. Two new members signed on; both say they've fought a dragon."],
+  "warLine": ["The guild will not take contracts on either side of the war with {enemy}. Members who do so will lose their badge.", "The guild stays out of the quarrel with {enemy}. Escort work on the roads behind the lines is still posted.", "War with {enemy}. The guild offers to guide those fleeing the border, and nothing else."],
+  "peaceLine": ["No war on our borders this season. The guild's swords are for monsters only.", "Peace holds. The guild reminds members that brawling is not a contract."],
+  "tavernLine": ["They say {known} isn't all it's made out to be. They say a lot of things.", "Word in the taproom is that someone has been asking about {relic}.", "A pilgrim swears they saw lights over {town} three nights running.", "The cook at the guildhall has a new stew. Nobody will say what is in it.", "They say a map to an old vault is going round {town}. They say it costs a fortune and is probably fake.", "A bard in {capital} claims to have outsung a siren. Witnesses disagree."],
+  "fallenLine": ["Remembered at the Hearth: {who}, lost on a contract near {town}.", "The guild mourns {who}, who did not come back from {what}."],
+  "noFallen": ["No names added to the Hearth this season. May it stay that way."]
+ },
+ "halls": {
+  "word": ["Lantern", "Claw", "Tankard", "Anvil", "Compass", "Shield", "Raven", "Antler", "Horn", "Key", "Ember", "Oak", "Hound", "Lantern-Moth", "Broken Sword", "Crossed Keys", "Ninth Life", "Long Road", "Green Door", "Iron Kettle", "Wandering Star", "Last Coin", "Old Map", "Copper Bell", "Salt Barrel", "Grey Stag"],
+  "pattern": ["The {a} & {b}", "The {a}", "The {a} Hall", "The House of the {a}"],
+  "sign": ["🏮", "🛡", "🍺", "⚒", "🧭", "🗝", "🐾", "🦌", "🔔", "🔥", "🌳", "🐺", "⚔", "🚪", "⭐", "🪙", "🗺"],
+  "master": "Guildmaster"
+ },
+ "ranks": ["Copper", "Silver", "Gold", "Starsteel"],
+ "status": {"open": "Open", "taken": "Taken", "done": "Done", "lost": "Failed"},
+ "quests": {
+  "beast": [
+   {"t": "Slay the {what} troubling {town}", "d": "It has been seen on the hills above {town}. Proof of its death to be brought to the guildhall.", "ic": "🐉", "rank": 2, "pay": [250, 600]},
+   {"t": "Drive the {what} away from {town}", "d": "No need to kill it. Just make it go somewhere that isn't here.", "ic": "🐾", "rank": 1, "pay": [60, 150]},
+   {"t": "Find the lair of the {what}", "d": "Map the way in. Do not wake it. Do not take anything shiny.", "ic": "🗺", "rank": 1, "pay": [80, 200]}
   ],
-  "status": {
-    "open": "Open",
-    "taken": "Taken",
-    "done": "Done",
-    "lost": "Failed"
+  "disaster": [
+   {"t": "Clear the ruins in {town}", "d": "Dig out what can be saved after the {what}. Strong backs wanted more than swords.", "ic": "⛏", "rank": 0, "pay": [15, 40]},
+   {"t": "Guard the road to {town}", "d": "After the {what}, looters have been seen on the road. Keep the carts moving.", "ic": "🛡", "rank": 0, "pay": [20, 45]},
+   {"t": "Find out what caused the {what}", "d": "The council wants an answer it can believe. Bring proof, not guesses.", "ic": "🔎", "rank": 1, "pay": [50, 120]}
+  ],
+  "war": [
+   {"t": "Escort refugees away from the border", "d": "Families are leaving the villages near {enemy}. Take them safely to {town}. The guild takes no side.", "ic": "🧳", "rank": 1, "pay": [40, 90]},
+   {"t": "Carry letters to {town}", "d": "The war has closed the usual roads. Find another way.", "ic": "✉", "rank": 0, "pay": [15, 35]},
+   {"t": "Bring back the wounded from the front", "d": "Healers wanted, and anyone with a cart. No fighting.", "ic": "✚", "rank": 0, "pay": [25, 50]}
+  ],
+  "theft": [
+   {"t": "Track down the thief of {town}", "d": "Something precious was taken. The owner offers a reward and no questions.", "ic": "🗝", "rank": 1, "pay": [80, 220]},
+   {"t": "Recover what was stolen", "d": "The trail leads out of {town}. Bring it back whole.", "ic": "💍", "rank": 2, "pay": [150, 400]}
+  ],
+  "sickness": [
+   {"t": "Fetch the healing herb for {town}", "d": "It only grows on the high slopes, and only at dawn. Hurry.", "ic": "🌿", "rank": 0, "pay": [20, 60]},
+   {"t": "Escort the healer to {town}", "d": "The healer must arrive alive. That is the whole job.", "ic": "✚", "rank": 1, "pay": [40, 90]}
+  ],
+  "feast": [
+   {"t": "Keep the peace at {feast}", "d": "Crowds, drink and fireworks. Stand where you're told and smile.", "ic": "🎉", "rank": 0, "pay": [10, 25]},
+   {"t": "Fetch what the feast needs", "d": "{feast} is coming and the cooks are short of everything. A list will be provided.", "ic": "🧺", "rank": 0, "pay": [12, 30]}
+  ],
+  "everyday": [
+   {"t": "Clear the rats from the cellars of {town}", "d": "Big ones. Bring a lantern and a strong stomach.", "ic": "🐀", "rank": 0, "pay": [8, 20]},
+   {"t": "Escort a merchant to {town}", "d": "One wagon, two mules and a merchant who talks too much.", "ic": "🐴", "rank": 0, "pay": [20, 45]},
+   {"t": "Clear the road of bandits", "d": "The road out of {town} has had three robberies this month.", "ic": "⚔", "rank": 1, "pay": [60, 140]},
+   {"t": "Map the caves near {town}", "d": "The guild needs a proper map. Previous maps were drawn by optimists.", "ic": "🗺", "rank": 1, "pay": [40, 100]},
+   {"t": "Find the lost bell of {town}", "d": "It went missing on a feast night. Nobody remembers why.", "ic": "🔔", "rank": 0, "pay": [15, 30]},
+   {"t": "Deliver a sealed letter to {capital}", "d": "Do not open it. Do not lose it. Do not ask.", "ic": "✉", "rank": 0, "pay": [10, 25]},
+   {"t": "Guard the treasury of {capital}", "d": "Night watch, four weeks. The pay is good because it is boring.", "ic": "🪙", "rank": 0, "pay": [25, 50]},
+   {"t": "Hunt the wolves above {town}", "d": "They have taken sheep from three farms. The shepherds will show you where.", "ic": "🐺", "rank": 1, "pay": [40, 90]},
+   {"t": "Search the old watchtower near {town}", "d": "Lights have been seen in it. Find out whose.", "ic": "🏚", "rank": 1, "pay": [35, 80]}
+  ],
+  "posters": ["the council of {realm}", "{ruler}", "the reeve of {town}", "a merchant of {town}", "the temple of {faith}", "the farmers of {town}", "the guild itself", "an anonymous patron", "the millers' company of {town}"],
+  "companies": ["The {a} Company", "The {a}s", "The Order of the {a}", "The {a} Band"],
+  "noticeWhere": "{town}, and the country round it",
+  "labels": {"posted": "Posted by", "hall": "Hall", "where": "Where", "reward": "Reward", "rank": "Rank", "status": "Status", "taker": "Taken by", "orAbove": "{rank} or above", "since": "since {year}", "back": "‹ Back to the Gazette", "backBoard": "‹ Back to the contracts", "boardTitle": "Contracts Posted", "boardSub": "The Guild Gazette · {year}"}
+ },
+ "news": {
+  "names": ["{realm} News Exchange", "{realm} Broadcasting", "The {capital} Wire", "{realm} 24", "{realm} Public Television", "The {realm} Herald", "Channel One {realm}", "{capital} Daily"],
+  "future": ["{realm} Datastream", "{capital} Holo", "{realm} Live Feed", "NetCast {realm}", "{realm} Signal Network", "The {capital} Stream"],
+  "tabs": {"top": "Top", "politics": "Politics", "world": "World", "tech": "Tech", "sport": "Sport", "culture": "Culture"},
+  "cats": {"politics": "POLITICS", "world": "WORLD", "tech": "TECH", "sport": "SPORT", "culture": "CULTURE", "disaster": "DISASTER", "health": "HEALTH", "business": "BUSINESS", "news": "NEWS"},
+  "live": "LIVE",
+  "more": "MORE STORIES",
+  "archive": "ARCHIVE",
+  "none": "No stories yet.",
+  "quiet": ["A slow news day in {realm}. The weather led the bulletin.", "Nothing much happened in {realm}. A cat was rescued from a tree in {town}."],
+  "footer": "© {name} · {realm}'s news, every hour",
+  "mascot": ["Harbour", "United", "Rovers", "City", "Athletic", "Wanderers", "Lions", "Comets", "Mariners", "Rangers", "Falcons", "Miners"],
+  "sport": ["{a} beat {b} {s1}–{s2} to win the {realm} Cup.", "{a} and {b} draw {s1}–{s1} in a bad-tempered derby.", "{a} top the {realm} League after beating {b} {s1}–{s2}.", "Late goal sends {a} past {b}, {s1}–{s2}, and into the final."],
+  "futureSport": ["{a} win the {realm} Grav-League, beating {b} {s1}–{s2}.", "{a} and {b} tie {s1}–{s1} in the zero-g derby.", "Drone-racing: {a} take the {realm} Circuit by four seconds."],
+  "culture": ["{feast} draws record crowds in {capital}.", "Tickets for {feast} sell out in an hour.", "A new museum opens in {town}, all about {known}.", "Film made in {town} wins the {realm} Prize."]
+ },
+ "culture": {
+  "welcome": "Welcome to {realm}",
+  "manners": "Mind your manners",
+  "say": "Say",
+  "when": "When to come",
+  "eat": "Eat",
+  "seasons": ["Spring", "Summer", "Autumn", "Winter"],
+  "sayings": ["The road home is always shorter.", "A guest's cup is never empty.", "Measure twice, then ask your grandmother.", "Quiet hands, quick feet.", "The gods are listening, so speak kindly.", "Bread before argument.", "Every wall was once a quarrel.", "Count the coins, then count the friends.", "The well remembers who was thirsty.", "Light a lamp before you curse the dark.", "Never trust a bridge you haven't crossed twice.", "Old boots know the way."],
+  "mannersAll": ["Greet the host before the hearth", "Take off your hat indoors", "Accept the first cup you are offered", "Leave a crumb for the house spirits", "Never whistle after dark", "Pay your tab before you sing", "Bow to anyone older than you", "Never count someone else's coins aloud", "Wipe your boots on every threshold", "Never point at the moon"],
+  "mannersGov": {
+   "Theocracy": ["Stop talking when the temple bell rings", "Cover your head in holy places", "Never swear by {faith}"],
+   "Monarchy": ["Bow when the royal banner passes", "Never sit while a noble stands", "Speak of {ruler} with respect, even in jest"],
+   "Republic": ["Shake hands with everyone at the table", "Vote, or be teased about it for a year", "Speak your mind at the town meeting"],
+   "Oligarchy": ["Settle every deal with a handshake and a coin", "Never haggle on a holy day", "Always ask who owns the inn"],
+   "Collective": ["Share your bread with the table", "Help with the harvest if you stay a week", "Never boast about what you own"],
+   "Federation": ["Learn which province you are in", "Toast each province at dinner", "Never mix up the provinces' flags"],
+   "Dictatorship": ["Carry your papers everywhere", "Never joke about {ruler}", "Stand when the anthem plays"],
+   "Magical": ["Never touch a mage's staff", "Ask before reading any book aloud", "Leave the circles in the square unbroken"],
+   "Strange": ["Walk only on the left side of a bridge", "Answer every question with a question on the first day of the month", "Never wear yellow in the capital"]
   },
-  "quests": {
-    "beast": [
-      {
-        "t": "Slay the {what} troubling {town}",
-        "d": "It has been seen on the hills above {town}. Proof of its death to be brought to the guildhall.",
-        "ic": "🐉",
-        "rank": 2,
-        "pay": [
-          250,
-          600
-        ]
-      },
-      {
-        "t": "Drive the {what} away from {town}",
-        "d": "No need to kill it. Just make it go somewhere that isn't here.",
-        "ic": "🐾",
-        "rank": 1,
-        "pay": [
-          60,
-          150
-        ]
-      },
-      {
-        "t": "Find the lair of the {what}",
-        "d": "Map the way in. Do not wake it. Do not take anything shiny.",
-        "ic": "🗺",
-        "rank": 1,
-        "pay": [
-          80,
-          200
-        ]
-      }
-    ],
-    "disaster": [
-      {
-        "t": "Clear the ruins in {town}",
-        "d": "Dig out what can be saved after the {what}. Strong backs wanted more than swords.",
-        "ic": "⛏",
-        "rank": 0,
-        "pay": [
-          15,
-          40
-        ]
-      },
-      {
-        "t": "Guard the road to {town}",
-        "d": "After the {what}, looters have been seen on the road. Keep the carts moving.",
-        "ic": "🛡",
-        "rank": 0,
-        "pay": [
-          20,
-          45
-        ]
-      },
-      {
-        "t": "Find out what caused the {what}",
-        "d": "The council wants an answer it can believe. Bring proof, not guesses.",
-        "ic": "🔎",
-        "rank": 1,
-        "pay": [
-          50,
-          120
-        ]
-      }
-    ],
-    "war": [
-      {
-        "t": "Escort refugees away from the border",
-        "d": "Families are leaving the villages near {enemy}. Take them safely to {town}. The guild takes no side.",
-        "ic": "🧳",
-        "rank": 1,
-        "pay": [
-          40,
-          90
-        ]
-      },
-      {
-        "t": "Carry letters to {town}",
-        "d": "The war has closed the usual roads. Find another way.",
-        "ic": "✉",
-        "rank": 0,
-        "pay": [
-          15,
-          35
-        ]
-      },
-      {
-        "t": "Bring back the wounded from the front",
-        "d": "Healers wanted, and anyone with a cart. No fighting.",
-        "ic": "✚",
-        "rank": 0,
-        "pay": [
-          25,
-          50
-        ]
-      }
-    ],
-    "theft": [
-      {
-        "t": "Track down the thief of {town}",
-        "d": "Something precious was taken. The owner offers a reward and no questions.",
-        "ic": "🗝",
-        "rank": 1,
-        "pay": [
-          80,
-          220
-        ]
-      },
-      {
-        "t": "Recover what was stolen",
-        "d": "The trail leads out of {town}. Bring it back whole.",
-        "ic": "💍",
-        "rank": 2,
-        "pay": [
-          150,
-          400
-        ]
-      }
-    ],
-    "sickness": [
-      {
-        "t": "Fetch the healing herb for {town}",
-        "d": "It only grows on the high slopes, and only at dawn. Hurry.",
-        "ic": "🌿",
-        "rank": 0,
-        "pay": [
-          20,
-          60
-        ]
-      },
-      {
-        "t": "Escort the healer to {town}",
-        "d": "The healer must arrive alive. That is the whole job.",
-        "ic": "✚",
-        "rank": 1,
-        "pay": [
-          40,
-          90
-        ]
-      }
-    ],
-    "feast": [
-      {
-        "t": "Keep the peace at {feast}",
-        "d": "Crowds, drink and fireworks. Stand where you're told and smile.",
-        "ic": "🎉",
-        "rank": 0,
-        "pay": [
-          10,
-          25
-        ]
-      },
-      {
-        "t": "Fetch what the feast needs",
-        "d": "{feast} is coming and the cooks are short of everything. A list will be provided.",
-        "ic": "🧺",
-        "rank": 0,
-        "pay": [
-          12,
-          30
-        ]
-      }
-    ],
-    "everyday": [
-      {
-        "t": "Clear the rats from the cellars of {town}",
-        "d": "Big ones. Bring a lantern and a strong stomach.",
-        "ic": "🐀",
-        "rank": 0,
-        "pay": [
-          8,
-          20
-        ]
-      },
-      {
-        "t": "Escort a merchant to {town}",
-        "d": "One wagon, two mules and a merchant who talks too much.",
-        "ic": "🐴",
-        "rank": 0,
-        "pay": [
-          20,
-          45
-        ]
-      },
-      {
-        "t": "Clear the road of bandits",
-        "d": "The road out of {town} has had three robberies this month.",
-        "ic": "⚔",
-        "rank": 1,
-        "pay": [
-          60,
-          140
-        ]
-      },
-      {
-        "t": "Map the caves near {town}",
-        "d": "The guild needs a proper map. Previous maps were drawn by optimists.",
-        "ic": "🗺",
-        "rank": 1,
-        "pay": [
-          40,
-          100
-        ]
-      },
-      {
-        "t": "Find the lost bell of {town}",
-        "d": "It went missing on a feast night. Nobody remembers why.",
-        "ic": "🔔",
-        "rank": 0,
-        "pay": [
-          15,
-          30
-        ]
-      },
-      {
-        "t": "Deliver a sealed letter to {capital}",
-        "d": "Do not open it. Do not lose it. Do not ask.",
-        "ic": "✉",
-        "rank": 0,
-        "pay": [
-          10,
-          25
-        ]
-      },
-      {
-        "t": "Guard the treasury of {capital}",
-        "d": "Night watch, four weeks. The pay is good because it is boring.",
-        "ic": "🪙",
-        "rank": 0,
-        "pay": [
-          25,
-          50
-        ]
-      },
-      {
-        "t": "Hunt the wolves above {town}",
-        "d": "They have taken sheep from three farms. The shepherds will show you where.",
-        "ic": "🐺",
-        "rank": 1,
-        "pay": [
-          40,
-          90
-        ]
-      },
-      {
-        "t": "Search the old watchtower near {town}",
-        "d": "Lights have been seen in it. Find out whose.",
-        "ic": "🏚",
-        "rank": 1,
-        "pay": [
-          35,
-          80
-        ]
-      }
-    ],
-    "posters": [
-      "the council of {realm}",
-      "{ruler}",
-      "the reeve of {town}",
-      "a merchant of {town}",
-      "the temple of {faith}",
-      "the farmers of {town}",
-      "the guild itself",
-      "an anonymous patron",
-      "the millers' company of {town}"
-    ],
-    "companies": [
-      "The {a} Company",
-      "The {a}s",
-      "The Order of the {a}",
-      "The {a} Band"
-    ],
-    "noticeWhere": "{town}, and the country round it",
-    "labels": {
-      "posted": "Posted by",
-      "hall": "Hall",
-      "where": "Where",
-      "reward": "Reward",
-      "rank": "Rank",
-      "status": "Status",
-      "taker": "Taken by",
-      "orAbove": "{rank} or above",
-      "since": "since {year}",
-      "back": "‹ Back to the Gazette",
-      "backBoard": "‹ Back to the contracts",
-      "boardTitle": "Contracts Posted",
-      "boardSub": "The Guild Gazette · {year}"
-    }
+  "taboo": ["Never speak ill of the dead in {capital}", "Never refuse bread", "Never cut your hair at a new moon", "Never sit with your back to the door", "Never mention {enemy} at dinner"],
+  "foods": {
+   "coast": ["smoked fish on barley", "crab stew", "seaweed bread", "salted herring", "oysters roasted in the shell"],
+   "land": ["honeyed oat cakes", "roast boar with apples", "mushroom pie", "barley soup", "goat's cheese and flatbread", "spiced lentils", "pork and plum pie"],
+   "drink": ["warm milk", "cider", "mead", "spiced wine", "pine-needle tea", "dark ale", "plum brandy"]
   },
-  "news": {
-    "names": [
-      "{realm} News Exchange",
-      "{realm} Broadcasting",
-      "The {capital} Wire",
-      "{realm} 24",
-      "{realm} Public Television",
-      "The {realm} Herald",
-      "Channel One {realm}",
-      "{capital} Daily"
-    ],
-    "future": [
-      "{realm} Datastream",
-      "{capital} Holo",
-      "{realm} Live Feed",
-      "NetCast {realm}",
-      "{realm} Signal Network",
-      "The {capital} Stream"
-    ],
-    "tabs": {
-      "top": "Top",
-      "politics": "Politics",
-      "world": "World",
-      "tech": "Tech",
-      "sport": "Sport",
-      "culture": "Culture"
-    },
-    "cats": {
-      "politics": "POLITICS",
-      "world": "WORLD",
-      "tech": "TECH",
-      "sport": "SPORT",
-      "culture": "CULTURE",
-      "disaster": "DISASTER",
-      "health": "HEALTH",
-      "business": "BUSINESS",
-      "news": "NEWS"
-    },
-    "live": "LIVE",
-    "more": "MORE STORIES",
-    "archive": "ARCHIVE",
-    "none": "No stories yet.",
-    "quiet": [
-      "A slow news day in {realm}. The weather led the bulletin.",
-      "Nothing much happened in {realm}. A cat was rescued from a tree in {town}."
-    ],
-    "footer": "© {name} · {realm}'s news, every hour",
-    "mascot": [
-      "Harbour",
-      "United",
-      "Rovers",
-      "City",
-      "Athletic",
-      "Wanderers",
-      "Lions",
-      "Comets",
-      "Mariners",
-      "Rangers",
-      "Falcons",
-      "Miners"
-    ],
-    "sport": [
-      "{a} beat {b} {s1}–{s2} to win the {realm} Cup.",
-      "{a} and {b} draw {s1}–{s1} in a bad-tempered derby.",
-      "{a} top the {realm} League after beating {b} {s1}–{s2}.",
-      "Late goal sends {a} past {b}, {s1}–{s2}, and into the final."
-    ],
-    "futureSport": [
-      "{a} win the {realm} Grav-League, beating {b} {s1}–{s2}.",
-      "{a} and {b} tie {s1}–{s1} in the zero-g derby.",
-      "Drone-racing: {a} take the {realm} Circuit by four seconds."
-    ],
-    "culture": [
-      "{feast} draws record crowds in {capital}.",
-      "Tickets for {feast} sell out in an hour.",
-      "A new museum opens in {town}, all about {known}.",
-      "Film made in {town} wins the {realm} Prize."
-    ]
+  "feasts": {
+   "all": ["the Lantern Fair", "the Feast of First Frost", "Harvest Home", "the Night of Bells", "Founders' Day", "the Spring Market", "the Midsummer Bonfires", "the Long Night", "the Apple Wake", "the Ploughing Feast"],
+   "gov": {
+    "Theocracy": ["the Feast of {faith}", "the Night of Vigil", "the Pilgrims' Walk"],
+    "Monarchy": ["the King's Birthday", "Crown Day", "the Royal Hunt"],
+    "Republic": ["Charter Day", "the Vote Fair"],
+    "Oligarchy": ["the Great Market", "Ledger Day"],
+    "Collective": ["the Shared Harvest", "the Day of Many Hands"],
+    "Federation": ["Union Day", "the Provinces' Fair"],
+    "Dictatorship": ["Victory Parade", "the Leader's Day"],
+    "Magical": ["the Night of Falling Stars", "the Festival of Lights"],
+    "Strange": ["Upside-Down Day", "the Silent Fair"]
+   },
+   "coast": ["the Blessing of the Boats", "the Tide Feast"],
+   "what": ["lanterns in every window", "bonfires on the hills", "dancing in the square", "a parade through {capital}", "a day without work", "music until dawn", "the market stays open all night", "pies, a great many pies"],
+   "about": {"the Lantern Fair": "It began as a night market for travellers caught on the road after dark. Now every household in {realm} hangs a lantern at its door, and the streets of {capital} stay lit until morning.", "the Feast of First Frost": "The first hard frost means the slaughtering and salting must be done, so {realm} made a feast of it. Whatever will not keep through the cold is eaten that night.", "Harvest Home": "The last cart in from the fields is dressed with ribbons and walked through the town. Whoever cut the final sheaf sits at the head of the table.", "the Night of Bells": "Every bell in {realm} is rung at dusk to drive the old year's bad luck out of the houses. Children are allowed to make as much noise as they like, for once.", "Founders' Day": "It marks the day {realm} was founded, or the day everyone has agreed to say it was. The founders' names are read aloud in {capital}, and most people know them by heart.", "the Spring Market": "The first market after the roads reopen. People come as much for the news and the matchmaking as for the goods.", "the Midsummer Bonfires": "Fires are lit on every hill on the shortest night, each within sight of the next, so the whole of {realm} is joined by a chain of light.", "the Long Night": "The longest night of the year, kept awake. Families sit up together telling stories until the sun comes back, and it is bad luck to be the first asleep.", "the Apple Wake": "The orchards are thanked for the year's fruit with songs, and a cup of cider is poured over the roots of the oldest tree.", "the Ploughing Feast": "The first furrow of the year is cut by the oldest farmer in each village, and everyone eats in the field afterwards whatever the weather.", "the Feast of {faith}": "The holiest day of {faith}. The temples are full before dawn, and nobody in {realm} is turned away from a table that day.", "the Night of Vigil": "The faithful of {faith} keep watch from dusk to dawn with a single candle each. It is said a wish made as the candle dies is heard.", "the Pilgrims' Walk": "Thousands walk the old road to {capital} together, the last mile barefoot. Innkeepers along the way are forbidden to raise their prices.", "the King's Birthday": "The birthday of {ruler}, moved long ago to a day with better weather. There is a salute, a procession, and free bread in every square.", "Crown Day": "The day the crown of {realm} was first worn. The crown is carried through {capital} so that everyone may see it, under heavy guard.", "the Royal Hunt": "Once a real hunt, now mostly a ride through the royal forest with a great picnic at the end of it. The common folk follow on foot and are fed too.", "Charter Day": "The charter of {realm} is read aloud from the steps of the council house, every word of it. It takes most of the morning, and people bring cushions.", "the Vote Fair": "Voting day in {realm}, turned into a fair so that people would come. Candidates must stand at a stall and answer anything they are asked.", "the Great Market": "The trading houses of {realm} open their warehouses to all for one week. Fortunes are made, and a few are lost, before it ends.", "Ledger Day": "The year's accounts are closed and debts are settled or forgiven. By custom, nobody may be asked for money again until the next morning.", "the Shared Harvest": "Everything gathered is piled in the square and divided by need. The dividing is argued over for hours, which is half the fun.", "the Day of Many Hands": "A day when everyone in {realm} works on one great task together: a bridge, a barn, a road. Then they eat together beside it.", "Union Day": "It marks the day the provinces of {realm} agreed to stand together. Each province sends a banner to {capital}, and they are flown side by side.", "the Provinces' Fair": "Each province of {realm} brings its best food, music and animals to {capital} and tries to outdo the rest. The judging is famously bitter.", "Victory Parade": "The army of {realm} marches through {capital} past {ruler}. Attendance is not exactly required, but absences are noticed.", "the Leader's Day": "A day of speeches, banners and songs in praise of {ruler}. Schoolchildren practise for weeks.", "the Night of Falling Stars": "On this night the mages of {realm} send lights up to meet the falling stars. Children are told each one is a spell coming home.", "the Festival of Lights": "Every window, bridge and tower is lit for a week, and for those few nights {capital} can be seen from far out in the dark.", "Upside-Down Day": "For one day the rules of {realm} are turned over: servants give the orders, the young scold the old, and breakfast is eaten at night.", "the Silent Fair": "A whole fair held without a word spoken. Bargains are struck with hand signs, and the first to speak buys everyone a drink.", "the Blessing of the Boats": "Every boat in the harbour is dressed with flags and blessed before the season's first sailing. A boat left unblessed will not find a crew.", "the Tide Feast": "Kept on the day of the year's lowest tide, when the sands lie bare for miles. Tables are set out on the sea bed and carried back before the water returns.", "New Year": "The year turns at midnight with bells, fireworks and promises that are mostly forgotten within the month.", "Independence Day": "It marks the day {realm} first governed itself. There are flags on every building and fireworks over {capital} after dark.", "Harvest Fair": "Once the end of the farming year, now a fair of giant vegetables, cake contests and fairground rides in every town.", "Lighthouse Day": "It remembers a night when the lights along the coast of {realm} guided a whole fleet home through a storm. Every lighthouse is opened to visitors.", "Cup Final": "Not a holiday by law, but nobody in {realm} works that afternoon. The streets empty at kick-off and fill again at the whistle.", "Spring Festival": "A week of flowers, kites and music in the parks to mark the end of winter. Schools close for the first day.", "Remembrance Day": "A quiet day for those {realm} has lost in its wars. At noon the whole country stops for one minute of silence.", "Unity Day": "It marks the day the regions of {realm} became one country. Each town twins with another for the day and trades visitors.", "Midsummer": "The longest day of the year, kept out of doors. Most of {realm} goes to the lakes, the hills or the sea and stays up for the short night.", "Founding Day": "It marks the day the first habitat of {realm} was sealed and its air declared safe to breathe. The original airlock is opened to visitors.", "Blackout Hour": "For one hour every light in {capital} is turned off so that people can see the stars. It began as a power failure and was kept by popular demand.", "Launch Night": "It remembers the first ship {realm} sent beyond the sky. Small rockets are let off from rooftops, in registered launch zones only.", "the Long Uplink": "A day when every channel is open and free, so that families scattered across the settlements can talk for as long as they like.", "Grid Day": "It marks the day the power grid of {realm} was finished. Engineers are given the day off, and everybody else thanks them.", "Recycling Week": "A week of mending, swapping and giving away. By its end, nothing in {capital} is supposed to have been thrown out."},
+   "fixed": {"season": {"the Spring Market": 0, "the Ploughing Feast": 0, "Spring Festival": 0, "the Blessing of the Boats": 0, "the Midsummer Bonfires": 1, "Midsummer": 1, "the Feast of First Frost": 2, "Harvest Home": 2, "the Apple Wake": 2, "the Shared Harvest": 2, "Harvest Fair": 2, "the Long Night": 3, "New Year": 3, "the Night of Bells": 3}, "length": {"the Midsummer Bonfires": "one night", "Midsummer": "a day and a night", "New Year": "one night", "the Great Market": "a week", "the Festival of Lights": "a week", "Spring Festival": "a week", "Blackout Hour": "one hour", "the Tide Feast": "one day", "the Vote Fair": "one day", "Victory Parade": "one day", "Cup Final": "one day", "Harvest Home": "one day", "the Ploughing Feast": "one day", "the Blessing of the Boats": "one day", "the Long Uplink": "one day"}, "quiet": ["Remembrance Day", "the Night of Vigil", "the Silent Fair", "Blackout Hour", "the Long Night"], "howQuiet": ["candles are lit in the windows", "the bells are muffled", "families eat together at home", "the shops shut at noon", "old quarrels are meant to be mended", "people walk out together after dark", "the old stories are told to the children"], "quirkQuiet": ["Even the taverns keep their voices down.", "Children find it very long.", "Old people say it was kept better when they were young.", "Visitors are welcome, so long as they keep to the custom."]},
+   "kept": {"when": "Kept in {season}, for {length}.", "whenLabel": "How it is kept", "length": ["one day", "one night", "a day and a night", "three days", "a week"], "how": ["people wear their best clothes", "doors are left open to neighbours", "children go from house to house singing", "old quarrels are meant to be mended", "small gifts are given to children", "the oldest person in each street is visited first", "a great table is laid in the main square", "everyone wears something green", "musicians play at every corner", "nobody is allowed to eat alone", "the shops shut at noon", "a race is run through the streets of {capital}", "strangers are given a seat and a plate", "candles are floated down the river"], "howFuture": ["the walkways are strung with lights", "every screen shows the same broadcast", "neighbours share a meal in the common hall", "children are given the run of the upper tiers", "old quarrels are meant to be mended", "the transit lines run free all day", "drones draw pictures in the sky over {capital}", "the gardens are opened to everyone", "people wear something from the old world", "nobody is allowed to eat alone"], "quirk": ["It rains on it more often than not, and nobody minds.", "Visitors are welcome, and will be fed whether they like it or not.", "The people of {town} keep it a day early, and will not say why.", "Marriages made on this day are said to last.", "It was banned once, long ago, and was kept in secret until the ban was dropped.", "The same songs are sung every year, and everyone claims to be tired of them.", "Working on this day is thought to bring a year of bad luck.", "{capital} keeps it grandly; the villages keep it better.", "Old people say it was merrier when they were young."], "unknown": ["Nobody in {realm} is quite sure how {name} began, though every town has its own story and insists the others are wrong.", "{name} is older than the records of {realm}. It is kept because it has always been kept."]}
   },
-  "culture": {
-    "welcome": "Welcome to {realm}",
-    "manners": "Mind your manners",
-    "say": "Say",
-    "when": "When to come",
-    "eat": "Eat",
-    "seasons": [
-      "Spring",
-      "Summer",
-      "Autumn",
-      "Winter"
-    ],
-    "sayings": [
-      "The road home is always shorter.",
-      "A guest's cup is never empty.",
-      "Measure twice, then ask your grandmother.",
-      "Quiet hands, quick feet.",
-      "The gods are listening, so speak kindly.",
-      "Bread before argument.",
-      "Every wall was once a quarrel.",
-      "Count the coins, then count the friends.",
-      "The well remembers who was thirsty.",
-      "Light a lamp before you curse the dark.",
-      "Never trust a bridge you haven't crossed twice.",
-      "Old boots know the way."
-    ],
-    "mannersAll": [
-      "Greet the host before the hearth",
-      "Take off your hat indoors",
-      "Accept the first cup you are offered",
-      "Leave a crumb for the house spirits",
-      "Never whistle after dark",
-      "Pay your tab before you sing",
-      "Bow to anyone older than you",
-      "Never count someone else's coins aloud",
-      "Wipe your boots on every threshold",
-      "Never point at the moon"
-    ],
-    "mannersGov": {
-      "Theocracy": [
-        "Stop talking when the temple bell rings",
-        "Cover your head in holy places",
-        "Never swear by {faith}"
-      ],
-      "Monarchy": [
-        "Bow when the royal banner passes",
-        "Never sit while a noble stands",
-        "Speak of {ruler} with respect, even in jest"
-      ],
-      "Republic": [
-        "Shake hands with everyone at the table",
-        "Vote, or be teased about it for a year",
-        "Speak your mind at the town meeting"
-      ],
-      "Oligarchy": [
-        "Settle every deal with a handshake and a coin",
-        "Never haggle on a holy day",
-        "Always ask who owns the inn"
-      ],
-      "Collective": [
-        "Share your bread with the table",
-        "Help with the harvest if you stay a week",
-        "Never boast about what you own"
-      ],
-      "Federation": [
-        "Learn which province you are in",
-        "Toast each province at dinner",
-        "Never mix up the provinces' flags"
-      ],
-      "Dictatorship": [
-        "Carry your papers everywhere",
-        "Never joke about {ruler}",
-        "Stand when the anthem plays"
-      ],
-      "Magical": [
-        "Never touch a mage's staff",
-        "Ask before reading any book aloud",
-        "Leave the circles in the square unbroken"
-      ],
-      "Strange": [
-        "Walk only on the left side of a bridge",
-        "Answer every question with a question on the first day of the month",
-        "Never wear yellow in the capital"
-      ]
-    },
-    "taboo": [
-      "Never speak ill of the dead in {capital}",
-      "Never refuse bread",
-      "Never cut your hair at a new moon",
-      "Never sit with your back to the door",
-      "Never mention {enemy} at dinner"
-    ],
-    "foods": {
-      "coast": [
-        "smoked fish on barley",
-        "crab stew",
-        "seaweed bread",
-        "salted herring",
-        "oysters roasted in the shell"
-      ],
-      "land": [
-        "honeyed oat cakes",
-        "roast boar with apples",
-        "mushroom pie",
-        "barley soup",
-        "goat's cheese and flatbread",
-        "spiced lentils",
-        "pork and plum pie"
-      ],
-      "drink": [
-        "warm milk",
-        "cider",
-        "mead",
-        "spiced wine",
-        "pine-needle tea",
-        "dark ale",
-        "plum brandy"
-      ]
-    },
-    "feasts": {
-      "all": [
-        "the Lantern Fair",
-        "the Feast of First Frost",
-        "Harvest Home",
-        "the Night of Bells",
-        "Founders' Day",
-        "the Spring Market",
-        "the Midsummer Bonfires",
-        "the Long Night",
-        "the Apple Wake",
-        "the Ploughing Feast"
-      ],
-      "gov": {
-        "Theocracy": [
-          "the Feast of {faith}",
-          "the Night of Vigil",
-          "the Pilgrims' Walk"
-        ],
-        "Monarchy": [
-          "the King's Birthday",
-          "Crown Day",
-          "the Royal Hunt"
-        ],
-        "Republic": [
-          "Charter Day",
-          "the Vote Fair"
-        ],
-        "Oligarchy": [
-          "the Great Market",
-          "Ledger Day"
-        ],
-        "Collective": [
-          "the Shared Harvest",
-          "the Day of Many Hands"
-        ],
-        "Federation": [
-          "Union Day",
-          "the Provinces' Fair"
-        ],
-        "Dictatorship": [
-          "Victory Parade",
-          "the Leader's Day"
-        ],
-        "Magical": [
-          "the Night of Falling Stars",
-          "the Festival of Lights"
-        ],
-        "Strange": [
-          "Upside-Down Day",
-          "the Silent Fair"
-        ]
-      },
-      "coast": [
-        "the Blessing of the Boats",
-        "the Tide Feast"
-      ],
-      "what": [
-        "lanterns in every window",
-        "bonfires on the hills",
-        "dancing in the square",
-        "a parade through {capital}",
-        "a day without work",
-        "music until dawn",
-        "the market stays open all night",
-        "pies, a great many pies"
-      ],
-      "about": {
-        "the Lantern Fair": "It began as a night market for travellers caught on the road after dark. Now every household in {realm} hangs a lantern at its door, and the streets of {capital} stay lit until morning.",
-        "the Feast of First Frost": "The first hard frost means the slaughtering and salting must be done, so {realm} made a feast of it. Whatever will not keep through the cold is eaten that night.",
-        "Harvest Home": "The last cart in from the fields is dressed with ribbons and walked through the town. Whoever cut the final sheaf sits at the head of the table.",
-        "the Night of Bells": "Every bell in {realm} is rung at dusk to drive the old year's bad luck out of the houses. Children are allowed to make as much noise as they like, for once.",
-        "Founders' Day": "It marks the day {realm} was founded, or the day everyone has agreed to say it was. The founders' names are read aloud in {capital}, and most people know them by heart.",
-        "the Spring Market": "The first market after the roads reopen. People come as much for the news and the matchmaking as for the goods.",
-        "the Midsummer Bonfires": "Fires are lit on every hill on the shortest night, each within sight of the next, so the whole of {realm} is joined by a chain of light.",
-        "the Long Night": "The longest night of the year, kept awake. Families sit up together telling stories until the sun comes back, and it is bad luck to be the first asleep.",
-        "the Apple Wake": "The orchards are thanked for the year's fruit with songs, and a cup of cider is poured over the roots of the oldest tree.",
-        "the Ploughing Feast": "The first furrow of the year is cut by the oldest farmer in each village, and everyone eats in the field afterwards whatever the weather.",
-        "the Feast of {faith}": "The holiest day of {faith}. The temples are full before dawn, and nobody in {realm} is turned away from a table that day.",
-        "the Night of Vigil": "The faithful of {faith} keep watch from dusk to dawn with a single candle each. It is said a wish made as the candle dies is heard.",
-        "the Pilgrims' Walk": "Thousands walk the old road to {capital} together, the last mile barefoot. Innkeepers along the way are forbidden to raise their prices.",
-        "the King's Birthday": "The birthday of {ruler}, moved long ago to a day with better weather. There is a salute, a procession, and free bread in every square.",
-        "Crown Day": "The day the crown of {realm} was first worn. The crown is carried through {capital} so that everyone may see it, under heavy guard.",
-        "the Royal Hunt": "Once a real hunt, now mostly a ride through the royal forest with a great picnic at the end of it. The common folk follow on foot and are fed too.",
-        "Charter Day": "The charter of {realm} is read aloud from the steps of the council house, every word of it. It takes most of the morning, and people bring cushions.",
-        "the Vote Fair": "Voting day in {realm}, turned into a fair so that people would come. Candidates must stand at a stall and answer anything they are asked.",
-        "the Great Market": "The trading houses of {realm} open their warehouses to all for one week. Fortunes are made, and a few are lost, before it ends.",
-        "Ledger Day": "The year's accounts are closed and debts are settled or forgiven. By custom, nobody may be asked for money again until the next morning.",
-        "the Shared Harvest": "Everything gathered is piled in the square and divided by need. The dividing is argued over for hours, which is half the fun.",
-        "the Day of Many Hands": "A day when everyone in {realm} works on one great task together: a bridge, a barn, a road. Then they eat together beside it.",
-        "Union Day": "It marks the day the provinces of {realm} agreed to stand together. Each province sends a banner to {capital}, and they are flown side by side.",
-        "the Provinces' Fair": "Each province of {realm} brings its best food, music and animals to {capital} and tries to outdo the rest. The judging is famously bitter.",
-        "Victory Parade": "The army of {realm} marches through {capital} past {ruler}. Attendance is not exactly required, but absences are noticed.",
-        "the Leader's Day": "A day of speeches, banners and songs in praise of {ruler}. Schoolchildren practise for weeks.",
-        "the Night of Falling Stars": "On this night the mages of {realm} send lights up to meet the falling stars. Children are told each one is a spell coming home.",
-        "the Festival of Lights": "Every window, bridge and tower is lit for a week, and for those few nights {capital} can be seen from far out in the dark.",
-        "Upside-Down Day": "For one day the rules of {realm} are turned over: servants give the orders, the young scold the old, and breakfast is eaten at night.",
-        "the Silent Fair": "A whole fair held without a word spoken. Bargains are struck with hand signs, and the first to speak buys everyone a drink.",
-        "the Blessing of the Boats": "Every boat in the harbour is dressed with flags and blessed before the season's first sailing. A boat left unblessed will not find a crew.",
-        "the Tide Feast": "Kept on the day of the year's lowest tide, when the sands lie bare for miles. Tables are set out on the sea bed and carried back before the water returns.",
-        "New Year": "The year turns at midnight with bells, fireworks and promises that are mostly forgotten within the month.",
-        "Independence Day": "It marks the day {realm} first governed itself. There are flags on every building and fireworks over {capital} after dark.",
-        "Harvest Fair": "Once the end of the farming year, now a fair of giant vegetables, cake contests and fairground rides in every town.",
-        "Lighthouse Day": "It remembers a night when the lights along the coast of {realm} guided a whole fleet home through a storm. Every lighthouse is opened to visitors.",
-        "Cup Final": "Not a holiday by law, but nobody in {realm} works that afternoon. The streets empty at kick-off and fill again at the whistle.",
-        "Spring Festival": "A week of flowers, kites and music in the parks to mark the end of winter. Schools close for the first day.",
-        "Remembrance Day": "A quiet day for those {realm} has lost in its wars. At noon the whole country stops for one minute of silence.",
-        "Unity Day": "It marks the day the regions of {realm} became one country. Each town twins with another for the day and trades visitors.",
-        "Midsummer": "The longest day of the year, kept out of doors. Most of {realm} goes to the lakes, the hills or the sea and stays up for the short night.",
-        "Founding Day": "It marks the day the first habitat of {realm} was sealed and its air declared safe to breathe. The original airlock is opened to visitors.",
-        "Blackout Hour": "For one hour every light in {capital} is turned off so that people can see the stars. It began as a power failure and was kept by popular demand.",
-        "Launch Night": "It remembers the first ship {realm} sent beyond the sky. Small rockets are let off from rooftops, in registered launch zones only.",
-        "the Long Uplink": "A day when every channel is open and free, so that families scattered across the settlements can talk for as long as they like.",
-        "Grid Day": "It marks the day the power grid of {realm} was finished. Engineers are given the day off, and everybody else thanks them.",
-        "Recycling Week": "A week of mending, swapping and giving away. By its end, nothing in {capital} is supposed to have been thrown out."
-      },
-      "fixed": {
-        "season": {
-          "the Spring Market": 0,
-          "the Ploughing Feast": 0,
-          "Spring Festival": 0,
-          "the Blessing of the Boats": 0,
-          "the Midsummer Bonfires": 1,
-          "Midsummer": 1,
-          "the Feast of First Frost": 2,
-          "Harvest Home": 2,
-          "the Apple Wake": 2,
-          "the Shared Harvest": 2,
-          "Harvest Fair": 2,
-          "the Long Night": 3,
-          "New Year": 3,
-          "the Night of Bells": 3
-        },
-        "length": {
-          "the Midsummer Bonfires": "one night",
-          "Midsummer": "a day and a night",
-          "New Year": "one night",
-          "the Great Market": "a week",
-          "the Festival of Lights": "a week",
-          "Spring Festival": "a week",
-          "Blackout Hour": "one hour",
-          "the Tide Feast": "one day",
-          "the Vote Fair": "one day",
-          "Victory Parade": "one day",
-          "Cup Final": "one day",
-          "Harvest Home": "one day",
-          "the Ploughing Feast": "one day",
-          "the Blessing of the Boats": "one day",
-          "the Long Uplink": "one day"
-        },
-        "quiet": [
-          "Remembrance Day",
-          "the Night of Vigil",
-          "the Silent Fair",
-          "Blackout Hour",
-          "the Long Night"
-        ],
-        "howQuiet": [
-          "candles are lit in the windows",
-          "the bells are muffled",
-          "families eat together at home",
-          "the shops shut at noon",
-          "old quarrels are meant to be mended",
-          "people walk out together after dark",
-          "the old stories are told to the children"
-        ],
-        "quirkQuiet": [
-          "Even the taverns keep their voices down.",
-          "Children find it very long.",
-          "Old people say it was kept better when they were young.",
-          "Visitors are welcome, so long as they keep to the custom."
-        ]
-      },
-      "kept": {
-        "when": "Kept in {season}, for {length}.",
-        "whenLabel": "How it is kept",
-        "length": [
-          "one day",
-          "one night",
-          "a day and a night",
-          "three days",
-          "a week"
-        ],
-        "how": [
-          "people wear their best clothes",
-          "doors are left open to neighbours",
-          "children go from house to house singing",
-          "old quarrels are meant to be mended",
-          "small gifts are given to children",
-          "the oldest person in each street is visited first",
-          "a great table is laid in the main square",
-          "everyone wears something green",
-          "musicians play at every corner",
-          "nobody is allowed to eat alone",
-          "the shops shut at noon",
-          "a race is run through the streets of {capital}",
-          "strangers are given a seat and a plate",
-          "candles are floated down the river"
-        ],
-        "howFuture": [
-          "the walkways are strung with lights",
-          "every screen shows the same broadcast",
-          "neighbours share a meal in the common hall",
-          "children are given the run of the upper tiers",
-          "old quarrels are meant to be mended",
-          "the transit lines run free all day",
-          "drones draw pictures in the sky over {capital}",
-          "the gardens are opened to everyone",
-          "people wear something from the old world",
-          "nobody is allowed to eat alone"
-        ],
-        "quirk": [
-          "It rains on it more often than not, and nobody minds.",
-          "Visitors are welcome, and will be fed whether they like it or not.",
-          "The people of {town} keep it a day early, and will not say why.",
-          "Marriages made on this day are said to last.",
-          "It was banned once, long ago, and was kept in secret until the ban was dropped.",
-          "The same songs are sung every year, and everyone claims to be tired of them.",
-          "Working on this day is thought to bring a year of bad luck.",
-          "{capital} keeps it grandly; the villages keep it better.",
-          "Old people say it was merrier when they were young."
-        ],
-        "unknown": [
-          "Nobody in {realm} is quite sure how {name} began, though every town has its own story and insists the others are wrong.",
-          "{name} is older than the records of {realm}. It is kept because it has always been kept."
-        ]
-      }
-    },
-    "words": {
-      "hello": "Hello",
-      "thanks": "Thank you",
-      "inn": "Where is the inn?",
-      "health": "Good health!",
-      "cost": "How much?",
-      "station": "Where is the station?"
-    },
-    "modern": {
-      "title": "Travel advice",
-      "levels": [
-        "Level 1 · Normal care",
-        "Level 2 · Take care near the {enemy} border",
-        "Level 3 · Avoid the border with {enemy}",
-        "Level 4 · Do not travel"
-      ],
-      "health": "Health: {what} is spreading. Check before you go.",
-      "customs": "Local customs",
-      "phrases": "Phrases",
-      "phrasesReal": "Language: {lang}. Most people in {capital} also speak some of the world's common tongue.",
-      "know": "Good to know",
-      "money": "Money",
-      "tipping": "Tipping",
-      "mustTry": "Must try",
-      "holidays": "Holidays",
-      "tips": [
-        "Round up",
-        "About a tenth",
-        "Not expected",
-        "Already on the bill",
-        "Only in restaurants"
-      ],
-      "customList": [
-        "Shoes off indoors",
-        "Tea before business",
-        "Queues are sacred",
-        "Shake hands firmly",
-        "Don't talk about money at dinner",
-        "Arrive on time, to the minute",
-        "Arrive a little late to parties",
-        "Bring flowers if invited home",
-        "Never eat while walking",
-        "Bargain at markets, never in shops",
-        "Stand on the right on escalators",
-        "Greet shop staff when you walk in"
-      ],
-      "dishes": [
-        "{town} flatbread",
-        "fish stew",
-        "grilled sausages",
-        "dumplings",
-        "spiced rice",
-        "street-corner noodles",
-        "{capital}-style pie",
-        "cheese buns",
-        "roast corn with chilli"
-      ],
-      "holidayList": [
-        "New Year",
-        "Founders' Day",
-        "Harvest Fair",
-        "Independence Day",
-        "Lighthouse Day",
-        "Cup Final",
-        "Spring Festival",
-        "Remembrance Day",
-        "Unity Day",
-        "Midsummer"
-      ]
-    },
-    "future": {
-      "title": "Entry permit",
-      "classes": [
-        "class A visitor",
-        "class B visitor",
-        "class C transit",
-        "class B worker"
-      ],
-      "where": "{capital} Arcology",
-      "protocol": "Protocol",
-      "restricted": "Restricted",
-      "translator": "Translator",
-      "feasts": "Cycle feasts",
-      "protocols": [
-        "Bow at airlocks",
-        "No real meat in public",
-        "Keep your ID chip visible",
-        "No flying below the third tier",
-        "Silence in the data gardens",
-        "Recycle everything, even arguments",
-        "Greet the city's AI by name",
-        "No unregistered drones",
-        "Wait for the green light before crossing a skybridge",
-        "Always leave the maglev by the left door"
-      ],
-      "restrictedList": [
-        "Old-world fuels",
-        "Unlicensed memories",
-        "Paper money",
-        "Wild plants",
-        "Personal weather machines",
-        "Music without a licence after midnight"
-      ],
-      "feastList": [
-        "Founding Day",
-        "Blackout Hour",
-        "Launch Night",
-        "the Long Uplink",
-        "Grid Day",
-        "Recycling Week",
-        "the Festival of Lights"
-      ]
-    }
+  "words": {"hello": "Hello", "thanks": "Thank you", "inn": "Where is the inn?", "health": "Good health!", "cost": "How much?", "station": "Where is the station?"},
+  "modern": {
+   "title": "Travel advice",
+   "levels": ["Level 1 · Normal care", "Level 2 · Take care near the {enemy} border", "Level 3 · Avoid the border with {enemy}", "Level 4 · Do not travel"],
+   "health": "Health: {what} is spreading. Check before you go.",
+   "customs": "Local customs",
+   "phrases": "Phrases",
+   "phrasesReal": "Language: {lang}. Most people in {capital} also speak some of the world's common tongue.",
+   "know": "Good to know",
+   "money": "Money",
+   "tipping": "Tipping",
+   "mustTry": "Must try",
+   "holidays": "Holidays",
+   "tips": ["Round up", "About a tenth", "Not expected", "Already on the bill", "Only in restaurants"],
+   "customList": ["Shoes off indoors", "Tea before business", "Queues are sacred", "Shake hands firmly", "Don't talk about money at dinner", "Arrive on time, to the minute", "Arrive a little late to parties", "Bring flowers if invited home", "Never eat while walking", "Bargain at markets, never in shops", "Stand on the right on escalators", "Greet shop staff when you walk in"],
+   "dishes": ["{town} flatbread", "fish stew", "grilled sausages", "dumplings", "spiced rice", "street-corner noodles", "{capital}-style pie", "cheese buns", "roast corn with chilli"],
+   "holidayList": ["New Year", "Founders' Day", "Harvest Fair", "Independence Day", "Lighthouse Day", "Cup Final", "Spring Festival", "Remembrance Day", "Unity Day", "Midsummer"]
   },
-  "gov": {
-    "title": "Government",
-    "chosen": "Chosen by",
-    "council": {
-      "Monarchy": [
-        "the Privy Council",
-        "the Royal Council",
-        "the Crown Council"
-      ],
-      "Republic": [
-        "the Senate",
-        "the Assembly",
-        "the Council of Citizens"
-      ],
-      "Dictatorship": [
-        "the Inner Circle",
-        "the Supreme Council",
-        "the Committee of Order"
-      ],
-      "Theocracy": [
-        "the Council of Vestments",
-        "the Synod",
-        "the Holy Conclave"
-      ],
-      "Oligarchy": [
-        "the Council of Merchants",
-        "the Guild Council",
-        "the Board of Trade"
-      ],
-      "Collective": [
-        "the Common Council",
-        "the People's Assembly",
-        "the Moot"
-      ],
-      "Federation": [
-        "the Federal Council",
-        "the Council of Provinces",
-        "the Union Assembly"
-      ],
-      "Magical": [
-        "the Circle of Mages",
-        "the Arcane Conclave",
-        "the Tower Council"
-      ],
-      "Strange": [
-        "the Council of Masks",
-        "the Assembly of the Third Bell",
-        "the Quiet Council"
-      ],
-      "modern": [
-        "the Cabinet",
-        "the Council of Ministers",
-        "the Government"
-      ],
-      "future": [
-        "the Executive Board",
-        "the Directorate",
-        "the Central Council"
-      ]
-    },
-    "councilSub": {
-      "fantasy": "{n} members · advise the ruler",
-      "modern": "{n} ministers",
-      "future": "{n} directors"
-    },
-    "offices": {
-      "fantasy": [
-        "Treasurer",
-        "Marshal",
-        "Chancellor",
-        "Spymaster",
-        "Steward",
-        "Master of Roads",
-        "Keeper of the Seal"
-      ],
-      "Theocracy": [
-        "High Confessor",
-        "Keeper of Relics"
-      ],
-      "Magical": [
-        "Archmage",
-        "Keeper of the Library"
-      ],
-      "Oligarchy": [
-        "Master of Coin",
-        "Harbourmaster"
-      ],
-      "coast": [
-        "Admiral"
-      ],
-      "modern": [
-        "Minister of Finance",
-        "Minister of Defence",
-        "Foreign Minister",
-        "Minister of the Interior",
-        "Minister of Health",
-        "Minister of Transport",
-        "Minister of Education"
-      ],
-      "Dictatorship": [
-        "Minister of State Security",
-        "Minister of Information"
-      ],
-      "future": [
-        "Director of Orbital Affairs",
-        "Chief of Data",
-        "Minister of Climate",
-        "Defence Executive",
-        "Director of Robotics",
-        "Chief of the Grid"
-      ]
-    },
-    "chosenBy": {
-      "Monarchy": [
-        "The eldest heir takes the crown when the ruler dies.",
-        "The crown passes by blood, and the council blesses it."
-      ],
-      "Republic": [
-        "Elected by the people every {term} years.",
-        "Chosen by the assembly every {term} years."
-      ],
-      "Dictatorship": [
-        "Took power and has not let it go.",
-        "Named by the last ruler, and kept by the army."
-      ],
-      "Theocracy": [
-        "The council chooses a new head from among themselves when one dies.",
-        "Chosen by signs and omens, read by the priests."
-      ],
-      "Oligarchy": [
-        "Chosen by the richest families, behind closed doors.",
-        "Whoever holds the most shares in the great companies."
-      ],
-      "Collective": [
-        "Chosen by everyone, by show of hands, every {term} years.",
-        "Whoever the communes agree on, for as long as they agree."
-      ],
-      "Federation": [
-        "Elected by the provinces every {term} years.",
-        "Chosen by the federal assembly every {term} years."
-      ],
-      "Magical": [
-        "Whoever passes the Trial of the Tower.",
-        "The most powerful mage, until someone proves otherwise."
-      ],
-      "Strange": [
-        "Chosen by drawing lots on the longest night.",
-        "Whoever the old tortoise in the palace garden walks towards."
-      ]
-    },
-    "parliament": {
-      "modern": "Parliament",
-      "fantasy": "The Assembly",
-      "future": "The Grid Assembly",
-      "seats": "{n} seats",
-      "governing": "Governing: {parties} ({n} of {total})",
-      "alone": "Governing: {parties}, alone ({n} of {total})",
-      "next": "Next election",
-      "cabinet": "Cabinet"
-    },
-    "parties": {
-      "pattern": [
-        "{a} Party",
-        "{a} League",
-        "Party of {b}",
-        "{a} Alliance",
-        "{realm} First",
-        "{a} Front",
-        "{b} Movement"
-      ],
-      "a": [
-        "Harbour",
-        "Workers'",
-        "Green",
-        "Liberal",
-        "Farmers'",
-        "People's",
-        "Progress",
-        "Unity",
-        "Northern",
-        "Coastal",
-        "Democratic",
-        "Reform",
-        "Civic",
-        "Free",
-        "Social"
-      ],
-      "b": [
-        "Progress",
-        "the Common Good",
-        "Tomorrow",
-        "Order",
-        "Freedom",
-        "Labour",
-        "the Land",
-        "Justice",
-        "Renewal"
-      ],
-      "colours": [
-        "#2f7bd8",
-        "#d88a2f",
-        "#3da35d",
-        "#c94a4a",
-        "#8a5cc2",
-        "#d6b43a",
-        "#2fb3b3",
-        "#888888"
-      ]
-    }
-  },
-  "tongue": {
-    "note": "Shown under Culture for realms with an invented language: how it is written and sounds, a longer phrasebook, and what the place names are said to mean.",
-    "title": "The {lang} tongue",
-    "written": "Written in {script}, {direction}. To a stranger’s ear it sounds {sound}.",
-    "script": [
-      "angular runes made for carving in wood",
-      "a flowing script with hardly a straight line in it",
-      "small square letters set in tidy blocks",
-      "dots and strokes pressed into clay in older days, and inked now",
-      "tall thin letters that lean like reeds",
-      "looping letters joined along a top line",
-      "picture-signs, a few hundred in daily use",
-      "knots on cords in older days, and letters borrowed from the neighbours since"
-    ],
-    "direction": [
-      "left to right",
-      "right to left",
-      "top to bottom",
-      "left to right on one line and back again on the next"
-    ],
-    "sound": [
-      "soft and sing-song",
-      "clipped and quick",
-      "low and rolling",
-      "full of hisses and hushes",
-      "slow, with long open vowels",
-      "like an argument, even when it is a blessing",
-      "like water over stones",
-      "breathy, with a catch in the throat"
-    ],
-    "quirk": [
-      "It has no word for “mine”, only “ours”.",
-      "It has eleven words for rain and one for every other weather.",
-      "Questions rise at the start of the sentence, not the end.",
-      "There is one word for both “guest” and “stranger”.",
-      "Numbers are counted in twelves.",
-      "Numbers are counted in twenties.",
-      "Verbs come last, so nobody may interrupt.",
-      "The polite and the plain forms are almost two languages.",
-      "Names of the dead are spoken in a whisper.",
-      "There is no word for “goodbye”; people say “until the road turns”."
-    ],
-    "phrases": "A traveller’s phrasebook",
-    "more": {
-      "yes": "Yes",
-      "no": "No",
-      "friend": "Friend",
-      "bye": "Farewell",
-      "lost": "I do not understand",
-      "one": "One",
-      "two": "Two",
-      "three": "Three"
-    },
-    "places": "What the names mean in the old speech",
-    "placeLine": "“{meaning}”",
-    "first": [
-      "grey",
-      "old",
-      "high",
-      "white",
-      "broken",
-      "salt",
-      "quiet",
-      "king’s",
-      "red",
-      "long",
-      "winter",
-      "sleeping",
-      "golden",
-      "crooked",
-      "far",
-      "new",
-      "black",
-      "green",
-      "holy",
-      "windy"
-    ],
-    "second": [
-      "ford",
-      "hill",
-      "market",
-      "harbour",
-      "bridge",
-      "well",
-      "oak",
-      "gate",
-      "meadow",
-      "stone",
-      "hearth",
-      "crossing",
-      "tower",
-      "orchard",
-      "hollow",
-      "shore",
-      "mill",
-      "field",
-      "spring",
-      "watch"
-    ]
-  },
-  "trade": {
-    "food": "bread|ale|loaf|meal|coffee|fruit|water",
-    "crops": "grain|wheat|wine|honey|cheese|coffee|fruit|spore|kelp|seed|sap|wool|fish|meat|weed|moss",
-    "cropFail": "The {good} failed this year: there is little to sell, and what there is costs double.",
-    "cropBumper": "There is {good} to spare this year, and it is going cheap.",
-    "noCargo": "Nothing moves between {a} and {b} while they are at war.",
-    "note": "The Money & trade section of a realm card. Prices are in the realm's own coin; a realm at war pays more. What one realm sells, its partners are shown buying.",
-    "title": "Money & trade",
-    "small": {
-      "old": [
-        [
-          "penny",
-          "pennies"
-        ],
-        [
-          "bit",
-          "bits"
-        ],
-        [
-          "farthing",
-          "farthings"
-        ],
-        [
-          "copper",
-          "coppers"
-        ],
-        [
-          "half",
-          "halves"
-        ],
-        [
-          "chip",
-          "chips"
-        ]
-      ],
-      "modern": [
-        [
-          "cent",
-          "cents"
-        ],
-        [
-          "penny",
-          "pennies"
-        ],
-        [
-          "centime",
-          "centimes"
-        ]
-      ],
-      "future": [
-        [
-          "milli",
-          "millis"
-        ],
-        [
-          "tick",
-          "ticks"
-        ],
-        [
-          "cent",
-          "cents"
-        ]
-      ],
-      "alien": [
-        [
-          "sliver",
-          "slivers"
-        ],
-        [
-          "grain",
-          "grains"
-        ],
-        [
-          "bead",
-          "beads"
-        ]
-      ]
-    },
-    "per": {
-      "old": [
-        12,
-        20,
-        10,
-        24
-      ],
-      "modern": [
-        100
-      ],
-      "future": [
-        100,
-        1000
-      ],
-      "alien": [
-        8,
-        12,
-        16
-      ]
-    },
-    "coinLine": "People here pay in {money}. One {one} is {n} {smalls}.",
-    "faceLine": {
-      "old": "Each coin is stamped with {face}.",
-      "modern": "The notes show {face}.",
-      "future": "There are no coins: the balance sits on a wristband marked with {face}.",
-      "alien": "Each one is carved with {face}."
-    },
-    "face": [
-      "the ruler’s head",
-      "a ship under sail",
-      "a sheaf of wheat",
-      "the walls of {capital}",
-      "a rearing horse",
-      "a crowned tree",
-      "three stars",
-      "an open hand",
-      "a mountain and a rising sun",
-      "the sign of {faith}"
-    ],
-    "costs": "What things cost",
-    "war": "Prices are up since the war with {enemy} began.",
-    "ruin": "Since the fall most trade is barter, and the old money is worth what someone will give for it.",
-    "prices": {
-      "old": [
-        [
-          "a loaf of bread",
-          0.02
-        ],
-        [
-          "a mug of ale",
-          0.03
-        ],
-        [
-          "a night at an inn",
-          0.4
-        ],
-        [
-          "a good knife",
-          1.5
-        ],
-        [
-          "a sword",
-          12
-        ],
-        [
-          "a riding horse",
-          40
-        ],
-        [
-          "a pair of boots",
-          1
-        ]
-      ],
-      "modern": [
-        [
-          "a loaf of bread",
-          2
-        ],
-        [
-          "a cup of coffee",
-          3
-        ],
-        [
-          "a night in a hotel",
-          90
-        ],
-        [
-          "a train ticket across the country",
-          45
-        ],
-        [
-          "a month’s rent in {capital}",
-          1100
-        ],
-        [
-          "a new car",
-          24000
-        ]
-      ],
-      "future": [
-        [
-          "a meal pack",
-          4
-        ],
-        [
-          "a litre of clean water",
-          1
-        ],
-        [
-          "a sleep pod for the night",
-          60
-        ],
-        [
-          "a month’s air and power",
-          300
-        ],
-        [
-          "a shuttle seat to orbit",
-          900
-        ]
-      ],
-      "alien": [
-        [
-          "a basket of fruit",
-          0.1
-        ],
-        [
-          "a night’s shelter",
-          0.5
-        ],
-        [
-          "a carved tool",
-          2
-        ],
-        [
-          "a tame beast",
-          30
-        ]
-      ]
-    },
-    "wage": {
-      "old": [
-        "A day’s labour pays",
-        0.25
-      ],
-      "modern": [
-        "An hour’s work pays",
-        14
-      ],
-      "future": [
-        "An hour’s work pays",
-        20
-      ],
-      "alien": [
-        "A day’s work pays",
-        0.3
-      ]
-    },
-    "goods": {
-      "old": {
-        "coast": [
-          "salt fish",
-          "sea salt",
-          "pearls",
-          "ship timber",
-          "whale oil",
-          "amber"
-        ],
-        "land": [
-          "wool",
-          "iron",
-          "wine",
-          "grain",
-          "horses",
-          "dyed cloth",
-          "honey",
-          "silver",
-          "glass",
-          "leather",
-          "furs",
-          "spices",
-          "copper",
-          "cheese"
-        ]
-      },
-      "modern": {
-        "coast": [
-          "fish",
-          "shipping",
-          "offshore gas"
-        ],
-        "land": [
-          "cars",
-          "steel",
-          "wheat",
-          "coffee",
-          "machine tools",
-          "films",
-          "medicines",
-          "timber",
-          "copper",
-          "wine",
-          "clothing",
-          "phones"
-        ]
-      },
-      "future": {
-        "coast": [
-          "kelp protein",
-          "sea-water fuel"
-        ],
-        "land": [
-          "reactor parts",
-          "grown meat",
-          "rare metals",
-          "star charts",
-          "medical gels",
-          "robots",
-          "hull plate",
-          "seed stock",
-          "water ice",
-          "software"
-        ]
-      },
-      "alien": {
-        "coast": [
-          "shells",
-          "dried weed",
-          "river pearls"
-        ],
-        "land": [
-          "glow-moss",
-          "spore cakes",
-          "carved bone",
-          "resin",
-          "woven reed",
-          "sweet sap",
-          "bright stones"
-        ]
-      }
-    },
-    "sells": "Sells",
-    "buys": "Buys",
-    "partners": "Who it trades with",
-    "lines": {
-      "trade": "Sends {out} to {realm} and takes {back} in return.",
-      "ally": "Sells {out} to its ally {realm} at a friend’s price, and buys {back}.",
-      "rival": "Haggles hard with {realm} over {back}; neither side trusts the scales.",
-      "war": "The border with {realm} is closed. {Back} still comes in by smugglers, at {n} times the price."
-    },
-    "alone": "It trades with nobody, and makes do with what it grows.",
-    "tax": "The toll",
-    "taxes": [
-      "a tenth of every cargo at the gate",
-      "one coin in twenty at the harbour",
-      "nothing for bread, a fifth for wine",
-      "a flat fee per cart, whatever is in it",
-      "whatever the gate clerk thinks you can pay",
-      "one part in eight, less for guild members"
-    ],
-    "taxesNew": [
-      "a sales tax of one part in ten",
-      "a tariff on anything that crosses the border",
-      "nothing on food, a fifth on luxuries",
-      "a flat docking fee per cargo"
-    ],
-    "through": "Most of it passes through {town}."
-  },
-  "weather": {
-    "chance": 0.45,
-    "events": [
-      {
-        "key": "drought",
-        "age": [
-          "old",
-          "modern"
-        ],
-        "food": 1.6,
-        "crop": "fail",
-        "line": "Drought in {realm}: the wells at {town} are low and the fields have turned to dust.",
-        "trade": "Bread is dear after the drought."
-      },
-      {
-        "key": "winter",
-        "age": [
-          "old",
-          "modern"
-        ],
-        "food": 1.4,
-        "line": "A hard winter in {realm}: the river at {capital} froze bank to bank and the roads were shut for weeks.",
-        "trade": "Flour and firewood cost half as much again since the freeze."
-      },
-      {
-        "key": "flood",
-        "age": [
-          "old",
-          "modern",
-          "future"
-        ],
-        "food": 1.3,
-        "crop": "fail",
-        "line": "The rivers of {realm} burst their banks this spring; the low fields round {town} are under water.",
-        "trade": "Food is dearer since the floods took the low fields."
-      },
-      {
-        "key": "storm",
-        "coast": true,
-        "age": [
-          "old",
-          "modern",
-          "future"
-        ],
-        "food": 1.15,
-        "sea": true,
-        "line": "The great storm of the year wrecked the harbour wall at {capital} and scattered the fleet.",
-        "trade": "Storms have kept ships in port: goods from over the sea are late and dear."
-      },
-      {
-        "key": "domes",
-        "age": [
-          "future"
-        ],
-        "food": 0.75,
-        "crop": "bumper",
-        "line": "The grow-domes of {realm} have had their best season on record.",
-        "trade": "Food is cheap after a record season in the domes."
-      },
-      {
-        "key": "bumper",
-        "age": [
-          "old",
-          "modern"
-        ],
-        "food": 0.7,
-        "crop": "bumper",
-        "line": "The best harvest in a generation: the barns of {realm} are full to the rafters.",
-        "trade": "Food is cheap after a bumper harvest."
-      },
-      {
-        "key": "mild",
-        "age": [
-          "old",
-          "modern"
-        ],
-        "food": 0.9,
-        "line": "A kind year in {realm}: a soft winter, a wet spring and a dry harvest.",
-        "trade": "A kind year has kept prices steady."
-      },
-      {
-        "key": "dust",
-        "age": [
-          "future"
-        ],
-        "food": 1.35,
-        "crop": "fail",
-        "line": "Dust-storm season has run a month long over {realm}; the grow-domes at {town} are on reserve light.",
-        "trade": "Food is rationed and dear while the domes run on reserve light."
-      },
-      {
-        "key": "solar",
-        "age": [
-          "future"
-        ],
-        "food": 1.0,
-        "sea": true,
-        "line": "A solar storm knocked out the relays over {realm} for three days.",
-        "trade": "Shipments are late: the solar storm left the traffic net blind for days."
-      },
-      {
-        "key": "blight",
-        "age": [
-          "alien"
-        ],
-        "food": 1.5,
-        "crop": "fail",
-        "line": "A grey blight has come with the spore-fall; half the beds round {capital} have gone to slime.",
-        "trade": "Food is scarce since the blight."
-      },
-      {
-        "key": "glow",
-        "age": [
-          "alien"
-        ],
-        "food": 0.7,
-        "crop": "bumper",
-        "line": "The glow-tide came in thick and bright; every bed in {realm} is heavy with fruit.",
-        "trade": "Food is plentiful after the glow-tide."
-      }
-    ],
-    "note": "One line of weather at the top of a realm's news: by the season at its capital, changing with the year. {capital}, {town} and {realm} are filled in.",
-    "label": "Weather",
-    "seasons": [
-      [
-        "A wet spring in {capital}: the roads are mud and the rivers are high.",
-        "The thaw came early this year, and the first lambs with it.",
-        "Late frosts have nipped the orchards round {town}.",
-        "Spring gales have taken slates off half the roofs in {capital}.",
-        "A soft, green spring: the best sowing weather in years."
-      ],
-      [
-        "A long hot summer: the wells in {town} are low.",
-        "Thunder most evenings this week, and not a drop of rain with it.",
-        "The hottest summer anyone in {capital} can remember.",
-        "A cool, grey summer, and the harvest will be thin.",
-        "Clear skies for a month: the hay is in early."
-      ],
-      [
-        "The first frosts have come to {town}.",
-        "Autumn storms have closed the roads out of {capital} twice this month.",
-        "A golden autumn, dry and still, with a fine harvest.",
-        "Fog every morning in {capital}, and it does not lift till noon.",
-        "The leaves turned early this year; old hands say a hard winter follows."
-      ],
-      [
-        "A hard winter: the river at {capital} has frozen bank to bank.",
-        "Snow has cut off {town} for the second week running.",
-        "A mild winter so far, more rain than snow.",
-        "The great storm of the season has passed; {town} is counting its chimneys.",
-        "Deep cold in {realm}: firewood is dear and the wolves are bold."
-      ]
-    ],
-    "coast": [
-      "A great storm off the coast has kept the boats in harbour at {capital}.",
-      "Sea fog has sat on the harbour all week.",
-      "High tides and a gale: the lower streets of {capital} were under water."
-    ],
-    "future": [
-      "The weather office has scheduled rain over {capital} for the sixth.",
-      "Dust storms have grounded flights out of {town}.",
-      "A solar storm lit the sky over {realm} green last night.",
-      "The domes held through the season's worst wind.",
-      "Heat warning for {capital}: outdoor work is paused at noon."
-    ],
-    "alien": [
-      "Spore-fall has been heavy round {capital} this season.",
-      "The glow-tide came in early and bright.",
-      "A magnetic storm has set every compass in {town} spinning.",
-      "Still air for a month: the old ones say it means a hard season."
-    ]
-  },
-  "houses": {
-    "note": "Great houses and guilds of a realm, and what they have been up to. old / modern / future wording. In events {a} and {b} are houses, {pa} and {pb} grown members of them, {town} a town of the realm, {goods} what the house deals in, {guild} and {rival} guildhalls, {master} a guild's master.",
-    "title": {
-      "old": "Great houses & guilds",
-      "modern": "Families & firms",
-      "future": "Dynasties & combines"
-    },
-    "house": {
-      "old": "House {name}",
-      "modern": "The {name} family",
-      "future": "The {name} line"
-    },
-    "ruling": {
-      "old": "The ruling house",
-      "modern": "The family in power",
-      "future": "The governing line"
-    },
-    "seat": "Seat",
-    "wealth": "Wealth",
-    "words": "Words",
-    "head": "Head",
-    "standing": "Standing",
-    "wealthLine": {
-      "old": "{goods}, and the land it comes from",
-      "modern": "{goods}, and a good many shares",
-      "future": "{goods}, and the patents behind it"
-    },
-    "honor": {
-      "old": [
-        [
-          "Lord",
-          "Lady"
-        ]
-      ],
-      "modern": [
-        [
-          "Mr",
-          "Mrs"
-        ],
-        [
-          "Sir",
-          "Dame"
-        ]
-      ],
-      "future": [
-        [
-          "Director",
-          "Director"
-        ],
-        [
-          "Citizen",
-          "Citizen"
-        ]
-      ]
-    },
-    "mottoes": [
-      "We keep what we hold",
-      "Slow to anger, slower to forgive",
-      "First in, last out",
-      "The debt is always paid",
-      "Deep roots, high branches",
-      "Ask twice, strike once",
-      "By our own hands",
-      "Nothing wasted",
-      "We were here before the walls",
-      "Quietly, and to the end",
-      "Bread before banners",
-      "The door stays open",
-      "Better late than beaten",
-      "Count again"
-    ],
-    "standings": [
-      "rising fast",
-      "at the height of its power",
-      "steady, and careful",
-      "living on an old name",
-      "deep in debt and hiding it",
-      "out of favour at court"
-    ],
-    "annals": "The last few years",
-    "none": "A quiet few years: nothing worth the telling.",
-    "events": {
-      "old": {
-        "pair": [
-          "{a} and {b} ended a quarrel of three generations with a wedding at {town}. Both sides wept, for different reasons.",
-          "{pa} of {a} accused {b} of moving a boundary stone by night. The court at {town} has not yet ruled.",
-          "{a} outbid {b} for the {goods} of {town}, and the two have not shared a table since.",
-          "{pa} of {a} and {pb} of {b} fought a duel at {town}. Both lived, and both claim to have won.",
-          "{b} lent {a} a great sum and is beginning to wonder about it.",
-          "{a} and {b} stood together against a new tax and, to everyone's surprise, won.",
-          "{pb} of {b} was betrothed to {pa} of {a}; the match was called off within the month, and nobody will say why.",
-          "{a} bought the old hall of {b} in {town}. The price was fair. The insult was not.",
-          "{a} and {b} each paid for a new bridge at {town}, a mile apart, out of spite."
-        ],
-        "solo": [
-          "{pa} became head of {a} and sold half the family silver to pay what was owed.",
-          "{a} lost a ship's worth of {goods} and blamed the weather, the crew and its rivals, in that order.",
-          "{a} raised a new hall at {town}, taller than anyone thought wise.",
-          "{pa} of {a} returned from ten years abroad with a fortune and no explanation.",
-          "{a} was fined for cornering the market in {goods}, and paid without complaint, which worried everyone.",
-          "{pa} of {a} gave the town of {town} a new well, and has not let anyone forget it.",
-          "A scandal touched {a}: letters were found. {pa} left {town} for the country.",
-          "{a} had its best year in living memory. The {goods} sold before they were unloaded.",
-          "{pa} of {a} refused a seat at court, and the court has not forgiven it."
-        ],
-        "guild": [
-          "The {guild} and the {rival} both claimed the same contract. It went to the {guild}, and the {rival} remembers.",
-          "{master} of the {guild} at {town} raised the fees, and half the apprentices walked out.",
-          "The {rival} poached three of the best hands from the {guild}. Nobody was polite about it.",
-          "The {guild} of {town} marched through the streets for its founding day, and the {rival} held a louder march the day after.",
-          "{master} of the {guild} was accused of fixing prices, and was cheered for it by the members.",
-          "The {guild} opened its rolls to outsiders for the first time. The old members grumbled, and the hall filled up.",
-          "A fire at the {guild}'s hall in {town} was put out by members of the {rival}, who have mentioned it daily since."
-        ]
-      },
-      "modern": {
-        "pair": [
-          "{a} and {b} ended a boardroom war of twenty years with a merger, and a wedding in {town} to seal it.",
-          "{pa} of {a} took {b} to court over a patent. The lawyers on both sides have bought new houses.",
-          "{a} outbid {b} for the {goods} works at {town}, and the two have not shared a platform since.",
-          "{pa} of {a} and {pb} of {b} stood against each other for the same seat in {town}. The count went to a third recount.",
-          "{b} quietly bought up the debts of {a} and is waiting to see what they are worth.",
-          "{a} and {b} put their names to the same petition against a new tax and, to everyone's surprise, won.",
-          "{a} bought the newspaper that {b} had owned for a century. The first editorial was polite. The second was not.",
-          "{a} and {b} each paid for a new hospital wing in {town}, and argued for a month about whose name went first."
-        ],
-        "solo": [
-          "{pa} took the chair at {a} and sold the yacht, the racehorses and one of the houses.",
-          "{a} lost a year's {goods} to a strike and blamed the union, the government and its rivals, in that order.",
-          "{a} raised a new tower in {town}, taller than anyone thought wise.",
-          "{pa} of {a} came home after ten years abroad with a fortune and no explanation.",
-          "{a} was fined for fixing the price of {goods}, and paid without complaint, which worried everyone.",
-          "{pa} of {a} gave {town} a new library, and has not let anyone forget it.",
-          "A scandal touched {a}: letters reached the newspapers. {pa} left {town} for a long holiday.",
-          "{a} had its best year on record. The {goods} were sold before they were made.",
-          "{pa} of {a} turned down a seat in the cabinet, and the cabinet has not forgiven it."
-        ]
-      },
-      "future": {
-        "pair": [
-          "{a} and {b} ended a patent war of three generations with a merger, signed in {town} in front of the cameras.",
-          "{pa} of {a} accused {b} of copying a design. The arbitration AI at {town} has asked for more time.",
-          "{a} outbid {b} for the {goods} contract at {town}, and the two have blocked each other's channels since.",
-          "{pa} of {a} and {pb} of {b} stood for the same council seat in {town}. The count was run four times.",
-          "{b} bought up the debts of {a} through nine shell companies and is waiting.",
-          "{a} and {b} voted together against a new levy and, to everyone's surprise, won.",
-          "{a} bought the orbital dock {b} had run for a century. The price was fair. The insult was not.",
-          "{a} and {b} each paid for a new garden tier in {town}, one above the other, out of spite."
-        ],
-        "solo": [
-          "{pa} took the chair at {a} and sold two habitats to pay what was owed.",
-          "{a} lost a shipment of {goods} in transit and blamed the pilot, the port and its rivals, in that order.",
-          "{a} raised a new spire in {town}, taller than the safety board thought wise.",
-          "{pa} of {a} came back from ten years off-world with a fortune and no explanation.",
-          "{a} was fined for cornering the market in {goods}, and paid without complaint, which worried everyone.",
-          "{pa} of {a} gave {town} a new water plant, and has not let anyone forget it.",
-          "A scandal touched {a}: private messages were leaked. {pa} left {town} for the outer settlements.",
-          "{a} had its best cycle on record. The {goods} were sold before they were made.",
-          "{pa} of {a} refused a seat on the council, and the council has not forgiven it."
-        ]
-      }
-    },
-    "guilds": "The guildhalls",
-    "guildLine": "{town} · master: {master}"
-  },
-  "lore": {
-    "note": "Legends and folklore tied to real places of the realm. {name} is the place the tale is about, {town} the nearest town, {realm} the realm, {monster} its beast, {hero} a notable person, {deed} what they did, {relic} the realm's relic, {where} where it is kept.",
-    "title": {
-      "old": "Legends & folklore",
-      "modern": "Legends & folklore",
-      "future": "Old stories"
-    },
-    "labels": {
-      "place": "The tale of {name}",
-      "beast": "The beast",
-      "site": "What they say of {name}",
-      "hero": "A hero's tale",
-      "relic": "The relic",
-      "saying": "A saying",
-      "song": "A song they sing"
-    },
-    "told": "As told in {town}.",
-    "feature": {
-      "river": [
-        "They say {name} was a road once, and a king's daughter wept on it until it ran. In {town} nobody crosses it on the day she is said to have drowned.",
-        "A coin thrown into {name} at midnight buys one honest answer from whoever you ask next. The people of {town} have learned not to ask.",
-        "Every seventh year {name} runs backwards for an hour. Old folk in {town} set their clocks by it and are never believed."
-      ],
-      "mountain": [
-        "A giant lay down to sleep and the snow covered him: that is {name}. When the ground shakes in {town}, they say he is turning over.",
-        "Somewhere in {name} there is a door, and behind it a hall where the old kings sit waiting to be needed. Shepherds have found the door. None has found it twice.",
-        "The first fire was stolen from the top of {name}, and the thief's footprints can still be seen in the rock, each a yard long."
-      ],
-      "forest": [
-        "The trees of {name} walk a little each night, which is why no map of it stays true. Woodcutters from {town} leave bread on a stump before the first cut.",
-        "A white stag lives in {name} and cannot be caught. Whoever sees it will be lucky for a year, and whoever hunts it will not come home the same.",
-        "Lovers who quarrel in {name} must make it up before they leave the trees, or the path will bring them round to the same spot until they do."
-      ],
-      "swamp": [
-        "The lights over {name} at night are lanterns, carried by those who went in after treasure and are still looking.",
-        "There is a drowned village under {name}. On still evenings you can hear its bell, and the people of {town} go indoors when they do.",
-        "A woman lives in {name} who can cure anything for a price. The price is always something you did not know you had."
-      ],
-      "lake": [
-        "There is a city under {name}, and on clear days its roofs can be seen from a boat. Its people are not dead, the fishers of {town} say, only patient.",
-        "{name} has no bottom. A rope was let down once, a mile of it, and came up cut clean.",
-        "Whoever swims across {name} at dawn on midsummer's day will never drown anywhere else. Several have tried. One was right."
-      ],
-      "desert": [
-        "{name} was a garden until its people asked for a summer without end. They were given it.",
-        "A caravan went into {name} with forty camels and a bride and was never seen again. On windy nights you can still hear the bells on the harness.",
-        "The sands of {name} sing before a storm. Guides from {town} can tell the hour of its coming by the note."
-      ],
-      "plains": [
-        "The wind over {name} carries the voices of everyone who ever called for help there. Riders from {town} do not answer it.",
-        "A horse without a rider runs on {name} at the full moon. Whoever catches it may ask it one question, and nobody has caught it.",
-        "Two armies met on {name} so long ago that their cause is forgotten. The grass grows redder there, or so they say in {town}."
-      ],
-      "sea": [
-        "A bell-buoy rings out on {name} where no buoy was ever moored. Sailors from {town} steer by it, and it has never led them wrong.",
-        "The fish of {name} once spoke, and told the first fisher three truths before she let them go. The third has been lost.",
-        "A ship sails {name} with no crew and all her lamps lit. To hail her is bad luck; to be hailed by her is worse."
-      ],
-      "ocean": [
-        "Beyond the last island of {name} the water runs downhill, the old sailors say, and that is why no ship that went far enough came back.",
-        "Something very large sleeps under {name}. The tides are its breathing.",
-        "Every wave on {name} is a letter from someone lost at sea. That is why the shore is never quiet."
-      ]
-    },
-    "monster": [
-      "Nobody in {town} goes near {name} after dark, because of the {monster}. Those who have seen it describe it differently, and all of them are frightened.",
-      "Children in {realm} are told that the {monster} of {name} takes the ones who do not come when they are called. The grown-ups half believe it themselves.",
-      "Three times a party has gone out from {town} to deal with the {monster}. Twice it came back smaller."
-    ],
-    "site": [
-      "People leave small gifts at {name}: a ribbon, a coin, a child's shoe. Nobody remembers who began it, and nobody wants to be the one who stops.",
-      "It is said that whoever sleeps a night at {name} wakes a poet or does not wake.",
-      "Nobody from {town} will take money to guide you to {name}. They will do it for nothing, quickly, and leave before dusk."
-    ],
-    "hero": [
-      "When {realm} is in its worst need, they say, {hero} will come back down the road to {town}: the one who {deed}. There are a dozen more stories of the same name, told only at home.",
-      "In {town} they keep a chair empty at every feast for {hero}, who {deed}. The town has not finished being proud of it."
-    ],
-    "relic": [
-      "The {relic} ({where}) is said to grow warm when {realm} is in danger, and those who look after it sleep in turns.",
-      "Three realms have tried to buy the {relic} and one has tried to steal it. It is still where it has always been ({where}), and its keepers say it chose to stay."
-    ],
-    "proverbs": [
-      "Don't count your catch until you're past {place}.",
-      "As slow as news from {place}.",
-      "Every road leads to {place}, if you're lost enough.",
-      "There's more than one way round {place}.",
-      "He'd argue with the wind off {place}.",
-      "Trust the weather when you've seen {place} twice in one day.",
-      "Wide as {place}, and about as much use.",
-      "You can't hurry {place}."
-    ],
-    "songs": {
-      "titles": [
-        "The Ballad of {place}",
-        "Down by {place}",
-        "Farewell to {town}",
-        "The Girl from {town}",
-        "{place} in the Morning",
-        "Carry Me Back to {town}",
-        "The Long Road to {place}"
-      ],
-      "lines": [
-        [
-          "I left my heart by {place}, and my boots as well,",
-          "and which I miss the more, I cannot tell."
-        ],
-        [
-          "Oh the wind blows cold on {place},",
-          "but it blows me home to you."
-        ],
-        [
-          "They'll ask you where you come from, lad, and what you left behind:",
-          "say {town}, and a house, and a love who changed her mind."
-        ],
-        [
-          "One for the road and one for the rain,",
-          "and one for the day I see {town} again."
-        ],
-        [
-          "The lamps are lit in {town} tonight,",
-          "and none of them for me."
-        ]
-      ]
-    },
-    "siteNew": [
-      "Locals will tell you the real story of {name} if you buy the first round. No two of them tell it alike.",
-      "Every child in {town} has been dared to spend a night at {name}. Most say they did.",
-      "There is a rumour about {name} that every driver in {town} knows and none tells the same way."
-    ]
-  },
-  "journeys": {
-    "note": "A journey from the realm's capital to another place: how far, how long by the means of the age, what you pass, where you stop and what to fear. Speeds are km a day (old) or km an hour (modern, future).",
-    "title": "Journeys",
-    "from": "From {capital} to…",
-    "own": "In {realm}",
-    "abroad": "Abroad",
-    "far": {
-      "old": "{miles} miles",
-      "modern": "{km} km",
-      "future": "{km} km"
-    },
-    "old": {
-      "foot": 30,
-      "horse": 55,
-      "sail": 120,
-      "line": "About {foot} on foot, or {horse} on horseback.",
-      "sea": "Part of the way is by water: {sail} under sail.",
-      "day": "a day",
-      "days": "{n} days",
-      "weeks": "{n} weeks"
-    },
-    "modern": {
-      "car": 80,
-      "train": 140,
-      "plane": 800,
-      "ferry": 45,
-      "line": "About {car} by car, or {train} by train.",
-      "fly": "A flight takes {plane}.",
-      "sea": "The road is broken by water: add {ferry} for the ferry.",
-      "hours": "{n} hours",
-      "hour": "an hour",
-      "days": "{n} days"
-    },
-    "future": {
-      "maglev": 600,
-      "hop": 4000,
-      "line": "{maglev} by maglev.",
-      "fly": "A suborbital hop takes {hop}, most of it queueing.",
-      "minutes": "{n} minutes",
-      "hours": "{n} hours",
-      "hour": "an hour"
-    },
-    "pass": "On the way",
-    "cross": "you cross {name}",
-    "mountain": "you climb through {name}",
-    "forest": "you go under the trees of {name}",
-    "swamp": "you pick your way through {name}",
-    "desert": "you cross the sands of {name}",
-    "plains": "you ride over {name}",
-    "lake": "you skirt {name}",
-    "sea": "you take ship over {name}",
-    "ocean": "you take ship over {name}",
-    "then": "then",
-    "lands": "The road runs through {list}.",
-    "stops": {
-      "old": "Beds for the night",
-      "modern": "Places to stop",
-      "future": "Rest points"
-    },
-    "inn": {
-      "old": {
-        "a": [
-          "Black",
-          "Golden",
-          "Laughing",
-          "Three",
-          "Old",
-          "Drowned",
-          "Red",
-          "Sleeping",
-          "Blind",
-          "Lucky"
-        ],
-        "b": [
-          "Goose",
-          "Lantern",
-          "Anchor",
-          "Crowns",
-          "Hare",
-          "Fiddler",
-          "Barrel",
-          "Oak",
-          "Wheel",
-          "Magpie"
-        ],
-        "p": "the {a} {b}"
-      },
-      "modern": {
-        "a": [
-          "Station",
-          "Grand",
-          "Riverside",
-          "Central",
-          "Travellers'",
-          "Park"
-        ],
-        "b": [
-          "Hotel",
-          "Motel",
-          "Guest House",
-          "Inn",
-          "Lodge"
-        ],
-        "p": "the {a} {b}"
-      },
-      "future": {
-        "a": [
-          "Transit",
-          "Orbit",
-          "Glass",
-          "Quiet",
-          "Blue",
-          "Capsule"
-        ],
-        "b": [
-          "Pods",
-          "Rest",
-          "Hab",
-          "Lounge",
-          "Berths"
-        ],
-        "p": "{a} {b}"
-      }
-    },
-    "stopLine": "{place}: {inn}",
-    "danger": "Dangers",
-    "beast": "Travellers speak of the {monster} near {name}. Do not go that stretch alone.",
-    "war": "{realm} is at war with {enemy}. The border is watched, and travellers are turned back or worse.",
-    "warCross": "The way lies through {enemy}, which is at war with {realm}. Go round, or go quietly.",
-    "safe": {
-      "old": [
-        "No worse than bad inns and worse roads.",
-        "Pickpockets at the fairs, and little else.",
-        "The road is patrolled and has been quiet for years."
-      ],
-      "modern": [
-        "Nothing worse than traffic.",
-        "Watch your bag at the stations.",
-        "The roads are good and the police are bored."
-      ],
-      "future": [
-        "Nothing worse than a delayed connection.",
-        "Mind the customs drones.",
-        "All routes are monitored. It is very safe and slightly unnerving."
-      ]
-    },
-    "detour": "Worth a detour"
+  "future": {
+   "title": "Entry permit",
+   "classes": ["class A visitor", "class B visitor", "class C transit", "class B worker"],
+   "where": "{capital} Arcology",
+   "protocol": "Protocol",
+   "restricted": "Restricted",
+   "translator": "Translator",
+   "feasts": "Cycle feasts",
+   "protocols": ["Bow at airlocks", "No real meat in public", "Keep your ID chip visible", "No flying below the third tier", "Silence in the data gardens", "Recycle everything, even arguments", "Greet the city's AI by name", "No unregistered drones", "Wait for the green light before crossing a skybridge", "Always leave the maglev by the left door"],
+   "restrictedList": ["Old-world fuels", "Unlicensed memories", "Paper money", "Wild plants", "Personal weather machines", "Music without a licence after midnight"],
+   "feastList": ["Founding Day", "Blackout Hour", "Launch Night", "the Long Uplink", "Grid Day", "Recycling Week", "the Festival of Lights"]
   }
+ },
+ "gov": {
+  "title": "Government",
+  "chosen": "Chosen by",
+  "council": {
+   "Monarchy": ["the Privy Council", "the Royal Council", "the Crown Council"],
+   "Republic": ["the Senate", "the Assembly", "the Council of Citizens"],
+   "Dictatorship": ["the Inner Circle", "the Supreme Council", "the Committee of Order"],
+   "Theocracy": ["the Council of Vestments", "the Synod", "the Holy Conclave"],
+   "Oligarchy": ["the Council of Merchants", "the Guild Council", "the Board of Trade"],
+   "Collective": ["the Common Council", "the People's Assembly", "the Moot"],
+   "Federation": ["the Federal Council", "the Council of Provinces", "the Union Assembly"],
+   "Magical": ["the Circle of Mages", "the Arcane Conclave", "the Tower Council"],
+   "Strange": ["the Council of Masks", "the Assembly of the Third Bell", "the Quiet Council"],
+   "modern": ["the Cabinet", "the Council of Ministers", "the Government"],
+   "future": ["the Executive Board", "the Directorate", "the Central Council"]
+  },
+  "councilSub": {"fantasy": "{n} members · advise the ruler", "modern": "{n} ministers", "future": "{n} directors"},
+  "offices": {
+   "fantasy": ["Treasurer", "Marshal", "Chancellor", "Spymaster", "Steward", "Master of Roads", "Keeper of the Seal"],
+   "Theocracy": ["High Confessor", "Keeper of Relics"],
+   "Magical": ["Archmage", "Keeper of the Library"],
+   "Oligarchy": ["Master of Coin", "Harbourmaster"],
+   "coast": ["Admiral"],
+   "modern": ["Minister of Finance", "Minister of Defence", "Foreign Minister", "Minister of the Interior", "Minister of Health", "Minister of Transport", "Minister of Education"],
+   "Dictatorship": ["Minister of State Security", "Minister of Information"],
+   "future": ["Director of Orbital Affairs", "Chief of Data", "Minister of Climate", "Defence Executive", "Director of Robotics", "Chief of the Grid"]
+  },
+  "chosenBy": {
+   "Monarchy": ["The eldest heir takes the crown when the ruler dies.", "The crown passes by blood, and the council blesses it."],
+   "Republic": ["Elected by the people every {term} years.", "Chosen by the assembly every {term} years."],
+   "Dictatorship": ["Took power and has not let it go.", "Named by the last ruler, and kept by the army."],
+   "Theocracy": ["The council chooses a new head from among themselves when one dies.", "Chosen by signs and omens, read by the priests."],
+   "Oligarchy": ["Chosen by the richest families, behind closed doors.", "Whoever holds the most shares in the great companies."],
+   "Collective": ["Chosen by everyone, by show of hands, every {term} years.", "Whoever the communes agree on, for as long as they agree."],
+   "Federation": ["Elected by the provinces every {term} years.", "Chosen by the federal assembly every {term} years."],
+   "Magical": ["Whoever passes the Trial of the Tower.", "The most powerful mage, until someone proves otherwise."],
+   "Strange": ["Chosen by drawing lots on the longest night.", "Whoever the old tortoise in the palace garden walks towards."]
+  },
+  "parliament": {"modern": "Parliament", "fantasy": "The Assembly", "future": "The Grid Assembly", "seats": "{n} seats", "governing": "Governing: {parties} ({n} of {total})", "alone": "Governing: {parties}, alone ({n} of {total})", "next": "Next election", "cabinet": "Cabinet"},
+  "parties": {
+   "pattern": ["{a} Party", "{a} League", "Party of {b}", "{a} Alliance", "{realm} First", "{a} Front", "{b} Movement"],
+   "a": ["Harbour", "Workers'", "Green", "Liberal", "Farmers'", "People's", "Progress", "Unity", "Northern", "Coastal", "Democratic", "Reform", "Civic", "Free", "Social"],
+   "b": ["Progress", "the Common Good", "Tomorrow", "Order", "Freedom", "Labour", "the Land", "Justice", "Renewal"],
+   "colours": ["#2f7bd8", "#d88a2f", "#3da35d", "#c94a4a", "#8a5cc2", "#d6b43a", "#2fb3b3", "#888888"]
+  }
+ },
+ "tongue": {"note": "Shown under Culture for realms with an invented language: how it is written and sounds, a longer phrasebook, and what the place names are said to mean.", "title": "The {lang} tongue", "written": "Written in {script}, {direction}. To a stranger’s ear it sounds {sound}.", "script": ["angular runes made for carving in wood", "a flowing script with hardly a straight line in it", "small square letters set in tidy blocks", "dots and strokes pressed into clay in older days, and inked now", "tall thin letters that lean like reeds", "looping letters joined along a top line", "picture-signs, a few hundred in daily use", "knots on cords in older days, and letters borrowed from the neighbours since"], "direction": ["left to right", "right to left", "top to bottom", "left to right on one line and back again on the next"], "sound": ["soft and sing-song", "clipped and quick", "low and rolling", "full of hisses and hushes", "slow, with long open vowels", "like an argument, even when it is a blessing", "like water over stones", "breathy, with a catch in the throat"], "quirk": ["It has no word for “mine”, only “ours”.", "It has eleven words for rain and one for every other weather.", "Questions rise at the start of the sentence, not the end.", "There is one word for both “guest” and “stranger”.", "Numbers are counted in twelves.", "Numbers are counted in twenties.", "Verbs come last, so nobody may interrupt.", "The polite and the plain forms are almost two languages.", "Names of the dead are spoken in a whisper.", "There is no word for “goodbye”; people say “until the road turns”."], "phrases": "A traveller’s phrasebook", "more": {"yes": "Yes", "no": "No", "friend": "Friend", "bye": "Farewell", "lost": "I do not understand", "one": "One", "two": "Two", "three": "Three"}, "places": "What the names mean in the old speech", "placeLine": "“{meaning}”", "first": ["grey", "old", "high", "white", "broken", "salt", "quiet", "king’s", "red", "long", "winter", "sleeping", "golden", "crooked", "far", "new", "black", "green", "holy", "windy"], "second": ["ford", "hill", "market", "harbour", "bridge", "well", "oak", "gate", "meadow", "stone", "hearth", "crossing", "tower", "orchard", "hollow", "shore", "mill", "field", "spring", "watch"]},
+ "trade": {"food": "bread|ale|loaf|meal|coffee|fruit|water", "crops": "grain|wheat|wine|honey|cheese|coffee|fruit|spore|kelp|seed|sap|wool|fish|meat|weed|moss", "cropFail": "The {good} failed this year: there is little to sell, and what there is costs double.", "cropBumper": "There is {good} to spare this year, and it is going cheap.", "noCargo": "Nothing moves between {a} and {b} while they are at war.", "note": "The Money & trade section of a realm card. Prices are in the realm's own coin; a realm at war pays more. What one realm sells, its partners are shown buying.", "title": "Money & trade", "small": {"old": [["penny", "pennies"], ["bit", "bits"], ["farthing", "farthings"], ["copper", "coppers"], ["half", "halves"], ["chip", "chips"]], "modern": [["cent", "cents"], ["penny", "pennies"], ["centime", "centimes"]], "future": [["milli", "millis"], ["tick", "ticks"], ["cent", "cents"]], "alien": [["sliver", "slivers"], ["grain", "grains"], ["bead", "beads"]]}, "per": {"old": [12, 20, 10, 24], "modern": [100], "future": [100, 1000], "alien": [8, 12, 16]}, "coinLine": "People here pay in {money}. One {one} is {n} {smalls}.", "faceLine": {"old": "Each coin is stamped with {face}.", "modern": "The notes show {face}.", "future": "There are no coins: the balance sits on a wristband marked with {face}.", "alien": "Each one is carved with {face}."}, "face": ["the ruler’s head", "a ship under sail", "a sheaf of wheat", "the walls of {capital}", "a rearing horse", "a crowned tree", "three stars", "an open hand", "a mountain and a rising sun", "the sign of {faith}"], "costs": "What things cost", "war": "Prices are up since the war with {enemy} began.", "ruin": "Since the fall most trade is barter, and the old money is worth what someone will give for it.", "prices": {"old": [["a loaf of bread", 0.02], ["a mug of ale", 0.03], ["a night at an inn", 0.4], ["a good knife", 1.5], ["a sword", 12], ["a riding horse", 40], ["a pair of boots", 1]], "modern": [["a loaf of bread", 2], ["a cup of coffee", 3], ["a night in a hotel", 90], ["a train ticket across the country", 45], ["a month’s rent in {capital}", 1100], ["a new car", 24000]], "future": [["a meal pack", 4], ["a litre of clean water", 1], ["a sleep pod for the night", 60], ["a month’s air and power", 300], ["a shuttle seat to orbit", 900]], "alien": [["a basket of fruit", 0.1], ["a night’s shelter", 0.5], ["a carved tool", 2], ["a tame beast", 30]]}, "wage": {"old": ["A day’s labour pays", 0.25], "modern": ["An hour’s work pays", 14], "future": ["An hour’s work pays", 20], "alien": ["A day’s work pays", 0.3]}, "goods": {"old": {"coast": ["salt fish", "sea salt", "pearls", "ship timber", "whale oil", "amber"], "land": ["wool", "iron", "wine", "grain", "horses", "dyed cloth", "honey", "silver", "glass", "leather", "furs", "spices", "copper", "cheese"]}, "modern": {"coast": ["fish", "shipping", "offshore gas"], "land": ["cars", "steel", "wheat", "coffee", "machine tools", "films", "medicines", "timber", "copper", "wine", "clothing", "phones"]}, "future": {"coast": ["kelp protein", "sea-water fuel"], "land": ["reactor parts", "grown meat", "rare metals", "star charts", "medical gels", "robots", "hull plate", "seed stock", "water ice", "software"]}, "alien": {"coast": ["shells", "dried weed", "river pearls"], "land": ["glow-moss", "spore cakes", "carved bone", "resin", "woven reed", "sweet sap", "bright stones"]}}, "sells": "Sells", "buys": "Buys", "partners": "Who it trades with", "lines": {"trade": "Sends {out} to {realm} and takes {back} in return.", "ally": "Sells {out} to its ally {realm} at a friend’s price, and buys {back}.", "rival": "Haggles hard with {realm} over {back}; neither side trusts the scales.", "war": "The border with {realm} is closed. {Back} still comes in by smugglers, at {n} times the price."}, "alone": "It trades with nobody, and makes do with what it grows.", "tax": "The toll", "taxes": ["a tenth of every cargo at the gate", "one coin in twenty at the harbour", "nothing for bread, a fifth for wine", "a flat fee per cart, whatever is in it", "whatever the gate clerk thinks you can pay", "one part in eight, less for guild members"], "taxesNew": ["a sales tax of one part in ten", "a tariff on anything that crosses the border", "nothing on food, a fifth on luxuries", "a flat docking fee per cargo"], "through": "Most of it passes through {town}."},
+ "weather": {"chance": 0.45, "events": [{"key": "drought", "age": ["old", "modern"], "food": 1.6, "crop": "fail", "line": "Drought in {realm}: the wells at {town} are low and the fields have turned to dust.", "trade": "Bread is dear after the drought."}, {"key": "winter", "age": ["old", "modern"], "food": 1.4, "line": "A hard winter in {realm}: the river at {capital} froze bank to bank and the roads were shut for weeks.", "trade": "Flour and firewood cost half as much again since the freeze."}, {"key": "flood", "age": ["old", "modern", "future"], "food": 1.3, "crop": "fail", "line": "The rivers of {realm} burst their banks this spring; the low fields round {town} are under water.", "trade": "Food is dearer since the floods took the low fields."}, {"key": "storm", "coast": true, "age": ["old", "modern", "future"], "food": 1.15, "sea": true, "line": "The great storm of the year wrecked the harbour wall at {capital} and scattered the fleet.", "trade": "Storms have kept ships in port: goods from over the sea are late and dear."}, {"key": "domes", "age": ["future"], "food": 0.75, "crop": "bumper", "line": "The grow-domes of {realm} have had their best season on record.", "trade": "Food is cheap after a record season in the domes."}, {"key": "bumper", "age": ["old", "modern"], "food": 0.7, "crop": "bumper", "line": "The best harvest in a generation: the barns of {realm} are full to the rafters.", "trade": "Food is cheap after a bumper harvest."}, {"key": "mild", "age": ["old", "modern"], "food": 0.9, "line": "A kind year in {realm}: a soft winter, a wet spring and a dry harvest.", "trade": "A kind year has kept prices steady."}, {"key": "dust", "age": ["future"], "food": 1.35, "crop": "fail", "line": "Dust-storm season has run a month long over {realm}; the grow-domes at {town} are on reserve light.", "trade": "Food is rationed and dear while the domes run on reserve light."}, {"key": "solar", "age": ["future"], "food": 1.0, "sea": true, "line": "A solar storm knocked out the relays over {realm} for three days.", "trade": "Shipments are late: the solar storm left the traffic net blind for days."}, {"key": "blight", "age": ["alien"], "food": 1.5, "crop": "fail", "line": "A grey blight has come with the spore-fall; half the beds round {capital} have gone to slime.", "trade": "Food is scarce since the blight."}, {"key": "glow", "age": ["alien"], "food": 0.7, "crop": "bumper", "line": "The glow-tide came in thick and bright; every bed in {realm} is heavy with fruit.", "trade": "Food is plentiful after the glow-tide."}], "note": "One line of weather at the top of a realm's news: by the season at its capital, changing with the year. {capital}, {town} and {realm} are filled in.", "label": "Weather", "seasons": [["A wet spring in {capital}: the roads are mud and the rivers are high.", "The thaw came early this year, and the first lambs with it.", "Late frosts have nipped the orchards round {town}.", "Spring gales have taken slates off half the roofs in {capital}.", "A soft, green spring: the best sowing weather in years."], ["A long hot summer: the wells in {town} are low.", "Thunder most evenings this week, and not a drop of rain with it.", "The hottest summer anyone in {capital} can remember.", "A cool, grey summer, and the harvest will be thin.", "Clear skies for a month: the hay is in early."], ["The first frosts have come to {town}.", "Autumn storms have closed the roads out of {capital} twice this month.", "A golden autumn, dry and still, with a fine harvest.", "Fog every morning in {capital}, and it does not lift till noon.", "The leaves turned early this year; old hands say a hard winter follows."], ["A hard winter: the river at {capital} has frozen bank to bank.", "Snow has cut off {town} for the second week running.", "A mild winter so far, more rain than snow.", "The great storm of the season has passed; {town} is counting its chimneys.", "Deep cold in {realm}: firewood is dear and the wolves are bold."]], "coast": ["A great storm off the coast has kept the boats in harbour at {capital}.", "Sea fog has sat on the harbour all week.", "High tides and a gale: the lower streets of {capital} were under water."], "future": ["The weather office has scheduled rain over {capital} for the sixth.", "Dust storms have grounded flights out of {town}.", "A solar storm lit the sky over {realm} green last night.", "The domes held through the season's worst wind.", "Heat warning for {capital}: outdoor work is paused at noon."], "alien": ["Spore-fall has been heavy round {capital} this season.", "The glow-tide came in early and bright.", "A magnetic storm has set every compass in {town} spinning.", "Still air for a month: the old ones say it means a hard season."]},
+ "houses": {
+  "note": "Great houses and guilds of a realm, and what they have been up to. old / modern / future wording. In events {a} and {b} are houses, {pa} and {pb} grown members of them, {town} a town of the realm, {goods} what the house deals in, {guild} and {rival} guildhalls, {master} a guild's master.",
+  "title": {
+   "old": "Great houses & guilds",
+   "modern": "Families & firms",
+   "future": "Dynasties & combines"
+  },
+  "house": {
+   "old": "House {name}",
+   "modern": "The {name} family",
+   "future": "The {name} line"
+  },
+  "ruling": {
+   "old": "The ruling house",
+   "modern": "The family in power",
+   "future": "The governing line"
+  },
+  "seat": "Seat",
+  "wealth": "Wealth",
+  "words": "Words",
+  "head": "Head",
+  "standing": "Standing",
+  "wealthLine": {
+   "old": "{goods}, and the land it comes from",
+   "modern": "{goods}, and a good many shares",
+   "future": "{goods}, and the patents behind it"
+  },
+  "honor": {
+   "old": [
+    [
+     "Lord",
+     "Lady"
+    ]
+   ],
+   "modern": [
+    [
+     "Mr",
+     "Mrs"
+    ],
+    [
+     "Sir",
+     "Dame"
+    ]
+   ],
+   "future": [
+    [
+     "Director",
+     "Director"
+    ],
+    [
+     "Citizen",
+     "Citizen"
+    ]
+   ]
+  },
+  "mottoes": [
+   "We keep what we hold",
+   "Slow to anger, slower to forgive",
+   "First in, last out",
+   "The debt is always paid",
+   "Deep roots, high branches",
+   "Ask twice, strike once",
+   "By our own hands",
+   "Nothing wasted",
+   "We were here before the walls",
+   "Quietly, and to the end",
+   "Bread before banners",
+   "The door stays open",
+   "Better late than beaten",
+   "Count again"
+  ],
+  "standings": [
+   "rising fast",
+   "at the height of its power",
+   "steady, and careful",
+   "living on an old name",
+   "deep in debt and hiding it",
+   "out of favour at court"
+  ],
+  "annals": "The last few years",
+  "none": "A quiet few years: nothing worth the telling.",
+  "events": {
+   "old": {
+    "pair": [
+     "{a} and {b} ended a quarrel of three generations with a wedding at {town}. Both sides wept, for different reasons.",
+     "{pa} of {a} accused {b} of moving a boundary stone by night. The court at {town} has not yet ruled.",
+     "{a} outbid {b} for the {goods} of {town}, and the two have not shared a table since.",
+     "{pa} of {a} and {pb} of {b} fought a duel at {town}. Both lived, and both claim to have won.",
+     "{b} lent {a} a great sum and is beginning to wonder about it.",
+     "{a} and {b} stood together against a new tax and, to everyone's surprise, won.",
+     "{pb} of {b} was betrothed to {pa} of {a}; the match was called off within the month, and nobody will say why.",
+     "{a} bought the old hall of {b} in {town}. The price was fair. The insult was not.",
+     "{a} and {b} each paid for a new bridge at {town}, a mile apart, out of spite."
+    ],
+    "solo": [
+     "{pa} became head of {a} and sold half the family silver to pay what was owed.",
+     "{a} lost a ship's worth of {goods} and blamed the weather, the crew and its rivals, in that order.",
+     "{a} raised a new hall at {town}, taller than anyone thought wise.",
+     "{pa} of {a} returned from ten years abroad with a fortune and no explanation.",
+     "{a} was fined for cornering the market in {goods}, and paid without complaint, which worried everyone.",
+     "{pa} of {a} gave the town of {town} a new well, and has not let anyone forget it.",
+     "A scandal touched {a}: letters were found. {pa} left {town} for the country.",
+     "{a} had its best year in living memory. The {goods} sold before they were unloaded.",
+     "{pa} of {a} refused a seat at court, and the court has not forgiven it."
+    ],
+    "guild": [
+     "The {guild} and the {rival} both claimed the same contract. It went to the {guild}, and the {rival} remembers.",
+     "{master} of the {guild} at {town} raised the fees, and half the apprentices walked out.",
+     "The {rival} poached three of the best hands from the {guild}. Nobody was polite about it.",
+     "The {guild} of {town} marched through the streets for its founding day, and the {rival} held a louder march the day after.",
+     "{master} of the {guild} was accused of fixing prices, and was cheered for it by the members.",
+     "The {guild} opened its rolls to outsiders for the first time. The old members grumbled, and the hall filled up.",
+     "A fire at the {guild}'s hall in {town} was put out by members of the {rival}, who have mentioned it daily since."
+    ]
+   },
+   "modern": {
+    "pair": [
+     "{a} and {b} ended a boardroom war of twenty years with a merger, and a wedding in {town} to seal it.",
+     "{pa} of {a} took {b} to court over a patent. The lawyers on both sides have bought new houses.",
+     "{a} outbid {b} for the {goods} works at {town}, and the two have not shared a platform since.",
+     "{pa} of {a} and {pb} of {b} stood against each other for the same seat in {town}. The count went to a third recount.",
+     "{b} quietly bought up the debts of {a} and is waiting to see what they are worth.",
+     "{a} and {b} put their names to the same petition against a new tax and, to everyone's surprise, won.",
+     "{a} bought the newspaper that {b} had owned for a century. The first editorial was polite. The second was not.",
+     "{a} and {b} each paid for a new hospital wing in {town}, and argued for a month about whose name went first."
+    ],
+    "solo": [
+     "{pa} took the chair at {a} and sold the yacht, the racehorses and one of the houses.",
+     "{a} lost a year's {goods} to a strike and blamed the union, the government and its rivals, in that order.",
+     "{a} raised a new tower in {town}, taller than anyone thought wise.",
+     "{pa} of {a} came home after ten years abroad with a fortune and no explanation.",
+     "{a} was fined for fixing the price of {goods}, and paid without complaint, which worried everyone.",
+     "{pa} of {a} gave {town} a new library, and has not let anyone forget it.",
+     "A scandal touched {a}: letters reached the newspapers. {pa} left {town} for a long holiday.",
+     "{a} had its best year on record. The {goods} were sold before they were made.",
+     "{pa} of {a} turned down a seat in the cabinet, and the cabinet has not forgiven it."
+    ]
+   },
+   "future": {
+    "pair": [
+     "{a} and {b} ended a patent war of three generations with a merger, signed in {town} in front of the cameras.",
+     "{pa} of {a} accused {b} of copying a design. The arbitration AI at {town} has asked for more time.",
+     "{a} outbid {b} for the {goods} contract at {town}, and the two have blocked each other's channels since.",
+     "{pa} of {a} and {pb} of {b} stood for the same council seat in {town}. The count was run four times.",
+     "{b} bought up the debts of {a} through nine shell companies and is waiting.",
+     "{a} and {b} voted together against a new levy and, to everyone's surprise, won.",
+     "{a} bought the orbital dock {b} had run for a century. The price was fair. The insult was not.",
+     "{a} and {b} each paid for a new garden tier in {town}, one above the other, out of spite."
+    ],
+    "solo": [
+     "{pa} took the chair at {a} and sold two habitats to pay what was owed.",
+     "{a} lost a shipment of {goods} in transit and blamed the pilot, the port and its rivals, in that order.",
+     "{a} raised a new spire in {town}, taller than the safety board thought wise.",
+     "{pa} of {a} came back from ten years off-world with a fortune and no explanation.",
+     "{a} was fined for cornering the market in {goods}, and paid without complaint, which worried everyone.",
+     "{pa} of {a} gave {town} a new water plant, and has not let anyone forget it.",
+     "A scandal touched {a}: private messages were leaked. {pa} left {town} for the outer settlements.",
+     "{a} had its best cycle on record. The {goods} were sold before they were made.",
+     "{pa} of {a} refused a seat on the council, and the council has not forgiven it."
+    ]
+   }
+  },
+  "guilds": "The guildhalls",
+  "guildLine": "{town} · master: {master}"
+ },
+ "lore": {
+  "note": "Legends and folklore tied to real places of the realm. {name} is the place the tale is about, {town} the nearest town, {realm} the realm, {monster} its beast, {hero} a notable person, {deed} what they did, {relic} the realm's relic, {where} where it is kept.",
+  "title": {
+   "old": "Legends & folklore",
+   "modern": "Legends & folklore",
+   "future": "Old stories"
+  },
+  "labels": {
+   "place": "The tale of {name}",
+   "beast": "The beast",
+   "site": "What they say of {name}",
+   "hero": "A hero's tale",
+   "relic": "The relic",
+   "saying": "A saying",
+   "song": "A song they sing"
+  },
+  "told": "As told in {town}.",
+  "feature": {
+   "river": [
+    "They say {name} was a road once, and a king's daughter wept on it until it ran. In {town} nobody crosses it on the day she is said to have drowned.",
+    "A coin thrown into {name} at midnight buys one honest answer from whoever you ask next. The people of {town} have learned not to ask.",
+    "Every seventh year {name} runs backwards for an hour. Old folk in {town} set their clocks by it and are never believed."
+   ],
+   "mountain": [
+    "A giant lay down to sleep and the snow covered him: that is {name}. When the ground shakes in {town}, they say he is turning over.",
+    "Somewhere in {name} there is a door, and behind it a hall where the old kings sit waiting to be needed. Shepherds have found the door. None has found it twice.",
+    "The first fire was stolen from the top of {name}, and the thief's footprints can still be seen in the rock, each a yard long."
+   ],
+   "forest": [
+    "The trees of {name} walk a little each night, which is why no map of it stays true. Woodcutters from {town} leave bread on a stump before the first cut.",
+    "A white stag lives in {name} and cannot be caught. Whoever sees it will be lucky for a year, and whoever hunts it will not come home the same.",
+    "Lovers who quarrel in {name} must make it up before they leave the trees, or the path will bring them round to the same spot until they do."
+   ],
+   "swamp": [
+    "The lights over {name} at night are lanterns, carried by those who went in after treasure and are still looking.",
+    "There is a drowned village under {name}. On still evenings you can hear its bell, and the people of {town} go indoors when they do.",
+    "A woman lives in {name} who can cure anything for a price. The price is always something you did not know you had."
+   ],
+   "lake": [
+    "There is a city under {name}, and on clear days its roofs can be seen from a boat. Its people are not dead, the fishers of {town} say, only patient.",
+    "{name} has no bottom. A rope was let down once, a mile of it, and came up cut clean.",
+    "Whoever swims across {name} at dawn on midsummer's day will never drown anywhere else. Several have tried. One was right."
+   ],
+   "desert": [
+    "{name} was a garden until its people asked for a summer without end. They were given it.",
+    "A caravan went into {name} with forty camels and a bride and was never seen again. On windy nights you can still hear the bells on the harness.",
+    "The sands of {name} sing before a storm. Guides from {town} can tell the hour of its coming by the note."
+   ],
+   "plains": [
+    "The wind over {name} carries the voices of everyone who ever called for help there. Riders from {town} do not answer it.",
+    "A horse without a rider runs on {name} at the full moon. Whoever catches it may ask it one question, and nobody has caught it.",
+    "Two armies met on {name} so long ago that their cause is forgotten. The grass grows redder there, or so they say in {town}."
+   ],
+   "sea": [
+    "A bell-buoy rings out on {name} where no buoy was ever moored. Sailors from {town} steer by it, and it has never led them wrong.",
+    "The fish of {name} once spoke, and told the first fisher three truths before she let them go. The third has been lost.",
+    "A ship sails {name} with no crew and all her lamps lit. To hail her is bad luck; to be hailed by her is worse."
+   ],
+   "ocean": [
+    "Beyond the last island of {name} the water runs downhill, the old sailors say, and that is why no ship that went far enough came back.",
+    "Something very large sleeps under {name}. The tides are its breathing.",
+    "Every wave on {name} is a letter from someone lost at sea. That is why the shore is never quiet."
+   ]
+  },
+  "monster": [
+   "Nobody in {town} goes near {name} after dark, because of the {monster}. Those who have seen it describe it differently, and all of them are frightened.",
+   "Children in {realm} are told that the {monster} of {name} takes the ones who do not come when they are called. The grown-ups half believe it themselves.",
+   "Three times a party has gone out from {town} to deal with the {monster}. Twice it came back smaller."
+  ],
+  "site": [
+   "People leave small gifts at {name}: a ribbon, a coin, a child's shoe. Nobody remembers who began it, and nobody wants to be the one who stops.",
+   "It is said that whoever sleeps a night at {name} wakes a poet or does not wake.",
+   "Nobody from {town} will take money to guide you to {name}. They will do it for nothing, quickly, and leave before dusk."
+  ],
+  "hero": [
+   "When {realm} is in its worst need, they say, {hero} will come back down the road to {town}: the one who {deed}. There are a dozen more stories of the same name, told only at home.",
+   "In {town} they keep a chair empty at every feast for {hero}, who {deed}. The town has not finished being proud of it."
+  ],
+  "relic": [
+   "The {relic} ({where}) is said to grow warm when {realm} is in danger, and those who look after it sleep in turns.",
+   "Three realms have tried to buy the {relic} and one has tried to steal it. It is still where it has always been ({where}), and its keepers say it chose to stay."
+  ],
+  "proverbs": [
+   "Don't count your catch until you're past {place}.",
+   "As slow as news from {place}.",
+   "Every road leads to {place}, if you're lost enough.",
+   "There's more than one way round {place}.",
+   "He'd argue with the wind off {place}.",
+   "Trust the weather when you've seen {place} twice in one day.",
+   "Wide as {place}, and about as much use.",
+   "You can't hurry {place}."
+  ],
+  "songs": {
+   "titles": [
+    "The Ballad of {place}",
+    "Down by {place}",
+    "Farewell to {town}",
+    "The Girl from {town}",
+    "{place} in the Morning",
+    "Carry Me Back to {town}",
+    "The Long Road to {place}"
+   ],
+   "lines": [
+    [
+     "I left my heart by {place}, and my boots as well,",
+     "and which I miss the more, I cannot tell."
+    ],
+    [
+     "Oh the wind blows cold on {place},",
+     "but it blows me home to you."
+    ],
+    [
+     "They'll ask you where you come from, lad, and what you left behind:",
+     "say {town}, and a house, and a love who changed her mind."
+    ],
+    [
+     "One for the road and one for the rain,",
+     "and one for the day I see {town} again."
+    ],
+    [
+     "The lamps are lit in {town} tonight,",
+     "and none of them for me."
+    ]
+   ]
+  },
+  "siteNew": [
+   "Locals will tell you the real story of {name} if you buy the first round. No two of them tell it alike.",
+   "Every child in {town} has been dared to spend a night at {name}. Most say they did.",
+   "There is a rumour about {name} that every driver in {town} knows and none tells the same way."
+  ]
+ },
+ "journeys": {
+  "note": "A journey from the realm's capital to another place: how far, how long by the means of the age, what you pass, where you stop and what to fear. Speeds are km a day (old) or km an hour (modern, future).",
+  "title": "Journeys",
+  "from": "From {capital} to…",
+  "own": "In {realm}",
+  "abroad": "Abroad",
+  "far": {
+   "old": "{miles} miles",
+   "modern": "{km} km",
+   "future": "{km} km"
+  },
+  "old": {
+   "foot": 30,
+   "horse": 55,
+   "sail": 120,
+   "line": "About {foot} on foot, or {horse} on horseback.",
+   "sea": "Part of the way is by water: {sail} under sail.",
+   "day": "a day",
+   "days": "{n} days",
+   "weeks": "{n} weeks"
+  },
+  "modern": {
+   "car": 80,
+   "train": 140,
+   "plane": 800,
+   "ferry": 45,
+   "line": "About {car} by car, or {train} by train.",
+   "fly": "A flight takes {plane}.",
+   "sea": "The road is broken by water: add {ferry} for the ferry.",
+   "hours": "{n} hours",
+   "hour": "an hour",
+   "days": "{n} days"
+  },
+  "future": {
+   "maglev": 600,
+   "hop": 4000,
+   "line": "{maglev} by maglev.",
+   "fly": "A suborbital hop takes {hop}, most of it queueing.",
+   "minutes": "{n} minutes",
+   "hours": "{n} hours",
+   "hour": "an hour"
+  },
+  "pass": "On the way",
+  "cross": "you cross {name}",
+  "mountain": "you climb through {name}",
+  "forest": "you go under the trees of {name}",
+  "swamp": "you pick your way through {name}",
+  "desert": "you cross the sands of {name}",
+  "plains": "you ride over {name}",
+  "lake": "you skirt {name}",
+  "sea": "you take ship over {name}",
+  "ocean": "you take ship over {name}",
+  "then": "then",
+  "lands": "The road runs through {list}.",
+  "stops": {
+   "old": "Beds for the night",
+   "modern": "Places to stop",
+   "future": "Rest points"
+  },
+  "inn": {
+   "old": {
+    "a": [
+     "Black",
+     "Golden",
+     "Laughing",
+     "Three",
+     "Old",
+     "Drowned",
+     "Red",
+     "Sleeping",
+     "Blind",
+     "Lucky"
+    ],
+    "b": [
+     "Goose",
+     "Lantern",
+     "Anchor",
+     "Crowns",
+     "Hare",
+     "Fiddler",
+     "Barrel",
+     "Oak",
+     "Wheel",
+     "Magpie"
+    ],
+    "p": "the {a} {b}"
+   },
+   "modern": {
+    "a": [
+     "Station",
+     "Grand",
+     "Riverside",
+     "Central",
+     "Travellers'",
+     "Park"
+    ],
+    "b": [
+     "Hotel",
+     "Motel",
+     "Guest House",
+     "Inn",
+     "Lodge"
+    ],
+    "p": "the {a} {b}"
+   },
+   "future": {
+    "a": [
+     "Transit",
+     "Orbit",
+     "Glass",
+     "Quiet",
+     "Blue",
+     "Capsule"
+    ],
+    "b": [
+     "Pods",
+     "Rest",
+     "Hab",
+     "Lounge",
+     "Berths"
+    ],
+    "p": "{a} {b}"
+   }
+  },
+  "stopLine": "{place}: {inn}",
+  "danger": "Dangers",
+  "beast": "Travellers speak of the {monster} near {name}. Do not go that stretch alone.",
+  "war": "{realm} is at war with {enemy}. The border is watched, and travellers are turned back or worse.",
+  "warCross": "The way lies through {enemy}, which is at war with {realm}. Go round, or go quietly.",
+  "safe": {
+   "old": [
+    "No worse than bad inns and worse roads.",
+    "Pickpockets at the fairs, and little else.",
+    "The road is patrolled and has been quiet for years."
+   ],
+   "modern": [
+    "Nothing worse than traffic.",
+    "Watch your bag at the stations.",
+    "The roads are good and the police are bored."
+   ],
+   "future": [
+    "Nothing worse than a delayed connection.",
+    "Mind the customs drones.",
+    "All routes are monitored. It is very safe and slightly unnerving."
+   ]
+  },
+  "detour": "Worth a detour"
+ }
 }

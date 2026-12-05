@@ -384,3 +384,39 @@ html:not([data-page="world"]) :is(#wSky,#wSkyStars,#wSkyRock),#world.w-bench :is
 
 .w-globe>.w-clockrow{position:absolute;left:max(0px,calc(50% - var(--globe,320px)/2 - 6px));bottom:6px;z-index:2;margin:0}
 html[data-page="world"] #wStars svg{display:none}
+/* The side rail: named buttons down the left pick which part of a realm, town, ruler or landmark shows in the card beside them. */
+#world .w-railed{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0;align-items:start;position:relative;isolation:isolate;padding:0 0 8px;border:0;background:none;box-shadow:none}
+#world .w-railed::before{content:"";position:absolute;z-index:-1;left:72px;right:0;top:var(--rail-top,0px);bottom:0;border:1.5px solid var(--accent);border-radius:0 14px 14px 14px;background:color-mix(in srgb,var(--surface) 86%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 0 22px color-mix(in srgb,var(--accent) 28%,transparent),inset 0 0 0 5px color-mix(in srgb,var(--accent) 10%,var(--surface)),inset 0 0 0 6px color-mix(in srgb,var(--accent) 40%,transparent)}
+#world .w-railed>*{min-width:0}
+#world .w-railed>:not(.w-rail):not(.w-rail-top){grid-column:2;margin:0 16px 10px}
+#world .w-railed>.w-rail-top{grid-column:1/-1;order:-2;margin:0 2px 10px}
+#world .w-railed>.w-rail-out,#world .w-railed .w-rail-out{display:none!important}
+#world .w-rail{grid-column:1;grid-row:auto/span 400;order:-1;position:sticky;top:10px;z-index:1;display:flex;flex-direction:column;gap:5px;max-height:calc(100dvh - 118px);overflow-y:auto;scrollbar-width:none;margin:0}
+#world .w-rail::-webkit-scrollbar{display:none}
+#world .w-rail-b,#world .w-rail-hide{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;margin:0 6px 0 0;padding:4px 2px;border:1px solid color-mix(in srgb,var(--text) 18%,transparent);border-radius:12px;background:color-mix(in srgb,var(--surface) 72%,transparent);color:var(--text);font:500 .72rem/1.1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+#world .w-rail-b svg{color:var(--accent)}
+#world .w-rail-b[aria-pressed="true"]{margin-right:0;border-color:var(--accent);border-radius:12px 0 0 12px;background:var(--accent);color:#fff;font-weight:700;box-shadow:-3px 0 14px color-mix(in srgb,var(--accent) 45%,transparent)}
+#world .w-rail-b[aria-pressed="true"] svg{color:#fff}
+#world .w-rail-hide{min-height:44px;flex-direction:row;gap:2px;border-style:dashed;background:none;color:var(--sub)}
+#world .w-rail-b[hidden]{display:none}
+#world .w-rail-bar{display:flex;align-items:center;gap:8px;min-height:44px;margin-top:12px!important;margin-bottom:6px!important}
+#world .w-rail-title{flex:1;margin:0;font:400 1.3rem/1.2 "Baskervville",Georgia,serif;color:var(--accent)}
+#world .w-rail-menu,#world .w-rail-step{display:none;flex:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:12px;background:none;color:var(--text);cursor:pointer}
+/* Rail hidden (by choice, or while a map is open in the card): the card takes the full width, with a button to bring the rail back and arrows to step through the parts. */
+#world.w-rail-off .w-railed,#world .w-railed.w-rail-mapped,#world .w-railed.w-rail-none{grid-template-columns:0 minmax(0,1fr)}
+#world.w-rail-off .w-rail,#world .w-rail-mapped>.w-rail,#world .w-rail-none>.w-rail{display:none}
+#world.w-rail-off .w-railed::before,#world .w-railed.w-rail-mapped::before,#world .w-railed.w-rail-none::before{left:0;border-radius:14px}
+#world.w-rail-off .w-rail-bar>button,#world .w-rail-mapped>.w-rail-bar>button{display:flex}
+#world .w-rail-none>.w-rail-bar{display:none}
+#world .w-railed.w-rail-none>:not(.w-rail-top):not(.w-rail-out):not(.w-rail-bar):first-of-type{margin-top:14px}
+/* Inside a railed card, the parts lose their own boxes and fold-headings: the card is the only box. */
+#world .w-railed .rb{margin:0;border:0}
+#world .w-railed .rb-sec{border:0}
+#world .w-railed .rb-fold{display:none}
+#world .w-railed .tl-box,#world .w-railed>.w-army,#world .w-railed>.nt-box{margin-top:0;padding:0;border:0;background:none}
+#world .w-railed>.nt-box>h5{display:none}
+#world .w-railed>.w-realm-save{margin-top:0;justify-self:start}
+#world .w-railed>.w-profile-slot:empty{display:none}
+#world.w-card-open #wRealm.w-railed{display:block;padding:0}
+#world.w-card-open #wRealm.w-railed::before{display:none}
+#world .w-rail-b svg{width:20px;height:20px}

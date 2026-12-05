@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.170",
+  "date": "5 Dec 2026",
+  "title": "World side rail",
+  "changes": [
+   "Realms, towns, rulers and landmarks in World now show one part at a time. Named buttons down the left (About, News, Culture, Trade and so on) pick the part, and the chosen one is lit orange.",
+   "A town's places are grouped on the rail: taverns, holy places, learning, guilds, rumours and its map.",
+   "Tap Hide to tuck the side buttons away. The card then has arrows to step through its parts and a button to bring the side buttons back. Your choice is remembered.",
+   "The side buttons fold away by themselves while a map is open in a card, so maps keep the full width."
+  ]
+ },
+ {
   "version": "1.169",
   "date": "5 Dec 2026",
   "title": "Realm card trimmed",
