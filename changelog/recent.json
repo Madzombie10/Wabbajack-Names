@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.156",
+  "date": "5 Dec 2026",
+  "title": "A quicker cover",
+  "changes": [
+   "The cover's falling names now start straight away, instead of waiting for the rest of Wabbajack to download first. On a slow connection the cover comes to life in well under a second, and the rest of the app carries on loading behind it."
+  ]
+ },
+ {
   "version": "1.155",
   "date": "5 Dec 2026",
   "title": "Cards that read right",
