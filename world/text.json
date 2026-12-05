@@ -3421,7 +3421,8 @@
           "High Singer",
           "Tide-Mother|Tide-Mother",
           "First Voice"
-        ]
+        ],
+        "sea": true
       },
       {
         "label": "Spore-kin, who think together underground",
@@ -3529,6 +3530,146 @@
           "Prime Process",
           "Arbiter",
           "Core Intelligence"
+        ]
+      },
+      {
+        "label": "Deep-glowers, who light the dark with their skin",
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "coral",
+        "only": "sea",
+        "realm": [
+          "The {c} Lantern|Lantern",
+          "The Glow of {c}|Glow",
+          "The {c} Deep|Deep"
+        ],
+        "rulers": [
+          "First Light",
+          "Glow-Mother|Glow-Mother",
+          "Keeper of the Dark"
+        ],
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ]
+      },
+      {
+        "label": "Reef-growers, who raise their cities from living stone",
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "coral",
+        "only": "sea",
+        "realm": [
+          "The {c} Reef|Reef",
+          "The Spires of {c}|Spires",
+          "The {c} Atoll|Atoll"
+        ],
+        "rulers": [
+          "Reef-Warden",
+          "Eldest Polyp",
+          "Stone-Singer"
+        ],
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ]
+      },
+      {
+        "label": "Current-riders, who follow the great migrations",
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1,
+        "icon": "spire",
+        "only": "sea",
+        "realm": [
+          "The {c} Current|Current",
+          "The Flow of {c}|Flow",
+          "The {c} Tide|Tide"
+        ],
+        "rulers": [
+          "Wave-Leader",
+          "Tide-Reader",
+          "First Swimmer"
+        ],
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ]
+      },
+      {
+        "label": "Sand-swimmers, who burrow beneath the dunes",
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "ziggurat",
+        "only": "dry",
+        "realm": [
+          "The {c} Burrow|Burrow",
+          "The Dunes of {c}|Dunes",
+          "The {c} Warren|Warren"
+        ],
+        "rulers": [
+          "Dune-Mother|Dune-Mother",
+          "Deep Digger",
+          "Sand-King|Sand-Queen"
+        ],
+        "names": [
+          "Sci Fi",
+          "Alien"
+        ]
+      },
+      {
+        "label": "Well-keepers, who guard every drop",
+        "city": [
+          "City",
+          "Alien"
+        ],
+        "town": [
+          "Town",
+          "Alien"
+        ],
+        "weight": 1.5,
+        "icon": "obelisk",
+        "only": "dry",
+        "realm": [
+          "The {c} Cistern|Cistern",
+          "The Wells of {c}|Wells",
+          "The {c} Oasis|Oasis"
+        ],
+        "rulers": [
+          "Keeper of Waters",
+          "Well-Warden",
+          "High Diviner"
+        ],
+        "names": [
+          "Sci Fi",
+          "Alien"
         ]
       }
     ],

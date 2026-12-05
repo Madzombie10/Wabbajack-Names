@@ -249,6 +249,19 @@
     "An ocean world: no continents, only scattered islands, with strange life under the waves.",
     "A blue world of endless sea. Its life never had a reason to climb out."
    ]
+  },
+  "arid": {
+   "label": "Arid world",
+   "rgb": [
+    196,
+    150,
+    96
+   ],
+   "about": [
+    "Dust, dunes and red stone from pole to pole, with only a few small seas in its deepest basins.",
+    "A dry world where every lake is a kingdom's treasure, and life clings to the water's edge.",
+    "Wind-carved deserts and salt flats. What water there is lies in a handful of shrinking seas."
+   ]
   }
  },
  "nozoom": "No landing here: a gas giant has no ground, only cloud getting thicker until it crushes whatever falls.",
@@ -336,6 +349,35 @@
     "Embassy",
     "{name}, an embassy {realm} keeps in orbit over {planet}."
    ]
+  ]
+ },
+ "small": {
+  "belt": [
+   "A ring of rock and dust left over from the making of the planets, too spread out ever to become one.",
+   "Millions of tumbling rocks, most no bigger than a house, strung out in a wide band round the star.",
+   "Rock, metal and ice that never came together into a world; the giant next door pulls it apart."
+  ],
+  "asteroid": [
+   "A lump of rock and metal, pitted with craters, turning slowly end over end.",
+   "Dark as coal on the outside, rich in iron within.",
+   "Two rocks stuck together at the middle, like a peanut in its shell.",
+   "Pale and dusty, with a long groove scratched across it by an old collision.",
+   "Small enough to walk round in a day, if there were anything to stand on."
+  ],
+  "crosser": [
+   "Its long, stretched path swings in from the belt across the orbits of the living worlds.",
+   "Thrown out of the belt long ago; now its path crosses the living zone every time it comes round.",
+   "A dark rock on a stretched orbit that cuts across the paths of the inner worlds."
+  ],
+  "comet": [
+   "A ball of ice and dust from the far edge of the system. Near the star it boils and grows a glowing tail.",
+   "Dirty ice wrapped round a core of rock. Its tail always points away from the star.",
+   "It spends most of its long year in the dark, then swings in fast and bright past the star."
+  ],
+  "strike": [
+   "{rock}, the rock whose path had always crossed this world's, struck at last. The land burned, the sky went dark, and the old world ended.",
+   "After circling the star for longer than anyone remembered, {rock} came down. The winter that followed lasted a generation.",
+   "{rock} finally hit. Fire swept the land, ash hid the sun for years, and the world that had been was gone."
   ]
  }
 }

@@ -25,3 +25,5 @@
 .sol-chip[aria-pressed="true"]{background:#ffd690;color:#1a1208;border-color:#ffd690}
 .sol-h{margin:10px 0 4px;font:600 .78rem system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
 .sol-out b{color:#8ff0ff;font-weight:600}
+.sol-link{background:none;border:0;padding:0;color:inherit;font:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.sol-chip-small{border-style:dashed}
