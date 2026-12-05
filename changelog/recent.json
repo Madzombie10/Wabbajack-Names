@@ -13,7 +13,13 @@
    "Going to a town on a computer no longer zooms in so far, and the town maps and the live view are drawn sharply on big screens.",
    "Following someone in a town: what they are doing now comes first under the map, with who else is in there below it.",
    "Building plans: numbered markers no longer cover the names of the rooms.",
-   "Fantasy and Medieval towns have no music venues any more. Bards, pipers and other musicians play in the taverns instead."
+   "Fantasy and Medieval towns have no music venues any more. Bards, pipers and other musicians play in the taverns instead.",
+   "New in Settings, Appearance: Size. On a computer, draw everything at 100%, 125%, 150% or 200%.",
+   "World in dark mode: the sky behind the planet is now small twinkling stars that fit the screen.",
+   "World on big screens: the mountains no longer redraw over and over while you move or zoom out, which was slowing the map down.",
+   "A moon from your World, opened in the Fable Forge, now orbits that world rather than a random gas giant.",
+   "Opening a name list from a card no longer squeezes the 'Neverending Names' title for a moment on computers.",
+   "The book page fits the screen without scrolling on computers, cards in Names can no longer be dragged off screen, and clicking plain text no longer shows a typing cursor."
   ]
  },
  {
