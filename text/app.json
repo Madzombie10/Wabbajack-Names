@@ -1468,7 +1468,25 @@
    "fillRect"
   ],
   "drawings only (no globe)",
-  "  {0} {1} a second   worst gap {2}",
+  "globe only, full sharpness",
+  [
+   "drawImage",
+   "fill",
+   "stroke",
+   "fillText",
+   "strokeText",
+   "fillRect"
+  ],
+  "globe only, sharpness 0.6",
+  [
+   "drawImage",
+   "fill",
+   "stroke",
+   "fillText",
+   "strokeText",
+   "fillRect"
+  ],
+  "lines by the graphics chip",
   "speed test (the map turning, painted as fast as it will go):",
   "no WebGL (plain drawing)",
   "while dragging: (drag the map to fill this in)",
@@ -1476,9 +1494,10 @@
   "window {0}x{1}  sharpness {2}  map {3}x{4}  zoom {5}",
   "globe {0}  scale {1}   drawings {2}x{3}  life {4}",
   "frame gap   {0}   screen about {1} a second",
+  "drawings    {0}   of which lines {1}  laying them on {2}",
   "on the map: {0} peaks, {1} trees, {2} ground, {3} roads, {4} rivers",
   "full screen {0}  tilted map {1}  drawings limit {2}m  stamp sheets {3}{4}",
-  "Speed test running: leave the map alone for about 20 seconds, then send a picture of the readout (bottom left).",
+  "Speed test running: leave the map alone for about 30 seconds, then send a picture of the readout (bottom left).",
   "Speed readout on (bottom left). Drag the map about, then send a picture of it. Enter SPEED again to hide it.",
   "Speed readout off.",
   "That is not a world code. It looks like WAB2-FT8-K3X9QZ.",
