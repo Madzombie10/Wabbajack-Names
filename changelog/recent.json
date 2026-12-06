@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.198",
+  "date": "6 Dec 2026",
+  "title": "Map detail keeps up while dragging",
+  "changes": [
+   "World: while you drag a close-up map, the next stretch of detail is started much sooner, set ahead in the direction you are dragging, and painted faster, so plain land no longer shows at the edge while it catches up."
+  ]
+ },
+ {
   "version": "1.197",
   "date": "6 Dec 2026",
   "title": "Steadier map, bar on the bottom edge",
