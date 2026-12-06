@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.175",
+  "date": "6 Dec 2026",
+  "title": "A smoother World",
+  "changes": [
+   "World: a deep speed pass for computers and big screens. Moving a zoomed-in map is far lighter: forests are stamped down instead of being resized tree by tree, and mountain ranges are painted once at the exact size they are shown.",
+   "World now keeps pace with your machine: if it starts to fall behind while you move the map, the planet is painted with a little less detail until it is smooth again, and gets its detail back when there is room.",
+   "Icons now lie on the planet: mountains, trees, towns, capitals and sites flatten with the ground towards the planet's edge, so they stay put on their spot as it turns and never stand out into space. Names stay upright so they are easy to read."
+  ]
+ },
+ {
   "version": "1.174",
   "date": "6 Dec 2026",
   "title": "Wide screens, properly",
