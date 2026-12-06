@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.193",
+  "date": "6 Dec 2026",
+  "title": "The map is painted once",
+  "changes": [
+   "World: zoomed in, the drawings on the map (rivers, roads, woods, mountains, towns, names) are no longer painted afresh for every picture while you drag. They are painted once onto a patch a little wider than the screen, and the graphics chip wraps that patch onto the globe as it turns. The patch is painted again only when you near its edge, change zoom, or stop, so dragging should be far smoother on phones and computers alike.",
+   "World: a still map is exactly as sharp as before, and the map is no longer made blurrier while it moves.",
+   "The speed test now compares the new way with the old (about 15 seconds)."
+  ]
+ },
+ {
   "version": "1.192",
   "date": "6 Dec 2026",
   "title": "Small pictures back on their own",
