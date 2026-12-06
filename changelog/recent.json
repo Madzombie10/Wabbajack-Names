@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.201",
+  "date": "6 Dec 2026",
+  "title": "Smoother dragging on big screens",
+  "changes": [
+   "World: the names-and-towns layer is handed to the graphics chip a strip at a time, behind the one on show, instead of all at once, which held up a whole picture on big screens.",
+   "World: borders over the land are drawn straight onto that layer instead of through a full-size side layer, so it paints several times faster.",
+   "World: while the map moves, painting new land gets only a small slice of each picture, so the picture keeps up with the screen.",
+   "World: undoes a change in 1.200 that made the map's lines slower to draw."
+  ]
+ },
+ {
   "version": "1.200",
   "date": "6 Dec 2026",
   "title": "Zooming no longer repaints the land",
