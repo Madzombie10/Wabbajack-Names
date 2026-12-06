@@ -78,13 +78,17 @@ button.pt-go:focus-visible,.pt-ear:focus-visible,.pt-dots button:focus-visible{o
    The title, the dots and the hint fade out of the way meanwhile. */
 #paths.pt-going .pt-stage{animation:ptGo .4s ease-in forwards}
 #paths.pt-going>:is(h1,.pt-sub,.pt-dots,.pt-hint){animation:ptOut .25s ease-in forwards}
+/* On a wide screen the book has much further to grow: it covers the whole screen while still solid, and only then
+   fades, so its edges are never seen floating in the middle. */
+#paths.pt-wide.pt-going .pt-stage{animation:ptGoWide .4s linear forwards}
+@keyframes ptGoWide{0%{animation-timing-function:cubic-bezier(.4,0,.9,.7)}62%{opacity:1;transform:translate(var(--pt-dx,0),var(--pt-dy,0)) scale(var(--pt-go,1.45))}to{opacity:0;transform:translate(var(--pt-dx,0),var(--pt-dy,0)) scale(calc(var(--pt-go,1.45) * 1.25))}}
 /* Coming back out of a part: the book shrinks back from close up (the reverse of going in), and the title fades in. */
 #paths.pt-return .pt-stage{animation:ptBack .5s cubic-bezier(.2,.8,.25,1) both}
 #paths.pt-return>:is(h1,.pt-sub,.pt-dots,.pt-hint){animation:ptFade .45s ease-out .1s both}
-@keyframes ptBack{from{opacity:0;transform:scale(var(--pt-go,1.45))}}
+@keyframes ptBack{from{opacity:0;transform:translate(var(--pt-dx,0),var(--pt-dy,0)) scale(var(--pt-go,1.45))}}
 @keyframes ptFade{from{opacity:0;transform:translateY(-8px)}}
 @keyframes ptRise{from{opacity:0;transform:translateY(40px) scale(.9)}}
-@keyframes ptGo{to{opacity:0;transform:scale(var(--pt-go,1.45))}}
+@keyframes ptGo{to{opacity:0;transform:translate(var(--pt-dx,0),var(--pt-dy,0)) scale(var(--pt-go,1.45))}}
 @keyframes ptOut{to{opacity:0}}
 /* Battery saver and Reduce motion: the book rests on the table, with no motes. Pages still turn (in Reduce motion,
    at once). */

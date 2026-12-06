@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.174",
+  "date": "6 Dec 2026",
+  "title": "Wide screens, properly",
+  "changes": [
+   "Every background has been redrawn for computers and wide screens, so each scene fills the whole screen at its proper size. The last 15 that could not be widened were drawn again, and the harbour scene is new.",
+   "Opening a book on Choose your path now grows until it covers the whole screen before fading, so no edge of the book or box is left showing on a wide screen.",
+   "World on a computer now uses the whole width of the screen: zoomed in, the map runs right across to the lists, with no strip of stars beside it.",
+   "World runs much more smoothly on big monitors, zoomed in and in full screen: the map works out far fewer dots per frame there.",
+   "Mountains, trees and hills stay on the planet: none poke out past its edge into space, and ranges near the edge are drawn smaller.",
+   "From 1.173, now included: the Explore dive plays in the middle of the screen, Changelog and Settings sit either side of Explore Wabbajack, more name pictures on the cover, caravans keep to roads and tunnels, and sounds are quieter and only play where they fit."
+  ]
+ },
+ {
   "version": "1.173",
   "date": "6 Dec 2026",
   "title": "Made for bigger screens",

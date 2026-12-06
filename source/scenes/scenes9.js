@@ -14,11 +14,11 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'sm-sky');
     sceneEl(box, 'sm-sun');
     sceneCloudsAt(box, 'sm-cloud', 3, 6, 10, 80);
-    sceneLayer(box, 'sm-hill far', `<path d="${sceneRidge(100, 100, 50, 62, 10, false)}"/>`, '0 0 100 100');
-    sceneLayer(box, 'sm-hill mid', `<path d="${sceneRidge(100, 100, 62, 74, 9, false)}"/>${sceneBlades(0, 100, 2.2, 3, 6, 'tuft')}`, '0 0 100 100');
-    let near = sceneBlades(0, 100, 1.5, 8, 18);
-    for (let k = 0; k < 16; k++) { const x = sceneRand(2, 98), h = sceneRand(10, 22); near += `<g class="bloom" style="--dl:${-sceneRand(0, 4).toFixed(2)}s"><path class="stem" d="M${x.toFixed(1)} 100L${x.toFixed(1)} ${(100 - h).toFixed(1)}"/><circle class="f c${k % 3}" cx="${x.toFixed(1)}" cy="${(100 - h).toFixed(1)}" r="${sceneRand(1.4, 2.4).toFixed(1)}"/></g>`; }
-    sceneLayer(box, 'sm-near', near, '0 0 100 100');
+    sceneLayer(box, 'sm-hill far', (x0, x1) => `<path d="${sceneRidgeAcross(x0, x1, 100, 50, 62, 10, false)}"/>`, '0 0 100 100');
+    sceneLayer(box, 'sm-hill mid', (x0, x1) => `<path d="${sceneRidgeAcross(x0, x1, 100, 62, 74, 9, false)}"/>${sceneBlades(x0, x1, 2.2, 3, 6, 'tuft')}`, '0 0 100 100');
+    sceneLayer(box, 'sm-near', (x0, x1) => { let near = sceneBlades(x0, x1, 1.5, 8, 18);
+    for (let k = 0; k < Math.round(16 * (x1 - x0) / 100); k++) { const x = sceneRand(x0 + 2, x1 - 2), h = sceneRand(10, 22); near += `<g class="bloom" style="--dl:${-sceneRand(0, 4).toFixed(2)}s"><path class="stem" d="M${x.toFixed(1)} 100L${x.toFixed(1)} ${(100 - h).toFixed(1)}"/><circle class="f c${k % 3}" cx="${x.toFixed(1)}" cy="${(100 - h).toFixed(1)}" r="${sceneRand(1.4, 2.4).toFixed(1)}"/></g>`; }
+    return near; }, '0 0 100 100');
     scenePieces(box, 22, 'fall', piece => piece.classList.add('sm-petal'), [9, 16]);
     scenePieces(box, 26, 'twinkle', piece => piece.classList.add('sm-pollen'), [3, 7]);
   },
@@ -43,10 +43,13 @@ Object.assign(categoryScenes, {
   farmland(box) {
     sceneEl(box, 'fl-sky');
     sceneCloudsAt(box, 'fl-cloud', 3, 5, 9, 90);
-    let fields = '<path class="far" d="M0 100L0 44Q20 36 40 42Q70 34 100 42L100 100Z"/>';
-    const cols = ['a', 'b', 'c', 'd'];
-    for (let r = 0; r < 5; r++) for (let c = 0; c < 6; c++) { const y0 = 44 + r * r * 2.2 + r * 5, y1 = 44 + (r + 1) * (r + 1) * 2.2 + (r + 1) * 5, w = 100 / 6, spread = 1 + r * .35, xm = 50; const xa = xm + (c * w - xm) * spread, xb = xm + ((c + 1) * w - xm) * spread; fields += `<path class="fd ${cols[(r * 2 + c) % 4]}" d="M${xa.toFixed(1)} ${y0.toFixed(1)}L${xb.toFixed(1)} ${y0.toFixed(1)}L${(xm + ((c + 1) * w - xm) * spread * 1.35).toFixed(1)} ${y1.toFixed(1)}L${(xm + (c * w - xm) * spread * 1.35).toFixed(1)} ${y1.toFixed(1)}Z"/>`; }
-    sceneLayer(box, 'fl-fields', fields, '0 0 100 100');
+    // The fields run out to either side on a wide screen: more columns of them, in the same perspective.
+    sceneLayer(box, 'fl-fields', (x0, x1) => {
+      const L = x0.toFixed(1), R = x1.toFixed(1);
+      let fields = x0 === 0 ? '<path class="far" d="M0 100L0 44Q20 36 40 42Q70 34 100 42L100 100Z"/>' : `<path class="far" d="M${L} 100L${L} 44Q20 36 40 42Q70 34 ${R} 42L${R} 100Z"/>`;
+      const cols = ['a', 'b', 'c', 'd'], c0 = x0 === 0 ? 0 : Math.floor(x0 * 6 / 100) - 1, c1 = x0 === 0 ? 6 : Math.ceil(x1 * 6 / 100) + 1;
+      for (let r = 0; r < 5; r++) for (let c = c0; c < c1; c++) { const y0 = 44 + r * r * 2.2 + r * 5, y1 = 44 + (r + 1) * (r + 1) * 2.2 + (r + 1) * 5, w = 100 / 6, spread = 1 + r * .35, xm = 50; const xa = xm + (c * w - xm) * spread, xb = xm + ((c + 1) * w - xm) * spread; fields += `<path class="fd ${cols[(((r * 2 + c) % 4) + 4) % 4]}" d="M${xa.toFixed(1)} ${y0.toFixed(1)}L${xb.toFixed(1)} ${y0.toFixed(1)}L${(xm + ((c + 1) * w - xm) * spread * 1.35).toFixed(1)} ${y1.toFixed(1)}L${(xm + (c * w - xm) * spread * 1.35).toFixed(1)} ${y1.toFixed(1)}Z"/>`; }
+      return fields; }, '0 0 100 100');
     sceneLayer(box, 'fl-river', '<path d="M52 44Q46 52 54 60Q64 70 48 80Q38 88 44 100L58 100Q52 88 62 78Q74 66 62 58Q56 52 56 44Z"/>', '0 0 100 100');
     for (let k = 0; k < 3; k++) sceneEl(box, 'fl-shadow', '', `--y:${46 + k * 16}%;--d:${60 + k * 20}s;--dl:${-k * 22}s`);
     sceneLayer(box, 'fl-mill', '<path class="tower" d="M8 100L10 76L16 76L18 100Z"/><g class="sails"><path d="M13 76L13 62M13 76L13 90M13 76L1 76M13 76L25 76"/></g>', '0 0 100 100');
@@ -105,7 +108,7 @@ Object.assign(categoryScenes, {
     const bolts = sceneEl(box, 'th-bolts');
     sceneEl(box, 'th-flash');
     scenePieces(box, 70, 'fall', piece => { piece.classList.add('th-rain'); }, [.6, 1.2]);
-    sceneLayer(box, 'th-sea', `<path d="${sceneRidge(100, 100, 90, 94, 6, false)}"/>`, '0 0 100 100');
+    sceneLayer(box, 'th-sea', (x0, x1) => `<path d="${sceneRidgeAcross(x0, x1, 100, 90, 94, 6, false)}"/>`, '0 0 100 100');
     sceneLoop(box, still, async done => {
       let x = sceneRand(15, 85), y = 0, d = `M${x.toFixed(1)} 0`;
       while (y < sceneRand(55, 80)) { x += sceneRand(-6, 6); y += sceneRand(6, 12); d += `L${x.toFixed(1)} ${y.toFixed(1)}`; }

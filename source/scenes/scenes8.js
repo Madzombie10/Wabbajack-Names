@@ -47,11 +47,16 @@ Object.assign(categoryScenes, {
     const still = sceneStill();
     sceneEl(box, 'cd-sky');
     sceneEl(box, 'cd-glow');
-    for (let k = 0; k < 4; k++) sceneEl(box, 'cd-smoke', '', `left:${40 + sceneRand(-8, 8)}%;--d:${sceneRand(9, 15).toFixed(1)}s;--dl:${-k * 3}s`);
-    sceneLayer(box, 'cd-ridge', `<path d="${sceneRidge(100, 100, 56, 78, 8, false)}"/>`, '0 0 100 100');
-    sceneLayer(box, 'cd-volcano', '<path class="rock" d="M-6 100L34 40L40 34L46 36L52 32L58 40L106 100Z"/><ellipse class="crater" cx="46" cy="36" rx="8" ry="2.2"/>', '0 0 100 100');
-    scenePieces(box, 36, 'rise', piece => { piece.classList.add('cd-ember'); piece.style.setProperty('--x', (46 + sceneRand(-24, 24)).toFixed(0) + '%'); }, [5, 11]);
+    const smoke = []; for (let k = 0; k < 4; k++) smoke.push(sceneEl(box, 'cd-smoke', '', `left:${40 + sceneRand(-8, 8)}%;--d:${sceneRand(9, 15).toFixed(1)}s;--dl:${-k * 3}s`));
+    sceneLayer(box, 'cd-ridge', (x0, x1) => `<path d="${sceneRidgeAcross(x0, x1, 100, 56, 78, 8, false)}"/>`, '0 0 100 100');
+    // On a wide screen the volcano stands in the middle at its phone size, with the ridge running out to either side;
+    // the smoke, embers, glow and bursts are set over its crater rather than at fixed places on the screen.
+    const cone = sceneLayer(box, 'cd-volcano', '<path class="rock" d="M-6 100L34 40L40 34L46 36L52 32L58 40L106 100Z"/><ellipse class="crater" cx="46" cy="36" rx="8" ry="2.2"/>', '0 0 100 100');
+    const wideX = u => innerWidth > innerHeight ? sceneAt(cone, u) : u;
+    if (innerWidth > innerHeight) { smoke.forEach(n => { n.style.left = wideX(parseFloat(n.style.left) - 6) + '%'; }); box.querySelector('.cd-glow').style.backgroundPosition = '0 0'; box.querySelector('.cd-glow').style.background = `radial-gradient(ellipse ${(wideX(76) - wideX(16)).toFixed(0)}% 40% at ${wideX(46).toFixed(1)}% 38%,color-mix(in srgb,var(--cd-lava) 50%,transparent),transparent 70%)`; }
+    scenePieces(box, 36, 'rise', piece => { piece.classList.add('cd-ember'); piece.style.setProperty('--x', wideX(46 + sceneRand(-24, 24)).toFixed(0) + '%'); }, [5, 11]);
     const burst = sceneEl(box, 'cd-burst');
+    if (innerWidth > innerHeight) burst.style.left = wideX(46).toFixed(1) + '%';
     sceneLoop(box, still, async done => { if (done) return;
       for (let k = 0; k < 14; k++) { const e = sceneEl(burst, 'bit'); e.style.setProperty('--dx', sceneRand(-120, 120).toFixed(0) + 'px'); e.style.setProperty('--dy', sceneRand(-260, -120).toFixed(0) + 'px'); e.animate([{transform: 'translate(0,0)', opacity: 1}, {transform: `translate(${e.style.getPropertyValue('--dx')},${e.style.getPropertyValue('--dy')})`, opacity: 1, offset: .5}, {transform: `translate(calc(${e.style.getPropertyValue('--dx')} * 1.4),60px)`, opacity: 0}], {duration: sceneRand(1600, 2600), easing: 'ease-out'}).finished.then(() => e.remove()); }
       sceneEl(box, 'cd-flash').animate([{opacity: .0}, {opacity: .6, offset: .15}, {opacity: 0}], {duration: 1800}).finished.then(() => box.querySelector('.cd-flash')?.remove());

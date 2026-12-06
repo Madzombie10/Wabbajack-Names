@@ -12,12 +12,23 @@ const scOrb = (box, left, top, size, color, glow) => sceneEl(box, 'sc-orb', '', 
 // Soft blurred banks of cloud or mist that cross the screen slowly and loop.
 const scBanks = (box, n, y0, step, color, o = {}) => { for (let k = 0; k < n; k++) sceneEl(box, 'sc-bank', '', `${scAbs}left:0;top:${y0 + k * step}%;width:${o.w || 46}vw;height:${o.h || 9}vh;border-radius:50%;background:radial-gradient(ellipse,${color},transparent 70%);filter:blur(${o.blur || 8}px);scale:${(.8 + k * .2).toFixed(2)};animation:s7Cross ${(o.d || 80) + k * 28}s linear ${-k * (o.d || 80) * .4}s infinite`); };
 // A layer of SVG drawing (viewBox 100 x 100) standing on the bottom of the screen, `vh` tall.
+// On a phone the drawing is scaled to cover the layer. On a wide screen (a computer) it keeps the size it has on a phone,
+// measured against the height of the screen, and the layer shows more of the drawing to each side instead of blowing it
+// up: scSpan(vh) gives the stretch of x that is then on screen (from below 0 to above 100), so that ground, hills and
+// rows can be drawn right across it, while a castle or a tree drawn between 0 and 100 stands in the middle at its
+// usual size.
+const scWide = () => innerWidth > innerHeight;
+const scScale = vh => innerHeight * Math.max(390 / 844, vh / 100) / 100; // screen pixels per unit of drawing
+const scSpan = vh => { if (!scWide()) return [0, 100]; const w = innerWidth / scScale(vh); return [50 - w / 2, 50 + w / 2]; };
 const scLayer = (box, inner, vh, align = 'xMidYMax') => {
-  const node = sceneEl(box, 'sc-layer', sceneSvg(inner, '0 0 100 100'), `${scAbs}${align.includes('YMin') ? 'inset:0 0 auto 0' : 'inset:auto 0 0 0'};height:${vh}vh`);
-  const svg = node.querySelector('svg'); svg.setAttribute('preserveAspectRatio', align + ' slice'); svg.style.cssText = 'display:block;width:100%;height:100%'; return node;
+  const wide = scWide(), k = scScale(vh), [x0, x1] = scSpan(vh), tall = innerHeight * vh / 100 / k, top = align.includes('YMin');
+  const node = sceneEl(box, 'sc-layer', sceneSvg(inner, wide ? `${x0.toFixed(2)} ${top ? 0 : (100 - tall).toFixed(2)} ${(x1 - x0).toFixed(2)} ${tall.toFixed(2)}` : '0 0 100 100'), `${scAbs}${top ? 'inset:0 0 auto 0' : 'inset:auto 0 0 0'};height:${vh}vh`);
+  const svg = node.querySelector('svg'); svg.setAttribute('preserveAspectRatio', wide ? 'none' : align + ' slice'); svg.style.cssText = 'display:block;width:100%;height:100%'; return node;
 };
+// Hills and ridges run right across the layer, however wide the screen.
+const scRidge = (vh, lo, hi, step) => { const [x0, x1] = scSpan(vh); return x0 === 0 && x1 === 100 ? sceneRidge(100, 100, lo, hi, step, false) : sceneRidge(x1 - x0, 100, lo, hi, step, false).replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (m, x, y) => (+x + x0).toFixed(1) + ' ' + y); };
 const scShape = (box, d, color, vh) => scLayer(box, `<path fill="${color}" d="${d}"/>`, vh);
-const scHills = (box, color, vh, lo, hi, step) => scShape(box, sceneRidge(100, 100, lo, hi, step, false), color, vh);
+const scHills = (box, color, vh, lo, hi, step) => scShape(box, scRidge(vh, lo, hi, step), color, vh);
 // Small things that fall, rise, drift or twinkle. `css` styles each one; `y` ([min, max] in %) fixes where twinklers sit.
 const scDots = (box, n, motion, css, speed, y) => scenePieces(box, n, motion, p => { p.style.cssText += ';' + css; if (y) p.style.setProperty('--y', sceneRand(y[0], y[1]).toFixed(0) + '%'); }, speed);
 const scGlowDot = (c, g, size = 3) => `width:${size}px;height:${size}px;border-radius:50%;background:${c};box-shadow:0 0 ${size * 2}px ${size / 2}px ${g}`;
@@ -196,12 +207,14 @@ Object.assign(categoryScenes, {
     scBanks(box, 3, 12, 11, L ? '#ffffffbb' : '#ffd8c033');
     scHills(box, L ? '#a8c8a0' : '#26343a', 46, 38, 50, 14);
     const c = scPal('#120e18', '#7a7488'), flag = ['#c82a2a', '#2a5ac8', '#e8b02a'];
-    let castle = `<path fill="${c}" d="M0 100L0 72Q30 58 50 60Q75 58 100 70L100 100Z"/><rect fill="${c}" x="30" y="46" width="40" height="22"/>`;
+    const [h0, h1] = scSpan(66);
+    let castle = `<path fill="${c}" d="M${Math.min(0, h0).toFixed(1)} 100L${Math.min(0, h0).toFixed(1)} 72Q30 58 50 60Q75 58 ${Math.max(100, h1).toFixed(1)} 70L${Math.max(100, h1).toFixed(1)} 100Z"/><rect fill="${c}" x="30" y="46" width="40" height="22"/>`;
     for (let x = 30; x < 70; x += 5) castle += `<rect fill="${c}" x="${x}" y="43" width="3" height="4"/>`;
     [[26, 32, 8], [66, 28, 8], [46, 22, 8]].forEach(([x, y, w], k) => { castle += `<rect fill="${c}" x="${x}" y="${y}" width="${w}" height="${72 - y}"/><path fill="${c}" d="M${x - 1} ${y}L${x + w / 2} ${y - 9}L${x + w + 1} ${y}Z"/><rect fill="#ffc23a" x="${x + w / 2 - .7}" y="${y + 6}" width="1.4" height="3" style="animation:s7Flick ${(.7 + k * .2).toFixed(1)}s ease-in-out infinite alternate"/><path d="M${x + w / 2} ${y - 9}L${x + w / 2} ${y - 17}" stroke="${c}" stroke-width="1" fill="none"/><path fill="${flag[k]}" style="transform-box:fill-box;transform-origin:0 50%;animation:s10Flag ${(1.2 + k * .3).toFixed(1)}s ease-in-out infinite alternate" d="M${x + w / 2} ${y - 17}L${x + w / 2 + 8} ${y - 15}L${x + w / 2} ${y - 12}Z"/>`; });
     scLayer(box, castle, 66);
     scBanks(box, 2, 66, 10, L ? '#ffffffbb' : '#c8d0e033', {w: 70, h: 9, blur: 12, d: 50});
-    scLayer(box, `<path fill="${scPal('#0a1210', '#4a7a4e')}" d="${sceneRidge(100, 100, 88, 94, 8, false)}"/>${scBlades(0, 100, 2.4, 5, 12, scPal('#122a1c', '#3a8a50'), 2)}`, 22);
+    const [g0, g1] = scSpan(22);
+    scLayer(box, `<path fill="${scPal('#0a1210', '#4a7a4e')}" d="${scRidge(22, 88, 94, 8)}"/>${scBlades(g0, g1, 2.4, 5, 12, scPal('#122a1c', '#3a8a50'), 2)}`, 22);
   },
 
   // Fantasy towns and restaurants: a village at night strung with lanterns. They sway, lanterns float up, windows glow.
@@ -427,8 +440,8 @@ Object.assign(categoryScenes, {
     scOrb(box, '50%', '36vh', 90, L ? '#fff6d0' : '#ffd8b0', L ? '#ffd8a099' : '#ff9a7a66');
     scBanks(box, 2, 14, 10, L ? '#ffffffbb' : '#ffd8c044');
     [[56, scPal('#2a4a5a', '#98c8b8'), 40], [66, scPal('#1e4040', '#6aaa88'), 32], [78, scPal('#10302a', '#3a8a58'), 26]].forEach(([top, c, vh], k) => {
-      let tops = ''; for (let x = -4; x < 108; x += 7) tops += `<circle fill="${c}" cx="${x}" cy="${sceneRand(10, 30).toFixed(1)}" r="${sceneRand(8, 13).toFixed(1)}"/>`;
-      const n = scLayer(box, tops + `<rect fill="${c}" x="-5" y="30" width="115" height="80"/>`, vh); n.style.animation = `s10Drift ${6 + k * 2}s ease-in-out ${-k}s infinite alternate`; });
+      const [t0, t1] = scSpan(vh); let tops = ''; for (let x = t0 - 4; x < t1 + 8; x += 7) tops += `<circle fill="${c}" cx="${x}" cy="${sceneRand(10, 30).toFixed(1)}" r="${sceneRand(8, 13).toFixed(1)}"/>`;
+      const n = scLayer(box, tops + `<rect fill="${c}" x="${(t0 - 5).toFixed(1)}" y="30" width="${(t1 - t0 + 15).toFixed(1)}" height="80"/>`, vh); n.style.animation = `s10Drift ${6 + k * 2}s ease-in-out ${-k}s infinite alternate`; });
     scBanks(box, 2, 70, 8, L ? '#ffffffcc' : '#c8c0e044', {w: 70, h: 9, blur: 12, d: 45});
     scDots(box, 16, 'fall', `width:9px;height:12px;border-radius:0 100%;background:${scPal('#8aaa4a', '#6aaa3a')}`, [10, 17]);
     scDots(box, 16, 'twinkle', scGlowDot('#fff6c0', '#ffe68088', 3), [3, 7], [40, 90]);
@@ -454,7 +467,8 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'sc-tint', '', `${scAbs}inset:0;background:#fff;opacity:.0;mix-blend-mode:soft-light;animation:s10Sky 48s linear infinite`);
     scOrb(box, '76%', '14vh', 60, scPal('#e8eaff', '#fff8d0'), scPal('#aab4ff66', '#ffe49a88'));
     scBanks(box, 2, 10, 10, scPal('#ffffff22', '#ffffffbb'));
-    scLayer(box, `<path fill="#3a8a3a" style="animation:s10Ground 48s linear infinite" d="M-5 100L-5 72Q30 60 55 66Q85 60 105 70L105 100Z"/>`, 40);
+    const [f0, f1] = scSpan(40), fl = Math.min(-5, f0 - 5).toFixed(1), fr = Math.max(105, f1 + 5).toFixed(1);
+    scLayer(box, `<path fill="#3a8a3a" style="animation:s10Ground 48s linear infinite" d="M${fl} 100L${fl} 72Q30 60 55 66Q85 60 ${fr} 70L${fr} 100Z"/>`, 40);
     let tree = `<path fill="${scPal('#2a1c14', '#6a4a30')}" d="M48 90L49 56L46 44L49 50L50 36L51 50L54 44L51 56L52 90Z"/>`;
     for (let k = 0; k < 9; k++) { const a = k / 9 * Math.PI * 2; tree += `<circle style="animation:s10Season 48s linear ${-k * .3}s infinite" cx="${(50 + Math.cos(a) * 11 * (k % 2 ? .6 : 1)).toFixed(1)}" cy="${(36 + Math.sin(a) * 9).toFixed(1)}" r="${sceneRand(7, 9).toFixed(1)}"/>`; }
     tree += `<circle style="animation:s10Season 48s linear infinite" cx="50" cy="34" r="10"/>`;
@@ -470,9 +484,10 @@ Object.assign(categoryScenes, {
     scBanks(box, 2, 10, 10, L ? '#ffffffbb' : '#ffd8c044');
     scHills(box, L ? '#98c890' : '#26403a', 46, 44, 54, 12);
     let rows = '';
-    [[8, 60], [20, 74], [34, 88]].forEach(([y, w], r) => { rows += `<rect fill="${scPal('#2a1c14', '#7a5a3a')}" x="2" y="${52 + r * 14}" width="96" height="9"/>`; });
-    scLayer(box, `<path fill="${scPal('#143a2a', '#6ab058')}" d="M0 100L0 50L100 50L100 100Z"/>${rows}`, 40);
-    scLayer(box, [0, 1, 2].map(r => scBlades(3, 97, 3 - r * .6, 4 + r * 3, 9 + r * 5, [scPal('#2a7a4a', '#4aaa58'), scPal('#3a8a4a', '#5ab868'), scPal('#4a9a52', '#7ac878')][r], 2 + r)).join(''), 30);
+    const [r0, r1] = scSpan(40), [b0, b1] = scSpan(30);
+    [[8, 60], [20, 74], [34, 88]].forEach(([y, w], r) => { rows += `<rect fill="${scPal('#2a1c14', '#7a5a3a')}" x="${(r0 + 2).toFixed(1)}" y="${52 + r * 14}" width="${(r1 - r0 - 4).toFixed(1)}" height="9"/>`; });
+    scLayer(box, `<path fill="${scPal('#143a2a', '#6ab058')}" d="M${r0.toFixed(1)} 100L${r0.toFixed(1)} 50L${r1.toFixed(1)} 50L${r1.toFixed(1)} 100Z"/>${rows}`, 40);
+    scLayer(box, [0, 1, 2].map(r => scBlades(b0 + 3, b1 - 3, 3 - r * .6, 4 + r * 3, 9 + r * 5, [scPal('#2a7a4a', '#4aaa58'), scPal('#3a8a4a', '#5ab868'), scPal('#4a9a52', '#7ac878')][r], 2 + r)).join(''), 30);
     scBanks(box, 2, 62, 8, L ? '#ffffffaa' : '#d8c8d044', {w: 70, h: 8, blur: 12, d: 40});
     scDots(box, 40, 'twinkle', scGlowDot('#fff', '#fffc', 3), [1.5, 4], [60, 98]);
   },
@@ -525,8 +540,44 @@ Object.assign(categoryScenes, {
     scHills(box, L ? '#8cc46a' : '#1e4030', 60, 40, 52, 14);
     scHills(box, L ? '#6aa850' : '#163424', 44, 34, 46, 12);
     scBanks(box, 3, 52, 14, shade, {...opt, h: 16, blur: 18});
-    let trees = '';
-    [10, 34, 58, 86].forEach(x => { const r = sceneRand(2.4, 4); trees += `<circle fill="${scPal('#0c2418', '#3f7a38')}" cx="${x}" cy="${88 - r}" r="${r}"/><rect fill="${scPal('#0c1a12', '#4a3a2a')}" x="${x - .4}" y="${88 - r}" width=".8" height="${r}"/>`; });
+    let trees = ''; const [c0, c1] = scSpan(30), xs = [10, 34, 58, 86];
+    if (scWide()) for (let x = c0 + 6; x < c1 - 4; x += sceneRand(18, 30)) if (x < 0 || x > 100) xs.push(+x.toFixed(1));
+    xs.forEach(x => { const r = sceneRand(2.4, 4); trees += `<circle fill="${scPal('#0c2418', '#3f7a38')}" cx="${x}" cy="${88 - r}" r="${r}"/><rect fill="${scPal('#0c1a12', '#4a3a2a')}" x="${x - .4}" y="${88 - r}" width=".8" height="${r}"/>`; });
     scLayer(box, trees, 30);
+  }
+});
+Object.assign(categoryScenes, {
+  // Ports and sailors: a harbour at night (or early morning). A lighthouse on the point, ships at anchor rocking on the
+  // swell, and the quay with its mooring posts and lamps along the bottom, running the whole width of the screen.
+  dockside(box) {
+    const L = scLight();
+    scSky(box, L ? '#7ab8e0' : '#0a1226', L ? '#cfe6f2' : '#1c2c4a', L ? '#f6e2c0' : '#3a4468');
+    if (!L) scDots(box, 46, 'twinkle', scGlowDot('#fff', '#fff6', 2), [3, 8], [0, 42]);
+    scOrb(box, '74%', '16vh', 56, L ? '#fff6d8' : '#f2eedc', L ? '#ffe9a866' : '#cfd8ff55');
+    scBanks(box, 3, 8, 9, L ? '#ffffffaa' : '#8a96c044', {w: 60, h: 9, blur: 10, d: 70});
+    // The sea, from the horizon down, with the moon's road on it.
+    sceneEl(box, 'sc-sea', '', `${scAbs}inset:54vh 0 0 0;background:linear-gradient(${L ? '#5a9cc0,#2f6f98' : '#16284a,#0a1428'})`);
+    scGlow(box, `left:74%;top:54vh;width:14vh;height:36vh;margin-left:-7vh;border-radius:50%;background:radial-gradient(ellipse,${L ? '#fff6d899' : '#dfe6ff55'},transparent 70%);filter:blur(8px);animation:s6Breathe 5s ease-in-out infinite alternate`);
+    // Far headlands either side of the bay, and the lighthouse on the nearer one.
+    scHills(box, L ? '#6f93a8' : '#101c34', 54, 76, 90, 14);
+    const rock = scPal('#0a1222', '#3f5668'), tower = scPal('#d8dce6', '#f6f2e8');
+    scLayer(box, `<g transform="translate(18.5 100) scale(1.9) translate(-18.5 -100)"><path fill="${rock}" d="M2 100Q10 84 22 86Q30 88 36 100Z"/><path fill="${tower}" d="M15.6 86L16.6 62L20.4 62L21.4 86Z"/><rect fill="#b03a2e" x="16.3" y="70" width="4.4" height="4"/><rect fill="${rock}" x="15.8" y="59" width="5.4" height="3"/><path fill="${rock}" d="M16.2 59L18.5 54L20.8 59Z"/><circle fill="#ffe9a0" cx="18.5" cy="60.5" r="1.2"/></g>`, 56);
+    const [x0, x1] = scSpan(56), lampX = ((18.5 - x0) / (x1 - x0) * 100).toFixed(2);
+    scGlow(box, `left:${lampX}%;bottom:${(56 * .75).toFixed(1)}vh;width:70vh;height:10vh;margin-bottom:-5vh;transform-origin:0 50%;background:linear-gradient(90deg,#ffe9a0aa,transparent);clip-path:polygon(0 46%,100% 0,100% 100%,0 54%);animation:s7Beam 7s ease-in-out infinite alternate`);
+    scGlow(box, `left:${lampX}%;bottom:${(56 * .75).toFixed(1)}vh;width:5vh;height:5vh;margin:0 0 -2.5vh -2.5vh;border-radius:50%;background:radial-gradient(#fff6c8,#ffe9a000 70%);animation:s6Breathe 3.5s ease-in-out infinite alternate`);
+    // Ships at anchor: bare masts and furled sails, each rocking in its own time. A wide screen has room for more.
+    const hull = scPal('#232c44', '#2c3a48'), sail = scPal('#c8ccd8', '#fbf6ea'), [s0, s1] = scSpan(50), ships = [];
+    for (let x = scWide() ? 50 - Math.ceil((50 - s0) / 34) * 34 : 58; x < s1 - 4; x += 34) if (x > s0 + 2 && Math.abs(x - 18) > 20) ships.push(x);
+    scLayer(box, ships.map((x, k) => { const z = 1.7 + (k * 37 % 5) * .2, y = 64 + (k % 3) * 7;
+      return `<g style="transform-box:fill-box;transform-origin:50% 100%;animation:s6Sway ${(3.4 + k % 3 * .8).toFixed(1)}s ease-in-out ${(-k * 1.3).toFixed(1)}s infinite alternate"><g transform="translate(${x} ${y}) scale(${z.toFixed(2)})"><path fill="${hull}" d="M-9 0Q0 5 10 0L8 4Q0 7 -7 4Z"/><path stroke="${hull}" stroke-width=".7" fill="none" d="M-2 0V-17M4 0V-13"/><path fill="${sail}" opacity=".85" d="M-1.4 -16L5 -9L-1.4 -3Z"/><path fill="${sail}" opacity=".7" d="M4.6 -12L9 -7L4.6 -2Z"/><circle fill="#ffcf7a" cx="-6" cy="-1.4" r=".7"/></g></g>`; }).join(''), 50);
+    // Swell crossing the water.
+    scBanks(box, 3, 64, 7, L ? '#ffffff66' : '#9ab4e02a', {w: 50, h: 3, blur: 3, d: 34});
+    // The quay: stone edge, planks and mooring posts across the whole width.
+    const stone = scPal('#0c0e16', '#5a4a3c'), wood = scPal('#1c1612', '#7a5c40');
+    const [q0, q1] = scSpan(22); let quay = `<path fill="${stone}" d="M${q0.toFixed(1)} 100V78H${q1.toFixed(1)}V100Z"/><path fill="${wood}" d="M${q0.toFixed(1)} 78V74H${q1.toFixed(1)}V78Z"/>`;
+    for (let x = Math.floor(q0 / 12) * 12 + 6; x < q1; x += 12) quay += `<rect fill="${wood}" x="${x - 1}" y="60" width="2" height="16" rx=".6"/><rect fill="${stone}" x="${x - 1.3}" y="59" width="2.6" height="2" rx=".6"/>`;
+    const quayLayer = scLayer(box, quay, 22);
+    // Lamps on the quay, their light lying on the stones.
+    for (let x = Math.floor(q0 / 24) * 24 + 12, k = 0; x < q1; x += 24, k++) sceneEl(box, 'sc-lantern', '', `${scAbs}left:${((x - q0) / (q1 - q0) * 100).toFixed(2)}%;bottom:${(22 * .42).toFixed(1)}vh;width:8px;height:10px;margin-left:-4px;border-radius:3px;background:#ffcf7a;box-shadow:0 0 18px 7px #ffb04a88;animation:s7Flick ${(1.1 + k % 4 * .17).toFixed(2)}s ease-in-out ${(-k * .4).toFixed(1)}s infinite alternate`);
   }
 });

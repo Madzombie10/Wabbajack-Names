@@ -3,11 +3,32 @@
 // here as SVG and HTML and moved with the same animation tools as the scenes before it; the look (colours for the dark and
 // light themes, and every animation) is in scenes/scenes.css under the scene's own name.
 // A full-screen SVG layer: sits at the bottom (or top) of the screen and stretches to fit, whatever the phone's shape.
+// On a wide screen (a computer) the drawing keeps the size it has on a phone, measured against the height of the screen,
+// and the layer shows more of it to each side instead of blowing it up and cutting it down to a strip. `inner` can be
+// a function of the stretch of x then on screen (x0 to x1, wider than the viewBox), so that ground and hills can be
+// drawn right across it; a drawing given plainly stands in the middle. The layer's node.span is that stretch, and
+// sceneAt(node, x) turns a place in the drawing into a share of the screen's width (for things set over it).
 const sceneLayer = (box, cls, inner, viewBox, align = 'xMidYMax') => {
-  const node = sceneEl(box, cls, sceneSvg(inner, viewBox));
-  node.querySelector('svg').setAttribute('preserveAspectRatio', align + ' slice');
+  const [vx, vy, w, h] = viewBox.split(' ').map(Number);
+  if (innerWidth <= innerHeight) {
+    const node = sceneEl(box, cls, sceneSvg(typeof inner === 'function' ? inner(vx, vx + w) : inner, viewBox));
+    node.querySelector('svg').setAttribute('preserveAspectRatio', align + ' slice');
+    node.span = [vx, vx + w];
+    return node;
+  }
+  const node = sceneEl(box, cls, sceneSvg('', viewBox)), r = node.getBoundingClientRect(), svg = node.querySelector('svg');
+  const k = innerHeight * Math.max(390 / 844 / w, r.height / innerHeight / h), vis = r.width / k, tall = r.height / k;
+  const x0 = vx + w / 2 - vis / 2, y0 = align.includes('YMin') ? vy : vy + h - tall;
+  svg.setAttribute('viewBox', `${x0.toFixed(2)} ${y0.toFixed(2)} ${vis.toFixed(2)} ${tall.toFixed(2)}`);
+  svg.setAttribute('preserveAspectRatio', 'none');
+  svg.innerHTML = typeof inner === 'function' ? inner(x0, x0 + vis) : inner;
+  node.span = [x0, x0 + vis];
   return node;
 };
+const sceneAt = (node, x) => innerWidth <= innerHeight ? x : (x - node.span[0]) / (node.span[1] - node.span[0]) * 100;
+// A ridge (as sceneRidge) running from x0 to x1.
+const sceneRidgeAcross = (x0, x1, h, lo, hi, step, top) => x0 === 0 && x1 === 100 ? sceneRidge(100, h, lo, hi, step, top)
+  : sceneRidge(x1 - x0, h, lo, hi, step, top).replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (m, x, y) => (+x + x0).toFixed(1) + ' ' + y);
 // A ragged edge (cave roof, treeline, palisade): `n` points between `lo` and `hi`, as a closed path to the bottom/top of the box.
 const sceneRidge = (w, h, lo, hi, step, top) => {
   let d = top ? `M0 0L0 ${lo}` : `M0 ${h}L0 ${hi}`;
@@ -121,16 +142,19 @@ Object.assign(categoryScenes, {
     const still = sceneStill();
     sceneEl(box, 'of-sky');
     sceneEl(box, 'of-pulse');
-    let hills = '<path class="hill" d="M0 100L0 58Q16 48 30 54Q46 40 62 52Q80 44 100 56L100 100Z"/>';
-    for (let k = 0; k < 14; k++) hills += `<rect class="torch" x="${k * 7.2 + 1}" y="${(50 + sceneRand(-6, 6)).toFixed(1)}" width=".7" height="2.4"/>`;
-    sceneLayer(box, 'of-hills', hills, '0 0 100 100');
+    // On a wide screen the hills, their torches and the palisade run out to either side; the fire and banners stay in the middle.
+    sceneLayer(box, 'of-hills', (x0, x1) => {
+      const L = Math.min(0, x0).toFixed(1), R = Math.max(100, x1).toFixed(1);
+      let hills = `<path class="hill" d="M${L} 100L${L} 58Q16 48 30 54Q46 40 62 52Q80 44 ${R} 56L${R} 100Z"/>`;
+      for (let k = Math.floor(x0 / 7.2), end = x0 < 0 ? Math.ceil(x1 / 7.2) : 14; k < end; k++) hills += `<rect class="torch" x="${(k * 7.2 + 1).toFixed(1)}" y="${(50 + sceneRand(-6, 6)).toFixed(1)}" width=".7" height="2.4"/>`;
+      return hills; }, '0 0 100 100');
     // Banners on tall poles, each snapping in the wind.
     const banner = (x, h, skew) => `<g class="pole" style="--dl:${-sceneRand(0, 3).toFixed(2)}s"><path class="stick" d="M${x} 100L${x} ${100 - h}"/><path class="cloth" d="M${x} ${100 - h}L${x + 16} ${100 - h + 3}Q${x + 22} ${100 - h + 10} ${x + 14} ${100 - h + 20}L${x} ${100 - h + 24}Z"/><path class="sigil" d="M${x + 4} ${100 - h + 6}L${x + 12} ${100 - h + 12}L${x + 4} ${100 - h + 18}Z"/></g>`;
     sceneLayer(box, 'of-banners', banner(10, 60, 1) + banner(86, 74, -1) + banner(46, 44, 1), '0 0 100 100');
     // The palisade along the bottom, with spiked logs, and the fire in front of it.
-    let logs = '';
-    for (let x = -2; x < 104; x += 5.2) { const h = sceneRand(16, 30); logs += `<path d="M${x} 100L${x} ${100 - h}L${x + 2.3} ${100 - h - 7}L${x + 4.6} ${100 - h}L${x + 4.6} 100Z"/>`; }
-    sceneLayer(box, 'of-palisade', logs, '0 0 100 100');
+    sceneLayer(box, 'of-palisade', (x0, x1) => { let logs = '';
+      for (let x = x0 < 0 ? -2 - Math.ceil((-2 - x0) / 5.2) * 5.2 : -2; x < Math.max(104, x1 + 4); x += 5.2) { const h = sceneRand(16, 30); logs += `<path d="M${+x.toFixed(1)} 100L${+x.toFixed(1)} ${100 - h}L${+(x + 2.3).toFixed(1)} ${100 - h - 7}L${+(x + 4.6).toFixed(1)} ${100 - h}L${+(x + 4.6).toFixed(1)} 100Z"/>`; }
+      return logs; }, '0 0 100 100');
     let fl = '';
     for (let k = 0; k < 9; k++) { const x = 38 + k * 3.1 + sceneRand(-1, 1), tip = sceneRand(30, 68); fl += `<path style="--d:${sceneRand(.5, 1.1).toFixed(2)}s;--dl:${-sceneRand(0, 1.5).toFixed(2)}s" d="M${x - 4} 100C${x - 4} ${tip + 24} ${x - 1} ${tip + 8} ${x + 1} ${tip}C${x + 2} ${tip + 10} ${x + 5} ${tip + 22} ${x + 4} 100Z"/>`; }
     sceneLayer(box, 'of-fire', `<defs><linearGradient id="ofFl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd36b"/><stop offset=".5" stop-color="#ff6a1f"/><stop offset="1" stop-color="#b3200f" stop-opacity="0"/></linearGradient></defs><g fill="url(#ofFl)">${fl}</g>`, '0 0 100 100');

@@ -425,7 +425,7 @@ const categoryScenes = {
       for (let c = 0; c < kids; c++) grow(x, y, angle + sceneRand(-.8, .8), length * sceneRand(.62, .8), width * .66, depth - 1);
     };
     for (const [angle, length, width] of [[.02, .34, 16], [-.3, .32, 15], [-.7, .26, 14], [-1.15, .2, 13], [-1.6, .16, 11], [-2.3, .14, 10]])
-      grow(fork[0], fork[1], angle, length * W * Math.min(1.3, H / W * .5 + .25), width * k, 5);
+      grow(fork[0], fork[1], angle, length * W * Math.min(1.3, Math.max(W > H ? .8 : 0, H / W * .5 + .25)), width * k, 5); // (on a wide screen the crown still reaches most of the way across)
     const layer = (cls, height, sway) => {
       const canvas = document.createElement('canvas'), ratio = Math.min(devicePixelRatio || 1, 2);
       canvas.width = Math.round(W * ratio); canvas.height = Math.round(height * ratio);

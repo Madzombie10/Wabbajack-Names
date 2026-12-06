@@ -85,9 +85,9 @@ Object.assign(categoryScenes, {
     sceneEl(box, 'fj-sky');
     scenePieces(box, 34, 'twinkle', piece => { piece.classList.add('fj-star'); piece.style.setProperty('--y', sceneRand(0, 45).toFixed(0) + '%'); }, [3, 8]);
     for (let k = 0; k < 3; k++) sceneEl(box, 'fj-aurora a' + k, '', `--d:${11 + k * 5}s;--dl:${-k * 4}s`);
-    sceneLayer(box, 'fj-peaks', `<path d="${sceneRidge(100, 100, 34, 60, 8, false)}"/>`, '0 0 100 100');
+    sceneLayer(box, 'fj-peaks', (x0, x1) => `<path d="${sceneRidgeAcross(x0, x1, 100, 34, 60, 8, false)}"/>`, '0 0 100 100');
     sceneEl(box, 'fj-sea');
-    sceneLayer(box, 'fj-shore', `<path d="M0 100L0 70Q30 60 50 74Q74 62 100 70L100 100Z"/><g class="torch"><path d="M12 70L12 56"/><path class="f" d="M12 56Q8 50 12 44Q16 50 12 56Z"/></g><g class="torch"><path d="M88 70L88 54"/><path class="f" d="M88 54Q84 48 88 42Q92 48 88 54Z"/></g>`, '0 0 100 100');
+    sceneLayer(box, 'fj-shore', (x0, x1) => `<path d="M${Math.min(0, x0).toFixed(1)} 100L${Math.min(0, x0).toFixed(1)} 70Q30 60 50 74Q74 62 ${Math.max(100, x1).toFixed(1)} 70L${Math.max(100, x1).toFixed(1)} 100Z"/><g class="torch"><path d="M12 70L12 56"/><path class="f" d="M12 56Q8 50 12 44Q16 50 12 56Z"/></g><g class="torch"><path d="M88 70L88 54"/><path class="f" d="M88 54Q84 48 88 42Q92 48 88 54Z"/></g>`, '0 0 100 100');
     scenePieces(box, 60, 'fall', piece => piece.classList.add('fj-snow'), [7, 14]);
   },
 
