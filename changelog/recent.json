@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.186",
+  "date": "6 Dec 2026",
+  "title": "Very fast screens",
+  "changes": [
+   "On a very fast monitor (144 to 240 pictures a second) the moving map was being repainted every 4 to 7 thousandths of a second, more than the browser could take in, so it stuttered. It is now painted every second or third time on such screens (72 to 82 times a second, evenly), which is smooth and leaves room to spare.",
+   "The SPEED readout now also records what happened during your last drag, so it can be read after you let go."
+  ]
+ },
+ {
   "version": "1.185",
   "date": "6 Dec 2026",
   "title": "Smoother zooming on computers",
