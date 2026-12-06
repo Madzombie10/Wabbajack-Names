@@ -1,5 +1,28 @@
 [
  {
+  "version": "1.177",
+  "date": "6 Dec 2026",
+  "title": "Smoother worlds",
+  "changes": [
+   "Choose your path: the floating text is sharper and no longer shimmers on big screens.",
+   "World: the sea along the coasts no longer shimmers when you move around zoomed in, and it runs more smoothly.",
+   "Ships, caravans and trains glide smoothly all the time, not only while you drag the map.",
+   "Wind off mountain tops, volcano smoke and other moving bits now animate smoothly.",
+   "City lights on the night side are softer and less glaring.",
+   "Tunnel signs are smaller. Rivers join each other smoothly and are coloured like lakes and seas.",
+   "Swamp reeds and desert dunes are tidier, with the swamp pools joined together.",
+   "A landmark that mentions its treasure now links to it.",
+   "Give it a spark sits inside the card and only shows on the About part.",
+   "Tapping a realm shows just that realm; the top bars come back when you go back.",
+   "Wildlife: Follow becomes Stop following, and Show me is gone.",
+   "You can now tilt the globe right over the north and south poles. The polar sea ice has a natural, broken edge.",
+   "Mountains near the poles cast shadows when the sun is low.",
+   "Futuristic worlds describe their moons in a futuristic way. Satellites are much smaller than orbital cities.",
+   "Storms bring rain to a town or landmark map when a cyclone passes over it.",
+   "Solar view: the + and - buttons line up, twin suns and moons move slower and more smoothly, and other planets can show domed or orbital settlements."
+  ]
+ },
+ {
   "version": "1.176",
   "date": "6 Dec 2026",
   "title": "A living world",

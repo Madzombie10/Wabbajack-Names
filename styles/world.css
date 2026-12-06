@@ -426,3 +426,5 @@ html[data-page="world"] #wStars svg{display:none}
 #world .w-globe>:not(canvas),#world .w-full-close{transition:opacity .9s}
 #world.w-following .w-globe>:not(canvas),#world.w-following .w-full-close{opacity:0;pointer-events:none}
 @media (prefers-reduced-motion:reduce){#world .w-globe>:not(canvas),#world .w-full-close{transition:none}}
+/* A nation (or a story) open in the list: just its card, and the way back. The clock, the counts and the tabs come back with it. */
+#world.w-carded .w-qfacts,#world.w-carded .w-tabs,#world.w-carded .w-clockrow{display:none}

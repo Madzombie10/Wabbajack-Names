@@ -1060,6 +1060,7 @@
     ]
   },
   "modern": {
+    "moonAbout": ["Its full moon brings the highest tides of the year, and the surfers know it.", "Astronauts left flags and footprints there, and nobody has been back in years.", "Telescopes in every city point at it on clear nights.", "A probe crashed into it on purpose, and the dust cloud made the evening news.", "Satellite dishes bounce signals off it when the relays go down.", "It eclipses the sun once every seven years, and the whole world stops to watch.", "Mission control is planning a base there, if the budget survives.", "Its photographs hang in every science classroom.", "Night shifts and fishing fleets still plan their weeks by it.", "A rover is still driving across it, slowly, sending pictures home.", "Lovers meet under it, and photographers chase it across the skyline.", "Calendars on the old religious holidays still follow it."],
     "note": "Used instead of the pieces above when a world is modern.",
     "governments": [
       "Republic",
@@ -4874,6 +4875,7 @@
     ]
   },
   "future": {
+    "moonAbout": ["Its mining domes glitter along the terminator, and the ore ships never stop.", "Navigation beacons ring it, and every freighter sets its course by them.", "A space elevator tethers it to its own small station, and the cable glints at dusk.", "It is half quarried away; the old maps show a rounder moon.", "The first colony there still holds the record for the longest-lived dome.", "Its far side is a single great array, listening to the deep sky.", "Shuttles leave for it every hour, and tourists come back with grey dust in their boots.", "A thin ring of debris trails behind it, left from an old reactor accident.", "Its night side is lit by the glow of a hundred hab-cities.", "The orbital yards build their biggest ships in its shadow.", "Terraformers have tried three times to give it air; the latest attempt is still running.", "Every calendar in the system still counts its months by it, out of habit."],
     "note": "A futuristic world: the same lands and peoples, centuries on. Realms become megastates, arcologies and spaceports rise, and the sky fills with stations and satellites.",
     "realm": [
       "The {short} Directorate",
