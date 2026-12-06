@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.183",
+  "date": "6 Dec 2026",
+  "title": "Faster crowded maps",
+  "changes": [
+   "Dragging and zooming a crowded map takes far less work, with nothing removed: hills, grass, crags, mesas, icebergs and volcanoes are each painted once and then stamped down, instead of being drawn afresh every frame.",
+   "Rivers, roads and borders that are off the screen or round the back of the globe are no longer traced, and rivers of a size are drawn together in one go.",
+   "Everything on the map is as dense as before."
+  ]
+ },
+ {
   "version": "1.182",
   "date": "6 Dec 2026",
   "title": "Smoother shores, lighter on big screens",
