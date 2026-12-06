@@ -1,5 +1,23 @@
 [
  {
+  "version": "1.176",
+  "date": "6 Dec 2026",
+  "title": "A living world",
+  "changes": [
+   "World: the seasons now show on the land. Woods turn russet in autumn, snow creeps down in winter, spring comes up fresh green, and fields go from green shoots to gold harvest to bare earth.",
+   "World: seasonal wildlife. Birds gather on a lake, herds cross the plains and whales surface off one coast. The new Wildlife button says where and when to look.",
+   "World: follow a ship, wagon, train or flock. Tap it, press Follow, and the camera travels with it while the controls fade away.",
+   "World: one wind for everything. Chimney smoke, flags and snow off the peaks lean the same way, and gusts ripple across lakes.",
+   "World: buildings match the age, towns and capitals are denser clusters, and farmland follows rivers and towns with orchards and pastures. Fields no longer overlap or sit under trees.",
+   "World: harbours get lighthouses, fishing boats and a road to the nearest town.",
+   "World: more trade goes by land. Realms now share continents more often and neighbours are joined by road.",
+   "World: a thin haze at the horizon, and clouds that shift against the ground as you turn the planet.",
+   "Sound (if switched on) follows where you look: ropes and waves at a harbour, wind, insects or bells inland.",
+   "The world runs more smoothly on big screens.",
+   "Fixed reeds drawn in open water."
+  ]
+ },
+ {
   "version": "1.175",
   "date": "6 Dec 2026",
   "title": "A smoother World",
