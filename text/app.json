@@ -1,4 +1,294 @@
 {
+ "blueprint": [
+  "United States",
+  "Ancient Greek",
+  [
+   "Elf",
+   "High Elf",
+   "Dwarven Names",
+   "Orc",
+   "Goblin",
+   "Giant",
+   "Troll",
+   "Ogre",
+   "Gnoll",
+   "Lizardmen",
+   "Fishfolk",
+   "Merfolk",
+   "Fae",
+   "Vampire",
+   "Dhampir",
+   "Werewolf",
+   "Witch",
+   "Wizard",
+   "Dragon",
+   "Incubus and Succubus"
+  ],
+  [
+   "Wolfkin",
+   "Catkin",
+   "Bunnykin",
+   "Harpy"
+  ],
+  "Myth and legend",
+  [
+   "Demigod",
+   "Centaur",
+   "Minotaur",
+   "Cyclops",
+   "Siren",
+   "Kitsune",
+   "Djinn",
+   "Naga",
+   "Dryad",
+   "Banshee"
+  ],
+  [
+   "Android",
+   "Cyborg",
+   "Alien"
+  ],
+  [
+   "Demigod",
+   "Centaur",
+   "Minotaur",
+   "Cyclops",
+   "Siren",
+   "Kitsune",
+   "Djinn",
+   "Naga",
+   "Dryad",
+   "Banshee"
+  ],
+  [
+   "Android",
+   "Cyborg",
+   "Alien"
+  ],
+  "Incubus or succubus",
+  [
+   "bpNamesA",
+   "bpNamesB"
+  ],
+  [
+   "bpGender",
+   "bpWorld",
+   "bpMood",
+   "bpFocus",
+   "bpIdeaKind",
+   "bpOrder"
+  ],
+  "Start a character from scratch, or tap a name in any list and give it a spark.",
+  "Pick a world and a moment, and get a situation to drop your characters into.",
+  "Type any idea, a person, a place, a thing, and the Forge builds on it.",
+  "Optional: e.g. a desert kingdom of horse lords, a republic of islands",
+  "e.g. a lighthouse keeper who talks to the sea, a violin that plays itself, a town where it never stops raining",
+  [
+   "bpName",
+   "bpAge",
+   "bpExtra",
+   "bpIdeaName"
+  ],
+  "young and restless",
+  "in the middle of life",
+  "old and unhurried",
+  [
+   "Superhero",
+   "Villain"
+  ],
+  [
+   "Android",
+   "Artificial Intelligence"
+  ],
+  [
+   "Fantasy",
+   "Mythology"
+  ],
+  "What it means",
+  "What they carry",
+  "What happened",
+  "How it shows",
+  "How they cope",
+  "Characters here are grown-ups, so the age is 18.",
+  "Draw a new calling",
+  "The Day It Began",
+  "A Month After",
+  "Five Years After",
+  "A Generation After",
+  "The world now",
+  "How it began",
+  "Who holds power",
+  "Standing against them: {0}.",
+  "People to meet",
+  "Your story: ",
+  "Draw a new beginning",
+  [
+   "Dragon",
+   "Unicorn",
+   "Wyvern",
+   "Gargoyle",
+   "Elemental",
+   "Ent",
+   "Kraken",
+   "Phoenix",
+   "Eastern Dragon",
+   "Eldritch Being",
+   "Wraith",
+   "Griffin",
+   "Chimera",
+   "Hydra",
+   "Basilisk",
+   "Hell Hound",
+   "Manticore",
+   "Pegasus",
+   "Sea Serpent",
+   "Leviathan",
+   "Giant Squid",
+   "Wendigo",
+   "Yokai",
+   "Chinese Creature",
+   "Folklore Creature",
+   "Ghoul",
+   "Gorgon",
+   "Lamia",
+   "Loch Monster"
+  ],
+  [
+   "Medieval Kingdom",
+   "Country",
+   "Ancient Civilisation",
+   "Realm"
+  ],
+  [
+   "Solar System",
+   "Star",
+   "Moon",
+   "Asteroid",
+   "Comet",
+   "Black Hole"
+  ],
+  [
+   "Starship",
+   "Mecha",
+   "Rocket",
+   "Space Station",
+   "Satellite"
+  ],
+  "Alchemy Ingredient",
+  "In this world",
+  [
+   "Medieval",
+   "Fantasy",
+   "Coastal"
+  ],
+  "Forge the fable again",
+  [
+   "Medieval",
+   "Fantasy",
+   "Coastal",
+   "Sci Fi"
+  ],
+  "The Fable Forge could not be lit. Check your connection and try again.",
+  [
+   "Irish",
+   "Iceland",
+   "Norway",
+   "Denmark",
+   "Germany",
+   "France",
+   "Italy",
+   "Spain",
+   "Poland",
+   "Czechia"
+  ],
+  [
+   "Elf",
+   "Dwarven Names",
+   "Witch",
+   "Wizard"
+  ],
+  [
+   "Elf",
+   "Dwarven Names",
+   "Witch",
+   "Wizard"
+  ],
+  "a grey sickness",
+  "Other factions",
+  "Deal the world again",
+  [
+   "Medieval",
+   "Fantasy",
+   "Coastal",
+   "Sci Fi"
+  ],
+  [
+   "Religion",
+   "Faith",
+   "Ancient Religion"
+  ],
+  [
+   "Medieval",
+   "Fantasy",
+   "Coastal"
+  ],
+  "The New Realm",
+  [
+   "Religion",
+   "Faith",
+   "Ancient Religion"
+  ],
+  "the Old Ways",
+  "Family name first",
+  "Given name first",
+  "Heating the forge…",
+  "Type an idea first: a person, a place, a thing, anything.",
+  [
+   "Medieval",
+   "Fantasy",
+   "Coastal",
+   "Sci Fi"
+  ],
+  "Characters here are grown-ups, so the age is 18.",
+  "The Fable Forge could not be lit. Check your connection and try again.",
+  "Give them a full sheet →",
+  "The Fable Forge could not be lit. Check your connection and try again.",
+  [
+   "Alex",
+   "Sam",
+   "Robin",
+   "Morgan"
+  ],
+  "No family, only makers.",
+  "nt-fam rel-fam",
+  "Family, friends, rivals and more, and how they feel.",
+  "Nobody close, for now.",
+  "The Fable Forge could not be lit. Check your connection and try again.",
+  "The way here",
+  "Written by the world",
+  "✥ Face down. Tap to turn over",
+  "← Back to World",
+  "← Back to the Vault",
+  "← Change details",
+  "Copy as a Kin",
+  "Make a new Kin called {0}, then paste each part into its field.",
+  "Could not copy",
+  "Kept in the Vault",
+  "Your nations and realms",
+  "+ New nation or realm",
+  " from the Vault",
+  "Deleted from the Vault",
+  "★ One of your nations and realms",
+  "☆ Save as my nation or realm",
+  "★ In the Vault",
+  "☆ Save to the Vault",
+  "Kept in the Vault",
+  "Deleted from the Vault",
+  "Delete from the Vault for good?",
+  "Saved to the Vault: pick it in the Country menu",
+  "Saved to the Vault",
+  "Could not copy"
+ ],
  "events": [
   "The Ruins of ",
   "The Buried Town of ",
@@ -532,6 +822,34 @@
    "500"
   ]
  ],
+ "realmbook": [
+  "the old gods",
+  "the neighbours",
+  "the old gods",
+  "the old gods",
+  "adventurer of the {0} guild",
+  "w-yearsbar rb-years",
+  "Pass the years",
+  "the old crown",
+  "rb-mast rb-mast-s",
+  "rb-st rb-st-",
+  "rb-rank rb-rank-",
+  "rb-st rb-st-",
+  "rb-cat rb-cat-",
+  "the festival",
+  "rb-hero-img rb-cat-",
+  "rb-lvl rb-lvl-",
+  "rb-node rb-node-top",
+  "rb-node rb-node-c",
+  [
+   "Republic",
+   "Federation"
+  ],
+  [
+   "Monarchy",
+   "Collective"
+  ]
+ ],
  "relations": [
   "’s family, friends and rivals",
   "rel-pill rel-",
@@ -577,6 +895,60 @@
   "Tap a place to see what it is. Pinch or + to zoom, then drag.",
   "sm-where sm-find",
   "Show on the map"
+ ],
+ "solar": [
+  "The Wanderer",
+  "A map of the system: {0} in the middle, with {1} circling it{2}. Each one can be picked from the list below.",
+  "{0} planets go round it, {1} of them in the living zone (the green band), where water stays wet",
+  "Its light takes about {0} minutes to reach {1}",
+  "{0} back to it from the dark",
+  "You are here · ",
+  "the twin suns",
+  "A year lasts {0} days. It is {1}% of the way round.",
+  ", about {0} times as wide as {1}",
+  ", a little wider than {0}",
+  ", about as wide as {0}",
+  ", about {0} as wide as {1}",
+  ", less than half as wide as {0}",
+  "Season in the north: {0}.",
+  "Rings of ice and dust",
+  "Nothing can live here.",
+  "sol-facts sol-survey",
+  "half as much again as",
+  "two thirds of",
+  "a fraction of",
+  "sol-about sol-survey-n",
+  "sol-about sol-survey-n",
+  "sol-facts sol-out",
+  "bp-primary sol-go",
+  "A picture of it",
+  "Asteroid belt",
+  "Goes round the star once every {0} days",
+  "sol-facts sol-out",
+  "Asteroid on a crossing path",
+  "Goes round the star once every {0} days",
+  "Heading in towards the star",
+  "Heading back out into the dark",
+  "Its path crosses the orbit of {0}. So far it has always missed.",
+  "Show the whole system",
+  [
+   "Deep",
+   "High",
+   "Far",
+   "Outer",
+   "First"
+  ]
+ ],
+ "sound": [
+  "coral deepsea dockside fjord moonlagoon tideline riverbend lotuspond",
+  "neonrain rainwindow bogmire fogvillage toriimist",
+  "thunderhead howl",
+  "lanternnight velvetmoon mooncircle faeglade stillglade greenpark herbgarden sunmeadow farmland goldplain elvenwood deepwood treetop greentree elftree fourseasons witchhut",
+  "glowcave crypt underroot stonemaze runes goldvault gravemist haunt",
+  "firelight emberforge dragonlair caldera orcfort camelot castlehill",
+  "hyperspace nebula voidrift lunarscape redplanet worldglobe datagrid",
+  "backstreet smokestacks stagelights",
+  "angel godrays mirrorlight sunmarble dustbeams spirecloud cloudshade"
  ],
  "townlife": [
   [
