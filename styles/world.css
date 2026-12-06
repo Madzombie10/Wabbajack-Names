@@ -420,3 +420,9 @@ html[data-page="world"] #wStars svg{display:none}
 #world.w-card-open #wRealm.w-railed{display:block;padding:0}
 #world.w-card-open #wRealm.w-railed::before{display:none}
 #world .w-rail-b svg{width:20px;height:20px}
+.w-life-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.w-follow{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:3;white-space:nowrap}
+#world.w-fullscreen .w-follow{position:fixed;top:calc(16px + env(safe-area-inset-top,0px))}
+#world .w-globe>:not(canvas),#world .w-full-close{transition:opacity .9s}
+#world.w-following .w-globe>:not(canvas),#world.w-following .w-full-close{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){#world .w-globe>:not(canvas),#world .w-full-close{transition:none}}
