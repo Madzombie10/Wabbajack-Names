@@ -1157,6 +1157,12 @@
   "Chinese Creature",
   "Chinese Creature",
   [
+   "Pass",
+   "Gap",
+   "Saddle",
+   "Gate"
+  ],
+  [
    "Kraken",
    "Leviathan",
    "Sea Serpent",
@@ -1177,6 +1183,7 @@
   "The Ruins of ",
   "Back to real time",
   "An hour passes every minute",
+  "Where the wild creatures are, and when to look",
   "Space Station",
   "A cargo skimmer",
   "A merchant ship",
@@ -1204,6 +1211,56 @@
   "Give it a spark",
   "Want more detail? Send it to the Fable Forge.",
   "Space Station",
+  "the southern shallows",
+  [
+   "wild geese",
+   "cranes",
+   "swans",
+   "storks",
+   "teal"
+  ],
+  [
+   "reindeer",
+   "musk oxen"
+  ],
+  [
+   "antelope",
+   "wild asses"
+  ],
+  [
+   "wild horses",
+   "bison",
+   "aurochs",
+   "red deer"
+  ],
+  [
+   "whales",
+   "great whales",
+   "humpbacks"
+  ],
+  "off a lonely shore",
+  "of the far shore",
+  "They are here now, surfacing and blowing.",
+  "They come inshore each {0} and are gone by {1}.",
+  "They are out in the deep. Look for them here in {0}.",
+  "They come inshore each {0} and are gone by {1}.",
+  "Summer on {0}, winter on {1}. In spring and autumn they fly between the two.",
+  "They summer at one end of {0} and winter at the other, and cross it every spring and autumn.",
+  "It is summer there, and they are gathered on {0}.",
+  "It is summer there, and they are on their summer grazing.",
+  "It is winter there, and they are down on {0}.",
+  "It is winter there, and they are on their winter grounds.",
+  "It is spring there: the skeins are flying to {0}.",
+  "It is spring there: the herds are crossing to their summer grazing.",
+  "It is autumn there: the skeins are flying to {0}.",
+  "It is autumn there: the herds are crossing to their winter grounds.",
+  "Migrating birds",
+  "A wandering herd",
+  "Wildlife almanac",
+  "Where to look, and when",
+  "The creatures of this world keep to their own places and seasons. Tap a name to go and see.",
+  "Nothing stirs on this world that anyone has written down.",
+  "Following the {0} · Stop",
   "{0} {1}px Baskervville, Georgia, serif",
   "{0} {1}px Baskervville, Georgia, serif",
   "700 {0}px Baskervville, Georgia, serif",
@@ -1259,6 +1316,7 @@
   "Saved to the Vault",
   "Notable people",
   "A mountain range",
+  "A mountain pass",
   "The forge could not be lit. Check your connection and try again.",
   "Found in {0}, {1} of {2}.",
   [
@@ -1277,6 +1335,12 @@
   "{0} is at war with {1}: {2}.",
   "{0} and {1} are old rivals.",
   "Merchants from {0} trade with {1}.",
+  "A fishing boat out of {0}",
+  "Working the inshore water",
+  "fishing boat",
+  "On the headland by the harbour",
+  "It marks the harbour mouth for the skimmers coming in.",
+  "It is lit at dusk and burns till morning, to bring the ships in past the rocks.",
   "It lies beyond every realm of {0}.",
   "w-ev-go sm-open",
   "Rumour board",
