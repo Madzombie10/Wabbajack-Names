@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.195",
+  "date": "6 Dec 2026",
+  "title": "Steadier dragging",
+  "changes": [
+   "World: fixed the map glitching while dragging. A patch of drawings dropped halfway could leave its drawing settings behind and spoil the next one; every patch now starts afresh.",
+   "World: the map no longer freezes for a moment when the sun moves on, when the wind turns, or when a zoom settles. The new patch is painted a little at a time while the old one stays on show; only a change to what is on the map (a realm chosen, a new world) is painted in one go.",
+   "World: the standing mountains are painted in smaller pieces, so the slices of work stay short on a phone."
+  ]
+ },
+ {
   "version": "1.194",
   "date": "6 Dec 2026",
   "title": "No more hitch at the patch's edge",
