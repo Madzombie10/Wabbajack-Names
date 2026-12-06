@@ -1496,7 +1496,7 @@
   "frame gap   {0}   screen about {1} a second",
   "drawings    {0}   of which lines {1}  laying them on {2}",
   "on the map: {0} peaks, {1} trees, {2} ground, {3} roads, {4} rivers",
-  "full screen {0}  tilted map {1}  drawings limit {2}m  stamp sheets {3}{4}",
+  "full screen {0}  tilted map {1}  drawings limit {2}m",
   "Speed test running: leave the map alone for about 30 seconds, then send a picture of the readout (bottom left).",
   "Speed readout on (bottom left). Drag the map about, then send a picture of it. Enter SPEED again to hide it.",
   "Speed readout off.",
