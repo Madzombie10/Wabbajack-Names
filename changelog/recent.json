@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.197",
+  "date": "6 Dec 2026",
+  "title": "Steadier map, bar on the bottom edge",
+  "changes": [
+   "World: dragging a close-up map no longer makes its drawings slide apart from the land. Parts of the map painted between frames were being placed where the screen was looking, not where they belonged.",
+   "On phones the bottom bar now sits right on the bottom edge of the screen.",
+   "Typing in a box (like a world code) moves the bar and any tip out of the way, and opening \"Have a world code?\" brings the box into view ready to type.",
+   "Going from the book into the World Workshop or the Fable Forge is smoother: their parts load while the book zooms, and the page fades in."
+  ]
+ },
+ {
   "version": "1.196",
   "date": "6 Dec 2026",
   "title": "Sharp land, smooth book",
