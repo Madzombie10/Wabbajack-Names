@@ -1125,6 +1125,12 @@
   ],
   "Space Station",
   [
+   "Giant",
+   "Troll",
+   "Wraith",
+   "Dragon"
+  ],
+  [
    "Mountainous",
    "Medieval",
    "Rural",
@@ -1162,6 +1168,8 @@
    "Saddle",
    "Gate"
   ],
+  "The Northern Ice",
+  "The Southern Ice",
   [
    "Kraken",
    "Leviathan",
@@ -1318,8 +1326,19 @@
   "Saved to the Vault, with its notable people",
   "Saved to the Vault",
   "Notable people",
+  "The bones of ",
+  " lie still on the sea bed here, where {0} killed it {1}.",
+  " lurks here no more: {0} slew it {1}, and its body sank into the deep.",
+  "Sailors still pass over the drowned bones of ",
+  "The body of ",
+  " lies where it fell, slain by {0} {1}.",
+  " is dead: {0} killed it {1}, and its bones still lie out here.",
+  "Nothing lurks here now. The remains of ",
+  " lie still where {0} brought it down {1}.",
+  " lie still at the bottom of the lake, where {0} killed it {1}.",
   "A mountain range",
   "A mountain pass",
+  "A polar ice sheet",
   "The forge could not be lit. Check your connection and try again.",
   "Found in {0}, {1} of {2}.",
   [
@@ -1400,6 +1419,7 @@
   "A quiet time: nothing much changed.",
   "On the launch pad",
   "In the hangar",
+  "the megastates",
   "Space Station",
   "Meridian Station",
   "Post-Apocalyptic Nation",
