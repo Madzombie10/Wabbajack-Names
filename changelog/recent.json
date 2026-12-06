@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.192",
+  "date": "6 Dec 2026",
+  "title": "Small pictures back on their own",
+  "changes": [
+   "World: the shared sheets for the small map pictures are gone again. The speed test showed the browser handles a stamp from a large sheet far more slowly than one from a small picture of its own, so each small picture keeps its own, as before. The faster lines stay.",
+   "World: the globe returns to full sharpness sooner when shrinking it does not help."
+  ]
+ },
+ {
   "version": "1.191",
   "date": "6 Dec 2026",
   "title": "Quicker stamps, sharper globe",
