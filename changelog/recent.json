@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.189",
+  "date": "6 Dec 2026",
+  "title": "Faster lines, smoother zooming",
+  "changes": [
+   "World: the lines of the map (rivers, roads, bridges, borders, field strips) are now drawn by the processor on a layer of their own and laid onto the map in one go. The speed test showed a desktop graphics card spending most of every repaint on these lines; the map looks the same.",
+   "World: zooming no longer stutters. New sizes of the small map pictures now wait until zooming has settled before going onto the shared sheets.",
+   "The SPEED readout now names the graphics chip correctly."
+  ]
+ },
+ {
   "version": "1.188",
   "date": "6 Dec 2026",
   "title": "Speed test from the readout",
