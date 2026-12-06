@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.181",
+  "date": "6 Dec 2026",
+  "title": "Desert buttes",
+  "changes": [
+   "Mesas in the deserts are now red and orange banded buttes with a pale rock lid, a spire of rock on one side and a smaller butte on the other, each casting a soft shadow.",
+   "The red dot on What's new now shows after every update, until you open it."
+  ]
+ },
+ {
   "version": "1.180",
   "date": "6 Dec 2026",
   "title": "Smoother ice",
