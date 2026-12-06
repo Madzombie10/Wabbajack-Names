@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.184",
+  "date": "6 Dec 2026",
+  "title": "Slow-machine help and a speed readout",
+  "changes": [
+   "If a computer still cannot keep up while the map is moving, the drawings on top of the globe are now painted with fewer dots as well as the globe itself, so it stays smooth (a little softer rather than jerky).",
+   "The globe now asks the computer for its faster graphics chip where there are two.",
+   "The last see-through blurs over the moving map are gone (zoom buttons, clock and speed button).",
+   "For tracking down slowness: type SPEED in the world-code box to show a small readout of how fast the map is painting; type it again to hide it."
+  ]
+ },
+ {
   "version": "1.183",
   "date": "6 Dec 2026",
   "title": "Faster crowded maps",
