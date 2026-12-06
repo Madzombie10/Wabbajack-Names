@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.185",
+  "date": "6 Dec 2026",
+  "title": "Smoother zooming on computers",
+  "changes": [
+   "Zooming with a mouse wheel or trackpad is much lighter: a wheel can send many small steps at once, and each one used to repaint the whole map. Now they are gathered into one repaint per frame.",
+   "The page is no longer measured afresh on every zoom step, only when the map crosses between zoomed out and zoomed in.",
+   "A check the map makes many times a frame (whether motion should be reduced) is now looked up once."
+  ]
+ },
+ {
   "version": "1.184",
   "date": "6 Dec 2026",
   "title": "Slow-machine help and a speed readout",
