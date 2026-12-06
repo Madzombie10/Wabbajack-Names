@@ -148,7 +148,8 @@ html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
 .bpf-haft{fill:#9a6a3c}.bpf-grain{fill:#c08a52}
 .bpf-head{fill:color-mix(in srgb,var(--text) 72%,var(--sub))}.bpf-peen{fill:var(--sub)}.bpf-band{fill:var(--accent)}
 .bpf-flash{fill:#ffe9a8;opacity:0;animation:bpfFlash 1.25s infinite}
-.bp-forging circle[class^="bpf-s"]{fill:#ffd98a;opacity:0;animation:bpfSpark 1.25s infinite}
+.bp-forging circle[class^="bpf-s"],.mini-anvil circle[class^="bpf-s"]{fill:#ffd98a;opacity:0;animation:bpfSpark 1.25s infinite}
+.mini-anvil{visibility:visible}
 .bpf-s1{--x:-34px;--y:-30px}.bpf-s2{--x:-18px;--y:-44px}.bpf-s3{--x:6px;--y:-48px}.bpf-s4{--x:28px;--y:-38px}.bpf-s5{--x:40px;--y:-18px}.bpf-s6{--x:-44px;--y:-10px}.bpf-s7{--x:20px;--y:-22px}
 .bpf-name{font:700 1.05rem "Baskervville",Georgia,serif;color:var(--text)}
 .bpf-words{font:500 .88rem "DM Sans",system-ui,sans-serif;color:var(--sub)}
@@ -158,9 +159,9 @@ html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
 @keyframes bpfFlash{0%,45%{opacity:0;transform:scale(.3)}48%{opacity:.9;transform:scale(1)}62%,100%{opacity:0;transform:scale(1.5)}}
 @keyframes bpfSpark{0%,45%{opacity:0;transform:translate(0,0) scale(1)}48%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.2)}}
 /* Less motion: a still picture, the hammer resting just above the bar */
-html[data-motion="reduce"] .bp-forging svg *{animation:none}
+html[data-motion="reduce"] .bp-forging svg *,html[data-motion="reduce"] .mini-anvil svg *{animation:none}
 html[data-motion="reduce"] .bpf-hammer{transform:rotate(14deg)}
-@media (prefers-reduced-motion:reduce){.bp-forging svg *{animation:none}.bpf-hammer{transform:rotate(14deg)}}
+@media (prefers-reduced-motion:reduce){.bp-forging svg *,.mini-anvil svg *{animation:none}.bpf-hammer{transform:rotate(14deg)}}
 
 /* Smooth changes: the overlay rises in, the anvil and then the finished sheet fade in (not with less motion) */
 @keyframes bpOverlayIn{from{opacity:0;transform:translateY(12px)}}
