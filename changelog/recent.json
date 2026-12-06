@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.190",
+  "date": "6 Dec 2026",
+  "title": "Sharp again",
+  "changes": [
+   "World: the map is painted at full sharpness whenever it holds still, and is shrunk much less than before while it moves, so the land, the shoreline and the drawings are no longer blurry or jagged on a machine that had been slowed down.",
+   "The speed test times a few more things (about 30 seconds now)."
+  ]
+ },
+ {
   "version": "1.189",
   "date": "6 Dec 2026",
   "title": "Faster lines, smoother zooming",
