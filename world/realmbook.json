@@ -24,8 +24,8 @@
   "noFallen": ["No names added to the Hearth this season. May it stay that way."]
  },
  "halls": {
-  "word": ["Lantern", "Claw", "Tankard", "Anvil", "Compass", "Shield", "Raven", "Antler", "Horn", "Key", "Ember", "Oak", "Hound", "Lantern-Moth", "Broken Sword", "Crossed Keys", "Ninth Life", "Long Road", "Green Door", "Iron Kettle", "Wandering Star", "Last Coin", "Old Map", "Copper Bell", "Salt Barrel", "Grey Stag"],
-  "pattern": ["The {a} & {b}", "The {a}", "The {a} Hall", "The House of the {a}"],
+  "word": ["Lantern", "Claw", "Tankard", "Anvil", "Compass", "Shield", "Raven", "Antler", "Horn", "Key", "Ember", "Oak", "Hound", "Lantern-Moth", "Broken Sword", "Crossed Keys", "Ninth Life", "Long Road", "Green Door", "Iron Kettle", "Wandering Star", "Last Coin", "Old Map", "Copper Bell", "Salt Barrel", "Grey Stag"], "word+": ["Gauntlet", "Griffin", "Barrel", "Quill", "Hammer", "Candle", "Boot", "Owl", "Dagger", "Thistle", "Silver Spur", "Black Kettle", "Red Lantern", "Lucky Coin", "Mended Net", "Open Hand", "Stray Arrow", "Last Candle", "Brass Horn", "White Hart", "Blind Owl", "Bent Nail", "Gilded Feather", "Rusty Helm"],
+  "pattern": ["The {a} & {b}", "The {a}", "The {a} Hall", "The House of the {a}"], "pattern+": ["The Sign of the {a}", "The {a} Lodge", "The {a} & {b} Hall", "The Old {a}"],
   "sign": ["🏮", "🛡", "🍺", "⚒", "🧭", "🗝", "🐾", "🦌", "🔔", "🔥", "🌳", "🐺", "⚔", "🚪", "⭐", "🪙", "🗺"],
   "master": "Guildmaster"
  },
@@ -71,12 +71,12 @@
    {"t": "Search the old watchtower near {town}", "d": "Lights have been seen in it. Find out whose.", "ic": "🏚", "rank": 1, "pay": [35, 80]}
   ],
   "posters": ["the council of {realm}", "{ruler}", "the reeve of {town}", "a merchant of {town}", "the temple of {faith}", "the farmers of {town}", "the guild itself", "an anonymous patron", "the millers' company of {town}"],
-  "companies": ["The {a} Company", "The {a}s", "The Order of the {a}", "The {a} Band"],
+  "companies": ["The {a} Company", "The {a}s", "The Order of the {a}", "The {a} Band"], "companies+": ["The {a} Blades", "The Sworn {a}s", "The {a} Lances", "The Free {a}s", "The {a} Wardens", "The {a} Irregulars"],
   "noticeWhere": "{town}, and the country round it",
   "labels": {"posted": "Posted by", "hall": "Hall", "where": "Where", "reward": "Reward", "rank": "Rank", "status": "Status", "taker": "Taken by", "orAbove": "{rank} or above", "since": "since {year}", "back": "‹ Back to the Gazette", "backBoard": "‹ Back to the contracts", "boardTitle": "Contracts Posted", "boardSub": "The Guild Gazette · {year}"}
  },
  "news": {
-  "names": ["{realm} News Exchange", "{realm} Broadcasting", "The {capital} Wire", "{realm} 24", "{realm} Public Television", "The {realm} Herald", "Channel One {realm}", "{capital} Daily"],
+  "names": ["{realm} News Exchange", "{realm} Broadcasting", "The {capital} Wire", "{realm} 24", "{realm} Public Television", "The {realm} Herald", "Channel One {realm}", "{capital} Daily"], "names+": ["{realm} Today", "The {capital} Dispatch", "{realm} Network News", "Radio {realm}", "The {realm} Observer", "{capital} Evening Post", "{realm} Live", "The {capital} Courier", "Voice of {realm}", "{realm} Morning Report"],
   "future": ["{realm} Datastream", "{capital} Holo", "{realm} Live Feed", "NetCast {realm}", "{realm} Signal Network", "The {capital} Stream"],
   "tabs": {"top": "Top", "politics": "Politics", "world": "World", "tech": "Tech", "sport": "Sport", "culture": "Culture"},
   "cats": {"politics": "POLITICS", "world": "WORLD", "tech": "TECH", "sport": "SPORT", "culture": "CULTURE", "disaster": "DISASTER", "health": "HEALTH", "business": "BUSINESS", "news": "NEWS"},
@@ -86,7 +86,7 @@
   "none": "No stories yet.",
   "quiet": ["A slow news day in {realm}. The weather led the bulletin.", "Nothing much happened in {realm}. A cat was rescued from a tree in {town}."],
   "footer": "© {name} · {realm}'s news, every hour",
-  "mascot": ["Harbour", "United", "Rovers", "City", "Athletic", "Wanderers", "Lions", "Comets", "Mariners", "Rangers", "Falcons", "Miners"],
+  "mascot": ["Harbour", "United", "Rovers", "City", "Athletic", "Wanderers", "Lions", "Comets", "Mariners", "Rangers", "Falcons", "Miners"], "mascot+": ["Town", "Olympic", "Thistle", "Hawks", "Dynamos", "Harriers", "Foresters", "Corsairs", "Borough", "Stars", "Ironsides", "Wolves", "Kestrels", "Pilgrims", "Royals"],
   "sport": ["{a} beat {b} {s1}–{s2} to win the {realm} Cup.", "{a} and {b} draw {s1}–{s1} in a bad-tempered derby.", "{a} top the {realm} League after beating {b} {s1}–{s2}.", "Late goal sends {a} past {b}, {s1}–{s2}, and into the final."],
   "futureSport": ["{a} win the {realm} Grav-League, beating {b} {s1}–{s2}.", "{a} and {b} tie {s1}–{s1} in the zero-g derby.", "Drone-racing: {a} take the {realm} Circuit by four seconds."],
   "culture": ["{feast} draws record crowds in {capital}.", "Tickets for {feast} sell out in an hour.", "A new museum opens in {town}, all about {known}.", "Film made in {town} wins the {realm} Prize."]
@@ -207,9 +207,9 @@
   },
   "parliament": {"modern": "Parliament", "fantasy": "The Assembly", "future": "The Grid Assembly", "seats": "{n} seats", "governing": "Governing: {parties} ({n} of {total})", "alone": "Governing: {parties}, alone ({n} of {total})", "next": "Next election", "cabinet": "Cabinet"},
   "parties": {
-   "pattern": ["{a} Party", "{a} League", "Party of {b}", "{a} Alliance", "{realm} First", "{a} Front", "{b} Movement"],
-   "a": ["Harbour", "Workers'", "Green", "Liberal", "Farmers'", "People's", "Progress", "Unity", "Northern", "Coastal", "Democratic", "Reform", "Civic", "Free", "Social"],
-   "b": ["Progress", "the Common Good", "Tomorrow", "Order", "Freedom", "Labour", "the Land", "Justice", "Renewal"],
+   "pattern": ["{a} Party", "{a} League", "Party of {b}", "{a} Alliance", "{realm} First", "{a} Front", "{b} Movement"], "pattern+": ["{a} Bloc", "Alliance for {b}", "{a} Coalition", "Citizens for {b}"],
+   "a": ["Harbour", "Workers'", "Green", "Liberal", "Farmers'", "People's", "Progress", "Unity", "Northern", "Coastal", "Democratic", "Reform", "Civic", "Free", "Social"], "a+": ["Centre", "Radical", "Agrarian", "Homeland", "Solidarity", "Forward", "Pioneer", "Citizens'", "Commons", "Riverland", "Highland", "Moderate", "Heritage"],
+   "b": ["Progress", "the Common Good", "Tomorrow", "Order", "Freedom", "Labour", "the Land", "Justice", "Renewal"], "b+": ["the People", "Unity", "the Republic", "Reform", "the Regions", "Peace", "Prosperity", "the Future", "Common Sense", "the Harvest"],
    "colours": ["#2f7bd8", "#d88a2f", "#3da35d", "#c94a4a", "#8a5cc2", "#d6b43a", "#2fb3b3", "#888888"]
   }
  },
@@ -482,7 +482,7 @@
     "{place} in the Morning",
     "Carry Me Back to {town}",
     "The Long Road to {place}"
-   ],
+   ], "titles+": ["The Bells of {town}", "Rain on {place}", "Waiting at {place}", "My Heart Is in {town}", "The Lights of {town}", "No Road Back to {town}", "Homeward to {place}", "The {town} Waltz", "Sweet {town} Morning"],
    "lines": [
     [
      "I left my heart by {place}, and my boots as well,",

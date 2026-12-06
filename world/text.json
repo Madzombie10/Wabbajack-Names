@@ -843,7 +843,7 @@
         "The Old Watchtower",
         "The Tower of Silence",
         "The Wizard’s Folly"
-      ],
+      ], "names+": ["The Crooked Spire", "The Beacon Tower", "The Hermit’s Tower", "The Stargazer’s Tower", "The Lonely Finger", "The Tower Without a Door", "The Ivy Tower", "The Thunder Post", "The Bell Tower of the Marsh", "The Candle Tower"],
       "about": [
         "Nobody remembers who built it.",
         "A light burns at the top every night, and nobody lives there.",
@@ -857,7 +857,7 @@
         "The Nine Maidens",
         "The Whispering Circle",
         "The Giant’s Teeth"
-      ],
+      ], "names+": ["The Dancing Stones", "The Grey Sisters", "The Twelve Judges", "The Moon Ring", "The Shepherd’s Count", "The Sleeping Knights", "The Hag’s Table", "The Crown of Stones", "The Old Men of the Moor", "The Rain Circle"],
       "about": [
         "The stones are never the same number twice.",
         "People come at midsummer to listen to them hum.",
@@ -871,7 +871,7 @@
         "The Broken Keep",
         "The Fallen Hall",
         "The Roofless Chapel"
-      ],
+      ], "names+": ["The Burnt Priory", "The Hollow Castle", "The Empty Throne Hall", "The Ivy Keep", "The Lost Garrison", "The Sundered Gate", "The Shattered Cloister", "The Old Queen’s Ruin", "The Crow Castle", "The Tumbled Walls"],
       "about": [
         "The bells still ring on stormy nights.",
         "Treasure hunters go in; fewer come out.",
@@ -886,7 +886,7 @@
         "Saltlight",
         "The Lamp of the Lost",
         "The Widow’s Light"
-      ],
+      ], "names+": ["The Storm Lantern", "The Gull Rock Light", "The Last Candle", "The Mariner’s Eye", "The White Beacon", "Wreckers’ Light", "The Drowned Sailor’s Lamp", "The Pilot’s Tower", "The Long Watch", "Farewell Light"],
       "about": [
         "It has kept ships off the rocks for three hundred years.",
         "The keeper has not been seen in a decade, but the lamp still turns.",
@@ -900,7 +900,7 @@
         "The Seven Sails",
         "Miller’s Hill",
         "The Singing Mill"
-      ],
+      ], "names+": ["The Black Mill", "The Whistling Sails", "The Mill on the Ridge", "The Crooked Mill", "The Baker’s Pride", "Grindstone Hill", "The Sleeping Mill", "The Four Winds", "The Widow’s Mill", "The Patchwork Sails"],
       "about": [
         "It grinds the flour for half the realm.",
         "It turns even when there is no wind.",
@@ -914,7 +914,7 @@
         "The House of Scrolls",
         "The Silent Archive",
         "The Lantern Library"
-      ],
+      ], "names+": ["The Hall of Ten Thousand Books", "The Chained Library", "The Scribes’ Tower", "The Quiet Stacks", "The Ink House", "The Archive of Lost Tongues", "The Vault of Maps", "The Reading Hall", "The Candle Archive", "The Keepers’ Library"],
       "about": [
         "Every book ever banned is kept here.",
         "Its librarians are sworn never to speak.",
@@ -928,7 +928,7 @@
         "The Bridge of Sighs",
         "The Giant’s Step",
         "The Toll Bridge"
-      ],
+      ], "names+": ["The Old King’s Bridge", "The Bridge of Nine Arches", "The Troll Bridge", "The Swaying Bridge", "The Pilgrim’s Crossing", "The Hag’s Span", "The Stone Rainbow", "The Merchants’ Bridge", "The Broken Span", "The Bridge of Lanterns"],
       "about": [
         "It took three generations to build.",
         "A troll collects the toll, and is very polite about it.",
@@ -942,7 +942,7 @@
         "The Bone Hill",
         "The Wyrm’s Rest",
         "The Old Bones"
-      ],
+      ], "names+": ["The Giant’s Jaw", "The Serpent’s Spine", "The Rib Arch", "The Titan’s Ribs", "The Leviathan’s Cradle", "The Horned Skull", "The Graveyard of Giants", "The Ivory Ridge", "The Bone Gate", "The Great Tusk"],
       "about": [
         "The bones of a dragon, big enough to shelter a village.",
         "Pilgrims leave coins in its eye sockets.",
@@ -956,7 +956,7 @@
         "The Needle",
         "The Star Pillar",
         "The Pillar of Oaths"
-      ],
+      ], "names+": ["The Sun Needle", "The Stone of Kings", "The Law Stone", "The Rune Pillar", "The Nameless Spire", "The Finger of the Gods", "The Witness Stone", "The Moon Marker", "The Red Pillar", "The Lightning Stone"],
       "about": [
         "It is carved in a language nobody can read.",
         "It casts no shadow at noon.",
@@ -970,7 +970,7 @@
         "The Steaming Pools",
         "The Healing Waters",
         "The Bathhouse of Kings"
-      ],
+      ], "names+": ["The Dragon’s Bath", "The Silver Springs", "The Mist Pools", "The Sulphur Wells", "The Pilgrims’ Pools", "The Waters of Youth", "The Laughing Springs", "The Warm Wells", "The Giant’s Kettle", "The Cloud Baths"],
       "about": [
         "Treaties are signed here, in the warm water.",
         "The water cures everything except bad luck.",
@@ -984,7 +984,7 @@
         "The High Shrine",
         "The Temple of Bells",
         "The Cliff Monastery"
-      ],
+      ], "names+": ["The Moon Temple", "The Shrine of a Thousand Steps", "The Temple of the Four Winds", "The House of Candles", "The Storm Shrine", "The Golden Pagoda", "The Hermits’ Rock", "The Sanctuary of Doves", "The Temple of the Deep Well", "The Hilltop Cloister"],
       "about": [
         "Its monks have kept a fire burning for a thousand years.",
         "Pilgrims climb a thousand steps to reach it.",
@@ -998,7 +998,7 @@
         "The Sleeping Giant",
         "The Founder’s Statue",
         "The Weeping Queen"
-      ],
+      ], "names+": ["The Stone King", "The Watcher", "The Kneeling Knight", "The Twin Guardians", "The Lady of the Pass", "The Broken Emperor", "The Bronze Rider", "The Giant’s Hand", "The Faceless Saint", "The Mother of Rivers"],
       "about": [
         "It was carved from a single hill.",
         "Its eyes follow travellers along the road.",
@@ -1375,7 +1375,7 @@
           "The Bowl",
           "The Arena of Champions",
           "Riverside Stadium"
-        ],
+        ], "names+": ["Victory Park", "Unity Stadium", "The Old Showgrounds", "Founders Field", "The Cauldron", "Harbourside Arena", "Memorial Stadium", "Kingsway Park", "The Lakeside Ground"],
         "about": [
           "It holds a hundred thousand people, and the noise carries for miles.",
           "Built for the world games, used every weekend since.",
@@ -1389,7 +1389,7 @@
           "The Old Airfield",
           "Skyport",
           "Northfield Airport"
-        ],
+        ], "names+": ["Central Airport", "Lakeside Airport", "Founders International", "The Flying Club Field", "Westmoor Airport", "Coastal Air Terminal", "Highfield Aerodrome", "Gateway Airport", "Eastwind Airfield", "Pioneer Airport"],
         "about": [
           "Planes land every two minutes, day and night.",
           "It has more shops than gates.",
@@ -1403,7 +1403,7 @@
           "Riverwall Dam",
           "The Hydro Dam",
           "The Thousand Gates"
-        ],
+        ], "names+": ["Founders Dam", "The High Dam", "Greywater Dam", "The Valley Wall", "Black Gorge Dam", "The Sluice", "Lake Head Dam", "The Turbine Hall", "Three Rivers Dam", "The Reservoir Wall"],
         "about": [
           "It lights half the country.",
           "It drowned three villages, whose churches show in dry summers.",
@@ -1417,7 +1417,7 @@
           "The Broadcast Tower",
           "Signal Hill",
           "The Old Transmitter"
-        ],
+        ], "names+": ["The Relay Tower", "The Red Mast", "Beacon Hill Transmitter", "The Listening Post", "The Antenna Field", "Hilltop Relay", "The Long Wave Mast", "The Telecom Tower", "Tower Seven", "The Weather Mast"],
         "about": [
           "Every station in the country is sent from here.",
           "On clear nights it picks up voices nobody can explain.",
@@ -1431,7 +1431,7 @@
           "The Cooling Towers",
           "Eastport Power",
           "The Old Plant"
-        ],
+        ], "names+": ["The Old Gasworks", "Riverside Power", "The Turbine Works", "North Grid Station", "The Smokestacks", "Harbour Generating Station", "The Boiler House", "The Substation", "Westbank Power", "The Solar Field"],
         "about": [
           "Its towers steam all year round.",
           "It is due to close, and has been for years.",
@@ -1445,7 +1445,7 @@
           "The Glass Tower",
           "Sky Tower",
           "The Spire"
-        ],
+        ], "names+": ["The Pinnacle", "Founders Tower", "The Mirror Tower", "One Central Plaza", "The Beacon", "Meridian Tower", "The Lantern Building", "The Obelisk", "Harbour Heights", "The Crown Building"],
         "about": [
           "The tallest building in the realm, by a narrow margin.",
           "It sways a little in the wind, by design.",
@@ -1459,7 +1459,7 @@
           "Star Hill Observatory",
           "The Great Telescope",
           "Mount Clear Observatory"
-        ],
+        ], "names+": ["The Dome on the Ridge", "Highpeak Observatory", "The Radio Array", "Clearwater Observatory", "The Planetarium", "The Night Station", "Summit Observatory", "The Listening Dishes", "North Star Observatory", "The Sky Survey Station"],
         "about": [
           "Astronomers here found two new moons.",
           "It is open to the public on one night a year.",
@@ -1473,7 +1473,7 @@
           "Launch Site One",
           "The Rocket Range",
           "Cape Horizon"
-        ],
+        ], "names+": ["The Launch Complex", "Pad Seven", "The Proving Ground", "Port Zenith", "The Gantry", "Mission Field", "Skyward Base", "The Test Range", "Point Meridian", "The Assembly Hangar"],
         "about": [
           "A launch is planned every month; some of them go.",
           "The first person to orbit the world left from here.",
@@ -1486,7 +1486,7 @@
           "The Long Bridge",
           "The Suspension Bridge",
           "The Harbour Bridge"
-        ],
+        ], "names+": ["The Iron Bridge", "Founders Bridge", "The Twin Spans", "The Viaduct", "Gateway Bridge", "The Cable Bridge", "Unity Bridge", "The Old Rail Bridge", "The Narrows Crossing"],
         "about": [
           "It took ten years to build and five to pay off.",
           "It hums in strong winds.",
@@ -1500,7 +1500,7 @@
           "The Statue of the Founders",
           "The Unknown Soldier",
           "The Giant"
-        ],
+        ], "names+": ["The Peace Monument", "The Eternal Flame", "The Mother of the Nation", "The Bronze General", "The Workers’ Memorial", "The Arch of Victory", "The Independence Column", "The Poet’s Statue", "The Wall of Names", "The Pioneers’ Monument"],
         "about": [
           "It was a gift from a neighbouring country, and a hint.",
           "Every protest in the country ends here.",
@@ -1511,7 +1511,7 @@
         "icon": "ruin",
         "names": [
           "The Old Ruins"
-        ],
+        ],"names+": ["The Old Fort","The Abandoned Mill","The Castle Ruins","The Ghost Town","The Burnt Mansion","The Old Mission","The Ancient Wall","The Sunken Village","The Derelict Works"],
         "about": [
           "A ruin older than the country, fenced off and full of tourists.",
           "Archaeologists have been digging here for a century.",
@@ -2781,7 +2781,7 @@
       "The Kelp Palace of {root}",
       "{root}, City Beneath the Waves",
       "The Tide-Halls of {root}"
-    ],
+    ], "names+": ["The Abyssal Court of {root}", "The Reef-Crown of {root}", "The Shell Gardens of {root}", "The Deepwater Throne of {root}", "{root} of the Thousand Currents", "The Lantern Reefs of {root}", "The Moonlit Grottoes of {root}", "The Anchor-Halls of {root}"],
     "roots": [
       "Pellucia",
       "Thalassor",
@@ -3884,7 +3884,7 @@
           "The Fallen Star",
           "The Crashed Seed-Ship",
           "The Wreck of the First Ship"
-        ],
+        ], "names+": ["The Sky-Wreck", "The Burnt Hull", "The Cradle Ship", "The Fallen Ark", "The Silent Lander", "The Star-Husk", "The First Landing"],
         "about": [
           "It fell from the sky before memory, and it still hums.",
           "Nobody has managed to open the last door."
@@ -3896,7 +3896,7 @@
           "The Humming Stones",
           "The Glass Monoliths",
           "The Listening Pillars"
-        ],
+        ], "names+": ["The Singing Spires", "The Crystal Teeth", "The Watching Stones", "The Thought-Pillars", "The Cold Needles", "The Echo Stones", "The Mirror Columns"],
         "about": [
           "They sing when the moons align.",
           "Older than every people on the planet."
@@ -3907,7 +3907,7 @@
         "names": [
           "The Glowing Grove",
           "The Giant Spore-Caps"
-        ],
+        ], "names+": ["The Lantern Caps", "The Breathing Forest", "The Pale Canopy", "The Thousand Stalks", "The Dream-Fungus Grove", "The Violet Thicket", "The Spore Cathedral", "The Night-Bloom Wood"],
         "about": [
           "Fungi as tall as towers, glowing softly at night.",
           "Their spores make visitors dream of other worlds."
@@ -3918,7 +3918,7 @@
         "names": [
           "The Sky-Ear",
           "The Signal Dish"
-        ],
+        ], "names+": ["The Star-Listener", "The Far-Eye", "The Whisper Dish", "The Night Bowl", "The Void-Watch", "The Calling Tower", "The Great Lens", "The Sky-Mouth"],
         "about": [
           "It listens to the stars, and once, it is said, the stars answered."
         ]
@@ -3928,7 +3928,7 @@
         "names": [
           "The Ruins of the First Ones",
           "The Silent Hive"
-        ],
+        ], "names+": ["The Empty Shells", "The Glass Tombs", "The Abandoned Brood-Halls", "The City That Stopped", "The Hollow Spires", "The Old Ones’ Stair", "The Sleeping Works", "The Dust Halls"],
         "about": [
           "Built by a people who left long before anyone came.",
           "Its walls are covered in a script nobody can read."
@@ -3939,7 +3939,7 @@
         "names": [
           "The Boiling Pools",
           "The Steaming Vents"
-        ],
+        ], "names+": ["The Singing Geysers", "The Acid Terraces", "The Warm Hollows", "The Breathing Pools", "The Cloud Wells", "The Salt Fountains", "The Glowing Springs", "The Mud Cauldrons"],
         "about": [
           "Warm, bright blue and slightly fizzy."
         ]

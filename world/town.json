@@ -153,7 +153,7 @@
     "The Brothers {x}",
     "The {x} Choir",
     "The Wandering {x}"
-   ],
+   ], "names+": ["The {x} Minstrels", "The {x} Fiddlers", "The {x} Singers", "The Roving {x}", "The {x} Revels", "The {x} Drummers", "The {x} Troupe", "The Sisters {x}"],
    "x": [
     "Lantern",
     "Crow",
@@ -167,7 +167,7 @@
     "Blackwater",
     "Silver Bell",
     "Fox"
-   ],
+   ], "x+": ["Thistle", "Greenwood", "Copper Kettle", "Marigold", "Wren", "Old Mill", "Hawthorn", "Bramble", "White Hart", "Mayfield", "Golden Sheaf", "Nightingale", "Harrow"],
    "venue": [
     "The {x} Hall",
     "The {x} Playhouse",
@@ -208,7 +208,7 @@
     "Palace",
     "Railway",
     "Echo"
-   ],
+   ], "x+": ["Majestic", "Atlas", "Harbour", "Starlight", "Regent", "Orpheum", "Imperial", "Cellar", "Foundry", "Garden", "Lyric", "Corner"],
    "about": [
     "Sold out the last three nights.",
     "Their first album was recorded in a garage here.",
@@ -238,7 +238,7 @@
     "Vector",
     "Helix",
     "Ion"
-   ],
+   ], "x+": ["Pulse", "Zenith", "Cascade", "Photon", "Apogee", "Drift", "Prism", "Nimbus", "Tether", "Aurora"],
    "about": [
     "Their shows are streamed to six colonies.",
     "Plays in the old cargo bay every rest-day.",
@@ -277,7 +277,7 @@
     "Voices of {x}",
     "The {x} Chorus",
     "The {x} Drift"
-   ],
+   ], "names+": ["The {x} Murmur", "The {x} Tide", "Echoes of {x}", "The {x} Resonance", "The {x} Weave"],
    "x": [
     "Deep",
     "Ninth Tide",
@@ -287,7 +287,7 @@
     "Spiral",
     "Warm Stone",
     "Far Shore"
-   ],
+   ], "x+": ["Slow River", "Third Sun", "Hollow Reed", "Salt Wind", "Green Dusk", "Long Night", "Soft Thunder", "Bright Shell", "High Nest", "Still Water"],
    "venue": [
     "The {x} Hollow",
     "The {x} Bowl",
@@ -1845,7 +1845,7 @@
    "Port {x}",
    "Halo City",
    "{x} Spire"
-  ],
+  ], "names+": ["{x} Station", "{x} Reach", "The {x} Wheel", "Cloudport", "{x} Terrace", "High {capital}", "Starfall Anchorage", "{x} Gardens"],
   "x": [
    "Aurora",
    "Zenith",
@@ -1857,7 +1857,7 @@
    "Arcadia",
    "Nova",
    "Celeste"
-  ],
+  ], "x+": ["Solace", "Vesper", "Lumina", "Concord", "Halcyon", "Equinox", "Serene", "Astra", "Corona", "Polaris"],
   "about": [
    "A spinning ring two miles across, with fields and a lake on its inner face.",
    "Built by {realm} after the last war, as a place no army could reach.",
@@ -5532,7 +5532,7 @@
     "The Guild of Wanderers",
     "The Questing Hall",
     "The Iron Oath Lodge"
-   ],
+   ], "names+": ["The {town} Wayfarers’ Hall", "The Lodge of the Silver Compass", "The Company of the Lit Torch", "The Hall of Sworn Blades", "The Dragon’s Bane Company", "The Order of the Long Road", "The {town} Seekers’ Guild", "The Hearth and Sword"],
    "about": [
     "Where adventurers sign on for work: beasts to slay, roads to clear, things to find. Ranked by deeds, paid by the job.",
     "A rowdy hall of sellswords and monster hunters, with a quest board by the door and a training yard out the back.",
@@ -5623,7 +5623,7 @@
     "The Wolfsbane Lodge",
     "The Hall of the Open Road",
     "The Brotherhood of the Road"
-   ],
+   ], "names+": ["The {town} Huntsmen’s Hall", "The Company of the Boar Spear", "The Lodge of the Grey Hounds", "The Guild of Sworn Trackers", "The Free Lances of {town}", "The Wardens of the Wild"],
    "about": [
     "Where hunters and sellswords sign on for work: wolves to hunt, roads to clear of outlaws, lost things to find.",
     "A hall of hard folk who take the jobs the lord’s men will not, with a notice board by the door."
@@ -5695,7 +5695,7 @@
     "The Contract Board",
     "Bounty Office Seven",
     "The Free Hunters’ Union"
-   ],
+   ], "names+": ["The {town} Contract Hall", "The Tracers’ Guild", "Recovery Office Three", "The Open Warrant Exchange", "The Independent Hunters’ Lodge", "The {town} Retrieval Board"],
    "about": [
     "Licensed hunters take contracts here: rogue machines, escaped creatures, things in the old tunnels. Paid on proof.",
     "A neon-lit hall of bounty screens, gear lockers and a drone range, run by a broker who takes a cut of every job."
@@ -6076,30 +6076,30 @@
       "The Green Hand",
       "Mother Willow’s House of Cures",
       "The Hall of Gentle Hands"
-     ],
+     ], "fantasy+": ["The House of Quiet Healing", "The Herb-Wife’s Hall", "The Mending Hearth", "The Sign of the Willow Bark"],
      "medieval": [
       "The Infirmary of {town}",
       "The Leper House",
       "The Sisters’ Infirmary",
       "The House of Saint Agnes"
-     ],
+     ], "medieval+": ["The Hospice of {town}", "The Almoners’ House", "The Friars’ Infirmary", "The House of the Good Shepherd"],
      "modern": [
       "{town} Medical Centre",
       "{town} Community Clinic",
       "St Luke’s Clinic",
       "The Riverside Surgery"
-     ],
+     ], "modern+": ["{town} General Hospital", "The Old Road Surgery", "Parkside Health Centre", "{town} Walk-In Clinic"],
      "future": [
       "{town} Med-Centre",
       "Regen Clinic Four",
       "The Nanocare Hub",
       "MediCore {town}"
-     ],
+     ], "future+": ["{town} Vita Clinic", "Trauma Bay Seven", "The Gene Clinic", "Cell-Mend {town}"],
      "alien": [
       "The Mending Pools",
       "The Pool of Soft Light",
       "The Healing Hollow"
-     ]
+     ], "alien+": ["The Mending Nest", "The Quiet Waters", "The Hollow of New Skin"]
     },
     "about": {
      "fantasy": [
@@ -6146,26 +6146,26 @@
       "The Copper Tubs",
       "The Bathhouse of the Seven Springs",
       "The Warm Stones"
-     ],
+     ], "fantasy+": ["The Lily Pools", "The Hot Stones House", "The Soap and Lantern", "The Mermaid’s Tub"],
      "medieval": [
       "The Stews of {town}",
       "The Bathhouse by the Mill",
       "The Hot Tubs"
-     ],
+     ], "medieval+": ["The {town} Washhouse", "The Warm Cellar", "The Bathhouse at the Bridge"],
      "modern": [
       "{town} Leisure Centre",
       "The Lido",
       "{town} Swimming Baths"
-     ],
+     ], "modern+": ["{town} Sports Centre", "The Old Pump Room", "Riverside Pool"],
      "future": [
       "The Sky Spa",
       "Hydro Deck {town}",
       "The Steam Loft"
-     ],
+     ], "future+": ["The Vapour Garden", "Thermal Level Two", "The Float Rooms"],
      "alien": [
       "The Warm Pools",
       "The Spawning Shallows"
-     ]
+     ], "alien+": ["The Mud Baths", "The Soaking Hollows", "The Mist Shallows"]
     },
     "about": {
      "fantasy": [
@@ -6206,21 +6206,21 @@
       "The Garrison House",
       "The Shield Hall",
       "The {title}’s Barracks"
-     ],
+     ], "fantasy+": ["The Watch House", "The Spear Hall", "The Gatehouse Barracks", "The Old Armoury"],
      "modern": [
       "{town} Barracks",
       "Fort {town}",
       "The Drill Hall"
-     ],
+     ], "modern+": ["{town} Army Depot", "The Old Armoury", "Camp {town}"],
      "future": [
       "Garrison {town}",
       "Security Station Nine",
       "The Enforcer Barracks"
-     ],
+     ], "future+": ["Patrol Base {town}", "The Peacekeeper Block", "Sector Command Two"],
      "alien": [
       "The Warrior Hive",
       "The Spine Hall"
-     ]
+     ], "alien+": ["The Guard Nest", "The Hall of Claws", "The Shield Burrow"]
     },
     "about": {
      "fantasy": [
@@ -6258,19 +6258,19 @@
       "The Stocks House",
       "The Lockup",
       "The Old Tower Gaol"
-     ],
+     ], "fantasy+": ["The Watchmen’s Cells", "The Iron Door", "The Debtors’ House", "The Cage by the Gate"],
      "modern": [
       "{town} Police Station",
       "The Station on High Street"
-     ],
+     ], "modern+": ["{town} Central Police Station", "The Old Courthouse Cells", "{town} Sheriff’s Office"],
      "future": [
       "Detention Block {town}",
       "Holding Unit Six"
-     ],
+     ], "future+": ["Custody Deck {town}", "Lockdown Unit Two", "The Brig"],
      "alien": [
       "The Holding Pits",
       "The Quiet Pits"
-     ]
+     ], "alien+": ["The Sealed Cells", "The Waiting Hollow", "The Still Chambers"]
     },
     "about": {
      "fantasy": [
@@ -6308,19 +6308,19 @@
       "The Horseshoe Yard",
       "The Old Coaching Stables",
       "The Saddle and Spur"
-     ],
+     ], "fantasy+": ["The Hay Loft Stables", "The Farrier’s Yard", "The Grey Mare Stables", "The Wagoners’ Rest"],
      "modern": [
       "{town} Riding School",
       "Meadow Farm Stables"
-     ],
+     ], "modern+": ["{town} Livery Yard", "Old Orchard Stables", "The Pony Club"],
      "future": [
       "Hover-Bay {town}",
       "The Skiff Dock"
-     ],
+     ], "future+": ["The Glider Racks", "{town} Charge Bay", "The Rover Pool"],
      "alien": [
       "The Beast Pens",
       "The Grazing Hollow"
-     ]
+     ], "alien+": ["The Riding-Beast Burrows", "The Feeding Terraces", "The Herd Hollow"]
     },
     "about": {
      "fantasy": [
@@ -6359,19 +6359,19 @@
       "The Harbourmaster’s House",
       "The Old Quay",
       "The Salt Wharf"
-     ],
+     ], "fantasy+": ["The Fishers’ Stair", "The Customs House", "The Long Jetty", "The Net-Menders’ Wharf"],
      "modern": [
       "{town} Harbour Office",
       "The Marina"
-     ],
+     ], "modern+": ["{town} Ferry Terminal", "The Fish Dock", "{town} Yacht Club"],
      "future": [
       "{town} Seaport",
       "Pier Control"
-     ],
+     ], "future+": ["{town} Tidal Dock", "Hydrofoil Terminal", "The Sea Gate"],
      "alien": [
       "The Tide Docks",
       "The Shell Quay"
-     ]
+     ], "alien+": ["The Foam Landing", "The Deep Stair", "The Raft Moorings"]
     },
     "about": {
      "fantasy": [

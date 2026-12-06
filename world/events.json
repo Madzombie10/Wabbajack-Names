@@ -23,7 +23,7 @@
     "the Star of Ending",
     "the Iron Tear",
     "the Thousand-Year Stone"
-   ],
+   ], "fantasy+": ["the Wolf Star", "the Falling Crown", "the Ash Lantern", "the Red Tear", "the Night Hammer", "the Stranger’s Eye", "the Cinder Moon", "the Last Ember", "the Storm Seed", "the Bitter Star", "the Crow’s Stone", "the Sky Anvil"],
    "alien": [
     "the Drifting Seed",
     "the Cold Visitor",
@@ -32,7 +32,7 @@
     "the Ninth Shard",
     "the Pale Spore",
     "the Glass Wanderer"
-   ]
+   ], "alien+": ["the Slow Arrow", "the Blind Wanderer", "the Hollow Seed", "the Third Shard", "the Quiet Stone", "the Burning Husk", "the Far Splinter", "the Dust Mother"]
   },
   "starA": {
    "fantasy": [
@@ -46,7 +46,7 @@
     "Selu",
     "Tamar",
     "Uthe"
-   ],
+   ], "fantasy+": ["Ilse", "Brann", "Coru", "Nahl", "Erez", "Yth", "Sorn", "Maev", "Tolu", "Ghal", "Fenn", "Aske"],
    "alien": [
     "Qe",
     "Xo",
@@ -54,7 +54,7 @@
     "Vrr",
     "Zha",
     "Ul"
-   ]
+   ], "alien+": ["Kz", "Ooa", "Thr", "Nn", "Yix", "Sse", "Aq", "Hru"]
   },
   "starB": {
    "fantasy": [
@@ -65,14 +65,14 @@
     "-Ir",
     "-Kesh",
     "-Mor"
-   ],
+   ], "fantasy+": ["-Maev", "-Sorn", "’s Tear", "-Uth", "-Arn", "’s Ember", "-Ysra", "-Hael"],
    "alien": [
     "-Ith",
     "-Qal",
     "-9",
     "-Shard",
     "-Vrr"
-   ]
+   ], "alien+": ["-Kz", "-Ooa", "-7", "-Husk", "-Nn", "-Seed"]
   },
   "rockModern": [
    "Halvoren",
@@ -89,7 +89,7 @@
    "Brannagh",
    "Okonkwo",
    "Saskia"
-  ],
+  ], "rockModern+": ["Marwick", "Delphine", "Ostberg", "Kalinda", "Rosalind", "Idris", "Maelys", "Corvin", "Halloran", "Ysolde", "Petrakis", "Lindqvist", "Amara", "Tolliver"],
   "crater": {
    "fantasy": [
     "The {rock} Crater",
@@ -99,21 +99,21 @@
     "The Burnt Bowl",
     "The Sky’s Wound",
     "The Hollow of {rock}"
-   ],
+   ], "fantasy+": ["The Fallen Star’s Bed", "The Black Bowl", "The Giant’s Footprint", "The Grave of {rock}", "The Burning Hollow", "The Cauldron of {rock}", "The Glass Field"],
    "modern": [
     "The {rock} Crater",
     "The {rock} Impact Basin",
     "The Great Crater",
     "Ground Zero Basin",
     "The Scar"
-   ],
+   ], "modern+": ["{rock} Basin", "The Impact Site", "The {rock} Scar", "The Ring Lake", "The Blast Bowl"],
    "alien": [
     "The {rock} Pit",
     "The Great Pit",
     "The Glass Bowl",
     "The Wound of {rock}",
     "The Seed Crater"
-   ]
+   ], "alien+": ["The Burnt Cradle", "The {rock} Hollow", "The Sky-Scar", "The Fused Plain", "The Shard Bowl"]
   },
   "toll": {
    "fantasy": [
@@ -181,13 +181,13 @@
    "fantasy": [
     "The Burning Mountain",
     "Mount Cinder"
-   ],
+   ], "fantasy+": ["The Smoking Crown", "Mount Ember", "The Red Mountain", "The Forge of the World", "Mount Brimstone", "The Sleeping Fire", "The Ashen Peak", "The Dragon’s Chimney"],
    "modern": [
     "Mount Ashfall"
-   ],
+   ],"modern+": ["Mount Cindercone","Mount Blackglass","The Caldera","Mount Emberlake","Redcrest Volcano","Mount Furnace"],
    "alien": [
     "The Boiling Spire"
-   ]
+   ],"alien+": ["The Glass Furnace","The Breathing Mountain","The Molten Crown","The Fire-Mouth","The Slag Spire"]
   },
   "comet": {
    "fantasy": [
@@ -199,13 +199,13 @@
     "the Hundred-Year Visitor",
     "the Sword in the Sky",
     "the Widow’s Star"
-   ],
+   ], "fantasy+": ["the Winter Torch", "the Ghost Lantern", "the King’s Herald", "the White Raven", "the Sailor’s Friend", "the Frost Arrow", "the Wandering Candle", "the Bride’s Veil", "the Old Pilgrim", "the Silent Herald"],
    "alien": [
     "the Long Light",
     "the Tail of the Mother",
     "the Cold Messenger",
     "the Seed-Bearer"
-   ]
+   ], "alien+": ["the Returning One", "the Ice Mother", "the Thin Flame", "the Far Caller", "the White Thread", "the Slow Blade", "the Homeward Light"]
   },
   "fireStart": {
    "fantasy": [
@@ -285,7 +285,7 @@
     "The Hollow Hill",
     "The Quiet Yard",
     "The Long Barrow"
-   ]
+   ], "fantasy+": ["The Sleeping Mounds", "The Bone Fields", "The Tomb of the Nameless", "The Grey Cairn", "The Old Kings’ Rest", "The Silent Mounds", "The Crow Barrow", "The Seven Graves", "The Mound of Shields", "The Low Road"]
   },
   "barrowAbout": {
    "fantasy": [
@@ -302,7 +302,7 @@
     "The Black Door",
     "The Mage’s Mistake",
     "The Open Door"
-   ]
+   ], "fantasy+": ["The Screaming Door", "The Torn Sky", "The Red Wound", "The Hollow Gate", "The Unmaking", "The Devourer’s Mouth", "The Split Stone", "The Night Gate", "The Apprentice’s Error", "The Burning Crack"]
   },
   "riftAbout": {
    "fantasy": [
@@ -364,13 +364,13 @@
     "Kesh",
     "Tal Varesh",
     "Ur-Ashan"
-   ],
+   ], "fantasy+": ["Ysmar", "Var Anesh", "Qel-Dura", "Oshenar", "Kal Ythis", "Emberis", "Sarn Othul", "Nehemra", "Ilmaroth"],
    "modern": [
     "the Kethari"
-   ],
+   ],"modern+": ["the Varenni","the Osk","the Tulmeri","the Belorai","the Hesperi","the Sunward Kings"],
    "alien": [
     "the First Hive"
-   ]
+   ],"alien+": ["the Elder Brood","the Mother Hive","the First Shell","the Deep Nest","the Founders’ Hive","the Lost Spire"]
   },
   "lostAbout": {
    "fantasy": [
@@ -423,7 +423,7 @@
     "The {town} Power Station",
     "The {town} Nuclear Plant",
     "{town} Reactor Two"
-   ]
+   ], "modern+": ["The {town} Atomic Works", "{town} Reactor Four", "The {town} Energy Complex", "{town} Generating Station", "The {town} Fuel Plant"]
   },
   "zoneAbout": {
    "modern": [
@@ -437,7 +437,7 @@
     "hackers working for a foreign government",
     "a teenager in a bedroom",
     "a group nobody had heard of"
-   ]
+   ], "modern+": ["a group calling itself Greywing", "a group calling itself the Quiet Hand", "a bored engineer with a grudge", "somebody inside the company", "a ring working out of three countries", "a contractor who kept their passwords"]
   },
   "hive": {
    "alien": [
@@ -445,7 +445,7 @@
     "The Black Hive",
     "The Swarm-Pit",
     "The Singing Mound"
-   ]
+   ], "alien+": ["The Humming Mound", "The Red Hive", "The Deep Comb", "The Mother-Pit", "The Waking Comb", "The Thousand Cells"]
   },
   "hiveAbout": {
    "alien": [

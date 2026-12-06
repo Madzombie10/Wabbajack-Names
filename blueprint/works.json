@@ -66,7 +66,7 @@
     "Greymarch",
     "Ashby Fen",
     "Lanternmouth"
-   ],
+   ], "place+": ["Thornmere", "Blackwater Ford", "Eastmarch", "Candlewick", "Ravensholt", "Old Harrow", "Millbrook Cross", "Stonewater", "Fenwick Hollow", "Brambleton"],
    "name": [
     "Ilsa",
     "Wren",
@@ -74,14 +74,14 @@
     "Sela",
     "Bryony",
     "Marit"
-   ],
+   ], "name+": ["Elowen", "Tamsin", "Hesper", "Odile", "Greta", "Rowan", "Linnet", "Aveline"],
    "name2": [
     "Corvan",
     "Tobias",
     "Aldric",
     "Hale",
     "Osric"
-   ],
+   ], "name2+": ["Garrick", "Emmerich", "Lucan", "Bertram", "Edric", "Cuthbert", "Alaric", "Wystan", "Rufus"],
    "thing": [
     "a stolen crown",
     "a letter sealed in black wax",
@@ -105,7 +105,7 @@
      "Bread and Iron",
      "The House Under the Hill",
      "The Fool’s Road"
-    ],
+    ], "titles+": ["The Miller’s Third Son", "A Winter in {place}", "The Candle and the Crow", "{name} of the Long Road", "The Bell That Would Not Ring", "Seven Nights at {place}", "The Cartographer’s Wife", "Salt and Ashes", "The King’s Other Daughter", "A Lantern for {name}", "The Road to {place}", "The Thief of Small Hours"],
     "openers": [
      "Nobody in {place} remembered the queen’s face, only her hands, which were always white with salt from the pans she would not leave.",
      "The night {name} came down to the water, the river was running backwards, and nobody but the ferryman thought it strange.",
@@ -151,7 +151,7 @@
      "The {place} Poems",
      "Small Hours",
      "A Book of Rain"
-    ],
+    ], "titles+": ["Songs of the Hearth", "The Ferryman’s Verses", "A Winter Garland", "Bells for the Drowned", "The Shepherd’s Almanac", "Verses from {place}", "The Book of Small Mercies"],
     "stanzas": [
      "The hawk comes down at evening\nto the post by the river gate;\nshe has never once been early\nand she has never once been late.",
      "I kept your letters in the oak chest\nwith the linen and the knives;\nthere is nothing like a letter\nfor outlasting two lives.",
@@ -172,7 +172,7 @@
      "The Usurper",
      "The Miser’s Daughter",
      "Two Kings in {place}"
-    ],
+    ], "titles+": ["The Comedy of the Three Millers", "The Fall of {name}", "A Feast in Winter", "The False Heir", "The Cobbler’s Wedding", "The Queen’s Fool", "{name} in Exile", "The Jester’s Revenge"],
     "places": [
      "A hall in the castle at {place}. Night.",
      "A road outside {place}. Rain.",
@@ -210,7 +210,7 @@
      "The Wars of the Salt Road",
      "The Book of Rivers",
      "Lives of the Queens"
-    ],
+    ], "titles+": ["The Annals of {place}", "A True Account of the Border Wars", "The Lives of the Nine Abbots", "The Book of Harvests", "The Deeds of the Old Kings", "Chronicle of the Long Winter", "The Founding of {place}"],
     "paras": [
      "In the ninth year of the old king, the river at {place} rose higher than any man living could remember, and the bridge was carried away with three carts and a bishop upon it.",
      "It is said, though I do not believe it, that the founder of {place} was raised by wolves. It is certainly true that the wolves were invited to the wedding.",
@@ -361,7 +361,7 @@
     "Leeds",
     "Brighton",
     "Duluth"
-   ],
+   ], "place+": ["Stonebridge", "Port Elmsley", "Kessler Bay", "Northmoor", "Ashdown", "Millhaven", "Linden Park", "Greywater", "Salter’s Point", "Easterly"],
    "name": [
     "Mara",
     "Dee",
@@ -369,14 +369,14 @@
     "Ana",
     "Iris",
     "Jo"
-   ],
+   ], "name+": ["Ruth", "Lena", "Priya", "Cass", "Noor", "Beth", "Tess", "Imogen"],
    "name2": [
     "Jonah",
     "Tomasz",
     "Ricky",
     "Leon",
     "Sam"
-   ],
+   ], "name2+": ["Callum", "Marcus", "Dev", "Ewan", "Pete", "Arjun", "Felix", "Hal"],
    "thing": [
     "a phone that wasn’t hers",
     "a wedding ring in a sugar bowl",
@@ -400,7 +400,7 @@
      "All the Lights in {place}",
      "The Kindness of Strangers",
      "Low Season"
-    ],
+    ], "titles+": ["The Second Floor Flat", "A Death in {place}", "What the River Kept", "The Summer We Lied", "Closing Time", "The Other {name}", "Nothing Happens in {place}", "Borrowed Light", "The Last Train Home", "Seven Missed Calls", "Salt Marsh", "The Honest Neighbour"],
     "openers": [
      "The body in the canal had been there for three days, which was two days longer than anyone in {place} could keep a secret.",
      "{name} found {thing} on the Tuesday, and by Thursday she had stopped answering her phone.",
@@ -445,7 +445,7 @@
      "Weather Report",
      "Things I Left at Yours",
      "Notes from the Fourth Floor"
-    ],
+    ], "titles+": ["Late Trains", "The Laundrette Poems", "Corner Shop Psalms", "Rain on the Skylight", "Things We Don’t Say", "Postcards from {place}", "Sunday, Mostly"],
     "stanzas": [
      "The bakery opens at four,\nand I am the only one awake\nwho is not afraid of the dark;\nI am kneading it like dough.",
      "You left your jumper here,\nthe green one with the hole,\nand I wear it to the corner shop\nlike a flag of a country that lost.",
@@ -462,7 +462,7 @@
      "Kitchen Sink",
      "The Interview",
      "Two Weeks in {place}"
-    ],
+    ], "titles+": ["The Night Before", "Flat Four", "Closing Down Sale", "A Quiet Word", "The Spare Room", "Sundays in {place}"],
     "places": [
      "A kitchen in {place}. Late.",
      "A hospital waiting room. Fluorescent light.",
@@ -496,7 +496,7 @@
      "Kingdom Come",
      "Off the Map",
      "The Long Way Round"
-    ],
+    ], "titles+": ["Dead Air", "The Graveyard Shift", "Northbound", "Blind Corner", "The Slow Lane", "Second Wind", "Cold Harbour", "Last Light"],
     "slugs": [
      "EXT. {place} — NIGHT",
      "INT. POLICE STATION — DAY",
@@ -591,7 +591,7 @@
      "Static and Rain",
      "The Car Park Tapes",
      "Southbound"
-    ],
+    ], "albums+": ["Borrowed Time", "Gravel and Gold", "Telephone Wires", "The Motel Year", "Sunday Clothes", "Streetlight Hymns", "Rust Belt Lullabies", "Half a Tank", "The Kitchen Sessions", "Small Town Static", "Leaving Songs"],
     "moods": {
      "sea": {
       "choruses": [
@@ -672,19 +672,19 @@
     "Tycho Station",
     "Port Vesta",
     "Europa"
-   ],
+   ], "place+": ["Port Lumen", "Kepler Reach", "Vanta Station", "New Corinth", "Deck Thirty", "Halcyon Ring", "Tethys Yard", "The Outer Dock"],
    "name": [
     "Ama",
     "Juno",
     "Sable",
     "Lio"
-   ],
+   ], "name+": ["Nia", "Oriel", "Kestrel", "Mirin", "Zadie", "Io"],
    "name2": [
     "Vex",
     "Corin",
     "Teodor",
     "Hart"
-   ],
+   ], "name2+": ["Rook", "Anselm", "Kiran", "Brandt", "Orrin", "Silas"],
    "thing": [
     "a data spike with no maker’s mark",
     "a seed vault key",
@@ -704,7 +704,7 @@
      "The Last Pilot",
      "Hull Breach",
      "A Light Beyond {place}"
-    ],
+    ], "titles+": ["The Slow Ship", "Gravity’s Children", "The Hydroponics Murders", "A Sky Beyond {place}", "The Tenth Generation", "Cold Sleep", "The Navigator’s Daughter", "What the Hull Remembers", "Airlock", "The Quiet Engine"],
     "openers": [
      "Nobody on the ship had seen the sun, but everyone on the ship had an opinion about it.",
      "The message arrived three hundred years late, and it was addressed to {name}.",
@@ -741,7 +741,7 @@
      "Poems for the Long Dark",
      "The Garden Deck",
      "Earthlight"
-    ],
+    ], "titles+": ["Songs for the Sleepers", "Recycled Air", "The Viewport Poems", "Verses from {place}", "Starlight, Secondhand", "A Garden in the Dark"],
     "stanzas": [
      "My grandmother remembered rain;\nshe said it fell from nowhere,\nand nobody thought to stop it,\nand nobody thought to care.",
      "The hull is thin as a promise\nand the dark is thick as sleep;\nwe are three thousand candles\ncarried through the deep.",
@@ -809,7 +809,7 @@
      "Signal Lost",
      "Zero-G Waltz",
      "The Belt Sessions"
-    ],
+    ], "albums+": ["Deep Field", "The Airlock Tapes", "Ring Songs", "Cold Sleep Lullabies", "Orbital Decay", "Homeward Burn", "The Vacuum Sessions", "Tin Sky", "Night Cycle", "Cargo Hymns"],
     "moods": {
      "sea": {
       "choruses": [
