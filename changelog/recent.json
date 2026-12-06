@@ -1,5 +1,21 @@
 [
  {
+  "version": "1.173",
+  "date": "6 Dec 2026",
+  "title": "Made for bigger screens",
+  "changes": [
+   "Computers and wide screens: every background scene now has its own wide version, so you see the whole scene instead of a cut-off strip.",
+   "The Explore Wabbajack dive now plays in the middle of the screen.",
+   "On computers, Changelog and Settings sit either side of Explore Wabbajack.",
+   "The cover shows more name pictures on big screens.",
+   "Opening a book on Choose your path now zooms far enough to fill wide screens, with no edges showing.",
+   "Fable Forge: the plus on More options is centred.",
+   "World: caravans, lorries and trains now keep to roads. They never cross water, and through mountains they only go by tunnel. Realms with no road between them find a way around the sea and the peaks, shown as a track.",
+   "Sounds are quieter and only play where they fit: space sounds in space, cave sounds in the Vault, and none on plain pages.",
+   "The spinning world is lighter on big screens, so things run more smoothly."
+  ]
+ },
+ {
   "version": "1.172",
   "date": "6 Dec 2026",
   "title": "A better forge",

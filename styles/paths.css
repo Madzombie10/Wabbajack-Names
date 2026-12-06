@@ -73,14 +73,19 @@ button.pt-go:focus-visible,.pt-ear:focus-visible,.pt-dots button:focus-visible{o
 .pt-hint{margin:2px 0 auto;color:var(--sub,var(--l-sub));font:italic 500 .95rem "WJ Garamond","Baskervville",Georgia,serif}
 /* Arriving from the cover, and going into a part. */
 #paths.arriving .pt-stage{animation:ptRise .9s cubic-bezier(.2,.8,.25,1) .15s both}
+/* (How far the book swells is worked out for the screen, in paths.js: on a phone 1.45 times already overfills it; on a
+   computer it grows until it fills the screen, so you go into it there too instead of watching a box grow in the middle.)
+   The title, the dots and the hint fade out of the way meanwhile. */
 #paths.pt-going .pt-stage{animation:ptGo .4s ease-in forwards}
+#paths.pt-going>:is(h1,.pt-sub,.pt-dots,.pt-hint){animation:ptOut .25s ease-in forwards}
 /* Coming back out of a part: the book shrinks back from close up (the reverse of going in), and the title fades in. */
 #paths.pt-return .pt-stage{animation:ptBack .5s cubic-bezier(.2,.8,.25,1) both}
 #paths.pt-return>:is(h1,.pt-sub,.pt-dots,.pt-hint){animation:ptFade .45s ease-out .1s both}
-@keyframes ptBack{from{opacity:0;transform:scale(1.45)}}
+@keyframes ptBack{from{opacity:0;transform:scale(var(--pt-go,1.45))}}
 @keyframes ptFade{from{opacity:0;transform:translateY(-8px)}}
 @keyframes ptRise{from{opacity:0;transform:translateY(40px) scale(.9)}}
-@keyframes ptGo{to{opacity:0;transform:scale(1.45)}}
+@keyframes ptGo{to{opacity:0;transform:scale(var(--pt-go,1.45))}}
+@keyframes ptOut{to{opacity:0}}
 /* Battery saver and Reduce motion: the book rests on the table, with no motes. Pages still turn (in Reduce motion,
    at once). */
 html[data-saver="on"] .pt-float,html[data-saver="on"] .pt-shadow,html[data-motion="reduce"] .pt-float,html[data-motion="reduce"] .pt-shadow{animation:none}
