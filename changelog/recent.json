@@ -1,5 +1,23 @@
 [
  {
+  "version": "1.210",
+  "date": "7 Dec 2026",
+  "title": "Where the river meets the sea",
+  "changes": [
+   "World: new worlds have landforms of their own, each with its own name and Forge story: canyons, valleys, coves, fjords, mesas and buttes, sea cliffs with stacks in the surf, escarpments, crater lakes, river deltas and lagoons.",
+   "World: zoom in and they are painted on the land: a canyon's banded walls with its river at the bottom, a delta's channels fanning out between marshy islands, a lagoon's sand bar and calm turquoise water, a crater lake's rocky rim and little island, snowy fjord walls, a cove's curved beach.",
+   "World: fjords, coves and crater lakes are cut into the land itself, and deltas and sand bars are laid out into the sea.",
+   "World: up close, coastlines wander in broader bays and points as well as the fine ripples.",
+   "World: worlds made before this keep the same land and places; only the closer coastlines are new for them.",
+   "World: the full screen button is back (only the + and − buttons were meant to go), and you can zoom in one step further.",
+   "World: mountains are drawn fresh at whatever zoom you rest at, so they stay sharp at every zoom instead of going soft between steps.",
+   "World: the names of seas, ranges, forests and landforms are written above the trees, so trees no longer cover them.",
+   "World: zooming in all the way is smoother: the close-up trees and houses are painted ahead in spare moments, and big summits are painted much faster.",
+   "The bottom bar is slimmer and sits right at the bottom of the screen on phones.",
+   "Explore Wabbajack starts its dive sooner: the spellbook is fetched as soon as the cover is up."
+  ]
+ },
+ {
   "version": "1.209",
   "date": "7 Dec 2026",
   "title": "Down among the houses",

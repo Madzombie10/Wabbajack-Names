@@ -154,8 +154,9 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 #world.w-fullscreen #wGlobe,#world.w-fullscreen .w-gl{border-radius:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
 #world.w-fullscreen .w-gl{top:0}
 #world.w-fullscreen .w-zoom{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px))}
-/* The zoom buttons are put away for now: pinching and the mouse wheel still zoom. */
-.w-zoom{display:none!important}
+/* The + and − zoom buttons are put away for now (pinching, the mouse wheel and the + and − keys still zoom); the full
+   screen button above them stays. */
+#wZoomIn,#wZoomOut{display:none!important}
 #world:not(.w-fullscreen) .w-full-close{display:none}
 #world:not(.w-fullscreen) .w-fullcard{display:none}
 #world.w-carded .w-zoom{display:none}
