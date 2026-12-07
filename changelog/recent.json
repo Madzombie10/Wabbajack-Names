@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.213",
+  "date": "7 Dec 2026",
+  "title": "Nothing in the way",
+  "changes": [
+   "World: when the map comes to rest, the mountains sharpen in the phone's spare moments, a little at a time, instead of in a few heavy frames, so starting to drag again straight away no longer catches.",
+   "World: until a mountain's sharp picture is ready, the nearest size already painted stands in for it; touching the map puts the sharpening off until it rests again.",
+   "World: mountain pictures for the land's own squares are painted a slice at a time too, and medium-sized summits are painted about four times faster."
+  ]
+ },
+ {
   "version": "1.212",
   "date": "7 Dec 2026",
   "title": "Steady under the finger",
