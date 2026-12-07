@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.212",
+  "date": "7 Dec 2026",
+  "title": "Steady under the finger",
+  "changes": [
+   "World: dragging the map close up is smooth again: the sharp, freshly drawn mountains are now drawn only once the map comes to rest, and while it moves the mountains painted into the land are used instead.",
+   "World: the landform pictures (canyons, coves, deltas and the rest) are painted a few rows at a time, in spare moments, so they never hold the map still while you drag it.",
+   "World: mountain summits are painted about twice as fast, and when you stop at a new zoom they sharpen over a few moments instead of all at once.",
+   "World: the speed readout no longer counts time spent waiting between slices of work as drawing time."
+  ]
+ },
+ {
   "version": "1.211",
   "date": "7 Dec 2026",
   "title": "Of a piece with the land",
