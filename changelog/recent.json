@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.203",
+  "date": "7 Dec 2026",
+  "title": "The land is painted before the world is shown",
+  "changes": [
+   "World: drawing a new world (or loading one, or passing the years) now has one more step, \"Painting the land\", with how far it has got. Every square of land is painted before the map appears, so nothing is left to paint once it is in your hands.",
+   "World: each name on the map is written once into a little picture of its own and kept, so moving the map copies the pictures instead of writing every letter out again.",
+   "World: after changing the theme, the season or the look of the mountains, the squares on the screen are repainted all together, so the map changes at once instead of square by square."
+  ]
+ },
+ {
   "version": "1.202",
   "date": "7 Dec 2026",
   "title": "Nothing is painted while the map moves",
