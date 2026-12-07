@@ -1247,6 +1247,13 @@
   "It rides light this year: the {0} failed in {1}.",
   "It is running late: the storms have kept ships in port.",
   "It rides heavy after the best harvest in years.",
+  [
+   "P",
+   "A",
+   "B",
+   "sd",
+   "lf"
+  ],
   "What you tapped",
   "{0}{1} · {2}% of the land",
   "See everything",
