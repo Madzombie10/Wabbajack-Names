@@ -205,7 +205,38 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
  #world:not(.w-bench):not(.w-fullscreen) #wRealm{margin-top:6px}
 }
 /* World menu (1.107): quick facts, tabs (Realms, History, Herald), Pass the years floating at the bottom */
-.w-qfacts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0 0 10px}
+.w-qfacts{display:flex;flex-direction:column;gap:8px;margin:0 0 10px}
+/* The wars, alliances and outbreaks in one strip; the one tapped is lit and its line opens below. */
+.w-qstrip{display:flex;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);overflow:hidden}
+.w-qcell{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:6px 8px;border:0;background:none;color:var(--text);font:inherit;cursor:pointer}
+.w-qcell+.w-qcell{border-left:1px solid var(--line)}
+.w-qcell b{font:400 1.35rem/1 "Baskervville",Georgia,serif}
+.w-qcell>span:last-child{font:600 .78rem "DM Sans",system-ui,sans-serif;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w-qicon{flex:none;display:grid;place-items:center}.w-qicon svg{width:17px;height:17px}
+.w-qcell-war .w-qicon{color:#e2604c}.w-qcell-ally .w-qicon{color:#4fae86}.w-qcell-sick .w-qicon{color:#b9a43a}.w-qcell-none .w-qicon{color:var(--sub)}
+.w-qcell[aria-expanded="true"]{background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.w-qcell:focus-visible,.w-qnews:focus-visible,.w-qstep:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.w-qnews{display:flex;align-items:flex-start;gap:10px;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);color:var(--text);font:inherit;text-align:left}
+button.w-qnews{cursor:pointer}button.w-qnews:hover{border-color:var(--accent)}
+.w-qnews .w-qicon{margin-top:2px}.w-qnews-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.w-qnews-body b{font:600 .95rem "DM Sans",system-ui,sans-serif}
+.w-qnews-sub{color:var(--sub);font-size:.82rem}
+.w-qline{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:.88rem}
+.w-qwho{display:inline-flex;align-items:center;gap:5px}.w-qwho .w-swatch-emblem{width:20px;height:20px}.w-qwho .w-swatch-flag{width:18px;height:12px}
+.w-qmore{align-self:center;color:var(--sub);font-size:1.2rem}
+/* The three largest realms on a podium: the largest in the middle, on the tallest step. */
+.w-qpodium{padding:10px 12px 0;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);overflow:hidden}
+.w-qlabel{display:block;font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);margin-bottom:6px}
+.w-qsteps{display:flex;align-items:flex-end;gap:8px}
+.w-qstep{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:0;border:0;background:none;color:var(--text);font:inherit;cursor:pointer;text-align:center}
+.w-qstep .w-swatch-emblem{width:30px;height:30px;margin-bottom:2px}.w-qstep .w-swatch-flag{margin-bottom:4px}
+.w-qstep b{font:600 .82rem/1.2 "DM Sans",system-ui,sans-serif;max-width:100%;overflow:hidden;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.w-qstep>span:not(.w-swatch){font-size:.76rem;color:var(--sub)}
+.w-qbase{display:grid;place-items:center;width:100%;margin-top:4px;border-radius:6px 6px 0 0;background:var(--realm);color:rgba(255,255,255,.9);font:700 .9rem Georgia,serif;font-style:normal;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.w-qstep:hover .w-qbase{filter:brightness(1.12)}
+/* Speed up and Wildlife: small round buttons with a picture. */
+.w-fast.w-round{flex:none;width:34px;height:34px;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center}.w-fast.w-round svg{width:15px;height:15px}
+#world:not(.w-fullscreen) .w-qfacts~* .w-clock,.w-clockrow:has(+.w-qfacts) .w-clock{flex:1}
 .w-qfact{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:58px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);color:var(--text);font:inherit;text-align:center}
 .w-qfact b{font:400 1.45rem/1.15 "Baskervville",Georgia,serif;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .w-qfact span{font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -432,3 +463,5 @@ html[data-page="world"] #wStars svg{display:none}
 @media (prefers-reduced-motion:reduce){#world .w-globe>:not(canvas),#world .w-full-close{transition:none}}
 /* A nation (or a story) open in the list: just its card, and the way back. The clock, the counts and the tabs come back with it. */
 #world.w-carded .w-qfacts,#world.w-carded .w-tabs,#world.w-carded .w-clockrow{display:none}
+/* On a narrow phone the three counts sit a little closer, so every word fits. */
+@media (max-width:440px){.w-qcell{gap:4px;padding:6px 4px}.w-qcell b{font-size:1.2rem}.w-qcell>span:last-child{font-size:.72rem}.w-qicon svg{width:15px;height:15px}}

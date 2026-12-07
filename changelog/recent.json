@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.205",
+  "date": "7 Dec 2026",
+  "title": "A new look for the world's quick facts",
+  "changes": [
+   "World: the wars, alliances and outbreaks now share one strip; tap one to see who is involved (with their emblems), and tap that line for the whole story. Below, the three largest realms stand on a podium with their emblems.",
+   "World: Speed up and Wildlife are now small round buttons beside the clock.",
+   "World: a new world's land is painted before the globe appears, so it shows up all at once, ready.",
+   "World: going full screen (or turning the phone) no longer repaints the whole world.",
+   "World: the wind blowing snow off the peaks, smoke from chimneys and volcanoes, and ripples on lakes now belongs to each place, so it no longer swings round as the map is moved.",
+   "World: the star's light stays inside the map instead of washing over the panels round it.",
+   "Everywhere: the bar's little handle stays on the bottom edge in Firefox, and pages leave room under the bar for the phone's own buttons."
+  ]
+ },
+ {
   "version": "1.204",
   "date": "7 Dec 2026",
   "title": "Emblems in the realm list",
