@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.211",
+  "date": "7 Dec 2026",
+  "title": "Of a piece with the land",
+  "changes": [
+   "World: landforms now take their colours from the ground they sit on, so canyons, mesas, deltas, lagoons, coves and the rest melt into the land around them with no edge and no change of colour.",
+   "World: each landform fades out in a soft rounded ring, so no straight edge or corner can show.",
+   "World: the brushstroke texture on the land at the closest zoom is gone; the ground keeps the map's plain painted look all the way in."
+  ]
+ },
+ {
   "version": "1.210",
   "date": "7 Dec 2026",
   "title": "Where the river meets the sea",
