@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.202",
+  "date": "7 Dec 2026",
+  "title": "Nothing is painted while the map moves",
+  "changes": [
+   "World: as soon as a world is shown, every square of its land is painted once in the browser's spare moments, and a small copy of each is kept for good. Close up, the full-sized squares are kept for as many as the graphics chip has room for.",
+   "World: while the map is dragged or zoomed, nothing is painted at all: anywhere without a full-sized square shows its small copy (a little softer) until the map stands still, when the full detail fills in.",
+   "World: close up, names, towns and borders are drawn straight onto the screen each picture (a thousandth or two of a second) instead of being painted onto a large picture and handed to the graphics chip, which was what held the map up on big screens."
+  ]
+ },
+ {
   "version": "1.201",
   "date": "6 Dec 2026",
   "title": "Smoother dragging on big screens",
