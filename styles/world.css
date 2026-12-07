@@ -410,6 +410,16 @@ html:not([data-page="world"]) :is(#wSky,#wSkyStars,#wSkyRock),#world.w-bench :is
 .w-fast[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
 .w-clock{display:inline-flex;min-width:0;align-items:center;gap:7px;min-height:32px;max-width:calc(100% - 60px);padding:4px 12px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);color:var(--text);font:600 .76rem/1.15 system-ui,sans-serif;cursor:pointer;text-align:left}
 .w-clock-sun{flex:none;width:10px;height:10px;border-radius:50%;background:var(--sun,#ffd27a);box-shadow:0 0 8px var(--sun,#ffd27a)}
+/* The slim-edge clock: the season's picture, the time, the season and star, and along the bottom edge the day where you
+   are looking (night, dawn, day, dusk) with the sun or the moon riding on it. */
+.w-clock{position:relative;border-radius:999px;min-height:36px}
+.w-clock-ico{flex:none;display:inline-flex;width:15px;height:15px}.w-clock-ico svg{width:15px;height:15px}
+.w-clock-t{font-variant-numeric:tabular-nums;font-size:.86rem}
+.w-clock::after{margin-left:auto}
+.w-clock-d{font-weight:500;opacity:.72;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.w-clock-day{position:absolute;left:18px;right:18px;bottom:3px;height:3px;border-radius:2px;pointer-events:none}
+.w-clock-dot{position:absolute;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--sun,#ffd27a);box-shadow:0 0 6px var(--sun,#ffd27a)}
+.w-clock-dot.w-clock-moon{background:#d9dcf5;box-shadow:0 0 6px #d9dcf5}
 .w-clock::after{content:"›";margin-left:2px;opacity:.7}
 #world.w-fullscreen .w-clockrow{position:fixed;margin:0;left:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px))}
 #world.w-bench .w-clockrow{display:none}

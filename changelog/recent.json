@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.206",
+  "date": "7 Dec 2026",
+  "title": "A new solar system view, a clock for where you are looking, and storms that grow",
+  "changes": [
+   "Solar system: the star is now a turning ball as big as the World globe, with its spots and flares of glowing gas, and you drag to go round it the same way you go round your world.",
+   "Solar system: zooming out (pinch, the wheel, or + and −) is one smooth pull-back of a camera: the inner planets come into view on their orbits, then the whole system as a tilted disc, with the belt as a ring of tumbling rocks and comets on long loops, their tails pointing away from the star. Nearer planets look bigger, and planets pass in front of and behind the star, each lit on the side facing it.",
+   "Solar system: a rail on the left shows where you are (Star, Inner planets, Whole system) and takes you straight there. Tap a planet and the camera glides across to it: it turns like the World globe, with its moons on their own little orbits and the star a bright disc far off. 'Back to the star' takes you home.",
+   "World: the clock is one slim pill with the season's picture, and a line along its bottom edge for the day (night, dawn, day and dusk) with the sun or the moon riding on it.",
+   "World: the clock now belongs to the place in the middle of the map: its own hour by the sun, its own season (the south has the north's opposite, and near the equator there is a wet and a dry season instead) and its own sunrise and sunset, so days are long in summer and short in winter.",
+   "World: the seasons were a quarter of a year out of step with the sunlight (spring began on the shortest day). Now summer is when the days are longest.",
+   "World: storms on the globe now form, grow and fade away again over a minute or so, with tall bright cloud towers in their hearts, and their lightning flashes more often and shows on the day side too. Closer in, smaller flashes flicker inside the storm."
+  ]
+ },
+ {
   "version": "1.205",
   "date": "7 Dec 2026",
   "title": "A new look for the world's quick facts",

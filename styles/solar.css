@@ -33,3 +33,13 @@
 .sol-survey-n{font-size:.86rem;margin:6px 0 0}
 .sol-survey-n:empty{display:none}
 .sol-zb{display:grid;place-items:center;padding:0}.sol-zb svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+/* Take 2: the rail on the left (where the camera is, from the star out to the edge of the system), and the small
+   line of capitals above a body's name. */
+.sol-rail{transition:opacity .4s;position:absolute;left:14px;top:50%;transform:translateY(-50%);height:min(150px,38%);width:120px;pointer-events:none}
+.sol-track{position:absolute;left:4px;top:0;bottom:0;width:6px;border-radius:3px;background:rgba(255,255,255,.12)}
+.sol-dot{position:absolute;left:-4px;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#ffd690;box-shadow:0 0 8px #ffd690;transition:opacity .3s}
+.sol-stop{position:absolute;left:14px;transform:translateY(-50%);pointer-events:auto;background:none;border:0;padding:6px 6px;color:rgba(233,236,244,.62);font:500 .72rem system-ui,sans-serif;white-space:nowrap;cursor:pointer;text-shadow:0 1px 3px #000}
+.sol-stop[aria-pressed="true"]{color:#ffd690}
+.sol-stop:focus-visible{outline:2px solid #ffd690;border-radius:6px}
+.sol-kick{display:block;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;opacity:.7;margin:0 0 2px}
+.sol-canvas:focus-visible{outline:2px solid rgba(255,214,144,.6);outline-offset:-2px}
