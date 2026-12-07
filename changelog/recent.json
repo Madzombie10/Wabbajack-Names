@@ -1,8 +1,19 @@
 [
  {
+  "version": "1.208",
+  "date": "7 Dec 2026",
+  "title": "Lightning in the clouds",
+  "changes": [
+   "World: lightning no longer pops up as white dots all over the globe. Now and then a dark storm cloud lights up from inside, a quick double flash, and only where a thick storm is actually brewing.",
+   "World: in full screen the clock sits in the top right corner, beside the close button.",
+   "World: the + and − zoom buttons are put away for now. Pinch, the mouse wheel, or the + and − keys still zoom.",
+   "What's new: updates have short names again, chosen for what is in them, and the last few have been renamed to match."
+  ]
+ },
+ {
   "version": "1.207",
   "date": "7 Dec 2026",
-  "title": "Zoom buttons out of the clock's way",
+  "title": "Out of the way",
   "changes": [
    "World: in full screen the zoom buttons now stand just above the clock bar, instead of squeezed onto the same line next to it."
   ]
@@ -10,7 +21,7 @@
  {
   "version": "1.206",
   "date": "7 Dec 2026",
-  "title": "A new solar system view, a clock for where you are looking, and storms that grow",
+  "title": "Star, clock and storm",
   "changes": [
    "Solar system: the star is now a turning ball as big as the World globe, with its spots and flares of glowing gas, and you drag to go round it the same way you go round your world.",
    "Solar system: zooming out (pinch, the wheel, or + and −) is one smooth pull-back of a camera: the inner planets come into view on their orbits, then the whole system as a tilted disc, with the belt as a ring of tumbling rocks and comets on long loops, their tails pointing away from the star. Nearer planets look bigger, and planets pass in front of and behind the star, each lit on the side facing it.",
@@ -24,7 +35,7 @@
  {
   "version": "1.205",
   "date": "7 Dec 2026",
-  "title": "A new look for the world's quick facts",
+  "title": "The podium",
   "changes": [
    "World: the wars, alliances and outbreaks now share one strip; tap one to see who is involved (with their emblems), and tap that line for the whole story. Below, the three largest realms stand on a podium with their emblems.",
    "World: Speed up and Wildlife are now small round buttons beside the clock.",
@@ -38,7 +49,7 @@
  {
   "version": "1.204",
   "date": "7 Dec 2026",
-  "title": "Emblems in the realm list",
+  "title": "Banners in the list",
   "changes": [
    "World: each realm in the Realms list now shows its emblem beside its name (a modern world's nations still show their flags), with a small dot of the realm's colour on the map."
   ]
@@ -46,7 +57,7 @@
  {
   "version": "1.203",
   "date": "7 Dec 2026",
-  "title": "The land is painted before the world is shown",
+  "title": "A ready canvas",
   "changes": [
    "World: drawing a new world (or loading one, or passing the years) now has one more step, \"Painting the land\", with how far it has got. Every square of land is painted before the map appears, so nothing is left to paint once it is in your hands.",
    "World: each name on the map is written once into a little picture of its own and kept, so moving the map copies the pictures instead of writing every letter out again.",
@@ -56,7 +67,7 @@
  {
   "version": "1.202",
   "date": "7 Dec 2026",
-  "title": "Nothing is painted while the map moves",
+  "title": "Still brushes",
   "changes": [
    "World: as soon as a world is shown, every square of its land is painted once in the browser's spare moments, and a small copy of each is kept for good. Close up, the full-sized squares are kept for as many as the graphics chip has room for.",
    "World: while the map is dragged or zoomed, nothing is painted at all: anywhere without a full-sized square shows its small copy (a little softer) until the map stands still, when the full detail fills in.",
@@ -66,7 +77,7 @@
  {
   "version": "1.201",
   "date": "6 Dec 2026",
-  "title": "Smoother dragging on big screens",
+  "title": "Smooth sailing",
   "changes": [
    "World: the names-and-towns layer is handed to the graphics chip a strip at a time, behind the one on show, instead of all at once, which held up a whole picture on big screens.",
    "World: borders over the land are drawn straight onto that layer instead of through a full-size side layer, so it paints several times faster.",
@@ -77,7 +88,7 @@
  {
   "version": "1.200",
   "date": "6 Dec 2026",
-  "title": "Zooming no longer repaints the land",
+  "title": "Steady zoom",
   "changes": [
    "World: the land's squares are now painted once, as close up as the map goes, and used for every zoom except the far-out globe view. Zooming in and out just shows them bigger or smaller, from ready-made smaller copies, instead of painting them again.",
    "World: on a big screen many more squares are kept at once, so zooming out shows the kept land rather than painting it over.",
@@ -87,7 +98,7 @@
  {
   "version": "1.199",
   "date": "6 Dec 2026",
-  "title": "The land is painted once and kept",
+  "title": "The kept canvas",
   "changes": [
    "World: close up, the land (rivers, roads, fields, mountains and woods) is now painted once in squares fixed to the globe and kept, so dragging back over somewhere you have been shows it at once instead of painting it again.",
    "World: only the names, towns and borders are painted afresh as you move, which is quick. Mountains and trees now stand facing the globe's north; names stay upright.",
@@ -97,7 +108,7 @@
  {
   "version": "1.198",
   "date": "6 Dec 2026",
-  "title": "Map detail keeps up while dragging",
+  "title": "Keeping up",
   "changes": [
    "World: while you drag a close-up map, the next stretch of detail is started much sooner, set ahead in the direction you are dragging, and painted faster, so plain land no longer shows at the edge while it catches up."
   ]
@@ -105,7 +116,7 @@
  {
   "version": "1.197",
   "date": "6 Dec 2026",
-  "title": "Steadier map, bar on the bottom edge",
+  "title": "Steady hands",
   "changes": [
    "World: dragging a close-up map no longer makes its drawings slide apart from the land. Parts of the map painted between frames were being placed where the screen was looking, not where they belonged.",
    "On phones the bottom bar now sits right on the bottom edge of the screen.",
