@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.209",
+  "date": "7 Dec 2026",
+  "title": "Down among the houses",
+  "changes": [
+   "World: you can zoom in one step further. Up close the land fills in: houses of the age round every capital, town and village, thick woods of leafy trees and firs, rocks, and grass you can see the brushstrokes in.",
+   "World: up close, travellers move along the roads (walkers, riders, carts, wagons and caravans in the old ages; cars and lorries in modern ones; hover cars and pods in the future), and boats go up and down the big rivers.",
+   "World: in the far future, data farms stand beside the towns.",
+   "World: mountains are now drawn as real ranges at every zoom, they keep facing north as you turn the globe, and they are the biggest things on the map (caves, towers and other landmarks are a little smaller).",
+   "World: low hills take the colour of their climate: lush, grassy, dry, steppe or cold.",
+   "World: rivers blend into the land the way the sea's shore does.",
+   "World: softer clouds on the globe (the lightning stays), and a soft white haze as you zoom in through them."
+  ]
+ },
+ {
   "version": "1.208",
   "date": "7 Dec 2026",
   "title": "Lightning in the clouds",
