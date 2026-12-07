@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.215",
+  "date": "7 Dec 2026",
+  "title": "Painted once",
+  "changes": [
+   "World: the map is painted once and kept. Moving, zooming, choosing a realm, borders shifting, towns changing hands and day turning to night no longer repaint anything that was already painted.",
+   "World: day and night now pass over the map as a layer of light, so the sun moves on without the land being painted again. Shadows fall one fixed way, down and to the right, as on a painted map.",
+   "World: names, towns, ships, harbours, borders, rivers and mountains are laid down by the graphics chip from pictures painted once, which makes dragging and zooming much smoother.",
+   "World: mountain ranges are built from summit pictures painted once for each zoom step, so zooming in and out again paints no range twice and uses far less memory.",
+   "World: when the years pass, only squares of land that really changed are painted again. Fields around each town are laid out from that town's own spot, so they stay put when something changes elsewhere."
+  ]
+ },
+ {
   "version": "1.214",
   "date": "7 Dec 2026",
   "title": "Sunlit country",
