@@ -37,6 +37,10 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-swatch{flex:none;width:14px;height:14px;border-radius:4px}
 .w-swatch-flag{width:24px;height:16px;padding:2px;border-radius:4px;box-sizing:content-box}
 .w-swatch-flag svg,.w-flag svg{display:block;width:100%;height:100%;border-radius:2px}
+/* A realm's emblem in the list, with a dot of its map colour at the corner. */
+.w-swatch-emblem{position:relative;width:30px;height:30px;border-radius:0;filter:drop-shadow(0 1px 3px rgba(0,0,0,.35))}
+.w-swatch-emblem svg{display:block;width:100%;height:100%}
+.w-swatch-dot{position:absolute;right:-3px;bottom:-2px;width:9px;height:9px;border-radius:50%;background:var(--realm);box-shadow:0 0 0 1.5px rgba(0,0,0,.6)}
 .w-flag{flex:none;width:54px;height:36px;padding:2px;border-radius:5px;background:var(--realm);box-shadow:0 2px 8px #0006}
 .w-row-text{display:flex;flex-direction:column;min-width:0}
 .w-row-name{font:1.02rem "Baskervville",Georgia,serif}

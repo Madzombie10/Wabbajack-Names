@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.204",
+  "date": "7 Dec 2026",
+  "title": "Emblems in the realm list",
+  "changes": [
+   "World: each realm in the Realms list now shows its emblem beside its name (a modern world's nations still show their flags), with a small dot of the realm's colour on the map."
+  ]
+ },
+ {
   "version": "1.203",
   "date": "7 Dec 2026",
   "title": "The land is painted before the world is shown",
