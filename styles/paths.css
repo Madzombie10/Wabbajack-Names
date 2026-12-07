@@ -4,8 +4,10 @@
 #paths{font-variant-ligatures:none;font-feature-settings:"liga" 0,"dlig" 0;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:calc(100svh - clamp(18px,5vw,40px) - 96px)}
 #paths[hidden]{display:none}
 /* The book's glow spreads to the edges of the screen: the page as a whole (not this column) stops sideways scrolling,
-   so the glow is never cut off in straight dark bars at the column's sides. */
-body:has(#paths:not([hidden])){overflow-x:clip}
+   so the glow is never cut off in straight dark bars at the column's sides. (Marked by the page's own name rather
+   than by watching the whole page for the book: once this file was loaded, that made every change anywhere, such as
+   the World map's clock ticking over, check the whole page's styles.) */
+html[data-page="paths"] body{overflow-x:clip}
 #paths h1{margin-bottom:4px}
 .pt-sub{margin:0;color:var(--sub,var(--l-sub))}
 .pt-stage{--pw:min(162px,calc(50vw - 50px));--ph:calc(var(--pw) * 1.75);position:relative;margin:auto 0 0;padding:40px 24px 0;flex:none}

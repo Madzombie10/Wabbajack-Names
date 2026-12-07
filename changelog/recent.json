@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.221",
+  "date": "7 Dec 2026",
+  "title": "Lighter skies",
+  "changes": [
+   "World: turning the whole globe takes about half the phone's own work it did, so it can keep up with faster screens.",
+   "World: the background stars are placed and twinkled by the graphics chip in one go, instead of being drawn one by one for every picture.",
+   "World: the clock no longer rebuilds itself for every picture as the map turns. Its time is brought up to date about ten times a second while the map moves.",
+   "World: the map no longer makes the page work out its whole layout for every picture.",
+   "Settings: the cog's slow turn is handled by the graphics chip alone."
+  ]
+ },
+ {
   "version": "1.220",
   "date": "7 Dec 2026",
   "title": "Steady peaks",
