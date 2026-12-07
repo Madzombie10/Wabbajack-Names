@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.218",
+  "date": "7 Dec 2026",
+  "title": "One set of mountains",
+  "changes": [
+   "World: the mountains look the same at every zoom. There's no longer a second set of white peaks appearing over the brown ones as you zoom in. The ranges fade in gently from just past the whole globe.",
+   "World: rivers, roads and woods fade in smoothly as you zoom in from the globe, instead of appearing all at once.",
+   "World: the land is sharper when slightly zoomed out, on screens with room for it.",
+   "World: the close-up pictures (trees, rocks, houses, boats, travellers and carts) are now drawn during \"Painting the world\", so nothing is drawn for the first time as you zoom in."
+  ]
+ },
+ {
   "version": "1.217",
   "date": "7 Dec 2026",
   "title": "Out among the planets",
