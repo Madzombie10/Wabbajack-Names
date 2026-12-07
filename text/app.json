@@ -1133,6 +1133,14 @@
   ],
   "Space Station",
   [
+   "Fjord",
+   "Beach",
+   "Canyon",
+   "Valley",
+   "Cliff",
+   "Coast"
+  ],
+  [
    "Giant",
    "Troll",
    "Wraith",
@@ -1191,6 +1199,21 @@
   ],
   "held in a museum in {0}, which will not give it back",
   "stolen, and now held in {0}",
+  "Greyhollow Fjord",
+  "Thousand Mouths",
+  "Stillwater Coast",
+  "Redwall Canyon",
+  [
+   " Tables",
+   " Mesas",
+   " Buttes"
+  ],
+  "Vale of Quiet Waters",
+  [
+   " Edge",
+   " Wall",
+   " Scarp"
+  ],
   "Merchant republic",
   "Merchant league",
   "No one on {0} lived through it. Every city, town and village is a ruin.",
@@ -1364,6 +1387,10 @@
   "A mountain range",
   "A mountain pass",
   "A polar ice sheet",
+  "Mesas and buttes",
+  "An escarpment",
+  "A crater lake",
+  "A river delta",
   "The forge could not be lit. Check your connection and try again.",
   "Found in {0}, {1} of {2}.",
   [
