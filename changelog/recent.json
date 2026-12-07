@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.220",
+  "date": "7 Dec 2026",
+  "title": "Steady peaks",
+  "changes": [
+   "World: each mountain range keeps the same peaks at every zoom. Zooming in and out only makes them bigger or smaller. They used to swap to a different set of peaks at several points between zoom 2.6 and 4, which looked like the mountains were doubling up.",
+   "World: zoomed out, fewer small peaks are drawn, so the map has less to draw while it moves.",
+   "World: the speed test (type SPEED, then tap the readout) has a fourth run, \"globe only, half the dots\". It shows whether the globe's own painting is what holds your phone back."
+  ]
+ },
+ {
   "version": "1.219",
   "date": "7 Dec 2026",
   "title": "Light on its feet",
