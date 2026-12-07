@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.219",
+  "date": "7 Dec 2026",
+  "title": "Light on its feet",
+  "changes": [
+   "World: the mountains stay on the map while you zoom out to the whole globe and back in. They used to vanish for a moment and then come back.",
+   "World: dragging and zooming are much quicker. Zoomed out a little, the slowest moments take about a fifth of the time they did.",
+   "World: the land squares are no longer reloaded at full size while you're zoomed out, where the smaller copies made during \"Painting the world\" are already sharp enough.",
+   "World: the mountains' dark outline is drawn by the graphics chip in one go, instead of each range being drawn nine times over every frame.",
+   "World: the star behind the globe is drawn once and kept, rather than repainted while you drag. It's also no longer drawn when the globe hides it, and its surface is made during \"Painting the world\"."
+  ]
+ },
+ {
   "version": "1.218",
   "date": "7 Dec 2026",
   "title": "One set of mountains",
