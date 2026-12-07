@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.214",
+  "date": "7 Dec 2026",
+  "title": "Sunlit country",
+  "changes": [
+   "World: mountains catch the sun. Their lit faces are warm and their shaded faces a cool blue-grey, with finer outlines and lighter shading at night.",
+   "World: up close, ranges are drawn the way a map maker would draw them, with fewer summits that are bigger and of differing heights instead of long rows of small identical ones.",
+   "World: the ground up close is richer and lighter, green and gold instead of grey-olive, with a little more rise and fall in the land.",
+   "World: coastlines are inked in a fine dark line that stays the same width at every zoom, with a pale band of shallows just offshore.",
+   "World: woods are a calmer, softer green.",
+   "World: names of villages, towns and sites stay readable. A house, tree or rock that would stand over a name is left out, and the capital's flag keeps its own room.",
+   "World: the dark bands at the top and bottom of the zoomed map are much lighter and narrower."
+  ]
+ },
+ {
   "version": "1.213",
   "date": "7 Dec 2026",
   "title": "Nothing in the way",
