@@ -154,6 +154,8 @@ html[data-theme="light"] #world.w-fullscreen .w-globe{background:radial-gradient
 #world.w-fullscreen #wGlobe,#world.w-fullscreen .w-gl{border-radius:0;box-shadow:none;-webkit-mask-image:none;mask-image:none}
 #world.w-fullscreen .w-gl{top:0}
 #world.w-fullscreen .w-zoom{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+/* In full screen the clock row runs along the bottom, so the zoom buttons stand just above it rather than beside it. */
+#world.w-fullscreen:has(#wClockRow:not([hidden])) .w-zoom{bottom:calc(68px + env(safe-area-inset-bottom,0px))}
 #world:not(.w-fullscreen) .w-full-close{display:none}
 #world:not(.w-fullscreen) .w-fullcard{display:none}
 #world.w-carded .w-zoom{display:none}

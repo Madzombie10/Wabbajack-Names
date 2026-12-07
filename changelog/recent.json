@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.207",
+  "date": "7 Dec 2026",
+  "title": "Zoom buttons out of the clock's way",
+  "changes": [
+   "World: in full screen the zoom buttons now stand just above the clock bar, instead of squeezed onto the same line next to it."
+  ]
+ },
+ {
   "version": "1.206",
   "date": "7 Dec 2026",
   "title": "A new solar system view, a clock for where you are looking, and storms that grow",
