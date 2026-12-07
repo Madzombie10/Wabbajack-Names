@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.217",
+  "date": "7 Dec 2026",
+  "title": "Out among the planets",
+  "changes": [
+   "World: pinch out past the whole globe and it shrinks away into its orbit, and the solar system takes over, starting right at your world and pulling back to show where it circles its star. No button needed.",
+   "World: pinch in from the solar system and the camera glides to your world; keep pinching and the system fades away as the globe grows back to full size.",
+   "World: a small pinch out that stops short springs the globe back. The − key on the whole globe also goes out to the solar system, and the clock's button and the system's Back button still work as before."
+  ]
+ },
+ {
   "version": "1.216",
   "date": "7 Dec 2026",
   "title": "Nothing pops in",
