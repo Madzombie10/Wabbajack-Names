@@ -32,6 +32,10 @@ const FableForge = (() => {
     // A kitsune's tails are counted before its story is told, so the fox in the story has as many as its age line says.
     // (A sheet retelling the story passes the count it already shows, as given.tails.)
     if (key === 'Kitsune') ctx.tails = ctx.given.tails || rint(1, 9);
+    // An AI's or an android's years are counted first too, so "For 41 years, CERES-4 has been running ..." agrees with
+    // its age line ("Online 41 years"); the story used to pick any number ("For a hundred years"). A retelling passes
+    // the number the sheet already shows, as given.online.
+    if (key === 'Artificial Intelligence' || key === 'Android') { ctx.online = ctx.given.online || rint(18, 60); ctx.years = String(ctx.online); }
     // "The" in a place name reads "the" mid-sentence ("under the Golden Steeple").
     const text = tell(ctx, name, section, key).replace(/([a-z,;:’'] )The (?=[A-Z])/g, '$1the ');
     // role: the calling the story gave a person, so a sheet can ask for a new story about the same trade (given.role).
@@ -70,8 +74,8 @@ const FableForge = (() => {
     God: () => ({value: 'Older than the world', note: pick(["or so the priests insist","give or take an age","and does not look a day over forever"])}),
     Kitsune: ctx => { const tails = ctx?.tails || rint(1, 9); return {value: num(tails * 100 + rint(0, 99)), note: tails + (tails === 1 ? ' tail' : ' tails') + (tails === 9 ? ', the most there are' : ' so far')}; },
     Phoenix: () => ({value: rint(18, 90) + ' this time', note: 'reborn ' + rint(4, 60) + ' times'}),
-    Android: () => ({value: 'Built ' + rint(18, 60) + ' years ago', note: pick(["looks about thirty","last serviced in spring","still under warranty, just"])}),
-    'Artificial Intelligence': () => ({value: 'Online ' + rint(18, 60) + ' years', note: pick(["which is several lifetimes, to it","first woke during a thunderstorm","has been rebooted twice"])})
+    Android: ctx => ({value: 'Built ' + (ctx?.online || rint(18, 60)) + ' years ago', note: pick(["looks about thirty","last serviced in spring","still under warranty, just"])}),
+    'Artificial Intelligence': ctx => ({value: 'Online ' + (ctx?.online || rint(18, 60)) + ' years', note: pick(["which is several lifetimes, to it","first woke during a thunderstorm","has been rebooted twice"])})
   };
   const ageFor = (section, key, ctx) => {
     if (SPECIAL_AGE[key]) return SPECIAL_AGE[key](ctx);

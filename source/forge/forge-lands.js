@@ -812,9 +812,11 @@ Its bells can be heard three valleys away`},
 {name} was founded {ago} by {who}, with a loan from their grandmother
 {name} started in a shed behind a pub in {city}, making {product} by hand
 {name} grew out of the great railway boom, and never stopped growing`,
+      // ("where it began", not "in {city}": every {city} is a new town, so it read "began in Flaxwold ... still makes
+      // everything in Saltreach".)
       core: `Today it makes {product} for half the continent
 Its factories run day and night, and the whistle can be heard for miles
-It still makes everything in {city}, and is proud of it`,
+It still makes everything in the town where it began, and is proud of it`,
       mark: `Its logo, a {colour} {emblem}, is stamped on every piece it makes
 Its old slogan was “{motto}”, and nobody has thought of a better one`,
       trouble: `It is fighting a takeover by a rival from overseas
@@ -912,6 +914,8 @@ Their logo is a {colour} {emblem}, drawn in marker pen`,
       end: `No gig ends without a stage invasion
 They still play for free in the town square every summer
 They are, against all odds, very polite in person`},
+    // (The last line used to send them back to "the school where it all began" in some new town, which never matched
+    // how they started: a producer in another city, or a talent show.)
     Pop: {
       start: `{name} are known for glittering hooks and dance routines
 {name} were put together by a producer in {city}, and quickly became bigger than the producer
@@ -924,7 +928,7 @@ Their tour sold out in four minutes
 They wear {colour} on stage, and so does every fan`,
       trouble: 'A rumour about a solo career has their fans very worried',
       end: `Their dance routine is performed at every wedding in the country
-They still go back to {city} to play the school where it all began
+They still go back home every summer to play the little hall where it all began
 Their newest single is out next week, and the internet is ready`},
     Alternative: {
       start: `{name} make dreamy, layered songs recorded in a farmhouse outside {city}

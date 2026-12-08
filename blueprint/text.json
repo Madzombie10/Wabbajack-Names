@@ -486,7 +486,7 @@
       "sea": {
         "title": "The Mariner",
         "scene": "harbour",
-        "keywords": "sea sail sailor ship boat ferry fish pirate captain diver lighthouse harbour dock navy shipwright",
+        "keywords": "sea sail sailor ship boat ferry fish pirate captain diver lighthouse harbour dock navy shipwright navigator steersman",
         "days": [
           "{Their} days are spent on the water, and {their} nights listening to it.",
           "{Their} days begin before dawn, with the tide and the weather report.",
@@ -525,7 +525,7 @@
       "healer": {
         "title": "The Healer",
         "scene": "meadow",
-        "keywords": "nurse doctor medic healer vet midwife paramedic herbalist surgeon",
+        "keywords": "nurse doctor medic healer vet midwife paramedic herbalist surgeon dentist pharmacist ripperdoc",
         "days": [
           "{Their} days are long, and full of other people's worst moments.",
           "{Their} days are spent patching people up and sending them home.",
@@ -564,7 +564,7 @@
       "craft": {
         "title": "The Maker",
         "scene": "forge",
-        "keywords": "smith baker chef cook carpenter mechanic locksmith tailor jeweller builder engineer potter blacksmith runesmith brewer stonemason mason tinkerer bowyer cutter inventor",
+        "keywords": "smith baker chef cook carpenter mechanic locksmith tailor jeweller builder engineer potter blacksmith runesmith brewer stonemason mason tinkerer bowyer cutter inventor architect electrician welder miner hairdresser developer maintenance",
         "days": [
           "{Their} days are spent making things that outlast the people who ordered them.",
           "{Their} days smell of sawdust, oil or bread, depending on the hour.",
@@ -603,7 +603,7 @@
       "law": {
         "title": "The Watchman",
         "scene": "alley",
-        "keywords": "detective police guard lawyer judge clerk sheriff officer inspector investigator",
+        "keywords": "detective police guard lawyer judge clerk sheriff officer inspector investigator lawspeaker advocate",
         "days": [
           "{Their} days are spent noticing things other people would rather {they} did not.",
           "{Their} days are paperwork, patience and the occasional chase.",
@@ -642,7 +642,7 @@
       "arts": {
         "title": "The Performer",
         "scene": "stage",
-        "keywords": "musician singer artist painter dancer actor photographer host writer poet tattoo bard minstrel skald sculptor chanter storyteller",
+        "keywords": "musician singer artist painter dancer actor photographer host writer poet tattoo bard minstrel skald sculptor chanter storyteller journalist presenter",
         "days": [
           "{Their} days are spent chasing the one perfect moment in a hundred ordinary ones.",
           "{Their} days are late nights, early rehearsals and too much coffee.",
@@ -681,7 +681,7 @@
       "soldier": {
         "title": "The Guardian",
         "scene": "hall",
-        "keywords": "soldier knight guard firefighter bodyguard fighter warrior mercenary veteran fencing champion berserker sellsword shieldbearer squire archer wrestler spellblade raider chieftain hero sentinel warden",
+        "keywords": "soldier knight guard firefighter bodyguard fighter warrior mercenary veteran fencing champion berserker sellsword shieldbearer squire archer wrestler spellblade raider chieftain hero sentinel warden shield sword valkyrie",
         "days": [
           "{Their} days are drills and waiting, and the waiting is the hard part.",
           "{Their} days are spent keeping other people safe, and rarely {them}.",
@@ -720,7 +720,7 @@
       "scholar": {
         "title": "The Scholar",
         "scene": "monastery",
-        "keywords": "teacher librarian scholar professor historian scientist botanist translator cartographer student researcher schoolteacher loremaster philosopher",
+        "keywords": "teacher librarian scholar professor historian scientist botanist translator cartographer student researcher schoolteacher loremaster philosopher biologist research",
         "days": [
           "{Their} days are spent in books, and {their} evenings arguing about them.",
           "{Their} days are quiet, dusty and secretly thrilling.",
@@ -759,7 +759,7 @@
       "trade": {
         "title": "The Merchant",
         "scene": "guildstreet",
-        "keywords": "merchant trader shopkeeper seller bookseller concierge dealer banker innkeeper landlord collector dealmaker salesman bargainer patron",
+        "keywords": "merchant trader shopkeeper seller bookseller concierge dealer banker innkeeper landlord collector dealmaker salesman bargainer patron barista bartender bookshop accountant broker",
         "days": [
           "{Their} days are counted in customers, and {their} evenings in coins.",
           "{Their} days are spent knowing what everyone wants before they ask.",
@@ -798,7 +798,7 @@
       "land": {
         "title": "The Gardener",
         "scene": "farmstead",
-        "keywords": "zookeeper keeper animal farmer gardener shepherd beekeeper florist forester ranger hunter grower vintner tamer tracker woodcutter",
+        "keywords": "zookeeper keeper animal farmer gardener shepherd beekeeper florist forester ranger hunter grower vintner tamer tracker woodcutter sheep garden",
         "days": [
           "{Their} days follow the seasons, not the clock.",
           "{Their} days are early starts, mud and quiet satisfaction.",
@@ -837,7 +837,7 @@
       "travel": {
         "title": "The Wanderer",
         "scene": "countryside",
-        "keywords": "traveller courier pilot driver guide explorer trucker rider wanderer nomad scout messenger herald exile",
+        "keywords": "traveller courier pilot driver guide explorer trucker rider wanderer nomad scout messenger herald exile controller ambassador envoy",
         "days": [
           "{Their} days are spent somewhere else, every time.",
           "{Their} days are long roads and short stays.",
@@ -876,7 +876,7 @@
       "trickster": {
         "title": "The Trickster",
         "scene": "lanterntown",
-        "keywords": "thief forger gambler magician con trickster smuggler spy rogue pickpocket swindler fixer mischief changeling",
+        "keywords": "thief forger gambler magician con trickster smuggler spy rogue pickpocket swindler fixer mischief changeling netrunner schemer mastermind crime",
         "days": [
           "{Their} days are spent being someone slightly different for each new face.",
           "{Their} days are late starts, quick exits and very good stories.",
@@ -915,7 +915,7 @@
       "mystic": {
         "title": "The Seer",
         "scene": "arcane",
-        "keywords": "priest priestess fortune tarot witch wizard mage seer mystic monk nun psychic oracle shaman astrologer enchanter archmage reader whisperer hermit",
+        "keywords": "priest priestess fortune tarot witch wizard mage seer mystic monk nun psychic oracle shaman astrologer enchanter archmage reader whisperer hermit necromancer pyromancer cryomancer shadowmancer illusionist stormcaller druid sage cultivator alchemist dream",
         "days": [
           "{Their} days are spent listening for things other people cannot hear.",
           "{Their} days are quiet rituals, strange visitors and long silences.",
@@ -1321,11 +1321,11 @@
       "a doctor who keeps {their} secrets with {their} bandages",
       "a landlady who forgives the rent in hard months",
       "a former enemy, now the best friend {they} has",
-      "a child who thinks {they} is a hero",
+      "a starry-eyed new recruit who thinks {they} is a hero",
       "a night-watch guard who owes {them} a favour",
       "a gossip who hears everything first",
       "a healer who never asks how it happened",
-      "a child who follows {them} everywhere",
+      "a new recruit who follows {them} everywhere",
       "an old enemy who now needs {them} alive",
       "a shopkeeper who keeps the back door open"
     ],
@@ -1708,11 +1708,11 @@
       "Made by a company that would like {them} back for study, and has stopped asking nicely.",
       "One maker, a quiet engineer, who treats {them} as more than a product.",
       "A workshop of makers who signed {them} with a tiny mark inside the casing.",
-      "Makers long gone, who left a locked message {they} has not yet dared to open.",
+      "Long gone, and left behind a locked message {they} has not yet dared to open.",
       "A famous designer who built {them} as a masterpiece, and never explained what for.",
       "A maker who wrote {them} a letter of apology, and will not say what for.",
-      "A factory line of identical siblings in make only, and {they} is the one who woke up.",
-      "Makers who check {them} every year, and each year look a little more worried.",
+      "A factory line of identical siblings, alike in make only, and {they} is the one who woke up.",
+      "A team who check {them} every year, and each year look a little more worried.",
       "A lone builder who raised {them} like a child, and kept every log of it."
     ],
     "origins": {
@@ -4348,7 +4348,7 @@
         ],
         "hook": [
           "The village blames {them} for the failed harvest.",
-          "A girl comes asking for a love charm.",
+          "A young woman comes asking for a love charm.",
           "{Their} cat begins speaking aloud.",
           "The coven summons {them} for judgement."
         ],
@@ -5934,7 +5934,7 @@
         ],
         "ally": [
           "an engineer who talks to {them} on night shifts",
-          "a child who thinks {they} is a ghost in the ship"
+          "a night-shift cook who thinks {they} is a ghost in the ship"
         ],
         "rival": [
           "the corporation that wrote {their} code",
@@ -6237,7 +6237,7 @@
           "a trader with a cart full of things nobody has seen in years",
           "a former librarian who now runs the black market in books",
           "a mechanic who can make anything run on anything",
-          "a teenager who has never known any other world, and is very good at this one"
+          "a twenty-year-old who has never known any other world, and is very good at this one"
         ],
         "people": [
           [
@@ -6813,7 +6813,7 @@
           "a postman who reads every postcard",
           "a hairdresser who knows everything before it happens",
           "a farmer who has been suing the council for twenty years",
-          "a teenager running a surprisingly successful protest"
+          "a university student running a surprisingly successful protest"
         ],
         "people": [
           [
@@ -6960,7 +6960,7 @@
           "a sceptic who has started to wonder",
           "a medium who is a fraud, except for once",
           "a gravedigger who knows every name in the churchyard, and some not in it",
-          "a child who sees them all, and is not frightened"
+          "a night nurse who sees them all, and is not frightened"
         ],
         "people": [
           [
@@ -10881,6 +10881,7 @@
           "only": [
             "look",
             "began",
+            "runs",
             "life",
             "landmarks",
             "trouble",
@@ -10938,6 +10939,14 @@
             "A ship from the surface sinks right on top of the north dome.",
             "Something knocks on the glass of the Great Window, from outside.",
             "The tide-bell rings on its own, three times."
+          ],
+          "runs": [
+            "A sea queen who has not surfaced in forty years.",
+            "The Pump Guild, since whoever keeps the air running makes the rules.",
+            "{person}, the dome-warden, who answers to nobody above the waves.",
+            "A council of pearl divers, who vote by holding their breath. The longest wins.",
+            "A tide-court that meets only when the moon is full.",
+            "The oldest family of divers, whose name is carved over every airlock."
           ]
         },
         "Western": {
@@ -13055,7 +13064,7 @@
           "parts": [
             [
               "{person}, a veteran who refuses to retire.",
-              "{person}, a teenager everyone wants to sign.",
+              "{person}, a nineteen-year-old everyone wants to sign.",
               "{person}, a goalkeeper with superstitions about socks.",
               "{person}, the captain, who scores mostly with their head.",
               "{person}, signed for a fortune and not yet worth it.",
@@ -14739,7 +14748,13 @@
         },
         "Industrial": {
           "only": [
-            "makes"
+            "makes",
+            "leads",
+            "culture",
+            "rival",
+            "scandal",
+            "hooks",
+            "quotes"
           ],
           "labels": {
             "makes": "What they make"
@@ -14754,12 +14769,18 @@
           "leads": [
             "{person}, who started on the factory floor and never lets anyone forget it.",
             "A board of mill owners in very tall hats.",
-            "{person}, the founder’s widow, who runs it better than he did."
+            "{person}, the founder’s widow, who runs it better than he did.",
+            "{person}, the founder's son, who has never once been inside the works.",
+            "Two brothers who built it together and now speak only by letter.",
+            "{person}, an engineer who would rather be in the workshop than the boardroom."
           ],
           "culture": [
             "Twelve-hour shifts, a whistle at dawn and a brass band on Sundays.",
             "The company built the town, the church and the school, and owns all three.",
-            "Wages are paid on Friday, mostly in the company pub."
+            "Wages are paid on Friday, mostly in the company pub.",
+            "Soot on every collar, and a works outing to the seaside once a year.",
+            "The owner's portrait hangs in every workshop, and nobody likes the way it watches.",
+            "A works choir, a works football team and a works feud three generations old."
           ],
           "rows": [
             [
@@ -14779,6 +14800,34 @@
                 "{num:300-900} hands and one very loud whistle"
               ]
             ]
+          ],
+          "rival": [
+            "The mill across the river, which has undercut them for thirty years.",
+            "A rival works that poached their best engineer, and his notebooks.",
+            "An old partner who left with half the patents and all the grudges.",
+            "A foreign firm that makes the same engines lighter and cheaper.",
+            "The railway company, which needs them and hates needing them."
+          ],
+          "scandal": [
+            "The boiler that burst last spring was written up as an accident. It was not.",
+            "The river below the works runs a different colour every week.",
+            "The famous patent was bought from a dying inventor for a few shillings.",
+            "The safety inspector is paid twice: once by the town, once by the owner.",
+            "The founder's first fortune came from something nobody mentions at dinner."
+          ],
+          "hooks": [
+            "The great chimney cracks the night before the royal visit.",
+            "The workers walk out, and the owner's eldest son walks out with them.",
+            "A new machine arrives that will do the work of fifty people, and the fifty have heard.",
+            "A furnace that has never gone out goes out.",
+            "An inventor turns up with plans that would make the whole works useless.",
+            "The bank calls in its loan on the morning of the great exhibition."
+          ],
+          "quotes": [
+            "The whistle blows at six, and so do we.",
+            "Built to last, and billed accordingly.",
+            "If it turns, we made it. If it doesn't, we can.",
+            "Every brick is signed, if you know where to look."
           ]
         }
       }
@@ -15664,12 +15713,12 @@
             "ally": [
               "a former nurse who patches everyone up and never complains",
               "the old farmer whose land the camp stands on",
-              "a teenage scout who would follow {them} anywhere",
+              "a young scout, barely twenty, who would follow {them} anywhere",
               "a trader from another faction who keeps {their} secrets for the price of batteries",
               "a mechanic who can make a generator out of a lawnmower",
               "the old woman who runs the seed bank and trusts nobody else",
               "a former soldier who saved {their} life in the first week",
-              "a teenage radio operator who knows every survivor's voice",
+              "a radio operator who knows every survivor's voice",
               "a farmer from a neighbouring group who trades eggs for news"
             ],
             "rival": [
@@ -15681,7 +15730,7 @@
               "the leader of the convoy, who sets the prices for everyone",
               "a doctor at the hospital who wants {their} people as volunteers for tests",
               "an old friend who runs the raiders now, and still sends a card on {their} birthday",
-              "a kid {they} once turned away, who came back grown and armed"
+              "someone {they} turned away years ago, who came back grown and armed"
             ],
             "family": [
               "A little brother {they} found alive in the second week, and has kept close ever since.",
@@ -15862,8 +15911,8 @@
               "who still writes up reports nobody reads"
             ],
             [
-              "Teenager",
-              "who was twelve when it started and has never known anything else"
+              "Rookie",
+              "who came of age in the ruins and has never known anything else"
             ]
           ],
           "stances": [
@@ -16172,7 +16221,7 @@
               "who trades painkillers for information"
             ],
             [
-              "Kid",
+              "Runner",
               "who sees everything and sells half of it"
             ]
           ],
@@ -16640,7 +16689,7 @@
               "who swears the wiring is fine, every time"
             ],
             [
-              "Teenager",
+              "Vlogger",
               "who films everything, and has seen too much"
             ]
           ],
@@ -16704,7 +16753,7 @@
               "a medium who charges by the hour, and is worth it",
               "the old librarian who keeps the forbidden shelf",
               "a retired detective who kept the files the police threw away",
-              "the ghost of a schoolboy who is very good at finding things",
+              "the ghost of a lamplighter who is very good at finding things",
               "a vicar who believes, privately"
             ],
             "rival": [
@@ -17115,8 +17164,8 @@
               "who used to be a barber, and still is"
             ],
             [
-              "Powder monkey",
-              "a kid who knows every barrel on the ship"
+              "Powder hand",
+              "who knows every barrel on the ship, and which ones not to sit on"
             ],
             [
               "Bosun",

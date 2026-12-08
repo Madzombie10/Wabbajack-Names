@@ -294,7 +294,8 @@ in a house in {city} where the lamps are always low`,
       look: `impossibly beautiful, in a way no one can quite describe
 dark-eyed and soft-voiced, with a scent of roses
 different to everyone who sees them`},
-    Elemental: {creature: true, role: `a spirit of living {t.noun}
+    // ("a living spirit of the forge": the old "a spirit of living {t.noun}" read "a spirit of living the forge".)
+    Elemental: {creature: true, role: `a living spirit of {t.noun}
 an elemental
 a guardian spirit born in {t.origin}
 a wild and ancient force`, home: `bound to the place where it was born

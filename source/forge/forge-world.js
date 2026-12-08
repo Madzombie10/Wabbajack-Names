@@ -243,6 +243,11 @@ still dreams of the planet they were born on
 has been to the edge of known space and back
 once fixed a reactor with a hairpin and a prayer
 won their first ship in a card game`,
+      // Years in post kept short: a spacefarer can be as young as twenty, and "for a hundred years" read oddly beside
+      // the sheet's age line.
+      years: `three
+five
+seven`,
       keepsake: `a pebble from Earth
 a dried flower
 an old paper star chart
@@ -290,16 +295,19 @@ After {years} years of {purpose}, {name} has developed {quirk}`,
 {corp} would like to study it; {name} would rather they didn't
 {name} is saving up, very slowly, to buy its own freedom`]},
     'Artificial Intelligence': {
-      runs: `a city's power grid
-a deep-space research station
-the archives of a lost colony
-a hospital on the edge of the galaxy
-the traffic of a planet-wide metropolis
-a generation ship halfway to a new star
-the weather satellites of an entire planet
-a museum of human history on the Moon
-the farms of a terraformed desert
-a lighthouse at the edge of an asteroid belt`,
+      // What it runs, and after the "|" what that makes it on the sheet (its calling): the story says it runs a
+      // city's power grid, and the sheet's Calling row says "Grid engineer", instead of a calling drawn at random
+      // ("Tattoo artist") that the story never mentions.
+      runs: `a city's power grid|a grid engineer
+a deep-space research station|a station researcher
+the archives of a lost colony|a colony librarian
+a hospital on the edge of the galaxy|a hospital doctor
+the traffic of a planet-wide metropolis|a traffic controller
+a generation ship halfway to a new star|a ship's mind
+the weather satellites of an entire planet|a weather scientist
+a museum of human history on the Moon|a museum historian
+the farms of a terraformed desert|a desert farmer
+a lighthouse at the edge of an asteroid belt|a lighthouse keeper`,
       deed: `has never once been switched off
 wrote its own name the morning after it woke
 asks every visitor the same question
@@ -708,6 +716,13 @@ Nothing that falls into it has ever come back`]}
     // People keep one role through the whole story (shown on the card as their calling), and a sheet retelling the
     // story keeps it too (given.role).
     if (s.role && ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key)) ctx.role = ctx.calling = ctx.given?.role || FORGE.fill(pick(FORGE.lines(s.role)), ctx);
+    // An AI's calling is the post it holds (see its "runs" list). A retold story keeps the same post (given.role), and
+    // so runs the same place.
+    if (key === 'Artificial Intelligence') {
+      const posts = FORGE.lines(s.runs).map(l => l.split('|'));
+      const [runs, post] = posts.find(([, p]) => p === ctx.given?.role) || pick(posts);
+      ctx.runs = runs; ctx.calling = ctx.given?.role || post;
+    }
     // After the first sentence, people go by their first name: "Nokar Graft is a street medic ... Nokar once ran ...".
     const plan = s.plan(ctx), person = ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key);
     const later = b => typeof b === 'string' ? b.replace(/\{name\}/g, '{first}') : {...b, s: later(b.s)};
