@@ -91,10 +91,6 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 .w-chron-place:hover{border-color:var(--accent)}
 .w-chron-pin{color:var(--accent);font-size:.95rem;line-height:1}
 .w-war-open{display:block;margin:6px 0 0;min-height:36px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--text);font:600 .85rem "DM Sans",system-ui,sans-serif;cursor:pointer}
-.w-saved{margin-top:12px}
-.w-saved-list{list-style:none;margin:0;padding:4px 16px 12px}
-.w-saved-item{display:flex;align-items:center;gap:6px}
-.w-saved-item>button:first-child{flex:1;text-align:left;min-height:44px;border:0;background:none;color:var(--text);font:inherit;cursor:pointer}
 .w-guest-banner{margin:10px 0;padding:10px 14px;border:1px solid #f2c66d88;border-radius:12px;background:color-mix(in srgb,var(--surface2) 70%,transparent);font-size:.9rem;display:flex;align-items:center;gap:10px}
 .w-guest-banner button{margin-left:auto;min-height:36px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--text);cursor:pointer}
 .w-zoom button{width:36px;height:36px;font-size:1.1rem;background:color-mix(in srgb,var(--surface) 80%,transparent);display:flex;align-items:center;justify-content:center}
@@ -240,15 +236,6 @@ button.w-qnews{cursor:pointer}button.w-qnews:hover{border-color:var(--accent)}
 /* Speed up and Wildlife: small round buttons with a picture. */
 .w-fast.w-round{flex:none;width:34px;height:34px;min-height:0;padding:0;border-radius:50%;display:grid;place-items:center}.w-fast.w-round svg{width:15px;height:15px}
 #world:not(.w-fullscreen) .w-qfacts~* .w-clock,.w-clockrow:has(+.w-qfacts) .w-clock{flex:1}
-.w-qfact{grid-column:span 2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-width:0;min-height:58px;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:color-mix(in srgb,var(--surface) 95%,transparent);color:var(--text);font:inherit;text-align:center}
-.w-qfact b{font:400 1.45rem/1.15 "Baskervville",Georgia,serif;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w-qfact span{font:700 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w-qfact-wide{grid-column:span 3;align-items:flex-start;text-align:left;cursor:pointer}
-.w-qfact-wide :is(b,span){white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;text-overflow:clip}
-.w-qfact-wide b{font-size:1.02rem;order:2}.w-qfact-wide:hover{border-color:var(--accent)}
-.w-qfact-wide:nth-child(4):last-child{grid-column:span 6}
-.w-qfact-war b{color:#e2604c}.w-qfact-ally b{color:#4fae86}.w-qfact-sick b{color:#b9a43a}
-html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .w-qfact-ally b{color:#2f7a70}html[data-theme="light"] .w-qfact-sick b{color:#8a7410}
 .w-tabs{display:flex;gap:4px;padding:4px;margin:0 0 10px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
 .w-tab{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:42px;padding:0 6px;border:0;border-radius:10px;background:none;color:var(--sub);font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer}
 .w-tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
@@ -303,58 +290,6 @@ html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .
 .h-ruin .w-herald-head{font-family:"Courier New",monospace;text-decoration:underline 3px #b3261e;text-underline-offset:4px}
 @media (max-width:360px){.w-herald-cols{columns:1}}
 #world .w-herald-sheet :is(p,b,span){color:inherit}
-/* A modern world's Herald: a news website */
-.w-site{background:#fff;color:#16181d;border-radius:10px;overflow:hidden;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;box-shadow:0 8px 22px rgb(0 0 0/.4)}
-#world .w-site :is(p,b,span,h4,h5,div,button){color:inherit}
-.w-site-url{display:flex;align-items:center;gap:8px;background:#e9ebef;padding:8px 10px;font-size:.74rem;color:#51565f}
-.w-site-dots{display:flex;gap:4px}.w-site-dots i{width:8px;height:8px;border-radius:50%;background:#c4c8cf}
-.w-site-addr{flex:1;min-width:0;background:#fff;border-radius:99px;padding:3px 10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.w-site-hdr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px;border-bottom:1px solid #e3e5ea}
-.w-site-logo{font:800 1.3rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:-.02em;overflow-wrap:anywhere}
-.w-site-logo b{color:#d4261c;font-weight:800}
-#world .w-site .w-site-logo b{color:#d4261c}
-.w-site-date{font-size:.74rem;color:#7a808b;white-space:nowrap}
-.w-site-nav{display:flex;gap:4px;padding:0 8px;overflow-x:auto;border-bottom:1px solid #e3e5ea;scrollbar-width:none}
-.w-site-tab{flex:none;min-height:42px;padding:0 9px;border:0;border-bottom:3px solid transparent;background:none;font:700 .82rem "DM Sans",system-ui,sans-serif;color:#51565f;cursor:pointer}
-.w-site-tab.on{color:#d4261c;border-bottom-color:#d4261c}
-#world .w-site .w-site-tab{color:#51565f}#world .w-site .w-site-tab.on{color:#d4261c}
-.w-site-tick{display:flex;align-items:baseline;gap:8px;background:#d4261c;color:#fff;font-size:.78rem;font-weight:600;line-height:1.35;padding:6px 14px;overflow-wrap:anywhere}
-.w-site-tick span{flex:none;background:#fff;border-radius:3px;padding:0 6px;font-size:.66rem;font-weight:800;letter-spacing:.06em;color:#d4261c}
-#world .w-site .w-site-tick{color:#fff}#world .w-site .w-site-tick span{color:#d4261c}
-.w-site-img{position:relative;height:150px;overflow:hidden}
-.w-site-img::before{content:"";position:absolute;left:0;right:0;bottom:0;height:62px;background:linear-gradient(90deg,#0d131a 0 8%,transparent 8% 12%,#0d131a 12% 26%,transparent 26% 29%,#0d131a 29% 44%,transparent 44% 47%,#0d131a 47% 58%,transparent 58% 62%,#0d131a 62% 80%,transparent 80% 83%,#0d131a 83%);clip-path:polygon(0 40%,8% 40%,8% 12%,26% 12%,26% 55%,44% 55%,44% 0,58% 0,58% 35%,80% 35%,80% 20%,100% 20%,100% 100%,0 100%);opacity:.9}
-.w-site-cat{position:absolute;left:10px;top:10px;background:#d4261c;color:#fff;font-size:.62rem;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:3px}
-#world .w-site .w-site-cat{color:#fff}
-.w-site-head{margin:0;padding:11px 14px 2px;font:800 1.3rem/1.15 "DM Sans",system-ui,sans-serif;letter-spacing:-.02em}
-.w-site-body{margin:0;padding:4px 14px 6px;font-size:.9rem;line-height:1.45;color:#454a54}
-#world .w-site .w-site-body{color:#454a54}
-.w-site-meta{padding:0 14px 12px;font-size:.74rem;color:#7a808b}
-#world .w-site .w-site-meta,#world .w-site .w-site-m{color:#7a808b}
-.w-site-sec{padding:10px 14px 4px;font-size:.7rem;font-weight:800;letter-spacing:.12em;border-top:6px solid #f0f1f4}
-.w-site-story{display:flex;gap:10px;padding:9px 14px;border-bottom:1px solid #eceef2;align-items:flex-start}
-.w-site-th{width:76px;height:60px;border-radius:6px;flex:none}
-.w-site-story h5{margin:0 0 3px;font:700 .92rem/1.25 "DM Sans",system-ui,sans-serif}
-.w-site-m{font-size:.72rem;color:#7a808b}
-.w-site-pill{display:inline-block;margin-right:7px;font-size:.64rem;font-weight:800;letter-spacing:.06em;color:#d4261c}
-#world .w-site .w-site-pill{color:#d4261c}
-.w-site .w-chron-place{border:0;background:#e8f0fe;color:#0b57d0;font-size:.72rem;font-weight:700;border-radius:99px;margin:3px 0 0}
-#world .w-site .w-chron-place,#world .w-site .w-chron-place *{color:#0b57d0}
-.w-site-none{margin:0;padding:22px 14px;color:#7a808b;font-size:.9rem}
-.w-site-arch{padding:0 14px 14px;background:#f6f7f9;display:flex;flex-wrap:wrap;gap:6px}
-.w-site-arch .w-site-sec{flex:0 0 100%;padding-left:0;border-top:0;padding-top:12px}
-.w-site-chip{min-height:32px;padding:0 12px;border:1px solid #cfd3da;border-radius:99px;background:#fff;font:600 .8rem "DM Sans",system-ui,sans-serif;color:#16181d;cursor:pointer}
-.w-site-chip[aria-pressed="true"]{background:#16181d;color:#fff;border-color:#16181d}
-#world .w-site .w-site-chip[aria-pressed="true"]{color:#fff}
-.w-site-foot{background:#16181d;font-size:.68rem;text-align:center;padding:10px}
-#world .w-site .w-site-foot{color:#9aa0ab}
-.s-world{background:linear-gradient(135deg,#27425d,#6c3a2e 55%,#c27a3a)}
-.s-politics{background:linear-gradient(135deg,#7a3b2e,#c27a3a)}
-.s-tech{background:linear-gradient(135deg,#2a4f7a,#7ab6e0)}
-.s-health{background:linear-gradient(135deg,#2e6b5a,#9fd6b8)}
-.s-disaster{background:linear-gradient(135deg,#3a3338,#c2552b)}
-.s-business{background:linear-gradient(135deg,#3b5d3a,#8fb05a)}
-.w-herald:has(.w-site){padding:6px 0}
-@media (min-width:900px) and (min-aspect-ratio:5/4){.w-site-img{height:190px}.w-site-head{font-size:1.5rem}}
 /* The Workshop's opening screen has no world yet: none of the world menu shows there */
 #world.w-bench :is(.w-qfacts,.w-tabs,.w-yearsbar){display:none}
 
@@ -362,19 +297,14 @@ html[data-theme="light"] .w-qfact-war b{color:#b8402a}html[data-theme="light"] .
 #world.w-box-open :is(.w-realms,.w-yearsbar){display:none}
 .w-cardback{display:flex;align-items:center;min-height:40px;margin:0 0 4px;padding:0 6px;border:0;background:none;color:var(--accent);font:600 .92rem "DM Sans",system-ui,sans-serif;cursor:pointer}
 .w-cardback[hidden]{display:none}
-.w-hview{display:flex;gap:4px;padding:3px;margin:0 0 10px;border:1px solid var(--line);border-radius:999px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
-.w-hview-b{flex:1;min-height:38px;border:0;border-radius:999px;background:none;color:var(--sub);font:600 .86rem "DM Sans",system-ui,sans-serif;cursor:pointer}
-.w-hview-b[aria-pressed="true"]{background:var(--text);color:var(--bg)}
 .w-herald:has(.w-chron-list){padding:12px 0 0;border:0;background:none}
 .w-herald>.w-chron-list{border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent)}
 .w-infolist{margin:8px 0 0}
 .w-info-h{margin:14px 0 4px;font:700 1rem "Baskervville",Georgia,serif;color:var(--accent)}
 .w-info-spark{display:inline-flex;margin-top:8px}
 /* 1.120: Latest | All history switch readable in every theme; firmer chip edges in light themes */
-.w-hview-b[aria-pressed="true"]{background:var(--accent,var(--l-accent));color:var(--accent-ink,var(--l-on,#fff))}
 html[data-theme="light"] #world .bp-chip{border-color:color-mix(in srgb,var(--text,#173e35) 38%,transparent);color:var(--text,#173e35)}
 html[data-theme="light"] #world .bp-chip[aria-pressed="true"]{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 16%,transparent);font-weight:600}
-html[data-theme="light"] .w-hview{border-color:color-mix(in srgb,var(--text,#173e35) 30%,transparent)}
 .w-name-year{display:inline-block;margin-left:10px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;font:600 .8rem "DM Sans",system-ui,sans-serif;letter-spacing:.02em;color:var(--sub);vertical-align:middle}
 .w-hist-now{margin:0 0 8px;padding:0 4px;font:700 .78rem "DM Sans",system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 /* Emblems: arms for fantasy and medieval realms, a seal for alien ones, an insignia in the far future. */
@@ -412,7 +342,6 @@ html:not([data-page="world"]) :is(#wSky,#wSkyStars,#wSkyRock),#world.w-bench :is
 .w-fast{min-height:32px;padding:4px 12px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);color:var(--text);font:600 .76rem/1.15 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .w-fast[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
 .w-clock{display:inline-flex;min-width:0;align-items:center;gap:7px;min-height:32px;max-width:calc(100% - 60px);padding:4px 12px;border-radius:16px;border:1px solid var(--line);background:color-mix(in srgb,var(--surface) 90%,transparent);color:var(--text);font:600 .76rem/1.15 system-ui,sans-serif;cursor:pointer;text-align:left}
-.w-clock-sun{flex:none;width:10px;height:10px;border-radius:50%;background:var(--sun,#ffd27a);box-shadow:0 0 8px var(--sun,#ffd27a)}
 /* The slim-edge clock: the season's picture, the time, the season and star, and along the bottom edge the day where you
    are looking (night, dawn, day, dusk) with the sun or the moon riding on it. */
 .w-clock{position:relative;border-radius:999px;min-height:36px}

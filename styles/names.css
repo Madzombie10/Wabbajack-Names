@@ -158,7 +158,7 @@ html[data-forge="overlay"] #bookTabs{z-index:64}
 html[data-forge="overlay"] .toast{z-index:68;bottom:28px}
 @keyframes bpOverlayIn{from{opacity:0;transform:translateY(12px)}}
 /* The World Workshop bench: before any world is built. */
-#world:not(.w-bench) #wEra,#world:not(.w-bench) #wCount,#world:not(.w-bench) #wFate,#world.w-bench .w-head,#world.w-bench .w-globe,#world.w-bench #wRealm,#world.w-bench .w-realms:not(.w-saved),#world.w-bench .bp-actions,#world.w-bench #wGuest{display:none}
+#world:not(.w-bench) #wEra,#world:not(.w-bench) #wCount,#world:not(.w-bench) #wFate,#world.w-bench .w-head,#world.w-bench .w-globe,#world.w-bench #wRealm,#world.w-bench .w-realms,#world.w-bench .bp-actions,#world.w-bench #wGuest{display:none}
 .back{display:none!important}
 /* Index: the three parts of Wabbajack as a book's tabs, out from the left edge; the one you are in sticks out furthest. */
 #bookTabs{position:fixed;inset:0;z-index:24}

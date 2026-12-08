@@ -63,8 +63,6 @@ html[data-theme="light"] .ca-hexbox{background:var(--l-surface,#fffdf6);color:va
 
 .log-status{margin:6px 0 12px;color:var(--sub,var(--l-sub,#5a6a60));font-size:.9rem}
 .log-status[onclick],.log-status:hover{cursor:pointer}
-.set-solo{border-top:1px solid var(--line2,var(--l-line,#d4d7c9))}
-.set-solo .setting{border-top:0}
 
 
 /* A short screen: the settings sheet scrolls instead of running off the top (the themes were out of reach). */

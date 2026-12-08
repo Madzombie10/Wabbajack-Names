@@ -186,7 +186,6 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-delwrap{display:grid;gap:6px;scroll-margin-bottom:calc(104px + env(safe-area-inset-bottom))}
 .vt-warn{margin:0;padding:0 4px;font:500 .78rem/1.35 "DM Sans",system-ui,sans-serif;color:#ff9a8a}
 /* Kept things: books in a bookcase, records and song sheets, little houses, treasures under glass, trophy plaques. */
-.vt-keephint{margin:22px 4px 6px;color:#8d8576;font:400 .82rem/1.45 "DM Sans",system-ui,sans-serif}
 .vt-shelf-b{border-radius:10px 10px 4px 4px;background:linear-gradient(#0e0d14,#07070b);box-shadow:inset 0 0 28px #000,0 0 0 3px #1a1822;padding:14px 12px 0}
 .vt-bookrow{display:flex;align-items:flex-end;gap:3px;min-height:128px}
 .vt-kb{position:relative;flex:0 0 auto;width:38px;padding:0;border:0;border-radius:3px 3px 1px 1px;background:linear-gradient(90deg,#0006,transparent 25%,#fff2 50%,transparent 75%,#0006),var(--c);box-shadow:inset 0 0 0 1px #000a,0 3px 6px #000a;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-user-select:none;user-select:none;touch-action:pan-y}
@@ -252,7 +251,7 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 .vt-band,.vt-bb{background:linear-gradient(90deg,color-mix(in srgb,var(--vt-brass) 55%,#000),color-mix(in srgb,var(--vt-brass) 60%,#fff) 45%,color-mix(in srgb,var(--vt-brass) 55%,#000))}
 .vt-bb{background:linear-gradient(color-mix(in srgb,var(--vt-brass) 55%,#000),color-mix(in srgb,var(--vt-brass) 60%,#fff),color-mix(in srgb,var(--vt-brass) 55%,#000))}
 .vt-moving{outline-color:var(--vt-brass)}
-.vt-keephint,.vt-ks,.vt-kfrom{color:var(--vt-sub)}
+.vt-ks,.vt-kfrom{color:var(--vt-sub)}
 .vt-kp,.vt-klist,.vt-klist .vt-song{color:var(--vt-text)}
 .vt-klist li::marker{color:var(--vt-brass)}
 .vt-klist .vt-song{text-decoration-color:color-mix(in srgb,var(--vt-brass) 70%,transparent)}
@@ -264,7 +263,7 @@ html[data-motion="reduce"] .vt-slice,html[data-saver="on"] .vt-slice{animation:n
 html[data-theme="light"] #vault{--vt-text:#f1e6dc;--vt-sub:#c9b8ae;--vt-brass:color-mix(in srgb,var(--accent) 55%,#fff);--vt-accent:color-mix(in srgb,var(--accent) 55%,#fff);--vt-cave:#17151d;--vt-cave2:#2a2630;--vt-edge:#5a5262}
 html[data-theme="light"] :is(.vt-sheet,.vt-search,.vt-results,.vt-pill,.vt-x,.vt-rows,.vt-box,.vt-rename input,.vt-hit){--vt-text:var(--text);--vt-sub:var(--sub);--vt-brass:var(--accent);--vt-accent:var(--accent);--vt-panel:var(--l-surface,#fffdf6);--vt-panel2:var(--l-surface2,#e4e2d4);--vt-edge:var(--l-line-strong,#a9ac92);--vt-ink-on:var(--accent-ink,#fff);color:var(--text)}
 html[data-theme="light"] .vt-sheet :is(.vt-kp,.vt-klist,.vt-klist .vt-song,.vt-box-b,.vt-rows,.vt-quote,.vt-realm-more){color:var(--text)}
-html[data-theme="light"] .vt-sheet :is(.vt-kfrom,.vt-keephint,.vt-tag){color:var(--sub)}
+html[data-theme="light"] .vt-sheet :is(.vt-kfrom,.vt-tag){color:var(--sub)}
 html[data-theme="light"] .vt-sheet .vt-act{color:var(--accent)!important}
 html[data-theme="light"] .vt-sheet .vt-main{background:var(--accent);color:var(--accent-ink,#fff)!important}
 html[data-theme="light"] .vt-arch,html[data-theme="light"] .vt-shelf-w,html[data-theme="light"] .vt-shelf-c,html[data-theme="light"] .vt-shelf-b{box-shadow:inset 0 0 24px #0003,0 6px 14px #0002}

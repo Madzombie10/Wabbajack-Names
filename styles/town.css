@@ -80,7 +80,6 @@ html.tl-locked[data-forge="overlay"] #blueprint,html.tl-locked[data-forge="overl
 .tl-chip-star{border-color:#b07ae8;color:color-mix(in srgb,#b07ae8 70%,var(--text))}
 .tl-chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff)}
 .tl-box .tl-follow-now{margin:2px 0 6px;padding:8px 10px;border-left:3px solid var(--accent);border-radius:8px;background:color-mix(in srgb,var(--accent) 10%,transparent);font:500 .86rem/1.4 "DM Sans",system-ui,sans-serif;color:var(--text)}
-.tl-box .tl-feed li.tl-feed-me{color:var(--accent);font-weight:600}
 .tl-box .tl-feed li.tl-talk{padding:6px 0 6px 10px;border-left:2px solid var(--accent)}
 .tl-talk-t{display:block;font:600 .72rem/1.2 "DM Sans",system-ui,sans-serif;color:var(--sub);margin-bottom:2px}
 .tl-talk p{margin:1px 0;font:italic 400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--text)}
