@@ -377,16 +377,19 @@ html[data-theme="light"] .nm-spark svg,html[data-theme="light"] .nm-spark-go{col
 }
 
 /* The A–Z strip and its letter bubble sit just under the Index (#bookTabs, 24), so opening the Index dims them like
-   the rest of the page instead of leaving them bright on top of it; so does the back-to-top button. */
-html:has(#bookTabs:not([hidden])) .to-top{z-index:23}
+   the rest of the page instead of leaving them bright on top of it; so does the back-to-top button (which comes after
+   the Index on the page; a rule that looked at the whole page instead made every list redraw a little slower). */
+#bookTabs:not([hidden]) ~ .to-top{z-index:23}
 /* Over a background scene a name page's title gets a soft halo in the page's own colour, so it stays readable over the
    brightest or busiest part of the picture (dark green on a purple sky, or on leaves, was hard to read).
-   (--bg always holds the dark page colour, even in the light theme, so the light theme names its own: --l-bg.) */
+   (--bg always holds the dark page colour, even in the light theme, so the light theme names its own: --l-bg.)
+   (A scene is always put in at the very start of the page, before the title, so "a scene, then later the title" finds
+   it without asking the whole page whether it holds a scene, which costs a little each time a scene adds a drawing.) */
 #generator{--nm-page:var(--l-bg,#f7f3e9)}
 html[data-theme="dark"] #generator{--nm-page:var(--bg,#141012)}
-#generator:has(> .category-scene) h1{text-shadow:0 0 2px var(--nm-page),0 0 4px var(--nm-page),0 0 10px var(--nm-page),0 0 22px color-mix(in srgb,var(--nm-page) 75%,transparent)}
+#generator > .category-scene ~ h1{text-shadow:0 0 2px var(--nm-page),0 0 4px var(--nm-page),0 0 10px var(--nm-page),0 0 22px color-mix(in srgb,var(--nm-page) 75%,transparent)}
 /* (The dark theme keeps its coloured glow, with only a thin dark edge added under the letters.) */
-html[data-theme="dark"] #generator:has(> .category-scene) h1{text-shadow:0 0 3px var(--nm-page),0 0 14px color-mix(in srgb,var(--accent,#e2583f) 55%,transparent)}
+html[data-theme="dark"] #generator > .category-scene ~ h1{text-shadow:0 0 3px var(--nm-page),0 0 14px color-mix(in srgb,var(--accent,#e2583f) 55%,transparent)}
 /* The search box at the top of a long drop-down list was the dark page colour in the light theme too (its light
    fallback could never be reached, because --bg is always set): light, like the list, in the light theme. */
 html:not([data-theme="dark"]) .app-select-head input{background:var(--l-surface,#fffdf7)}
