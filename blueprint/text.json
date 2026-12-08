@@ -486,7 +486,7 @@
       "sea": {
         "title": "The Mariner",
         "scene": "harbour",
-        "keywords": "sea sail sailor ship boat ferry fish pirate captain diver lighthouse harbour dock navy",
+        "keywords": "sea sail sailor ship boat ferry fish pirate captain diver lighthouse harbour dock navy shipwright",
         "days": [
           "{Their} days are spent on the water, and {their} nights listening to it.",
           "{Their} days begin before dawn, with the tide and the weather report.",
@@ -564,7 +564,7 @@
       "craft": {
         "title": "The Maker",
         "scene": "forge",
-        "keywords": "smith baker chef cook carpenter mechanic locksmith tailor jeweller builder engineer potter",
+        "keywords": "smith baker chef cook carpenter mechanic locksmith tailor jeweller builder engineer potter blacksmith runesmith brewer stonemason mason tinkerer bowyer cutter inventor",
         "days": [
           "{Their} days are spent making things that outlast the people who ordered them.",
           "{Their} days smell of sawdust, oil or bread, depending on the hour.",
@@ -642,7 +642,7 @@
       "arts": {
         "title": "The Performer",
         "scene": "stage",
-        "keywords": "musician singer artist painter dancer actor photographer host writer poet tattoo",
+        "keywords": "musician singer artist painter dancer actor photographer host writer poet tattoo bard minstrel skald sculptor chanter storyteller",
         "days": [
           "{Their} days are spent chasing the one perfect moment in a hundred ordinary ones.",
           "{Their} days are late nights, early rehearsals and too much coffee.",
@@ -681,7 +681,7 @@
       "soldier": {
         "title": "The Guardian",
         "scene": "hall",
-        "keywords": "soldier knight guard firefighter bodyguard fighter warrior mercenary veteran fencing",
+        "keywords": "soldier knight guard firefighter bodyguard fighter warrior mercenary veteran fencing champion berserker sellsword shieldbearer squire archer wrestler spellblade raider chieftain hero sentinel warden",
         "days": [
           "{Their} days are drills and waiting, and the waiting is the hard part.",
           "{Their} days are spent keeping other people safe, and rarely {them}.",
@@ -720,7 +720,7 @@
       "scholar": {
         "title": "The Scholar",
         "scene": "monastery",
-        "keywords": "teacher librarian scholar professor historian scientist botanist translator cartographer student researcher",
+        "keywords": "teacher librarian scholar professor historian scientist botanist translator cartographer student researcher schoolteacher loremaster philosopher",
         "days": [
           "{Their} days are spent in books, and {their} evenings arguing about them.",
           "{Their} days are quiet, dusty and secretly thrilling.",
@@ -759,7 +759,7 @@
       "trade": {
         "title": "The Merchant",
         "scene": "guildstreet",
-        "keywords": "merchant trader shopkeeper seller bookseller concierge dealer banker innkeeper landlord",
+        "keywords": "merchant trader shopkeeper seller bookseller concierge dealer banker innkeeper landlord collector dealmaker salesman bargainer patron",
         "days": [
           "{Their} days are counted in customers, and {their} evenings in coins.",
           "{Their} days are spent knowing what everyone wants before they ask.",
@@ -798,7 +798,7 @@
       "land": {
         "title": "The Gardener",
         "scene": "farmstead",
-        "keywords": "zookeeper keeper animal farmer gardener shepherd beekeeper florist forester ranger hunter grower vintner",
+        "keywords": "zookeeper keeper animal farmer gardener shepherd beekeeper florist forester ranger hunter grower vintner tamer tracker woodcutter",
         "days": [
           "{Their} days follow the seasons, not the clock.",
           "{Their} days are early starts, mud and quiet satisfaction.",
@@ -837,7 +837,7 @@
       "travel": {
         "title": "The Wanderer",
         "scene": "countryside",
-        "keywords": "traveller courier pilot driver guide explorer trucker rider wanderer nomad scout messenger",
+        "keywords": "traveller courier pilot driver guide explorer trucker rider wanderer nomad scout messenger herald exile",
         "days": [
           "{Their} days are spent somewhere else, every time.",
           "{Their} days are long roads and short stays.",
@@ -876,7 +876,7 @@
       "trickster": {
         "title": "The Trickster",
         "scene": "lanterntown",
-        "keywords": "thief forger gambler magician con trickster smuggler spy rogue pickpocket swindler",
+        "keywords": "thief forger gambler magician con trickster smuggler spy rogue pickpocket swindler fixer mischief changeling",
         "days": [
           "{Their} days are spent being someone slightly different for each new face.",
           "{Their} days are late starts, quick exits and very good stories.",
@@ -915,7 +915,7 @@
       "mystic": {
         "title": "The Seer",
         "scene": "arcane",
-        "keywords": "priest priestess fortune tarot witch wizard mage seer mystic monk nun psychic oracle",
+        "keywords": "priest priestess fortune tarot witch wizard mage seer mystic monk nun psychic oracle shaman astrologer enchanter archmage reader whisperer hermit",
         "days": [
           "{Their} days are spent listening for things other people cannot hear.",
           "{Their} days are quiet rituals, strange visitors and long silences.",
@@ -9838,7 +9838,7 @@
           "Age",
           [
             "{num:1-14} years old",
-            "a puppy at heart, whatever the vet says",
+            "young at heart, whatever the vet says",
             "old enough to know better"
           ]
         ],
@@ -10871,12 +10871,21 @@
           ]
         },
         "Underwater": {
+          "look2": [
+            "Shoals of silver fish drift past every window.",
+            "Bubbles rise from the vents like slow pearls.",
+            "Everything hums faintly with the pumps.",
+            "Lantern-fish crowd around the street lamps.",
+            "The light is green, and always moving."
+          ],
           "only": [
             "look",
             "began",
             "life",
             "landmarks",
-            "trouble"
+            "trouble",
+            "legend",
+            "hooks"
           ],
           "look": [
             "Glass domes on the sea floor, lit from inside like lanterns.",
@@ -10897,6 +10906,38 @@
           "trouble": [
             "A crack in the north dome, and nobody wants to say how big.",
             "Something large has been circling the lights."
+          ],
+          "rows": [
+            [
+              "Founded",
+              [
+                "{num:200-900} years ago, by pearl divers",
+                "when the old harbour sank",
+                "by sailors who chose not to drown",
+                "around a vent of warm water"
+              ]
+            ],
+            [
+              "People",
+              [
+                "about {num:2-60} thousand, and a great many fish",
+                "more every year, as the coast floods",
+                "fewer than the domes were built for"
+              ]
+            ]
+          ],
+          "legend": [
+            "The first sea queen still sleeps under the palace floor.",
+            "Whoever hears the trench sing will never want to leave.",
+            "A whale once carried the whole council to safety on its back.",
+            "The domes were grown, not built, from a single pearl."
+          ],
+          "hooks": [
+            "The pumps stop for one minute at midnight, and nobody admits to it.",
+            "A diver comes back from the trench with a stranger's voice.",
+            "A ship from the surface sinks right on top of the north dome.",
+            "Something knocks on the glass of the Great Window, from outside.",
+            "The tide-bell rings on its own, three times."
           ]
         },
         "Western": {
@@ -12309,6 +12350,117 @@
             "Ambushes, bargains and very loud singing.",
             "Traps, mostly, and a lot of shouting."
           ]
+        },
+        "Treaty": {
+          "labels": {
+            "what": "What it says",
+            "leads": "Who signed it",
+            "wants": "What it was for",
+            "how": "How it is kept",
+            "rival": "Who wants it broken",
+            "secret": "The secret clause"
+          },
+          "only": [
+            "what",
+            "leads",
+            "wants",
+            "how",
+            "rival",
+            "secret",
+            "hooks",
+            "quotes"
+          ],
+          "avoid": "\\bmembers?(hip)?\\b|\\bgroup\\b|successor|good intentions|bigger than they look|loyal to them|their grip|closer to it|outsiders never",
+          "rows": [
+            [
+              "Signed",
+              [
+                "{num:12-600} years ago",
+                "on a bridge, halfway between two armies",
+                "in a tent, in the rain",
+                "after a war that nobody won",
+                "by candlelight, in a hurry"
+              ]
+            ],
+            [
+              "Parties",
+              [
+                "two old enemies",
+                "three kingdoms and a free city",
+                "every realm on the coast",
+                "two crowns and a merchant league",
+                "five great houses who still dislike each other"
+              ]
+            ]
+          ],
+          "quotes": [
+            "Peace, for as long as the ink holds.",
+            "Written in ink, kept in blood.",
+            "Every word was argued over for a month.",
+            "Both sides signed it. Neither side has read it since."
+          ],
+          "what": [
+            "Neither side may cross the river with an army.",
+            "The mountain passes stay open to traders of every crown.",
+            "Every prisoner goes home, on the first day of spring.",
+            "The disputed valley belongs to neither side, and both may graze it.",
+            "Each side sends a hostage to live at the other's court."
+          ],
+          "leads": [
+            "{person}, who signed it with a borrowed pen.",
+            "Two rulers who refused to look at each other.",
+            "{person}, a young envoy sent because nobody else would go.",
+            "The heads of three great houses, and a witness nobody can now name."
+          ],
+          "wants": [
+            "To end a war that had already lasted a generation.",
+            "To keep the trade roads open, whoever rules.",
+            "To buy time, though both sides pretended otherwise.",
+            "To stop a famine turning into a war."
+          ],
+          "how": [
+            "A copy is read aloud in both capitals every midsummer.",
+            "Each side keeps half of a broken seal, and the halves are matched once a year.",
+            "Border wardens from both sides drink together on the day it was signed.",
+            "A quiet abbey on the border keeps the original under lock and key."
+          ],
+          "rival": [
+            "A general who has never forgiven the peace.",
+            "Merchants who made their fortune from the war.",
+            "A young heir who calls it a surrender.",
+            "Raiders on the border, who signed nothing."
+          ],
+          "secret": [
+            "A clause nobody reads gives the whole valley to whoever outlives the other.",
+            "One of the signatures is forged.",
+            "It was never sealed by the council, and only two people know.",
+            "A third page was cut away before the signing, and kept."
+          ],
+          "hooks": [
+            "The original is stolen the night before it is due to be renewed.",
+            "A shepherd finds a boundary stone that does not match the treaty's map.",
+            "The hostage sent under the treaty asks not to be sent home.",
+            "Someone proves that one of the signers was an impostor.",
+            "Both sides accuse each other of breaking it on the same day.",
+            "A translator admits that the two copies do not say the same thing."
+          ],
+          "depth": {
+            "what": [
+              "Both sides remember the wording differently.",
+              "It fits on a single page, which is part of the trouble."
+            ],
+            "leads": [
+              "Not one of the signers lived to see it tested.",
+              "The pen is still kept, under glass."
+            ],
+            "wants": [
+              "It worked, mostly, for a while.",
+              "Nobody remembers that part now; they only remember the feast."
+            ],
+            "how": [
+              "Nobody has missed a year yet, though it was close once."
+            ]
+          }
         }
       }
     },
@@ -14586,6 +14738,9 @@
           ]
         },
         "Industrial": {
+          "only": [
+            "makes"
+          ],
           "labels": {
             "makes": "What they make"
           },
@@ -14605,6 +14760,25 @@
             "Twelve-hour shifts, a whistle at dawn and a brass band on Sundays.",
             "The company built the town, the church and the school, and owns all three.",
             "Wages are paid on Friday, mostly in the company pub."
+          ],
+          "rows": [
+            [
+              "Founded",
+              [
+                "{num:60-220} years ago, beside the river",
+                "in a shed behind a foundry",
+                "by a family of blacksmiths",
+                "in the year the railway came"
+              ]
+            ],
+            [
+              "Staff",
+              [
+                "about {num:2-90} thousand, in three shifts",
+                "a whole town's worth",
+                "{num:300-900} hands and one very loud whistle"
+              ]
+            ]
           ]
         }
       }

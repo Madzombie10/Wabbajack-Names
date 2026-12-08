@@ -16,12 +16,14 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 .bp-emblem{color:var(--accent);line-height:0}
 .bp-tarot-name{font:.85rem/1.15 "Baskervville",Georgia,serif}
 .bp-who{flex:1 1 auto;display:flex;flex-direction:column;gap:7px;min-width:min(12rem,100%)}
-#bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:break-word;text-shadow:0 0 10px var(--bg),0 0 4px var(--bg)}
+/* The name and the quote sit over the sheet's scene; a soft halo in the page colour keeps them readable even over a
+   bright moon or a busy picture (the first, tight layers make a thin outline; the wider ones a soft glow). */
+#bpTitle{margin:0;font:400 1.9rem/1.1 "Baskervville",Georgia,serif;color:var(--accent);outline:none;overflow-wrap:break-word;text-shadow:0 0 1px var(--bg),0 0 1px var(--bg),0 0 2px var(--bg),0 0 4px var(--bg),0 0 8px var(--bg),0 0 16px var(--bg)}
 /* The settings button sits over the top right of the page: the first line of a long name wraps short of it, not under it. */
 #bpTitle::before{content:"";float:right;width:50px;height:46px;margin-top:-10px}
 .bp-facts{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .bp-facts span{padding:3px 10px;border:1px solid var(--line);border-radius:12px;color:var(--sub);background:color-mix(in srgb,var(--bg) 70%,transparent);font-size:.82rem}
-.bp-quote{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub);text-shadow:0 0 8px var(--bg),0 0 3px var(--bg)}
+.bp-quote{margin:0;font:italic .95rem/1.4 "Baskervville",Georgia,serif;color:var(--sub);text-shadow:0 0 1px var(--bg),0 0 1px var(--bg),0 0 2px var(--bg),0 0 4px var(--bg),0 0 8px var(--bg),0 0 14px var(--bg)}
 .bp-sheet{display:flex;flex-direction:column;gap:2px;padding:14px 16px 16px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--surface) 95%,transparent);margin-bottom:12px}
 .bp-rows{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:0 0 4px;padding-bottom:10px;border-bottom:1px dashed var(--line);font-size:.9rem}
 .bp-rows dt{color:var(--sub)}
@@ -50,7 +52,7 @@ html[data-theme="light"] .bp-tarot{box-shadow:0 10px 24px #3a2c2e33}
 #bpShuffle{border:1px solid var(--line);background:var(--surface);color:var(--text)}
 #bpCopy{width:auto;font-weight:700}
 .bp-hooks li{margin:0;padding:0;border:0;min-height:0;background:none;box-shadow:none;font:1rem/1.45 "Baskervville",Georgia,serif;color:var(--l-ink,#495b51)}
-html[data-theme="light"] #bpTitle,html[data-theme="light"] .bp-quote{text-shadow:0 0 10px var(--l-bg,#f7f3e9),0 0 4px var(--l-bg,#f7f3e9)}
+html[data-theme="light"] #bpTitle,html[data-theme="light"] .bp-quote{text-shadow:0 0 1px var(--l-bg,#f7f3e9),0 0 1px var(--l-bg,#f7f3e9),0 0 2px var(--l-bg,#f7f3e9),0 0 4px var(--l-bg,#f7f3e9),0 0 8px var(--l-bg,#f7f3e9),0 0 14px var(--l-bg,#f7f3e9)}
 html[data-theme="light"] .bp-facts span{background:#f7f3e9cc}
 .bp-recent{margin-top:18px}
 .bp-recent-h{margin:0 0 4px;font:700 .72rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
@@ -97,8 +99,13 @@ html[data-forge="overlay"] .bp-pop{z-index:67}
 #blueprint.bp-showing>.back{display:none}
 #blueprint.bp-showing>h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .bp-field{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;border:0;min-width:0;color:var(--sub);font-size:.85rem}
-.bp-field legend{padding:0;margin-bottom:6px}
+/* A group of chips (Gender, World, Mood…) is named in the same weight as a single field's name above it. */
+.bp-field legend{padding:0;margin-bottom:6px;font-weight:650}
+/* A nation's own fields (Government to Motto) keep the same spacing as the rest of the form; they used to touch. */
+.bp-nation{display:flex;flex-direction:column;gap:14px}
 .bp-field input,.bp-field select,.bp-field textarea{margin:0;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg,var(--l-surface,#fffdf7));color:var(--text);font:1rem "DM Sans",system-ui,sans-serif;width:100%;box-sizing:border-box}
+/* A hint too long for a narrow box ends in "…" rather than being cut off mid-letter. */
+.bp-field input{text-overflow:ellipsis}
 html[data-theme="light"] .bp-field input,html[data-theme="light"] .bp-field select,html[data-theme="light"] .bp-field textarea{background:var(--l-surface,#fffdf7)}
 .bp-chips div{display:flex;flex-wrap:wrap;gap:8px}
 .bp-chip{min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:20px;background:none;color:var(--sub);font:.95rem "DM Sans",system-ui,sans-serif;cursor:pointer}
@@ -158,10 +165,24 @@ html[data-theme="dark"] .bp-hooks li{color:var(--sub)}
 @keyframes bpfGlow{0%,44%{fill:#c8641e;filter:drop-shadow(0 0 2px #e9a23b)}48%{fill:#fff3c4;filter:drop-shadow(0 0 12px #ffd98a)}100%{fill:#c8641e;filter:drop-shadow(0 0 2px #e9a23b)}}
 @keyframes bpfFlash{0%,45%{opacity:0;transform:scale(.3)}48%{opacity:.9;transform:scale(1)}62%,100%{opacity:0;transform:scale(1.5)}}
 @keyframes bpfSpark{0%,45%{opacity:0;transform:translate(0,0) scale(1)}48%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.2)}}
+/* The same anvil in layers (forge.js, forgeAnvilArt): the anvil, its bar white-hot on top, the flash, each spark and the
+   hammer are moved whole, with the same timings as above, so the browser animates them without redrawing anything. */
+.bpf-art{position:relative;display:block;flex:none;width:170px;height:150px}
+.bpf-art>svg{position:absolute;left:0;top:0;width:170px;height:150px;overflow:visible}
+.bpk-anvil{fill:color-mix(in srgb,var(--sub) 78%,var(--bg));transform-origin:60px 110px;animation:bpfJolt 1.25s infinite}
+.bpk-bar{fill:#c8641e;filter:drop-shadow(0 0 2px #e9a23b)}
+.bpk-glow{opacity:0;transform-origin:60px 110px;animation:bpfJolt 1.25s infinite,bpkHot 1.25s infinite}
+.bpk-hot{fill:#fff3c4;filter:drop-shadow(0 0 12px #ffd98a)}
+.bpk-flash{fill:#ffe9a8;opacity:0;transform-origin:64px 78px;animation:bpfFlash 1.25s infinite}
+.bpk-spark{position:absolute;left:calc(64px - var(--r));top:calc(78px - var(--r));width:calc(var(--r) * 2);height:calc(var(--r) * 2);border-radius:50%;background:#ffd98a;opacity:0;animation:bpfSpark 1.25s infinite}
+.bpk-hammer{transform-origin:130px 40px;animation:bpfHit 1.25s infinite}
+@keyframes bpkHot{0%,44%{opacity:0}48%{opacity:1}100%{opacity:0}}
+/* In a name's menu it is shrunk to the small anvil's size (42 by 37). */
+.mini-anvil .bpf-art{transform:scale(.247);transform-origin:0 0}
 /* Less motion: a still picture, the hammer resting just above the bar */
-html[data-motion="reduce"] .bp-forging svg *,html[data-motion="reduce"] .mini-anvil svg *{animation:none}
-html[data-motion="reduce"] .bpf-hammer{transform:rotate(14deg)}
-@media (prefers-reduced-motion:reduce){.bp-forging svg *,.mini-anvil svg *{animation:none}.bpf-hammer{transform:rotate(14deg)}}
+html[data-motion="reduce"] .bp-forging svg *,html[data-motion="reduce"] .mini-anvil svg *,html[data-motion="reduce"] .bpf-art>*{animation:none}
+html[data-motion="reduce"] .bpf-hammer,html[data-motion="reduce"] .bpk-hammer{transform:rotate(14deg)}
+@media (prefers-reduced-motion:reduce){.bp-forging svg *,.mini-anvil svg *,.bpf-art>*{animation:none}.bpf-hammer,.bpk-hammer{transform:rotate(14deg)}}
 
 /* Smooth changes: the overlay rises in, the anvil and then the finished sheet fade in (not with less motion) */
 @keyframes bpOverlayIn{from{opacity:0;transform:translateY(12px)}}

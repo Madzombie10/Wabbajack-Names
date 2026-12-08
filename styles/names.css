@@ -34,7 +34,8 @@ h1,h2,li,.choice,.compass{font-family:"Baskervville",Georgia,serif}
 #results li:last-child{border:0}
 .realms{display:grid;gap:14px;margin-top:8px}
 .realm{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:20px 18px;border:1px solid var(--l-line-strong,#a9ac92);outline:1px solid var(--l-line-strong,#a9ac92);outline-offset:-6px;border-radius:8px;background:radial-gradient(ellipse at 20% 50%,var(--l-surface,#fffdf6),var(--l-surface2,#ede8d8));color:var(--l-text,#173e35);transition:transform .15s,box-shadow .15s}
-.realm:hover{transform:translateY(-2px);box-shadow:0 6px 18px #183b3022}
+/* Hover looks only where there is a real pointer: on a phone a tapped card, chip or name kept its hover look after the tap. */
+@media (hover:hover){.realm:hover{transform:translateY(-2px);box-shadow:0 6px 18px #183b3022}}
 .realm:active{transform:none}
 .realm .sigil{flex:none;display:grid;place-items:center;width:3.2rem;height:3.2rem;border-radius:50%;background:var(--l-accent,#234d42);color:var(--l-on,#f1dcb2);font-size:1.7rem;font-family:"Baskervville",Georgia,serif}
 .realm-text{display:grid;gap:2px;flex:1}
@@ -112,7 +113,7 @@ aside.notes #note{margin-top:6px}
 .deck-hint{margin:0 0 6px;text-align:center;font-size:.84rem;color:var(--sub,var(--l-sub,#5a6a60))}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;min-height:40px;padding:4px 15px;border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:999px;background:var(--surface,var(--l-surface,#fffdf6));color:var(--text,var(--l-text,#173e35));font:400 1.04rem/1.2 "Baskervville",Georgia,serif;text-align:left;cursor:pointer;transition:background-color .15s,border-color .15s}
-.chip:hover{border-color:var(--accent,var(--l-accent,#234d42));background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 10%,var(--surface,var(--l-surface,#fffdf6)))}
+@media (hover:hover){.chip:hover{border-color:var(--accent,var(--l-accent,#234d42));background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 10%,var(--surface,var(--l-surface,#fffdf6)))}} /* (pointer only, see .realm:hover) */
 .chip:active{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 20%,var(--surface,var(--l-surface,#fffdf6)))}
 .tabs{display:flex;gap:8px;margin:0 calc(-1 * clamp(18px,5vw,40px)) 14px;padding:2px clamp(18px,5vw,40px) 12px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line2,var(--l-line,#d4d7c9));scroll-padding-inline:clamp(18px,5vw,40px)}
 .tabs::-webkit-scrollbar{display:none}
@@ -126,7 +127,7 @@ aside.notes #note{margin-top:6px}
 .letter-head:first-child{margin-top:2px}
 .shelf-head{display:flex;align-items:center;gap:8px;margin:18px 0 8px;font:800 .74rem "DM Sans",system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--accent,var(--l-ink,#234d42))}
 .shelf-head:first-child{margin-top:2px}
-.az{position:fixed;font:800 .78rem/1 "DM Sans",system-ui,sans-serif;right:max(4px,calc((100vw - 44rem) / 2));top:240px;z-index:27;display:flex;flex-direction:column;justify-content:space-between;height:440px;width:36px;padding:8px 0;box-sizing:border-box;touch-action:none;
+.az{position:fixed;font:800 .78rem/1 "DM Sans",system-ui,sans-serif;right:max(4px,calc((100vw - 44rem) / 2));top:240px;z-index:22;display:flex;flex-direction:column;justify-content:space-between;height:440px;width:36px;padding:8px 0;box-sizing:border-box;touch-action:none;
   border:1px solid var(--line,var(--l-line-strong,#a9ac92));border-radius:999px;background:var(--surface,var(--l-surface,#fffdf6));box-shadow:0 6px 18px #0003}
 .az::before{content:'';position:absolute;top:-8px;bottom:-8px;left:-22px;right:0}
 .az button{position:relative;display:grid;place-items:center;flex:1;width:auto;min-height:0;margin:0 4px;padding:0;border:0;border-radius:7px;background:none;color:color-mix(in srgb,var(--text,var(--l-text,#173e35)) 82%,transparent);font:inherit;line-height:1;cursor:pointer}
@@ -140,7 +141,7 @@ html .back{position:relative;display:inline-flex;align-items:center;gap:8px;heig
 html .back::before{content:'';position:absolute;left:0;top:0;width:var(--ear);height:var(--ear);background:linear-gradient(135deg,transparent 50%,var(--surface2,var(--l-surface2,#e4e2d4)) 50%);box-shadow:1px 1px 2px #0003;border-radius:0 0 3px 0}
 html .back::after{content:'';position:absolute;left:0;top:0;width:calc(var(--ear) * 1.42);height:1px;background:var(--line,var(--l-line-strong,#a9ac92));transform-origin:0 0;rotate:135deg;translate:var(--ear) 0}
 html .back svg{flex:none;color:var(--accent,var(--l-ink,#234d42))}
-html .back:hover{background:color-mix(in srgb,var(--surface2,var(--l-surface2,#e4e2d4)) 75%,transparent)}
+@media (hover:hover){html .back:hover{background:color-mix(in srgb,var(--surface2,var(--l-surface2,#e4e2d4)) 75%,transparent)}} /* (pointer only) */
 html .back:active{translate:0 1px}
 html .back:focus-visible{outline:0;box-shadow:inset 0 0 0 2px var(--accent,var(--l-accent,#234d42)),inset 0 0 0 4px color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 25%,transparent)}
 html[data-theme="dark"] .back:focus-visible{box-shadow:inset 0 0 0 2px #ffd38a,inset 0 0 0 4px #ffd38a44}
@@ -200,7 +201,7 @@ html[data-theme="dark"] #results{background:var(--surface);border-color:var(--li
 #results li.results-label:first-child{padding-top:8px}
 #results li.results-label + li{border-top:0}
 #results li:not(.results-label){cursor:copy;border-radius:6px;transition:background .15s}
-#results li:not(.results-label):hover{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 8%,transparent)}
+@media (hover:hover){#results li:not(.results-label):hover{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 8%,transparent)}} /* (pointer only) */
 #results li.copied{background:color-mix(in srgb,var(--accent,var(--l-accent,#234d42)) 22%,transparent)}
 #results li:focus-visible{outline:2px solid var(--accent,var(--l-accent,#234d42));outline-offset:2px}
 #generator .controls .toggle-row{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:0 10px;margin:-2px 0 -8px;padding-top:2px;border-top:1px solid var(--l-line,#ccd2bf)}
@@ -333,14 +334,16 @@ html[data-theme="light"] #menuRealms .realm:not([data-pos="front"])::after{opaci
 #menuRealms .realm-sub{font:700 .68rem "DM Sans",system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--sub,var(--l-sub,#5a6a60))}
 #menuRealms .realm:focus-visible{outline:2px solid var(--accent,var(--l-accent,#234d42));outline-offset:3px}
 #sectionTabs .tab[aria-selected="true"]{background:var(--accent,var(--l-accent,#234d42));border-color:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-on,#f1dcb2))}
-.az-bubble{position:fixed;z-index:28;right:calc(max(4px,calc((100vw - 44rem) / 2)) + 52px);top:0;width:72px;height:72px;margin-top:-36px;display:grid;place-items:center;border-radius:50% 50% 8px 50%;rotate:-45deg;background:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-on,#f1dcb2));box-shadow:0 10px 26px #0006;pointer-events:none;opacity:0;scale:.4;transition:opacity .15s,scale .18s cubic-bezier(.3,1.5,.5,1)}
+.az-bubble{position:fixed;z-index:23;right:calc(max(4px,calc((100vw - 44rem) / 2)) + 52px);top:0;width:72px;height:72px;margin-top:-36px;display:grid;place-items:center;border-radius:50% 50% 8px 50%;rotate:-45deg;background:var(--accent,var(--l-accent,#234d42));color:var(--accent-ink,var(--l-on,#f1dcb2));box-shadow:0 10px 26px #0006;pointer-events:none;opacity:0;scale:.4;transition:opacity .15s,scale .18s cubic-bezier(.3,1.5,.5,1)}
 .az-bubble span{rotate:45deg;font:400 2.5rem/1 "Baskervville",Georgia,serif}
 .az-bubble.show{opacity:1;scale:1}
 #browse[hidden] .az-bubble{display:none}
 @media (prefers-reduced-motion:reduce){#menuRealms .realm{transition:none}
 }
 #sectionTabs .tab[aria-selected="false"]{color:#cfc9c6}
-html[data-theme="light"] #sectionTabs .tab[aria-selected="false"]{color:#7b807d}
+/* Light theme: the tabs not chosen were a pale grey that was hard to read on the cream; a deeper grey, and clearer counts. */
+html[data-theme="light"] #sectionTabs .tab[aria-selected="false"]{color:#5f6661}
+html[data-theme="light"] #sectionTabs .tab[aria-selected="false"] .tab-count{opacity:.85}
 
 .scene-worldmap .wm-strip,.scene-worldmap .wm-clouds{will-change:transform}
 .wm-pin{position:absolute;width:0;height:0}
@@ -372,3 +375,18 @@ html[data-theme="light"] .nm-spark svg,html[data-theme="light"] .nm-spark-go{col
  .book-tabs{left:112px;top:50%;bottom:auto;transform:translateY(-50%)}
  .book-tabs button{border-left:1px solid var(--line,var(--l-line));border-radius:16px}
 }
+
+/* The A–Z strip and its letter bubble sit just under the Index (#bookTabs, 24), so opening the Index dims them like
+   the rest of the page instead of leaving them bright on top of it; so does the back-to-top button. */
+html:has(#bookTabs:not([hidden])) .to-top{z-index:23}
+/* Over a background scene a name page's title gets a soft halo in the page's own colour, so it stays readable over the
+   brightest or busiest part of the picture (dark green on a purple sky, or on leaves, was hard to read).
+   (--bg always holds the dark page colour, even in the light theme, so the light theme names its own: --l-bg.) */
+#generator{--nm-page:var(--l-bg,#f7f3e9)}
+html[data-theme="dark"] #generator{--nm-page:var(--bg,#141012)}
+#generator:has(> .category-scene) h1{text-shadow:0 0 2px var(--nm-page),0 0 4px var(--nm-page),0 0 10px var(--nm-page),0 0 22px color-mix(in srgb,var(--nm-page) 75%,transparent)}
+/* (The dark theme keeps its coloured glow, with only a thin dark edge added under the letters.) */
+html[data-theme="dark"] #generator:has(> .category-scene) h1{text-shadow:0 0 3px var(--nm-page),0 0 14px color-mix(in srgb,var(--accent,#e2583f) 55%,transparent)}
+/* The search box at the top of a long drop-down list was the dark page colour in the light theme too (its light
+   fallback could never be reached, because --bg is always set): light, like the list, in the light theme. */
+html:not([data-theme="dark"]) .app-select-head input{background:var(--l-surface,#fffdf7)}

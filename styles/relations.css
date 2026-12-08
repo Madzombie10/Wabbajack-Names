@@ -32,3 +32,12 @@
 .bp-path-step{min-height:32px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--text);font:inherit;cursor:pointer}
 .bp-path-here{padding:4px 2px;color:var(--accent)}
 .bp-path-sep{opacity:.6}
+/* In the light theme the Relations screen was the dark page colour (--bg is always the dark one), so its title and
+   lines, set in the light theme's dark ink, could hardly be read: it takes the light theme's own page colour. */
+html:not([data-theme="dark"]) .rel-screen{background:var(--l-bg,#f7f3e9)}
+/* On a computer the Relations screen is drawn at the same size as the page behind it (larger on bigger screens, and
+   with Settings, Size), instead of at phone size in the middle of a big screen; its column stays centred. */
+@media (min-width:900px) and (min-aspect-ratio:5/4){
+ .rel-screen{padding-inline:max(clamp(18px,5vw,40px),calc((100vw - 44rem * var(--z,1)) / 2 + clamp(18px,5vw,40px)))}
+ .rel-screen>*{zoom:var(--z,1)}
+}

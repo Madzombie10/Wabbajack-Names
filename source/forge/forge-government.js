@@ -189,7 +189,8 @@ a clever lawyer has found a loophole that would make them ruler`, motto: 'Strang
   FORGE.tales.government = (ctx, key, rawName) => {
     // A country of someone's own (Fable Forge, Custom) passes its capital, motto, type and ruler in FORGE.hint, so the story agrees with its sheet.
     const hint = FORGE.hint || {};
-    const type = hint.type || GOV_TYPE[rawName] || pick(Object.values(GOV_TYPE)), kind = GOV_KIND[rawName] || key, L = loreFor(kind, type);
+    // (If no government list has arrived yet there is nothing to borrow a type from, so it is the category's own name.)
+    const type = hint.type || GOV_TYPE[rawName] || pick(Object.values(GOV_TYPE)) || catalog.Government?.[key]?.displayName || key, kind = GOV_KIND[rawName] || key, L = loreFor(kind, type);
     const coined = COINED[type];
     const special = BY_TYPE[type], who = kind === 'Strange' && !coined ? WHO_RULER[(type.match(/\b(Monarchy|Council|Tribunal|Directorate|Assembly|Regency|Triumvirate|Synod|Parliament|Duumvirate|Stewardship|Moot)\b/i) || [])[1]?.replace(/^./, c => c.toUpperCase())] : null;
     const chosen = hint.ruler || rulerOf(kind) || {name: 'Ilsa Varrow', g: 'female'}, ruler = chosen.name, title = titleFor(special ? pick(W(special[0])) : who || pick(W(L.ruler)), chosen.g), capital = hint.capital || (kind === 'Star' ? nameFrom('City', 'Futuristic') : nameFrom('City', ['Coastal', 'Inland'])) || place();

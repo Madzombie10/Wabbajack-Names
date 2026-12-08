@@ -29,9 +29,13 @@ const FableForge = (() => {
     const mid = sayName(name, section, key) + (/, /.test(name) ? ',' : '');
     const ctx = {...lore, name: mid, mid, lead: cap(mid), first: section === 'Hero' ? shortName(name) : firstName(name), short: shortName(name), t: THEMES[tName], u: THEMES[uName], plain: THEMES.plain,
       holder: 'its bearer', city: () => FORGE.city(), used: new Set(), given: given || {}};
+    // A kitsune's tails are counted before its story is told, so the fox in the story has as many as its age line says.
+    // (A sheet retelling the story passes the count it already shows, as given.tails.)
+    if (key === 'Kitsune') ctx.tails = ctx.given.tails || rint(1, 9);
     // "The" in a place name reads "the" mid-sentence ("under the Golden Steeple").
     const text = tell(ctx, name, section, key).replace(/([a-z,;:’'] )The (?=[A-Z])/g, '$1the ');
-    return {text, notes: ctx.notes || [], facts: factsFor(ctx, section, key)};
+    // role: the calling the story gave a person, so a sheet can ask for a new story about the same trade (given.role).
+    return {text, notes: ctx.notes || [], facts: factsFor(ctx, section, key), role: ctx.calling || null};
   }
   // ---- Age and calling: a little character sheet for people (and folk, and androids) ----
   // [youngest, oldest, what they are] for "young for an elf". Anyone not listed is a person with a human lifespan.
@@ -64,13 +68,13 @@ const FableForge = (() => {
     Banshee: () => ({value: 'Dead ' + num(rint(60, 1200)) + ' years', note: 'died at ' + rint(20, 60)}),
     Elemental: () => ({value: rint(2, 40) + ' centuries', note: pick(["as old as the river that made them","born in the first storm of the age","older than the mountain they woke in"])}),
     God: () => ({value: 'Older than the world', note: pick(["or so the priests insist","give or take an age","and does not look a day over forever"])}),
-    Kitsune: () => { const tails = rint(1, 9); return {value: num(tails * 100 + rint(0, 99)), note: tails + (tails === 1 ? ' tail' : ' tails') + (tails === 9 ? ', the most there are' : ' so far')}; },
+    Kitsune: ctx => { const tails = ctx?.tails || rint(1, 9); return {value: num(tails * 100 + rint(0, 99)), note: tails + (tails === 1 ? ' tail' : ' tails') + (tails === 9 ? ', the most there are' : ' so far')}; },
     Phoenix: () => ({value: rint(18, 90) + ' this time', note: 'reborn ' + rint(4, 60) + ' times'}),
     Android: () => ({value: 'Built ' + rint(18, 60) + ' years ago', note: pick(["looks about thirty","last serviced in spring","still under warranty, just"])}),
     'Artificial Intelligence': () => ({value: 'Online ' + rint(18, 60) + ' years', note: pick(["which is several lifetimes, to it","first woke during a thunderstorm","has been rebooted twice"])})
   };
-  const ageFor = (section, key) => {
-    if (SPECIAL_AGE[key]) return SPECIAL_AGE[key]();
+  const ageFor = (section, key, ctx) => {
+    if (SPECIAL_AGE[key]) return SPECIAL_AGE[key](ctx);
     const span = section === 'Caster' ? CASTER_SPAN : LIFESPAN[key] || [20, 88];
     const [lo, hi, kind] = span, age = rint(lo, hi), f = (age - lo) / (hi - lo);
     if (!kind) {
@@ -100,7 +104,7 @@ const FableForge = (() => {
     if (section === 'Government') return ctx.govFacts || null;
     if (!PEOPLE_SECTIONS.includes(section)) return null;
     if (section === 'Sci Fi' && !["Cyberpunk","Spacefarer","Android","Cyborg","Alien","Artificial Intelligence"].includes(key)) return null;
-    const facts = [{label: 'Age', ...adult(ageFor(section, key))}];
+    const facts = [{label: 'Age', ...adult(ageFor(section, key, ctx))}];
     if (ctx.calling) facts.push({label: 'Calling', ...callingOf(ctx.calling)});
     return facts;
   }

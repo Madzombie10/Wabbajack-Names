@@ -265,7 +265,13 @@ The sick who touch it are said to sleep well for the first time in years
 It is brought out once a year, and the whole city falls silent
 No thief has ever managed to carry it further than the temple steps`},
     'Cursed Artifact': {maker: () => (nameFrom('Fantasy', ['Witch', 'Demon']) || '').split(', ')[0] || nameFrom('Fantasy', 'Wizard'), home: () => placeMid(nameFrom('Place', 'Realm')),
-      owner: () => pick(['the duke ', 'the collector ', 'the widow ', 'the thief ', 'the heir ']) + nameFrom('Real Names', ['United Kingdom', 'France', 'Italy']),
+      // "The widow" is a woman and "the duke" a man, so their names come from the matching list (it used to give "the
+      // widow Pierre Martin"); the collector, the thief and the heir can be anyone.
+      owner: () => {
+        const [title, g] = pick([['the duke', 'male'], ['the collector'], ['the widow', 'female'], ['the thief'], ['the heir']]);
+        const e = catalog['Real Names']?.[pick(['United Kingdom', 'France', 'Italy'])], gg = g || pick(['female', 'male']), last = e && (e[gg + 'Last'] || e.last);
+        return title + ' ' + (e?.[gg]?.length ? pick(e[gg]) + (last?.length ? ' ' + pick(last) : '') : nameFrom('Real Names', ['United Kingdom', 'France', 'Italy']) || 'Marlowe');
+      },
       made: `{name} was cursed by {maker}, {t.when}, and has brought grief to every owner since
 {maker} made {name} as revenge on the rulers of {home}, and it worked far too well
 {name} was dug up in the ruins of {home}, and the diggers' luck turned that same night

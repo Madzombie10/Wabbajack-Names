@@ -568,7 +568,7 @@ a fox spirit who keeps a tea house
 a guardian fox of the rice fields`, home: `who guards a mountain shrine
 who lives as a human in the city
 in a bamboo forest where the paths keep moving`,
-      look: `a red fox with {count} tails, and very knowing eyes
+      look: `a red fox with {tailCount} tails, and very knowing eyes
 human-looking, apart from the tails that show in their shadow
 small and white, with a single tail tipped in gold`},
     Djinn: {role: `a djinn
@@ -941,11 +941,20 @@ someone worth trusting`
     const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country
 from the old lands`, look: 'hard to describe, and harder to forget'};
     const beast = !!bank.creature;
+    // A kitsune's story agrees with the tails on its age line (ctx.tails, counted in forge-core): only a nine-tailed one
+    // is called that, a one-tailed fox is the small white one, and the red fox has exactly as many tails as it says.
+    let roles = lines(bank.role), looks = bank.look;
+    if (ctx.tails) {
+      roles = roles.filter(r => ctx.tails === 9 || !/nine-tailed/.test(r));
+      looks = lines(bank.look).filter(l => ctx.tails === 1 ? !/\{tailCount\}/.test(l) : !/single tail/.test(l));
+      ctx.tailCount = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'][ctx.tails - 1];
+    }
     // "a wandering hunter who lives in a cabin", but "a changeling who never quite fitted in, and who lives beneath a hollow hill".
-    const role = FORGE.fill(pick(lines(bank.role)), ctx), home = homeFor(bank)(), clause = /^who /.test(home);
+    // (A sheet retelling a person's story keeps their calling: given.role.)
+    const role = ctx.given?.role || FORGE.fill(pick(roles), ctx), home = homeFor(bank)(), clause = /^who /.test(home);
     const long = role.split(' ').length > 3;
     const roleHome = role + (/ who /.test(role) ? (clause ? ', and ' : ', ') : long && (clause || /^(of|from) /.test(home)) ? ', ' : ' ') + home;
-    Object.assign(ctx, P, {role, home, roleHome, look: bank.look, deed: beast ? P.beastDeed : P.deed, rumour: beast ? P.beastRumour : P.rumour});
+    Object.assign(ctx, P, {role, home, roleHome, look: looks, deed: beast ? P.beastDeed : P.deed, rumour: beast ? P.beastRumour : P.rumour});
     ctx.calling = role;
     return compose(ctx, [
       `{name} is {roleHome}

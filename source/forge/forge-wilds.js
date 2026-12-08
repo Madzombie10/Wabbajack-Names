@@ -502,7 +502,8 @@ the bowl of noodles so spicy it set off the smoke alarms`}
   };
   FORGE.tales.tavern = (ctx, key) => {
     const T = TAVERNS[key] || TAVERNS['Fantasy Inn'];
-    const keeper = T.keeper() || 'a very old innkeeper';
+    // A sheet that already names the landlord (its Landlord row) passes that name as given.keeper, so the story agrees.
+    const keeper = ctx.given?.keeper || T.keeper() || 'a very old innkeeper';
     // A bar is a bar, a saloon a saloon: only the old kinds are taverns. Spaceport and cyberpunk places sit in sci-fi towns.
     const venue = /Restaurant/.test(key) ? 'restaurant' : /Bar$/.test(key) ? 'bar' : key === 'Western Saloon' ? 'saloon' : key === 'Village Pub' ? 'pub' : key === 'Dwarven Alehouse' ? 'alehouse' : 'tavern';
     const sci = /Spaceport|Cyberpunk/.test(key);
@@ -785,7 +786,8 @@ learn what is behind the last locked door of the old library`
     const C = CASTERS[key] || CASTERS.Necromancer, school = SCHOOL_OF[key] || 'Necromancy';
     const spells = catalog.Spell?.[school]?.titles || [], S = SPELLS[school] || SPELLS.Fire;
     const pickSpells = FORGE.shuffle(spells).slice(0, 2);
-    const role = FORGE.fill(pick(lines(C.role)), ctx), home = FORGE.fill(pick(lines(C.home)), ctx);
+    // (A sheet retelling a caster's story keeps their calling: given.role.)
+    const role = ctx.given?.role || FORGE.fill(pick(lines(C.role)), ctx), home = FORGE.fill(pick(lines(C.home)), ctx);
     ctx.calling = role;
     const clause = /^who /.test(home), joiner = / who /.test(role) ? (clause ? ', and ' : ', ') : role.split(' ').length > 3 ? ', ' : ' ';
     Object.assign(ctx, CASTER_LIFE, {roleHome: role + joiner + home, school: school.toLowerCase(), effect: S.effect,
@@ -943,7 +945,9 @@ shining mirrors, which dazzle it`,
   FORGE.tales.monster = (ctx, key) => {
     const M = MONSTERS[key] || MONSTERS.Forest;
     // The creature is the last word of the name: a Cave Eel is an eel, a Mourning Bride is a bride.
-    const noun = (ctx.name.replace(/^the /i, '').split(' ').pop() || 'beast').toLowerCase();
+    // A one-word name (Mirefang) is the creature's own name, not what it is, so it is simply a beast.
+    const words = ctx.name.replace(/^the /i, '').split(' ').filter(Boolean);
+    const noun = words.length > 1 ? words.pop().toLowerCase() : 'beast';
     const shapeless = /^(horror|thing|one|hunger|shape|choir|spawn|maw|mouth|ooze|guest|dreamer|watcher)$/.test(noun);
     const person = /^(hag|witch|troll|ogre|knight|bride|piper|walker|wight|ghoul|revenant|lich|siren|harpy|golem|giant|yeti)$/.test(noun);
     const size = shapeless ? 'nameless|shapeless|vast|silent' : person ? 'towering|gaunt|ancient|hulking' : 'giant|monstrous|huge|ancient';

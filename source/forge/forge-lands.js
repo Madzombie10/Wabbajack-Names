@@ -198,6 +198,12 @@ a stagecoach stop that grew into a town`,
 the train station where the railroad ends
 the sheriff's office
 the gallows hill, now a picnic spot`,
+      // Its own things to be known for: a desert theme's "caravanserais and camel trains" do not fit a cattle town.
+      aura: `its cattle drives
+its Saturday-night dances
+its stagecoach inn
+the best horses in the territory
+its sheriff, who has never drawn first`,
       custom: `Everyone tips their hat to the oldest resident
 The whole town turns out for the Saturday dance`, dish: `beans and cornbread
 chilli that could strip paint
@@ -315,6 +321,11 @@ a city built inside the shell of a long-dead sea giant`,
 the kelp gardens, where the fish are herded like sheep
 the drowned palace of the first sea queen
 the singing trench at the city's edge`,
+      aura: `its glass domes
+its kelp gardens
+its pearl divers
+the whales that pass overhead
+its deep, blue quiet`,
       custom: `Every child is given a shell on their first swim, and keeps it for life
 Nobody speaks above a whisper when the whales pass over
 The whole city rises to the surface on the night of the full moon`, dish: `kelp bread
@@ -619,12 +630,14 @@ the Wall of Storms
 the Sunset Coast`,
       ago: f.ago,
       season: `spring\nsummer\nautumn\nwinter`, sight: sights});
+    // A place with its own things to be known for (a city under the sea) uses those, not the plain ones (an old coaching inn).
+    if (p.aura) ctx.t = {...ctx.t, aura: p.aura};
     const intro = p.intro || `{lead} is {desc}, known for {t.aura}
 {lead} is {desc}, famous for {t.aura}
 Known far and wide for {t.aura}, {mid} is {desc}
 Ask any traveller about {mid}, and they will tell you it is {desc}, known for {t.aura}
 {lead}, {desc}, is best known for {t.aura}
-Few places are as {loved|talked about|easy to fall for} as {mid}, {desc} known for {t.aura}`;
+Few places are as {loved|talked about|easy to fall for} as {mid}, {desc}, known for {t.aura}`;
     return compose(ctx, [
       intro,
       {p: .65, s: `At its heart you will find {sight}
@@ -1232,7 +1245,8 @@ Old soldiers from it still meet every year in a tavern in {city}
 Children in {city} still play at being its soldiers
 Its veterans say the hardest battle it ever fought was the peace afterwards`},
     Treaty: {
-      start: `{lead} was signed {ago}, after a war that nobody won
+      // (Not "{ago}": it could say "signed before the war, after a war that nobody won".)
+      start: `{lead} was signed {long ago|in the last days of the old kings|two hundred years ago|in a hard winter}, after a war that nobody won
 {lead} was agreed in a tent by a river, by two rulers who refused to look at each other
 {lead} ended {count} years of war in a single afternoon
 {lead} was drawn up by {who}, who locked both sides in a room until they agreed`,
@@ -1245,7 +1259,7 @@ Its last line reads “{motto}”
 Its seal is a {colour} {emblem}, pressed into the wax by both rulers at once`,
       trouble: `One clause has never been translated the same way twice
 There are whispers that a secret page was torn out before the signing
-Neither side has ever quite forgiven {who} for writing it`,
+Neither side has ever quite forgiven the scribe who wrote it`,
       end: `Every year on the day it was signed, both sides share a meal at the border
 It has been broken twice, and mended twice
 Scholars still argue about what it actually means

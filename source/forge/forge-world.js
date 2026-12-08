@@ -158,13 +158,14 @@ Once, {first} won a laurel crown at the games
     if (key === 'Ancient Greek') {
       Object.assign(ctx, GREEK, {polis: ctx.name.split(' of ')[1] || pick(['Athens', 'Corinth', 'Sparta', 'Thebes', 'Argos', 'Miletus'])});
       // One job for the whole story, shown on the card as their calling.
-      ctx.job = ctx.calling = FORGE.fill(pick(FORGE.lines(GREEK.job)), ctx);
+      // (A sheet retelling the story keeps the same job: given.role.)
+      ctx.job = ctx.calling = ctx.given?.role || FORGE.fill(pick(FORGE.lines(GREEK.job)), ctx);
       return compose(ctx, [`{first} is {job} of {polis}
 {first} of {polis} is {job}, and a good one
 In {polis}, everyone knows {first}, {job}`, `{first} is known for {trait}`, {p: .7, s: GREEK.evening}, GREEK.hope], 1);
     }
     Object.assign(ctx, LIFE, {country: PLACE_NAMES[key] || key});
-    ctx.job = ctx.calling = FORGE.fill(pick(FORGE.lines(LIFE.job)), ctx);
+    ctx.job = ctx.calling = ctx.given?.role || FORGE.fill(pick(FORGE.lines(LIFE.job)), ctx);
     return compose(ctx, [
       `{first} works as {job} in {where}
 {first} grew up in {where} and now works as {job}
@@ -360,25 +361,28 @@ live for a thousand years and sleep for half of them
 sing to their crops
 have no word for lying
 have seven genders and a great many festivals`,
-      first: `learn a human language
-leave its homeworld
+      // (Named "firstTo", not "first": the story's {first} is the alien's own first name, and a list called "first"
+      // used to take its place, giving lines like "Win a human card game is the first of its people".)
+      firstTo: `learn a human language
+leave their homeworld
 be welcomed aboard a human ship
 win a human card game
-taste chocolate, and it has opinions`,
-      body: `It has four arms, two of which it uses only for gesturing
-It is roughly the size of a sofa and very polite
-It changes colour with its mood, which makes it a terrible card player
-It has no eyes, but sees perfectly well
-It smells faintly of cinnamon, which humans find very reassuring`,
+taste chocolate, and they have opinions about it`,
+      // An alien on a Forge sheet is a woman or a man, so the story says "they", never "it".
+      body: `They have four arms, two of which they use only for gesturing
+They are roughly the size of a sofa and very polite
+Their skin changes colour with their mood, which makes them a terrible card player
+They have no eyes, but see perfectly well
+They smell faintly of cinnamon, which humans find very reassuring`,
       plan: c => [`{name} comes from {world}
 {name} was born on {world}
 {name} is a traveller from {world}`,
-        `Its people {people}
+        `Their people {people}
 The people of {name}'s world {people}
 Back home, {name}'s people {people}`,
         {p: .6, s: `{body}`},
-        `{name} is the first of its kind to {first}
-{name} is the first of its people ever to {first}`]},
+        `{name} is the first of their kind to {firstTo}
+{name} is the first of their people ever to {firstTo}`]},
     Starship: {
       class: `long-range explorer
 heavy frigate
@@ -701,8 +705,9 @@ Nothing that falls into it has ever come back`]}
       corp, cap: () => 'Captain ' + (nameFrom('Sci Fi', 'Spacefarer') || 'Okafor'), serial: () => pick(['A', 'K', 'R', 'X', 'Z']) + '-' + (100 + Math.floor(Math.random() * 900))});
     // A moon of a world made in World circles that world, not one picked at random.
     if (ctx.given?.round) ctx.round = ctx.given.round;
-    // People keep one role through the whole story (shown on the card as their calling).
-    if (s.role && ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key)) ctx.role = ctx.calling = FORGE.fill(pick(FORGE.lines(s.role)), ctx);
+    // People keep one role through the whole story (shown on the card as their calling), and a sheet retelling the
+    // story keeps it too (given.role).
+    if (s.role && ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key)) ctx.role = ctx.calling = ctx.given?.role || FORGE.fill(pick(FORGE.lines(s.role)), ctx);
     // After the first sentence, people go by their first name: "Nokar Graft is a street medic ... Nokar once ran ...".
     const plan = s.plan(ctx), person = ['Cyberpunk', 'Spacefarer', 'Android', 'Cyborg', 'Alien'].includes(key);
     const later = b => typeof b === 'string' ? b.replace(/\{name\}/g, '{first}') : {...b, s: later(b.s)};
@@ -717,7 +722,7 @@ is curious about absolutely everything
 is fiercely loyal and a little bit dramatic
 is calm until dinner time
 is a tiny bundle of chaos
-is shy with strangers and a clown at home
+is shy with strangers and a clown with family
 is convinced they are in charge of the house
 has never met anyone they did not like
 is polite, dignified and very easily offended
