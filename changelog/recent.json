@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.228",
+  "date": "8 Dec 2026",
+  "title": "One bar to rule the square",
+  "changes": [
+   "Town view: all the controls now sit in one bar along the bottom (Back, the clock and Speed up, the latest news, Follow, zoom and Help), leaving the town itself clear. The town's name sits over the top left.",
+   "Town view: in the dark theme the bar, the Follow panel and the space around the town map are dark too, instead of bright parchment.",
+   "Town view: on a phone the Follow panel slides up from the bottom bar, and the Follow button no longer covers the floor plan of a building.",
+   "Town view: while you follow someone who hasn't done anything yet, the news line shows where they are instead of just their name."
+  ]
+ },
+ {
   "version": "1.227",
   "date": "8 Dec 2026",
   "title": "Mended lanterns",
