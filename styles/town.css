@@ -123,3 +123,49 @@ html.tl-locked .toast{z-index:70}
 
 .tl-trades{color:var(--text)}
 .tl-trade-w{color:var(--sub)}
+/* The live town fills the screen: the town under everything, and its controls over it in parchment, as the map's own
+   labels are: the back and help seals and the town's name at the top, the clock, the zoom and the latest news at the
+   bottom, and the Follow panel folded away at the right-hand edge until it is wanted. */
+.tl-full:has(.tl-live){--pa:#f4ead0;--pa-line:#8b6b3a;--pa-ink:#3a2814;--pa-rust:#b4532f}
+.tl-full:has(.tl-live) .tl-full-top{position:absolute;z-index:4;inset:0 0 auto;border:0;background:none;pointer-events:none;justify-content:space-between}
+.tl-full:has(.tl-live) .tl-full-top>*{pointer-events:auto}
+.tl-full:has(.tl-live) .tl-back,.tl-full:has(.tl-live) .tl-help{flex:none;width:44px;height:44px;min-width:0;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--pa-line);background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font:700 1.2rem Georgia,serif}
+.tl-full:has(.tl-live) .tl-back span:not(.tl-back-ic){display:none}
+.tl-full:has(.tl-live) .tl-full-name{flex:0 1 auto;max-width:calc(100% - 128px);padding:7px 18px;border:1.5px solid var(--pa-line);border-radius:6px;background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font:italic 700 1.1rem Baskervville,Georgia,serif;text-align:center}
+.tl-full:has(.tl-live) .tl-full-body{position:relative;padding:0;overflow:clip}
+.tl-full .tl-box.tl-live{position:absolute;inset:0;max-width:none;margin:0}
+.tl-full .tl-live .tl-stage{position:absolute;inset:0;width:auto;min-width:0;height:auto;aspect-ratio:auto;margin:0;border-radius:0;box-shadow:none;background:#c9c3a4;background-image:linear-gradient(rgba(10,18,52,var(--nite,0)),rgba(10,18,52,var(--nite,0)));cursor:grab}
+.tl-full .tl-live .tl-stage:active{cursor:grabbing}
+.tl-stage .tl-sq{position:absolute;left:0;top:0;width:100%;height:100%}
+.tl-hud{position:absolute;inset:0;z-index:3;overflow:clip;pointer-events:none;font-family:"DM Sans",system-ui,sans-serif}
+.tl-hud>*{pointer-events:auto}
+.tl-hud-box{border:1.5px solid var(--pa-line);border-radius:14px;background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35)}
+.tl-hud .tl-clockbox{position:absolute;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 66px);display:flex;align-items:center;gap:8px;padding:5px 5px 5px 12px;max-width:calc(100% - 90px)}
+.tl-hud .tl-clockbox .tl-count{font:600 .82rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--pa-ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tl-hud .tl-clockbox .tl-speed{flex:none;min-height:0;margin:0;padding:6px 10px;border:0;border-radius:10px;background:var(--pa-rust);color:#fbeed2;font:700 .78rem "DM Sans",system-ui,sans-serif}
+.tl-hud .tl-zoom{position:absolute;inset:auto 12px calc(env(safe-area-inset-bottom,0px) + 66px) auto;gap:8px}
+.tl-hud .tl-zoom .sm-tool{width:42px;height:42px;border:1.5px solid var(--pa-line);background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font-size:1.15rem}
+.tl-hud .tl-ticker{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);display:flex;gap:10px;align-items:baseline;min-height:0;padding:10px 14px;text-align:left;cursor:pointer;font:500 .86rem/1.3 "DM Sans",system-ui,sans-serif;overflow:hidden}
+.tl-ticker-w{flex:none;font:700 .7rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa-rust)}
+.tl-ticker-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tl-hud .tl-tab{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;min-height:0;padding:14px 8px;border:0;border-radius:12px 0 0 12px;background:var(--pa-rust);color:#fbeed2;box-shadow:-2px 3px 10px rgba(40,25,10,.4);cursor:pointer;transition:right .28s ease}
+.tl-tab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
+.tl-tab span{writing-mode:vertical-rl;transform:rotate(180deg);font:700 .95rem Baskervville,Georgia,serif;letter-spacing:.04em}
+.tl-hud .tl-pill{position:absolute;right:52px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:8px;min-height:0;padding:5px 12px 5px 5px;border-radius:999px;font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer;transition:right .28s ease}
+.tl-hud .tl-pill[hidden]{display:none}
+.tl-pill-dot{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pa-rust);color:#fff;font-weight:700}
+.tl-pill-dot.tl-pill-star{background:#8e5ad0}
+.tl-pill b{color:var(--pa-rust);font-weight:700}
+.tl-hud .tl-panel{--text:#3a2814;--sub:#6b5a44;--surface:#fffaf0;--surface2:#fffaf0;--line:#d6c59e;--accent:#b4532f;--accent-ink:#fff;position:absolute;top:0;right:0;bottom:0;width:min(360px,88vw);overflow-y:auto;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top,0px) + 72px) 14px calc(env(safe-area-inset-bottom,0px) + 20px);background:#f7efd9;color:var(--text);border-left:1.5px solid var(--pa-line);box-shadow:-6px 0 22px rgba(40,25,10,.35);transform:translateX(105%);transition:transform .28s ease;z-index:2}
+.tl-open .tl-panel{transform:none}
+.tl-open .tl-tab{right:min(360px,88vw)}
+.tl-open .tl-pill{right:calc(min(360px,88vw) + 52px)}
+@media (max-width:699px){.tl-open .tl-pill{display:none}}
+.tl-panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.tl-panel-top strong{font:italic 700 1.15rem Baskervville,Georgia,serif}
+.tl-panel-x{width:36px;height:36px;min-height:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--text);cursor:pointer}
+.tl-panel .tl-follow{flex-wrap:wrap;overflow:visible}
+.tl-panel .tl-room-list{margin-top:8px}
+@media (min-width:900px){.tl-hud .tl-clockbox{bottom:18px;left:18px}.tl-hud .tl-zoom{bottom:18px;right:18px}.tl-hud .tl-ticker{left:50%;right:auto;bottom:18px;transform:translateX(-50%);width:min(640px,calc(100% - 520px))}}
+@media (prefers-reduced-motion:reduce){.tl-hud .tl-panel,.tl-hud .tl-tab,.tl-hud .tl-pill{transition:none}}
+html[data-motion=reduce] .tl-hud .tl-panel,html[data-motion=reduce] .tl-hud .tl-tab,html[data-motion=reduce] .tl-hud .tl-pill{transition:none}
