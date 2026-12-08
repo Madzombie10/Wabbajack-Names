@@ -122,49 +122,66 @@ html.tl-locked .toast{z-index:70}
 
 .tl-trades{color:var(--text)}
 .tl-trade-w{color:var(--sub)}
-/* The live town fills the screen: the town under everything, and its controls over it in parchment, as the map's own
-   labels are: the back and help seals and the town's name at the top, the clock, the zoom and the latest news at the
-   bottom, and the Follow panel folded away at the right-hand edge until it is wanted. */
-.tl-full:has(.tl-live){--pa:#f4ead0;--pa-line:#8b6b3a;--pa-ink:#3a2814;--pa-rust:#b4532f}
-.tl-full:has(.tl-live) .tl-full-top{position:absolute;z-index:4;inset:0 0 auto;border:0;background:none;pointer-events:none;justify-content:space-between}
-.tl-full:has(.tl-live) .tl-full-top>*{pointer-events:auto}
-.tl-full:has(.tl-live) .tl-back,.tl-full:has(.tl-live) .tl-help{flex:none;width:44px;height:44px;min-width:0;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--pa-line);background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font:700 1.2rem Georgia,serif}
-.tl-full:has(.tl-live) .tl-back span:not(.tl-back-ic){display:none}
-.tl-full:has(.tl-live) .tl-full-name{flex:0 1 auto;max-width:calc(100% - 128px);padding:7px 18px;border:1.5px solid var(--pa-line);border-radius:6px;background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font:italic 700 1.1rem Baskervville,Georgia,serif;text-align:center}
+/* The live town fills the screen: the town under everything, its name over the top left, and all its controls in one
+   bar along the bottom (Back, the clock and speed, the latest news, Follow, the zoom and Help), in the app's own colours
+   (dark in the dark theme). The Follow panel opens above the bar at the right on a wide screen, and up out of it on a
+   narrow one. */
+.tl-full:has(.tl-live) .tl-full-top{position:absolute;z-index:4;inset:0 0 auto;border:0;background:none;pointer-events:none;padding:calc(env(safe-area-inset-top,0px) + 18px) 20px 0}
+.tl-full:has(.tl-live) .tl-full-name{flex:0 1 auto;max-width:100%;font:italic 600 1.75rem/1.15 Baskervville,Georgia,serif;color:#f6ece2;text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.9)}
 .tl-full:has(.tl-live) .tl-full-body{position:relative;padding:0;overflow:clip}
 .tl-full .tl-box.tl-live{position:absolute;inset:0;max-width:none;margin:0}
-.tl-full .tl-live .tl-stage{position:absolute;inset:0;width:auto;min-width:0;height:auto;aspect-ratio:auto;margin:0;border-radius:0;box-shadow:none;background:#c9c3a4;background-image:linear-gradient(rgba(10,18,52,var(--nite,0)),rgba(10,18,52,var(--nite,0)));cursor:grab}
+.tl-full .tl-live .tl-stage{position:absolute;inset:0;width:auto;min-width:0;height:auto;aspect-ratio:auto;margin:0;border-radius:0;box-shadow:none;background:var(--bg);background-image:linear-gradient(rgba(10,18,52,var(--nite,0)),rgba(10,18,52,var(--nite,0)));cursor:grab}
 .tl-full .tl-live .tl-stage:active{cursor:grabbing}
 .tl-stage .tl-sq{position:absolute;left:0;top:0;width:100%;height:100%}
 .tl-hud{position:absolute;inset:0;z-index:3;overflow:clip;pointer-events:none;font-family:"DM Sans",system-ui,sans-serif}
 .tl-hud>*{pointer-events:auto}
-.tl-hud-box{border:1.5px solid var(--pa-line);border-radius:14px;background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35)}
-.tl-hud .tl-clockbox{position:absolute;left:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 66px);display:flex;align-items:center;gap:8px;padding:5px 5px 5px 12px;max-width:calc(100% - 90px)}
-.tl-hud .tl-clockbox .tl-count{font:600 .82rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--pa-ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tl-hud .tl-clockbox .tl-speed{flex:none;min-height:0;margin:0;padding:6px 10px;border:0;border-radius:10px;background:var(--pa-rust);color:#fbeed2;font:700 .78rem "DM Sans",system-ui,sans-serif}
-.tl-hud .tl-zoom{position:absolute;inset:auto 12px calc(env(safe-area-inset-bottom,0px) + 66px) auto;gap:8px}
-.tl-hud .tl-zoom .sm-tool{width:42px;height:42px;border:1.5px solid var(--pa-line);background:var(--pa);color:var(--pa-ink);box-shadow:0 3px 10px rgba(40,25,10,.35);font-size:1.15rem}
-.tl-hud .tl-ticker{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);display:flex;gap:10px;align-items:baseline;min-height:0;padding:10px 14px;text-align:left;cursor:pointer;font:500 .86rem/1.3 "DM Sans",system-ui,sans-serif;overflow:hidden}
-.tl-ticker-w{flex:none;font:700 .7rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--pa-rust)}
+/* (a box of its own over the town: the clock on a narrow screen, and the "stop following" pill) */
+.tl-hud-box{border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--bg) 92%,transparent);color:var(--text);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+/* The bar */
+.tl-dock{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);transform:translateX(-50%);width:min(1080px,calc(100% - 32px));box-sizing:border-box;min-height:62px;padding:8px;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--bg) 92%,transparent);color:var(--text);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.tl-dock .tl-back,.tl-dock .tl-help,.tl-dock .tl-zoom .sm-tool{flex:none;width:44px;height:44px;min-width:0;min-height:0;padding:0;display:grid;place-items:center;border:0;border-radius:12px;background:var(--surface);color:var(--text);box-shadow:none;font:700 1.15rem/1 Georgia,serif;cursor:pointer}
+.tl-dock .tl-back span:not(.tl-back-ic){display:none}
+.tl-dock .tl-back-ic{color:var(--text);font-size:1.7rem;margin-top:-4px}
+.tl-dock .tl-help{background:none;color:var(--sub)}
+.tl-dock .tl-zoom{position:static;flex:none;display:flex;flex-direction:row;gap:4px;padding-left:10px;border-left:1px solid var(--line)}
+.tl-dock .tl-zoom .sm-tool{width:40px}
+.tl-dock .tl-hud-box{border:0;border-radius:0;background:none;box-shadow:none}
+.tl-dock .tl-clockbox{flex:none;display:flex;align-items:center;gap:10px;padding:0 10px;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.tl-clockbox .tl-count{font:700 .95rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--text);white-space:nowrap}
+.tl-hud .tl-clockbox .tl-speed{flex:none;min-height:0;height:34px;margin:0;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--text);font:600 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.tl-hud .tl-clockbox .tl-speed[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+.tl-dock .tl-ticker{flex:1;min-width:0;height:44px;display:flex;align-items:center;gap:10px;padding:0 6px;text-align:left;cursor:pointer;font:500 .92rem/1.3 "DM Sans",system-ui,sans-serif;color:var(--text)}
+.tl-ticker-w{flex:none;font:700 .68rem "DM Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
 .tl-ticker-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tl-hud .tl-tab{position:absolute;right:0;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;min-height:0;padding:14px 8px;border:0;border-radius:12px 0 0 12px;background:var(--pa-rust);color:#fbeed2;box-shadow:-2px 3px 10px rgba(40,25,10,.4);cursor:pointer;transition:right .28s ease}
-.tl-tab svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2}
-.tl-tab span{writing-mode:vertical-rl;transform:rotate(180deg);font:700 .95rem Baskervville,Georgia,serif;letter-spacing:.04em}
-.tl-hud .tl-pill{position:absolute;right:52px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:8px;min-height:0;padding:5px 12px 5px 5px;border-radius:999px;font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer;transition:right .28s ease}
+.tl-dock .tl-tab{flex:none;height:44px;display:flex;align-items:center;justify-content:center;gap:8px;min-height:0;padding:0 16px;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);box-shadow:none;font:700 .95rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.tl-tab svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2}
+/* Following someone: a pill above the bar's right end stops it */
+.tl-hud .tl-pill{position:absolute;right:max(16px,calc(50% - 540px));bottom:calc(env(safe-area-inset-bottom,0px) + 90px);display:flex;align-items:center;gap:8px;min-height:0;padding:5px 12px 5px 5px;border-radius:999px;font:600 .9rem "DM Sans",system-ui,sans-serif;cursor:pointer;transition:right .28s ease}
 .tl-hud .tl-pill[hidden]{display:none}
-.tl-pill-dot{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pa-rust);color:#fff;font-weight:700}
-.tl-pill-dot.tl-pill-star{background:#8e5ad0}
-.tl-pill b{color:var(--pa-rust);font-weight:700}
-.tl-hud .tl-panel{--text:#3a2814;--sub:#6b5a44;--surface:#fffaf0;--surface2:#fffaf0;--line:#d6c59e;--accent:#b4532f;--accent-ink:#fff;position:absolute;top:0;right:0;bottom:0;width:min(360px,88vw);overflow-y:auto;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top,0px) + 72px) 14px calc(env(safe-area-inset-bottom,0px) + 20px);background:#f7efd9;color:var(--text);border-left:1.5px solid var(--pa-line);box-shadow:-6px 0 22px rgba(40,25,10,.35);transform:translateX(105%);transition:transform .28s ease;z-index:2}
-.tl-open .tl-panel{transform:none}
-.tl-open .tl-tab{right:min(360px,88vw)}
-.tl-open .tl-pill{right:calc(min(360px,88vw) + 52px)}
-@media (max-width:699px){.tl-open .tl-pill{display:none}}
+.tl-pill-dot{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:700}
+.tl-pill-dot.tl-pill-star{background:#8e5ad0;color:#fff}
+.tl-pill b{color:var(--accent);font-weight:700}
+/* The Follow panel, in the page's own colours (dark in the dark theme) */
+.tl-hud .tl-panel{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:max(16px,calc(50% - 540px));bottom:calc(env(safe-area-inset-bottom,0px) + 92px);width:min(360px,calc(100% - 32px));box-sizing:border-box;overflow-y:auto;overscroll-behavior:contain;padding:14px 16px 20px;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--text);box-shadow:0 10px 30px rgba(0,0,0,.5);transform:translateX(calc(100% + 40px));visibility:hidden;transition:transform .28s ease,visibility 0s .28s;z-index:2}
+.tl-open .tl-panel{transform:none;visibility:visible;transition:transform .28s ease}
+.tl-open .tl-pill{right:calc(max(16px,calc(50% - 540px)) + min(360px,calc(100% - 32px)) + 12px)}
+@media (max-width:699px){
+  .tl-full:has(.tl-live) .tl-full-name{font-size:1.45rem}
+  .tl-dock{left:0;right:0;bottom:0;transform:none;width:auto;min-height:0;border-radius:0;border-width:1px 0 0;padding:8px 10px calc(env(safe-area-inset-bottom,0px) + 10px);gap:6px;background:var(--bg);box-shadow:none}
+  .tl-dock .tl-ticker{display:none}
+  .tl-dock .tl-tab{flex:1}
+  .tl-dock .tl-zoom{padding-left:0;border-left:0}
+  /* (the clock and speed sit just above the bar, at the left) */
+  .tl-dock .tl-clockbox{position:absolute;left:10px;bottom:calc(100% + 10px);padding:5px 5px 5px 12px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--bg) 92%,transparent);box-shadow:0 6px 18px rgba(0,0,0,.4)}
+  .tl-hud .tl-pill{right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 72px)}
+  .tl-open .tl-pill{display:none}
+  .tl-hud .tl-panel{top:auto;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 62px);width:auto;height:min(64%,560px);border-radius:20px 20px 0 0;border-width:1px 0 0;transform:translateY(calc(100% + 80px));z-index:5}
+  .tl-open .tl-panel{transform:none}
+}
 .tl-panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
 .tl-panel-top strong{font:italic 700 1.15rem Baskervville,Georgia,serif}
 .tl-panel-x{width:36px;height:36px;min-height:0;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--text);cursor:pointer}
 .tl-panel .tl-follow{flex-wrap:wrap;overflow:visible}
 .tl-panel .tl-room-list{margin-top:8px}
-@media (min-width:900px){.tl-hud .tl-clockbox{bottom:18px;left:18px}.tl-hud .tl-zoom{bottom:18px;right:18px}.tl-hud .tl-ticker{left:50%;right:auto;bottom:18px;transform:translateX(-50%);width:min(640px,calc(100% - 520px))}}
-@media (prefers-reduced-motion:reduce){.tl-hud .tl-panel,.tl-hud .tl-tab,.tl-hud .tl-pill{transition:none}}
-html[data-motion=reduce] .tl-hud .tl-panel,html[data-motion=reduce] .tl-hud .tl-tab,html[data-motion=reduce] .tl-hud .tl-pill{transition:none}
+@media (prefers-reduced-motion:reduce){.tl-hud .tl-panel,.tl-hud .tl-pill{transition:none}}
+html[data-motion=reduce] .tl-hud .tl-panel,html[data-motion=reduce] .tl-hud .tl-pill{transition:none}
