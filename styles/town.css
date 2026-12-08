@@ -34,6 +34,8 @@
 .tl-hunt b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
 .tl-hg{color:var(--sub);font-size:.8rem}
 .tl-hr{font-style:italic}
+/* What the slayer took from a legendary creature (its picture comes with styles/items.css). */
+.tl-hdrop{grid-column:2;margin-top:3px;font-size:.84rem;color:var(--text)}
 .tl-crew{list-style:none;margin:4px 0;padding:0}.tl-box .tl-crew li{padding:5px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);font:400 .86rem/1.35 "DM Sans",system-ui,sans-serif;color:var(--sub)}.tl-crew li:last-child{border-bottom:0}.tl-crew b{font:600 .95rem "Baskervville",Georgia,serif;color:var(--text)}
 .tl-crew .tl-crew-tap{cursor:pointer;-webkit-tap-highlight-color:transparent}.tl-crew .tl-crew-tap>b::after{content:" ›";color:var(--sub);font-weight:400}.tl-crew .tl-crew-tap[aria-expanded="true"]>b::after{content:" ⌄"}.tl-crew .tl-folk-more:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px}
 .tl-live{margin-top:8px}
@@ -58,9 +60,9 @@
 .tl-rm-heard{display:block;color:var(--sub);font-size:.78rem;font-style:italic;margin:3px 0 6px}
 /* Watching a town live: full screen, with Back at the top left. */
 html.tl-locked,html.tl-locked body{overflow:hidden}
-html.tl-locked:not([data-forge="overlay"]) body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble){content-visibility:hidden}
+html.tl-locked:not([data-forge="overlay"]) body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble):not(.it-scrim){content-visibility:hidden}
 html.tl-locked[data-forge="overlay"] .tl-full{visibility:hidden}
-html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble),html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble) *{animation-play-state:paused!important}
+html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble):not(.it-scrim),html.tl-locked body>:not(.tl-full):not(.toast):not(.gd):not(.gd-bubble):not(.it-scrim) *{animation-play-state:paused!important}
 /* A Forge sheet opened from a town view sits over it and must still play its way in (paused, it stayed see-through and caught every tap) */
 html.tl-locked[data-forge="overlay"] #blueprint,html.tl-locked[data-forge="overlay"] #blueprint *{animation-play-state:running!important}
 .tl-full{position:fixed;inset:0;z-index:63;display:flex;flex-direction:column;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif}

@@ -1,0 +1,59 @@
+/* Item pictures (gear.js): the painted pictures of treasures, legendary gear and artifacts, in a soft frame lit from
+   behind in the thing's own colour; a character's Equipment list; and a thing's own card, over everything. */
+
+/* ---- A picture in its frame ---- */
+.it-pic{position:relative;flex:none;display:grid;place-items:center;width:var(--it-size,44px);height:var(--it-size,44px);border-radius:calc(var(--it-size,44px) * .2);background:radial-gradient(circle at 50% 46%,var(--it-glow,transparent),transparent 70%),color-mix(in srgb,var(--bg,#141012) 70%,#000);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--line,#553f42) 80%,transparent)}
+html[data-theme="light"] .it-pic{background:radial-gradient(circle at 50% 46%,var(--it-glow,transparent),transparent 70%),#fbf6ea;box-shadow:inset 0 0 0 1px #d8c8a4}
+.it-pic canvas{display:block;width:var(--it-size,44px);height:var(--it-size,44px)}
+.it-pic[role="button"]{cursor:pointer}
+.it-pic[role="button"]:focus-visible{outline:2px solid var(--accent,#e2583f);outline-offset:2px}
+
+/* ---- Equipment: someone's legendary gear and artifacts ---- */
+.it-gear{margin:14px 0 6px}
+.it-gear-h{margin:0 0 6px;font:700 .7rem "DM Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--sub)}
+.it-gear-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.it-gear-list li{margin:0;padding:0;border:0}
+.it-gear-list li::before{content:none}
+.it-row{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:4px 8px 4px 4px;border:1px solid color-mix(in srgb,var(--line,#553f42) 70%,transparent);border-radius:12px;background:color-mix(in srgb,var(--surface2,#33282a) 50%,transparent);color:var(--text);text-align:left;font:inherit;cursor:pointer}
+.it-row:hover{border-color:var(--accent,#e2583f)}
+.it-row-w{display:flex;flex-direction:column;gap:2px;min-width:0}
+.it-row-n{font:600 .95rem/1.25 "Baskervville",Georgia,serif;color:var(--text)}
+.it-row-s{font:600 .66rem/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--sub)}
+/* (inside a town's building, under someone's few lines) */
+.tl-gear{margin:8px 0 2px}
+
+/* ---- A thing's card ---- */
+.it-scrim{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:16px;background:color-mix(in srgb,#000 62%,transparent);overflow:auto}
+.it-card{position:relative;width:min(380px,100%);max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box;padding:16px 18px 18px;border:1px solid var(--line,#553f42);border-radius:22px;background:var(--surface,#211a1b);color:var(--text,#f1e6dc);font-family:"DM Sans",system-ui,sans-serif;box-shadow:0 24px 60px #000a}
+.it-x{position:absolute;top:12px;right:12px;z-index:1;width:40px;height:40px;min-height:0;padding:0;display:grid;place-items:center;border:1px solid var(--line,#553f42);border-radius:50%;background:color-mix(in srgb,var(--surface,#211a1b) 80%,transparent);color:var(--text);font-size:1rem;cursor:pointer}
+.it-art{display:grid;place-items:center;aspect-ratio:1/.9;margin:0 -4px 6px;border-radius:16px;background:radial-gradient(circle at 50% 48%,var(--it-glow,transparent),transparent 62%),color-mix(in srgb,var(--bg,#141012) 75%,#000)}
+html[data-theme="light"] .it-art{background:radial-gradient(circle at 50% 48%,var(--it-glow,transparent),transparent 62%),#fbf6ea}
+.it-art canvas{width:min(270px,78%);height:auto;aspect-ratio:1}
+.it-name{margin:10px 0 8px;font:500 1.75rem/1.1 "Baskervville",Georgia,serif;color:var(--accent,#e2583f)}
+.it-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.it-tags span{padding:3px 11px;border:1px solid var(--line,#553f42);border-radius:999px;font-size:.8rem;color:var(--text)}
+.it-tags .it-rare{border-color:var(--it-tint,var(--accent));color:var(--it-tint,var(--accent))}
+html[data-theme="light"] .it-tags .it-rare{border-color:var(--accent);color:var(--accent)}
+.it-line{margin:0 0 8px;font:italic 1.02rem/1.4 "Baskervville",Georgia,serif;color:var(--text)}
+.it-hist{margin:0 0 8px;font-size:.92rem;line-height:1.45;color:var(--text)}
+.it-from{margin:8px 0 0;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sub)}
+.it-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.it-acts > *{flex:1 1 140px}
+.it-sheet{min-height:44px;padding:8px 16px;border:1px solid var(--accent,#e2583f);border-radius:999px;background:none;color:var(--text);font:600 .92rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.it-acts .kp-btn{justify-content:center;min-height:44px}
+
+/* ---- In a treasury's vault: each treasure's picture, with its number on the frame's corner ---- */
+.tl-item-row.tl-pictured{align-items:center;gap:14px}
+.tl-vault-pic .tl-item-n{position:absolute;left:-6px;top:-6px;transform:scale(.8);transform-origin:top left}
+.tl-item-tap{cursor:pointer;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--sub) 50%,transparent);text-underline-offset:3px}
+/* (on a treasure place's card, in front of its name) */
+.tl-who.tl-who-pictured{display:flex;align-items:center;gap:12px;margin:8px 0 4px}
+
+/* ---- A creature's hunts: the gear carried and what was taken ---- */
+.tl-hg,.tl-hdrop{display:flex;align-items:center;gap:8px}
+.tl-hpic{flex:none;min-height:0;padding:0;border:0;background:none;border-radius:9px;cursor:pointer;line-height:0}
+
+/* ---- The Fable Forge: an artifact's picture on its card ---- */
+.bp-tarot.bp-pictured .bp-emblem{margin:-6px -8px}
+.bp-item.it-pic{background:radial-gradient(circle at 50% 46%,var(--it-glow,transparent),transparent 68%);box-shadow:none}
+html[data-theme="light"] .bp-item.it-pic{background:radial-gradient(circle at 50% 46%,var(--it-glow,transparent),transparent 68%)}
