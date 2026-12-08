@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.224",
+  "date": "8 Dec 2026",
+  "title": "Banners on the field",
+  "changes": [
+   "World: battles can now be replayed on the map. The History tab has a new \"Battles to replay\" list of every battle the world remembers, newest first: the battles of wars still being fought, the sieges that took towns, and the great hunts for legendary creatures. Pick one and press Replay: the map flies to the place where it happened and zooms in, the two armies draw up in their realms' colours, advance, clash, and one side breaks and runs, ending just as the history says.",
+   "World: each army looks like the people who fight in it. Elves, dwarves, orcs with their trolls, goblins, knights, giants, werewolf clans and more in the old ages; riflemen, tanks and field guns in the modern age; troopers, hover tanks and walkers in the far future; and broods of strange warriors on alien worlds. Sieges bring catapults or guns against the walls, and dragons breathe fire.",
+   "World: a small player sits over the map during a replay, with the battle's name, a bar for each side's strength that falls as the battle goes on, a line saying what is happening, play and pause, a timeline you can drag to any moment, and normal or double speed. On a phone the replay fills the screen and gives it back when you close it. With reduced motion turned on, it steps through the battle's moments as still pictures instead.",
+   "World: a war's page has a \"Replay the battle\" button, and a legendary creature's record of hunts has a button to replay its last great hunt (or the one that slew it). Crossed swords on the map mark where battles were fought; tap them to open the battle.",
+   "World: when a war ends, the world now remembers where its last battle was fought and who won, so every war from now on can be replayed. Worlds made before this still have their sieges and hunts to replay."
+  ]
+ },
+ {
   "version": "1.223",
   "date": "8 Dec 2026",
   "title": "Sand seas, snow lands and storybook oaks",
