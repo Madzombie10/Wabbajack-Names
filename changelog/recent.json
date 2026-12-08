@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.222",
+  "date": "8 Dec 2026",
+  "title": "Where the rivers run",
+  "changes": [
+   "World: a river that runs through a canyon is now cut down through it. The canyon follows the river's own course, and the river runs along the canyon floor and out the other end as one river, instead of being drawn straight across the top of it.",
+   "World: rivers flow into the sea and lakes cleanly. A river's water now stops just past the shore and runs into the sea's own, and the darker band of damp ground along its banks ends before the coast, so there is no dark rounded blob poking out into the water at its mouth.",
+   "World: hills no longer pile up on top of one another. Each hill is kept only if it stands clear of its neighbours, so hilly country reads as tidy rows of hills, and the same hills show at every zoom.",
+   "World in Firefox: the map no longer stutters while dragged in full screen. Firefox was unpacking the stored squares of land, and making their smaller copies, on the page's own thread while the map moved; that is now done on a helper thread. And where working out the names and towns over the map is slow, it is done every third or fourth picture while the map moves, with the names slid along with the land in between.",
+   "World Workshop: the little worlds circling the page and quill are shaded by the graphics chip instead of being worked out dot by dot on the phone's processor. Each picture of them now takes a small fraction of the work it did, so the Workshop slides in smoothly.",
+   "World Workshop: the chip is made ready for the little worlds while the Choose your path book is open and still, rather than in the Workshop's first picture as it fades in.",
+   "World Workshop: the faint orbit rings are drawn once and kept, rather than again for every picture."
+  ]
+ },
+ {
   "version": "1.221",
   "date": "7 Dec 2026",
   "title": "Lighter skies",
