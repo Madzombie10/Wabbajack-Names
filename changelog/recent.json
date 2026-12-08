@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.226",
+  "date": "8 Dec 2026",
+  "title": "The relics wake",
+  "changes": [
+   "Treasures: legendary artifacts and relics now look alive with their own magic. Streams of light wind round them, passing in front and behind; their power shows through from within as lit runes, or as glowing cracks on fiery and cursed things and on trophies taken from legendary monsters; their glow catches along their edges; and motes of light float about them.",
+   "Treasures: the effect is fullest on the big card when you open a treasure, and lighter on the small pictures in lists, so they stay easy to read.",
+   "Treasures: this applies everywhere the pictures appear: the Treasury, the Fable Forge card, characters' gear in World, and drops from monster hunts. Ordinary and fine pieces keep their plainer look, so legendary things stand out."
+  ]
+ },
+ {
   "version": "1.225",
   "date": "8 Dec 2026",
   "title": "Lanterns on the high street",

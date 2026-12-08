@@ -1611,6 +1611,19 @@
   "Could not copy",
   "Leave full screen",
   "Back to your last world",
-  "World Workshop"
+  "World Workshop",
+  [
+   "Monster",
+   "Mythology"
+  ],
+  [
+   "Dragon",
+   "Giant",
+   "Troll",
+   "Gorgon",
+   "Lamia",
+   "Demon",
+   "Ghoul"
+  ]
  ]
 }
