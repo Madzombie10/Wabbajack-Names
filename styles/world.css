@@ -480,3 +480,40 @@ html[data-page="world"] #wStars svg{display:none}
 #world.w-carded .w-qfacts,#world.w-carded .w-tabs,#world.w-carded .w-clockrow{display:none}
 /* On a narrow phone the three counts sit a little closer, so every word fits. */
 @media (max-width:440px){.w-qcell{gap:4px;padding:6px 4px}.w-qcell b{font-size:1.2rem}.w-qcell>span:last-child{font-size:.72rem}.w-qicon svg{width:15px;height:15px}}
+/* A battle replayed on the map (battle.js): the armies on their own layer over the map, the battle's name and each side's
+   strength along the top, and what is happening with play, the timeline and speed along the bottom. The rest of the
+   map's buttons fade away while it plays, as they do when following a ship. */
+.w-battle-cv{position:absolute;pointer-events:none;z-index:2}
+.w-battle-top,.w-battle-bot{position:absolute;left:50%;transform:translateX(-50%);z-index:4;width:min(560px,calc(100% - 24px));box-sizing:border-box;padding:8px 12px;border-radius:12px;background:rgba(14,18,28,.78);color:#f1e9da;box-shadow:0 4px 18px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.w-battle-top{top:10px}
+.w-battle-bot{bottom:10px}
+#world.w-fullscreen .w-battle-top{top:calc(12px + env(safe-area-inset-top,0px))}
+#world.w-fullscreen .w-battle-bot{bottom:calc(12px + env(safe-area-inset-bottom,0px))}
+.w-battle-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-family:Georgia,serif}
+.w-battle-title b{font-size:1.02rem}
+.w-battle-title span{font-size:.8rem;opacity:.75}
+.w-battle-bars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
+.w-battle-bar{position:relative;display:flex;justify-content:space-between;align-items:center;min-width:0;height:20px;padding:0 6px;border-radius:5px;background:rgba(255,255,255,.1);overflow:hidden;font-size:.76rem}
+.w-battle-bar span{position:relative;z-index:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px rgba(0,0,0,.7)}
+.w-battle-bar i{position:absolute;left:0;top:0;bottom:0;opacity:.75;transition:width .3s}
+.w-battle-bar:last-child i{left:auto;right:0}
+.w-battle-bar:last-child{flex-direction:row-reverse}
+.w-battle-line{margin:0 0 6px;min-height:1.3em;font-family:Georgia,serif;font-style:italic;font-size:.9rem;line-height:1.3}
+.w-battle-ctl{display:flex;align-items:center;gap:8px}
+.w-battle-ctl button{flex:none;min-width:36px;height:36px;border:0;border-radius:18px;background:rgba(255,255,255,.14);color:inherit;font:inherit;font-size:.9rem;cursor:pointer}
+.w-battle-ctl button:hover{background:rgba(255,255,255,.24)}
+.w-battle-ctl button:focus-visible{outline:2px solid #e8c26a;outline-offset:2px}
+.w-battle-track{position:relative;flex:1;min-width:0;display:flex;align-items:center}
+.w-battle-range{width:100%;margin:0;accent-color:#e8c26a;height:28px;cursor:pointer}
+.w-battle-ticks{position:absolute;left:8px;right:8px;top:50%;height:0;pointer-events:none}
+.w-battle-ticks i{position:absolute;top:-9px;width:2px;height:6px;margin-left:-1px;border-radius:1px;background:rgba(241,233,218,.55)}
+html[data-theme="light"] .w-battle-top,html[data-theme="light"] .w-battle-bot{background:rgba(250,246,236,.88);color:#2c241a;box-shadow:0 4px 16px rgba(60,40,20,.2)}
+html[data-theme="light"] .w-battle-bar{background:rgba(60,40,20,.1)}
+html[data-theme="light"] .w-battle-bar span{text-shadow:0 1px 1px rgba(255,255,255,.8)}
+html[data-theme="light"] .w-battle-ctl button{background:rgba(60,40,20,.1)}
+html[data-theme="light"] .w-battle-ctl button:hover{background:rgba(60,40,20,.18)}
+html[data-theme="light"] .w-battle-ticks i{background:rgba(60,40,20,.45)}
+html[data-theme="light"] .w-battle-range{accent-color:#9a6a1c}
+#world .w-globe.w-battling>:not(canvas):not(.w-battle-top):not(.w-battle-bot),#world:has(.w-battling) .w-full-close{opacity:0;pointer-events:none}
+.w-battle-go{display:inline-block;margin:10px 0 2px}
+@media (max-width:440px){.w-battle-top,.w-battle-bot{padding:6px 9px}.w-battle-title b{font-size:.94rem}.w-battle-line{font-size:.84rem}}
