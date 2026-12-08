@@ -1,5 +1,26 @@
 [
  {
+  "version": "1.223",
+  "date": "8 Dec 2026",
+  "title": "Sand seas, snow lands and storybook oaks",
+  "changes": [
+   "World: rivers now open into the sea and lakes. Where a river reaches the water, the sea runs a little way up into it as a small widening inlet with its own shoreline, and the river's blue fades into the sea's own colour, so there is no longer a coastline drawn straight across a river's mouth. A river that ends in a pond too small to show on the map now runs into a little pool instead of stopping in the grass.",
+   "World: up close, stones lie in small groups, a bigger stone with a few smaller ones tumbled round it, instead of single stones dotted evenly all over the ground, and each group suits where it lies: warm banded sandstone in the deserts and round the mesas, mossy stone by rivers and in wet ground, snow-capped stone in the cold and where snow lies in winter, and plain grey stone elsewhere. No stone is put down on a tree or a house.",
+   "World: up close, the trees follow the seasons where they stand. In autumn the leafy trees turn gold and orange; in winter they stand bare, with snow along their boughs where it is cold enough for snow to lie, and the firs carry snow on their branches. The olive trees of the dry lands and the trees of the warm tropics stay green all year.",
+   "World: the travellers on the roads are all sorts of people now. Each has a look of their own: skin from fair to deep brown, hair of every shade including grey and white, coats, long robes, hats, hoods, scarves and caps, and some carry a pack, a staff, a basket or a bundle. Some walk alone and some in pairs, and riders differ in the same ways. In the modern age they wear brighter jackets and carry bags.",
+   "World: canyons are drawn clear. Trees, fields, hills, stones and the close-up houses are no longer drawn on a canyon's walls or floor, or right on its lip; they stand along its edges instead.",
+   "World: things on the ground no longer pile into one another. Volcanoes, mesas, crags and hills each keep a little room of their own, and up close the houses, trees and stones around a town are kept off its fields.",
+   "World: new worlds can have whole regions of one kind of land: a great sand desert covered in dunes, a wide swamp of reeds and pools, or a snow land below the ice. Which ones a world has, and where, is up to its dice; most new worlds have at least one. Worlds you already have stay as they were.",
+   "World: towns in newly made worlds are built in places that suit them: in valleys, mountain passes, basins, on hilltops, at river forks, beside lakes, on cliffs, in forest clearings and down in canyons. Canyons are drawn as a real drop, with red rock walls and a floor, and some canyon folk live in homes cut into the walls.",
+   "World: up close, the old ages have open fields of strip crops with sheaves, rail fences and barns, watermills on the rivers, timber bridges in the countryside and grand king's bridges near the capitals. Fields keep off the rivers, and every house stands on a plot of its own.",
+   "World: swamps are reed beds and bogs: dark peaty pools with soft muddy edges, lily pads, bulrushes, grassy tussocks and the odd dead tree hung with moss. Neighbouring swamps run together into one big marsh, and the deserts are seas of big inked dunes and open sand with ripples, scrub and rocks. Dunes are only found out in true desert, never among rock or grass.",
+   "World: leafy woods are storybook oaks up close, broad round crowns lit by the sun, with now and then a great old spreading oak. Firs grow mostly in the north, so woods in the middle of the world are leafy and the northern woods are dark firs, at every zoom. There are more kinds of tree for each place too: willows by water, birches in the cool north, olives in the dry lands, palms in the tropics and blossom in spring.",
+   "World: hills are low rolling ridges with a sunlit face and a shaded face, and fewer of them, so hill country rolls gently instead of being crowded with bumps.",
+   "World: everything that stands up stays upright however the globe turns: mountains, trees, hills, houses, town icons, barns, mills, reeds and dunes. Travellers, wagons and trade ships face the way they are going along the roads and rivers.",
+   "World: the map icons are a new drawn set, and moving about the map close up is smooth again: the houses, trees and stones round you stay put while you drag and zoom."
+  ]
+ },
+ {
   "version": "1.222",
   "date": "8 Dec 2026",
   "title": "Where the rivers run",
