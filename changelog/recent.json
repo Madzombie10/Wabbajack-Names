@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.236",
+  "date": "9 Dec 2026",
+  "title": "The map keeps a diary of its stumbles",
+  "changes": [
+   "World's speed readout (type SPEED in the world code box) now has a hitch recorder: every frame that comes late is noted with what it was doing (the globe, handing land over to the graphics chip, painting land, names and drawings, travellers and tokens), plus what happened in the first 20 seconds after a world appears. A picture of it shows exactly what causes a stutter.",
+   "The map's stores of little pictures (names, icons, trees, marks) now let go only of the ones used longest ago when they fill up, instead of throwing everything away at once and repainting the whole screen in one go. This removes a stutter that came back now and then the longer the map was used.",
+   "Sharp land squares are handed to the graphics chip in small amounts per frame, so a slow handover no longer stalls the map while it moves."
+  ]
+ },
+ {
   "version": "1.235",
   "date": "9 Dec 2026",
   "title": "The globe keeps its face",
