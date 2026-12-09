@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.238",
+  "date": "9 Dec 2026",
+  "title": "The map learns how much it can carry",
+  "changes": [
+   "World: on some phones the graphics chip agreed to hold every square of the land, then quietly failed to, and the land came out see-through, with an old, blurry picture of the globe showing behind the names and mountains. Now each square is checked as it goes onto the chip: one dot is read back. If it is missing, the chip is holding too much, so the app keeps fewer squares sharp at once, remembers that number for this device, and the next world starts with a size it can hold.",
+   "The speed readout shows how many squares were checked, how many were missing, and how many this device holds. Typing SQUARES in the world code box forgets that number, so the biggest size is tried again."
+  ]
+ },
+ {
   "version": "1.237",
   "date": "9 Dec 2026",
   "title": "Room for every hill and harbour",
