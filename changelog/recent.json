@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.231",
+  "date": "9 Dec 2026",
+  "title": "Clean shores and land that is ready before you get there",
+  "changes": [
+   "World, zoomed right out: the globe is now drawn at your screen's full sharpness, and its coasts follow a smooth curve instead of the squares of the map, so shores no longer look jagged or pixelated.",
+   "World, while dragging: the squares of land just off the edge of the screen are now made ready while you drag, not only once you stop, so land no longer shows up bare and then pops in with its forests and detail a moment later.",
+   "World: snow blowing off the high peaks no longer disappears from some mountains until you move the map. Every high peak on screen now has it; only very crowded screens are thinned, and always the same peaks.",
+   "World, with the globe's edge in view: things coming round the edge appear while they are still small and close to it, instead of popping in further round.",
+   "The speed readout now also shows how many of the world's small land pictures are ready."
+  ]
+ },
+ {
   "version": "1.230",
   "date": "9 Dec 2026",
   "title": "Mountains that keep their footing",
