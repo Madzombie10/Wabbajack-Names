@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.230",
+  "date": "9 Dec 2026",
+  "title": "Mountains that keep their footing",
+  "changes": [
+   "World: near the curved edge of the globe, mountains, trees and towns no longer jump or redraw themselves while you drag the map. The graphics chip now carries each one along the curve of the globe, so it stays on its spot until the map comes to rest.",
+   "World, on phones and in Firefox: the map's drawings are worked out for a band round the screen and then only again once you have dragged most of the way across it, instead of every few frames. Dragging is smoother and uses less battery.",
+   "The creature pictures added in the last update are taken out for now. New, painted ones are on the way."
+  ]
+ },
+ {
   "version": "1.228",
   "date": "8 Dec 2026",
   "title": "One bar to rule the square",
