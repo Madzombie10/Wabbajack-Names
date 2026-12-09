@@ -1112,6 +1112,8 @@
   "Space station",
   "Open it once in World Workshop and its ",
   " are listed here.",
+  "A legendary creature",
+  "One of the realm's notable people",
   "Characters living here",
   "Their story here",
   "Open this world in World Workshop and tap their name to write their story here.",
@@ -1511,6 +1513,22 @@
   "A city beneath the sea",
   "A landmark in the wild lands",
   "Who lives here",
+  "Only its tracks have been seen, near {0}",
+  "Only its tracks",
+  "{0}, as a cut-paper figure",
+  [
+   "Monster",
+   "Mythology"
+  ],
+  [
+   "Dragon",
+   "Giant",
+   "Troll",
+   "Gorgon",
+   "Lamia",
+   "Demon",
+   "Ghoul"
+  ],
   "Heating the forge…",
   "Children are not sent to the Fable Forge.",
   "{0} is the {1} of {2} {3} of {4}.",
