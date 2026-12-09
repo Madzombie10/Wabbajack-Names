@@ -1465,16 +1465,6 @@
   "Nothing lurks here now. The remains of ",
   " lie still where {0} brought it down {1}.",
   " lie still at the bottom of the lake, where {0} killed it {1}.",
-  [
-   "Dragon",
-   "Eastern Dragon",
-   "Wyvern",
-   "Kraken",
-   "Giant Squid",
-   "Sea Serpent",
-   "Leviathan",
-   "Loch Monster"
-  ],
   "A mountain range",
   "A mountain pass",
   "A polar ice sheet",
