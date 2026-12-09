@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.241",
+  "date": "9 Dec 2026",
+  "title": "No globe left behind",
+  "changes": [
+   "World: fixed the zoomed-in land showing over a smaller globe in the background. Once you zoomed in past a certain point, the globe was painted on a smaller sheet and stretched to fill the screen. On some phones that stretch failed without any error, so the screen kept the last picture from further out and the land and names were drawn over it. The globe is now always painted straight onto the screen."
+  ]
+ },
+ {
   "version": "1.240",
   "date": "9 Dec 2026",
   "title": "The camera rides with the painters",
