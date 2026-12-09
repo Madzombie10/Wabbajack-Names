@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.239",
+  "date": "9 Dec 2026",
+  "title": "A grand tour before the gates open",
+  "changes": [
+   "World: the land's squares are now kept in several smaller blocks on the graphics chip (up to four blocks of 32) instead of one giant block. One giant block was what made the ground glitch on some phones and in Firefox. Every square is still painted and loaded while the world is being made, and each block is the size that has always worked.",
+   "The store no longer gets smaller when a square goes missing. Every square is kept, and the speed readout names the block and layer of any square that went missing, so the real cause can be found.",
+   "A fly-over when a world is made: while the land is painted the globe turns, then the map sinks in close and glides from realm to realm, each realm's name shown below, and rises back out to the whole globe. On the way, every place it passes has its squares, names, towns, trees and mountains made ready, so they don't pop in later. A tap skips it. It doesn't run with reduced motion turned on."
+  ]
+ },
+ {
   "version": "1.238",
   "date": "9 Dec 2026",
   "title": "The map learns how much it can carry",
