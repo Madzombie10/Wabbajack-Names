@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.243",
+  "date": "9 Dec 2026",
+  "title": "Every name already written",
+  "changes": [
+   "World: every name on the map (capitals, towns, villages, harbours, landmarks, seas, woods and ranges) is now written ahead, in the phone's spare moments once a world is shown. Zooming in no longer has to write a crowd of new names in one go, which could hold up a picture and make them pop in.",
+   "Up close, where the houses, trees and rocks go is worked out ahead too. Once the map comes to rest a little way short of the close view, the land round it is placed, though nothing is drawn yet. Zooming on in, they're ready, so the moment the travellers and houses first appear is no longer held up while they're all placed at once.",
+   "The speed readout now notes the time spent placing the close view, when it is part of a slow picture."
+  ]
+ },
+ {
   "version": "1.242",
   "date": "9 Dec 2026",
   "title": "The mountains hold their ground",
