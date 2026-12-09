@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.234",
+  "date": "9 Dec 2026",
+  "title": "The beast's mark on the card",
+  "changes": [
+   "A legendary monster opened from World in the Fable Forge now shows its token as the card's picture, the same as on its World card: its dark head once someone has met it and lived, or only its tracks before then."
+  ]
+ },
+ {
   "version": "1.233",
   "date": "9 Dec 2026",
   "title": "Paper shadows, and the ones you watch",
