@@ -446,3 +446,45 @@ html[data-theme="light"] .w-battle-range{accent-color:#9a6a1c}
 #world .w-globe.w-battling>:not(canvas):not(.w-battle-top):not(.w-battle-bot),#world:has(.w-battling) .w-full-close{opacity:0;pointer-events:none}
 .w-battle-go{display:inline-block;margin:10px 0 2px}
 @media (max-width:440px){.w-battle-top,.w-battle-bot{padding:6px 9px}.w-battle-title b{font-size:.94rem}.w-battle-line{font-size:.84rem}}
+/* Tokens (cut-paper figures) on cards, and following people and monsters (follow.js) */
+.w-profile{position:relative}
+.w-profile>.tok-canvas.tok-card{position:absolute;top:10px;right:12px;z-index:1;border-radius:50%;box-shadow:0 2px 8px #0007}
+.w-profile:has(>.tok-card)>h4,.w-profile:has(>.tok-card)>.w-profile-sub{padding-right:72px}
+.w-profile:has(>.tok-card)>.w-profile-sub{min-height:34px}
+.fl-row{display:flex;gap:8px;align-items:center;margin:2px 0}
+.fl-follow{padding:7px 14px;border-radius:999px;border:1px solid #d8b850;background:none;color:#d8b850;font:700 .84rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.fl-follow[aria-pressed="true"]{background:#d8b850;color:#1a120a}
+html[data-theme="light"] .fl-follow{border-color:#9a7a1c;color:#7a5c10}
+html[data-theme="light"] .fl-follow[aria-pressed="true"]{background:#9a7a1c;color:#fff}
+.fl-bell{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:none;font-size:.95rem;cursor:pointer;display:grid;place-items:center;padding:0}
+.fl-bell[aria-pressed="false"]{opacity:.6}
+.fl-story{border-left:3px solid #d8b850;padding:2px 0 2px 10px}
+.fl-story-head,.fl-head{display:block;color:var(--sub);font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.fl-story-list,.fl-news,.fl-people{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:.86rem;line-height:1.4}
+.fl-when{color:#d8b850;font-weight:700;white-space:nowrap}
+html[data-theme="light"] .fl-when{color:#7a5c10}
+.fl-star{position:relative;color:#d8b850}
+.fl-badge{position:absolute;top:-5px;right:-6px;min-width:17px;height:17px;padding:0 4px;box-sizing:border-box;border-radius:999px;background:#c8432f;color:#fff;font:700 .68rem/17px "DM Sans",system-ui,sans-serif;text-align:center}
+.fl-badge[hidden]{display:none}
+.fl-new{border:1px solid color-mix(in srgb,#d8b850 50%,transparent);border-radius:10px;padding:8px 10px;background:color-mix(in srgb,#d8b850 8%,transparent)}
+.fl-people li{display:flex;gap:8px;align-items:center}
+.fl-person{flex:1;min-width:0;display:flex;gap:10px;align-items:center;text-align:left;padding:6px 8px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--text);cursor:pointer;font:inherit}
+.fl-person .tok-canvas{flex:none}
+.fl-person-words{display:flex;flex-direction:column;min-width:0;gap:1px}
+.fl-person-words span{color:var(--sub);font-size:.78rem}
+.fl-person-words em{font-style:normal;font-size:.8rem;color:var(--text);opacity:.85}
+.fl-stop{flex:none;padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--sub);font:.76rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.fl-opts{border:1px solid var(--line);border-radius:10px;padding:6px 10px 8px;margin:0;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.84rem}
+.fl-opts legend{color:var(--sub);font-size:.76rem;padding:0 4px}
+.fl-opt{display:flex;gap:6px;align-items:center;min-height:30px;cursor:pointer}
+.fl-opt input{accent-color:#d8b850;width:18px;height:18px}
+.fl-banner{position:absolute;left:50%;top:48px;z-index:5;transform:translate(-50%,-12px);opacity:0;transition:opacity .25s,transform .25s;display:flex;gap:10px;align-items:center;width:min(560px,calc(100vw - 32px));box-sizing:border-box;padding:8px 8px 8px 10px;border-radius:14px;border:1px solid #d8b850;background:color-mix(in srgb,#1a120a 92%,transparent);color:#f3e6c8;box-shadow:0 6px 20px #0009;font:.86rem/1.35 "DM Sans",system-ui,sans-serif}
+.fl-banner.on{opacity:1;transform:translate(-50%,0)}
+#world.w-fullscreen .fl-banner{position:fixed;top:calc(60px + env(safe-area-inset-top,0px))}
+.fl-banner .tok-canvas{flex:none}
+.fl-banner-star{flex:none;width:26px;height:26px;color:#d8b850}
+.fl-banner-star svg{width:100%;height:100%}
+.fl-banner-text{flex:1;min-width:0}
+.fl-banner-go{flex:none;padding:7px 12px;border-radius:999px;border:0;background:#d8b850;color:#1a120a;font:700 .8rem "DM Sans",system-ui,sans-serif;cursor:pointer}
+.fl-banner-x{flex:none;width:30px;height:30px;border-radius:50%;border:0;background:none;color:#f3e6c8;font-size:1.2rem;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.fl-banner{transition:none}}
