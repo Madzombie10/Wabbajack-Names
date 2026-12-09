@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.240",
+  "date": "9 Dec 2026",
+  "title": "The camera rides with the painters",
+  "changes": [
+   "World: the fly-over now happens while the land is being painted, not after. It heads for each realm in turn, and the squares round that realm are painted first. It waits a little way out until they're done, then sinks in close, and the rest of the land is painted on the way. The line under the map names the realm and how much of the land is painted. A tap skips it, and the painting carries on as before.",
+   "The speed readout has a new line showing how long the graphics chip takes to finish each picture, for the globe and for the land. About one frame gap means it's keeping up. Much more means it's falling behind, which would make the globe and land lag behind the names and mountains drawn over them.",
+   "For testing: typing SQUARES 32 in the world code box holds the store of land squares to 32, as it was before 1.237, so the map can be compared with every square kept and with only a few. Typing SQUARES keeps every square again. Build a new world after either."
+  ]
+ },
+ {
   "version": "1.239",
   "date": "9 Dec 2026",
   "title": "A grand tour before the gates open",
