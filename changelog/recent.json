@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.237",
+  "date": "9 Dec 2026",
+  "title": "Room for every hill and harbour",
+  "changes": [
+   "World keeps every square of a world's land sharp on the graphics chip at once. Before, only 32 could be held on a phone (64 on a computer), and the rest were swapped in and out as the map moved, which caused blur and pop-in. The store is now sized to the world: about 90 squares for a big one.",
+   "While a world is being painted, each square goes straight onto the chip at full size, so the whole map is sharp from the first touch.",
+   "This is a test of how much the phone can hold. The speed readout (type SPEED in the world code box) shows how many squares were asked for, how many fit, and roughly how much memory they use. If the map is ever lost, it goes back to the old, smaller store by itself."
+  ]
+ },
+ {
   "version": "1.236",
   "date": "9 Dec 2026",
   "title": "The map keeps a diary of its stumbles",
