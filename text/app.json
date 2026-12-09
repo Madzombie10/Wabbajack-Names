@@ -1589,7 +1589,7 @@
   "painted once: patch {0}x{1}  repaints in the last 10 s: {2}  paint {3} in {4} parts  hand over {5} in {6} strips",
   "  (not in use now: names drawn straight on in {0})",
   "painted once: not in use here (zoomed out, or not available)",
-  "squares of the land: {0} on show ({1}), {2} kept of {3}  painted in the last 10 s: {4}  each {5}",
+  "squares of the land: {0} on show ({1}), {2} kept of {3}  painted in the last 10 s: {4}  each {5}  small copies {6}  packed {7}",
   "squares of the land: not available on this device",
   "squares of the land: not begun yet",
   "Speed test running: leave the map alone for about 20 seconds, then send a picture of the readout (bottom left).",
