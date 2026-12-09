@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.242",
+  "date": "9 Dec 2026",
+  "title": "The mountains hold their ground",
+  "changes": [
+   "World: mountain ranges no longer appear a few at a time. Each range is laid out for the zoom and the size of the map, and only a few could be laid out in each frame; a range not ready yet was left out, so ranges popped in after a jump in zoom, a switch to full screen or a change of look. Now a range that isn't ready shows its nearest ready layout, resized to fit, and the exact one replaces it a moment later.",
+   "Up close, the travellers on the roads, the houses round the towns, and the trees and rocks now fade in over a short moment as well as over the zoom. A quick pinch used to pass the point where they start in a frame or two, so they all appeared at once."
+  ]
+ },
+ {
   "version": "1.241",
   "date": "9 Dec 2026",
   "title": "No globe left behind",
