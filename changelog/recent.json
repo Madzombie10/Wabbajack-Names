@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.244",
+  "date": "9 Dec 2026",
+  "title": "Home when the paint is dry",
+  "changes": [
+   "World: the fly-over now ends as soon as the painting is done, wherever it has got to. It says \"All painted\" and glides back out to the whole globe, rather than sitting at 99% until it has visited every capital.",
+   "The fly-over is lighter, so it no longer lags. It stays a little further out, short of where the towns' names, landmarks and travellers come in. The names and marks over the land are carried along by the graphics chip between pictures instead of being drawn afresh for every one. The painting also gets less of the phone's time while the camera moves and more while it waits over a capital.",
+   "Fixed: if the fly-over ran long, whatever it hadn't painted was left to the phone's spare moments with no progress shown. The painting now carries on after the fly-over, with its percentage, until it's finished."
+  ]
+ },
+ {
   "version": "1.243",
   "date": "9 Dec 2026",
   "title": "Every name already written",
