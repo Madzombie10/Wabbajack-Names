@@ -1386,6 +1386,8 @@
   "Nothing stirs on this world that anyone has written down.",
   "Following the {0} · Stop",
   " of which tokens",
+  "italic {0} {1}px Baskervville, Georgia, serif",
+  "500 {0}px Baskervville, Georgia, serif",
   [
    "globalAlpha",
    "lineWidth",
@@ -1404,7 +1406,7 @@
   "700 {0}px Baskervville, Georgia, serif",
   "500 {0}px Baskervville, Georgia, serif",
   "700 {0}px Baskervville, Georgia, serif",
-  "italic {0} {1}px Baskervville, Georgia, serif",
+  "placing the close view",
   "inset({0}px {1}px {2}px {3}px)",
   "The town could not be loaded. Check your connection.",
   "Give it a spark",
