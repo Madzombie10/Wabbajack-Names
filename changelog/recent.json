@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.245",
+  "date": "9 Dec 2026",
+  "title": "Nothing fades, everything grows",
+  "changes": [
+   "World: nothing fades in any more. Up close, the people on the roads, their carts and wagons, and the houses, trees and rocks grow in with the zoom from nothing to full size. The ships and trade caravans do the same further out, and the names of seas, woods and ranges simply appear.",
+   "Less lag at the zoom where the close view begins. The old fade made the map redraw its names and marks about a dozen times in half a second right at that point. It no longer does.",
+   "While you pinch to zoom close up, the graphics chip now stretches the names and marks already drawn instead of redrawing them every few frames. They're drawn once more, sharp, when you let go.",
+   "Names that are already showing keep their place as you zoom and move. A name that wasn't showing can't push one out, so names no longer blink in and out from one zoom step to the next.",
+   "People on the roads passing under a name now show at half strength instead of nearly vanishing.",
+   "Speed readout: it's now small and lets your fingers through to the map. Only its two buttons take a tap: More (or Less) shows the full readout over at most half the screen, and Run test starts the speed test."
+  ]
+ },
+ {
   "version": "1.244",
   "date": "9 Dec 2026",
   "title": "Home when the paint is dry",
