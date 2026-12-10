@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.257",
+  "date": "10 Dec 2026",
+  "title": "Every name in its place",
+  "changes": [
+   "Names no longer disappear and come back as you drag the map: a name already on screen keeps its place, and the map now takes in towns, villages, landmarks and capitals from well beyond the screen, so whether a name fits no longer depends on where you have dragged to.",
+   "A capital's ribbon stays on the same side of the capital as the map moves, instead of flipping over a name already there.",
+   "With the whole globe in view, the star's glow fades out in a ring round the globe instead of being cut off in a square box."
+  ]
+ },
+ {
   "version": "1.256",
   "date": "10 Dec 2026",
   "title": "The road ahead, with every name kept",
