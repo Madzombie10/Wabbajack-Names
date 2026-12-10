@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.268",
+  "date": "10 Dec 2026",
+  "title": "The sliding map keeps up",
+  "changes": [
+   "Fast flicks no longer leave streaks along the edge of the map. The faster the map is moving, the more quickly its hidden sheet is now finished (a touch softer, which cannot be seen at that speed), so it keeps up with your finger.",
+   "The clouds and ground stay sharper on a slow or middling drag: the hidden sheet is painted a little sharper than the screen to make up for being wider than it.",
+   "The whole globe, zoomed right out, now slides the same way when you spin it by hand, instead of being worked out dot by dot for every picture.",
+   "Fewer short stalls while dragging: when the map jumps further than its sheet covers, the catch-up picture is painted small and quick rather than at full size.",
+   "With Sharpest map off, the map had ended up waiting twice as long as it should for each fresh sheet. That is fixed."
+  ]
+ },
+ {
   "version": "1.267",
   "date": "10 Dec 2026",
   "title": "A map that slides instead of redrawing",
