@@ -1452,7 +1452,8 @@
    "mb",
    "mc",
    "mn",
-   "mf"
+   "mf",
+   "vs"
   ],
   [
    "sz",
@@ -1502,6 +1503,19 @@
   "squares handed over",
   " of which handing squares over",
   "spare moments",
+  "linear-gradient(to bottom,transparent,#000 3.5%,#000 96.5%,transparent)",
+  [
+   "scale",
+   "transformOrigin",
+   "webkitMaskImage",
+   "maskImage",
+   "webkitMaskSize",
+   "maskSize",
+   "webkitMaskPosition",
+   "maskPosition",
+   "webkitMaskRepeat",
+   "maskRepeat"
+  ],
   [
    "500 12px Baskervville",
    "600 12px Baskervville",
