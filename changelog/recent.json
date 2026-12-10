@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.254",
+  "date": "10 Dec 2026",
+  "title": "Hands off while the world is made",
+  "changes": [
+   "The map is back exactly as it was in 1.252: the changes in 1.253 are taken out while the screen and menu problems they brought are looked into.",
+   "While a new world is being made and its land painted, the globe can no longer be dragged, pinched or zoomed. A tap still skips the fly-over."
+  ]
+ },
+ {
   "version": "1.253",
   "date": "10 Dec 2026",
   "title": "The road ahead, already drawn",
