@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.266",
+  "date": "10 Dec 2026",
+  "title": "A fairer speed test",
+  "changes": [
+   "The speed readout's Run test now times each part of the World map against the whole map in turns, so a phone warming up part of the way through no longer skews the result."
+  ]
+ },
+ {
   "version": "1.265",
   "date": "10 Dec 2026",
   "title": "A lighter globe",
