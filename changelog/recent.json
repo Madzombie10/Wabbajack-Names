@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.251",
+  "date": "10 Dec 2026",
+  "title": "Feet on the road",
+  "changes": [
+   "The little travellers up close now get somewhere. Their speeds were true to the size of the whole world, so a walker covered its own height in more than a minute while its legs stepped three times a second: walking on the spot. Each now goes at a pace matched to how big it is drawn, at every zoom: walkers stroll about half to two thirds of their height a second, riders twice that, carts, wagons and caravans in between, boats at a steady row or drift, and cars, lorries, hovercraft and pods well ahead of them all."
+  ]
+ },
+ {
   "version": "1.250",
   "date": "10 Dec 2026",
   "title": "Made once, kept for good",
