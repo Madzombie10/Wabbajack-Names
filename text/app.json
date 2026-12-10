@@ -1453,7 +1453,8 @@
    "mc",
    "mn",
    "mf",
-   "vs"
+   "vs",
+   "hl"
   ],
   [
    "sz",
@@ -1471,7 +1472,13 @@
    "cs",
    "sk",
    "wq",
-   "wxT"
+   "wxT",
+   "r0",
+   "g0",
+   "mx",
+   "cq",
+   "cl",
+   "cs2"
   ],
   [
    "P",
@@ -1623,6 +1630,7 @@
   "{0} {1}px Baskervville, Georgia, serif",
   "{0} {1}px Baskervville, Georgia, serif",
   "700 {0}px Baskervville, Georgia, serif",
+  "500 {0}px Baskervville, Georgia, serif",
   "500 {0}px Baskervville, Georgia, serif",
   "700 {0}px Baskervville, Georgia, serif",
   "placing the close view",
