@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.271",
+  "date": "10 Dec 2026",
+  "title": "World: a failed picture no longer stops the world",
+  "changes": [
+   "If the phone's graphics fail while World is painting, the map switches to a simpler way of drawing instead of showing 'The world could not be drawn'",
+   "If it ever still cannot be drawn, the message now says what went wrong, so it can be fixed"
+  ]
+ },
+ {
   "version": "1.270",
   "date": "10 Dec 2026",
   "title": "World: never floods the phone's chip",
