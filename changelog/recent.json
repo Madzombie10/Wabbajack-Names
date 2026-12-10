@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.260",
+  "date": "10 Dec 2026",
+  "title": "Smoother maps and pages",
+  "changes": [
+   "Fixes a big slowdown on phones when zooming the World map: the map's kept pictures could not be set up on some phones since 1.258, so the whole map was painted again every frame.",
+   "Clouds up close now match the clouds you see on the globe, instead of white flecks scattered everywhere.",
+   "While a new world is being drawn, only the globe shows; its name, realms, tabs and buttons appear once it is done.",
+   "Page turns on Choose your path are smoother, and the World Workshop is made ready in the background so opening it stutters less.",
+   "The bottom bar is taller, with bigger icons, and its buttons now fill it right down to the bottom edge."
+  ]
+ },
+ {
   "version": "1.259",
   "date": "10 Dec 2026",
   "title": "Fix for 1.258",
