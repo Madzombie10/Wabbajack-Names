@@ -110,6 +110,11 @@ html[data-saver="on"] .pt-cover{box-shadow:0 0 30px color-mix(in srgb,var(--acce
 span.pt-go{box-sizing:border-box;min-height:44px;display:flex;align-items:center;justify-content:center}
 /* The turning strips are lifted onto their own layers before a turn starts, so a swipe begins and ends smoothly. */
 .pt-strip{will-change:transform}
+/* The shading on each strip and the shadow cast on the pages change every frame of a turn: on layers of their own only
+   their see-through changes, and the page under them (its glowing seal and title) is not painted again each frame. The
+   book's slow float waits while a page turns, so the strips are not carried about as well. */
+.pt-shade,.pt-cast{will-change:opacity}
+#paths.pt-turning :is(.pt-float,.pt-shadow){animation-play-state:paused}
 /* Computers and wide tablets: the book is drawn larger, as much as the screen's height allows (pages are already drawn
    larger on tall screens, --z in settings.css, so the steps here allow for that). */
 @media (min-width:900px) and (min-aspect-ratio:5/4){.pt-stage{zoom:1.2}#paths{min-height:calc(100svh / var(--z,1) - 48px)}}
