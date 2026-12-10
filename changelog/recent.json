@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.246",
+  "date": "10 Dec 2026",
+  "title": "The chip carves the mountains",
+  "changes": [
+   "World: the mountain peaks are now painted by the phone's graphics chip instead of being worked out dot by dot. They were the biggest single part of painting a world's land, and of zooming in close, where peaks are painted again bigger.",
+   "They look the same as before: the same heights, light, snow, rock colours and inked ridges, from the same sums. Side by side, almost no dot differs by more than a faint shade.",
+   "In testing, the main processor's share of painting the peaks fell from about five seconds per world to a tenth of a second, so the 'Painting the land' step should finish sooner and zooming in on mountains should be smoother.",
+   "Phones that can't do this on their chip paint the peaks the old way, exactly as before."
+  ]
+ },
+ {
   "version": "1.245",
   "date": "9 Dec 2026",
   "title": "Nothing fades, everything grows",
