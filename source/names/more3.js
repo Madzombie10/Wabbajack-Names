@@ -464,3 +464,58 @@ catalog.Town.Jungle = themedTitles({
 }, 'Jungle villages are clearings cut from the forest around the temple cities. Some have short invented names in the same sound (-tla, -co, -pan, -tzin), and some are simply named for what is found there: Macaw Spring, Jaguar Steps, Cacao Landing. None is a real place.');
 Object.assign(catalog.City.Jungle, {displayName: 'Jungle City', aliases: 'jungle city temple city rainforest city stepped pyramid sunstone mesoamerican aztec maya inspired', scene: 'deepwood'});
 Object.assign(catalog.Town.Jungle, {displayName: 'Jungle Village', aliases: 'town towns village villages settlement jungle rainforest clearing tropical sunstone', scene: 'deepwood'});
+
+// ---------- The Cinderblood: an invented people of the volcanic lands and fire islands who tame and ride dragons, their cities and their villages ----------
+// (World's "Cinderblood": names from Fantasy > Cinderblood, capitals from City > Volcanic, villages from Town > Volcanic.)
+catalog.Fantasy.Cinderblood = people(
+  'Isvaran|Thessor|Orvanel|Zethiran|Kyvoran|Savoreth|Corvessan|Ithovran|Ralvesh|Vorasel|Esmorran|Talvesk|Syrovan|Ozmeren|Halvoreth|Nesthoran|Orisseth|' +
+  'Belvorran|Quessath|Zarvelin|Seloran|Vostarin|Ezhovan|Kalvessar|Thylvaren|Ulmesh|Iverath|Sorvallin|Mezoran|Evrathan|Ossavir|Yssavor|Cyrvorn|Heskaran|' +
+  'Olmirreth|Rusvane|Syvaron|Tovessin|Nyvorath|Ilthesar|Arvessin|Thorvesh|Ilvanor|Kethsaran|Orrivel|Savothan|Zelvoran|Ithessor|Vorrayn|Esthavel|Ulvaren|' +
+  'Telvoran|Ozzarin|Hyrrath|Mirvessan|Sathovar|Zevrasul|Ormeth|Kyrresh|Talmirren|Vessoran|Uthravel|Selvarin|Rasthovan|Ithyrran|Novessar|Zarethos|Olvessan|' +
+  'Thyrevar|Quorvaran|Esvoryn|Halvessin|Morvethan|Ezrasil|Tavirreth|Sorethan|Yvoran|Ilvessar|Kesthoran|Orvanthis|Vyssaran|Zolvereth|Athravel|Cyrrovan|' +
+  'Isthemar|Rhovaran|Rhessil|Rhothan|Thessavrin|Ulrovan|Vashmere|Ozereth|Kalthoran|Ithmarrel|Elvosh|Syrrath|Tarvessil|Voreth|Zethovan|Neshavar|Orrovel|' +
+  'Iskavor|Thalvessin|Corthavel|Oszamir|Savrethis|Tyvrass|Hessovar|Ivramel|Zarthellin|Olvaresh|Kestrevar|Ruvessan|Esmavor|Thoravin|Ylvessar|Vossamir|' +
+  'Isveth|Arrothan|Selvaresh|Nythoran|Quorvel|Zavirrin|Othessan|Halmiresh|Velkorran|Iravossan|Torvessil|Ezmarrin|Sarvanthel|Thyssoran|Orzavel|Ilmerrath|Kavorreth',
+  'Isvira|Orvessa|Zethira|Kyvella|Savrielle|Corvenne|Ithyra|Ralvessa|Vorasha|Esmirelle|Talvisse|Syrova|Ozmerra|Halvessa|Nesthira|Orissande|Belvirra|' +
+  'Quessira|Zarvelle|Selvanne|Vostarra|Ezhora|Kalvessa|Thylmira|Ulmisse|Ivessa|Sorvalla|Mezora|Evrathe|Ossavire|Cyrvessa|Heskara|Rusvanne|Syvarel|' +
+  'Tovessa|Nyvorra|Ilthenne|Arvessa|Thorvisse|Ilvanne|Kethsara|Orrivelle|Savotha|Ithesse|Vorrisse|Esthavelle|Ulvarre|Telvora|Ozzarine|Hyrrathe|Mirvessa|' +
+  'Sathova|Zevrassa|Ormethe|Kyrressa|Talmirra|Vessora|Uthravelle|Selvarine|Rasthova|Ithyrra|Novessa|Zarethe|Olvessa|Thyreva|Quorvella|Esvorra|Halvisse|' +
+  'Morvetha|Ezrasille|Tavirre|Soretha|Yvora|Ilvessa|Kesthora|Orvanthe|Vyssara|Zolvere|Athravelle|Cyrrova|Isthemara|Rhovarra|Rhessiel|Rhothene|' +
+  'Thessarine|Ulrova|Vashelle|Ozerethe|Kalthora|Ithmarra|Elvosha|Syrrathe|Tarvessa|Vorethe|Zethova|Neshava|Orrovelle|Iskara|Thalvessa|Corthavelle|' +
+  'Oszamira|Savrethe|Tyvrassa|Hessova|Ivramelle|Zarthelle|Olvaressa|Kestrielle|Ruvessa|Esmavora|Thoravelle|Ylvessa|Vossamire|Isvethe|Arrothene|' +
+  'Selvaressa|Nythora|Zavirre|Othessa|Velkorra|Iravossa|Torvesse|Ezmarre|Sarvanthe|Thyssora|Orzavelle|Ilmerra|Kyvessine|Ulthava|Kavorre|Seravine',
+  'Ostravel|Sevrathis|Kyronesh|Zalvothe|Ithmarren|Orvessant|Corvanthe|Halveresh|Eskarrow|Quessaril|Vorzanne|Thalessor|Ossarin|Ilvathe|Nethuras|Sarvoth|' +
+  'Tyvaresh|Uzrathel|Belmorrin|Arrovane|Esthiriel|Mirrosk|Zethvane|Ulvarrin|Isthoran|Kyrvalle|Sorrenthal|Vassarik|Olthenne|Rhovessar|Rhyssamar|' +
+  'Thovarrin|Ezravane|Ithelsk|Calvessor|Morvasse|Tyrrhavel|Zorvathe|Essivane|Hyrrovan|Orrathis|Velkarran|Quorvessil|Sathmere|Ilmoreth|Vossarine|' +
+  'Nysserath|Askavel|Torrasvane|Uthmerran|Kethsavor|Ozrethis|Syvanthor|Ivossane|Thessavor|Cyrvallis|Halmoreth|Errathiel|Ormavane|Zessaroth|' +
+  'of the Black Caldera|Ember-Crowned|of the Obsidian Gate|Wing-Sworn|of the Red Vent|Ash-Walker|of the Burning Stair|Scale-Bound|of the Ninefold Peak|' +
+  'Smoke-Tongued|of the Glass Shore|Cinder-Eyed|of the Molten Crown|Wyrm-Rider|of the Sunken Forge|Flame-Touched|of the Seven Vents|Basalt-Hand|' +
+  'of the Hollow Mountain|Brood-Keeper|of the White Ash|Spark-Singer|of the Eastern Fires|Ember-Hand|of the Long Flight|Egg-Warden|of the Tall Smoke|' +
+  'Wing-Shadow|of the Last Eruption|Gold-Scaled|of the Steaming Bay|Sky-Burner|of the Red Glass|Coal-Hearted|of the High Roost|Fire-Speaker|' +
+  'of the Old Brood|Heat-Walker|of the Twin Cones|Lava-Tamer',
+  'The Cinderblood are an invented people of the volcanic lands and fire islands, proud and very old, who hatch dragons in the warm ash and ride them to war. A child is given one long, flowing name (v, th, s, rh and doubled r are loved); boys’ names often end in -an, -or or -esh, girls’ in -a, -e or -elle. The family name is the house’s: a great house of dragonlords, such as House Ostravel or House Sevrathis, or a title a rider earned long ago, such as of the Black Caldera or Wing-Sworn. None of them is a real name.',
+  {aliases: 'cinderblood cinder blood dragon riders dragonriders dragon lords dragonlords dragon tamers fire people volcano people volcanic people ash fire islands', scene: 'skydragon'});
+catalog.City.Volcanic = themedTitles({
+  high: ['Isva|Thessa|Orva|Zethi|Kyvo|Sarva|Corve|Itho|Ralve|Vosa|Esmo|Talve|Ozre|Halvo|Nestho|Quorve|Zarve|Selo|Ezra|Kalve', 'ryn|thal|vesh|moris|sarra|vane|thos|reth|zan|dell', ''],
+  plain: ['Ember|Ashen|Cinder|Obsidian|Basalt|Smoke|Flame|Glass|Pyre|Scorch|Wyrm|Scale', 'hold|roost|hall|ward|fast|court|seat|stair', ''],
+  old: ['Ossavarre|Thyrrimor|Isthavel|Zethmoris|Kyrvallon|Ilvathenne|Sarvoreth|Corvemoris|Ithessavar|Ralvanthos|Vosamirre|Esthorrin|Talvessaryn|Ozrathel|' +
+    'Halvemoor|Nesthavane|Quorvenell|Zarvessath|Selomirre|Ezravell|Kalvithos|Ulmavarre|Tyvessoran|Rhovamoris|Isvathyr|Mezzaroth|Ossithel|Yssamorre|' +
+    'Hyrrovell|Orvassane|Iskarrath|Zolvenreth|Ilmeroth|Sorrathys|Esmavell|Cyrrothal|Vessamire|Arrothenne|Uthravane|Kesthamor', '', '']
+}, 'The cities of the Cinderblood stand on the slopes of fire mountains and on the black isles of the burning seas. Most have long names in the old tongue, a root and an ending such as -moris (high seat), -vane (roost) or -thal (hearth); the oldest names belong to the first dragon roosts. Others are plain names for what they are built of or built for: Obsidianhall, Wyrmroost, Ashenseat. All of them are invented.');
+catalog.Town.Volcanic = themedTitles({
+  small: ['Isvi|Thesse|Orvi|Zeth|Kyva|Sova|Corva|Ithe|Ralvi|Vosse|Esmi|Talvo|Ozzi|Halve|Nethe|Selvi', 'mar|rin|sel|tha|van|lisk|dun|nor|vel|ros', ''],
+  named: ['Ash|Cinder|Ember|Obsidian|Basalt|Pumice|Sulphur|Smoke|Steam|Glass|Lava|Scoria|Tephra|Wyrm', 'Slope|Terrace|Spring|Vent|Hollow|Ledge|Landing|Field|Steps|Crossing|Well|Roost']
+}, 'Villages on the warm slopes and fire islands grow grapes and grain in the rich black soil, and dig sulphur and obsidian. Some have short names in the Cinderblood tongue (-mar, -sel, -van), and some are simply named for what is found there: Pumice Ledge, Steam Spring, Wyrm Roost. None is a real place.');
+Object.assign(catalog.City.Volcanic, {displayName: 'Volcanic City', aliases: 'volcanic city volcano city fire mountain city lava ash obsidian basalt dragon roost cinderblood fire islands', scene: 'caldera'});
+Object.assign(catalog.Town.Volcanic, {displayName: 'Volcanic Village', aliases: 'town towns village villages settlement volcanic volcano slope lava ash sulphur fire islands cinderblood', scene: 'caldera'});
+// The World's volcanic lands and fire-island chains, and its great frozen wastes (Place > Volcano names one mountain, Place > Glacier one ice field).
+catalog.Place.Volcanic = themedTitles({
+  named: ['The Smouldering|The Kindled|The Cinder|The Ash-Grey|The Glowing|The Obsidian|The Restless|The Thundering|The Sulphur|The Scorched|The Steaming|The Molten', 'Isles|Islands|Archipelago|Lands|Chain|Cones|Spine|Coast'],
+  of: ['The Isles of|The Burning Shores of|The Calderas of', 'Ten Thousand Vents|the Sleeping Wyrm|Red Glass|Black Sand|Endless Smoke|the Molten Crown']
+}, 'Volcanic lands and chains of fire islands are named for their smoke, their heat and the black glass and sand they make, and sometimes for the dragons said to sleep under them.');
+catalog.Place.Frozen = themedTitles({
+  named: ['The White|The Frozen|The Endless|The Silent|The Pale|The Wind-Torn|The Starless|The Bitter|The Blue|The Shrouded|The Sleeping|The Iron-Cold', 'Snowlands|North|South|Frostlands|Winterlands|Kingdom|Lands|Dark'],
+  of: ['The Land of|The Kingdom of|The White Desert of', 'Endless Night|the Ice Mothers|White Bears|Frozen Stars|the Sunless Months|the Buried Kings']
+}, 'The great frozen lands at the ends of the world are named for their whiteness, their cold and their silence, and for the long dark of their winters.');
+Object.assign(catalog.Place.Volcanic, {displayName: 'Volcanic Land', aliases: 'volcanic land volcanic lands volcanic islands fire islands island chain archipelago lava fields ash land landscape geography', scene: 'caldera'});
+Object.assign(catalog.Place.Frozen, {displayName: 'Frozen Land', aliases: 'frozen land frozen lands frozen waste ice land icy north polar arctic antarctic snow land landscape geography', scene: 'fjord'});

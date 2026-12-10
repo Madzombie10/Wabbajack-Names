@@ -191,6 +191,10 @@
   "Sunstone Folk": {
    "file": "lists/fantasy/sunstone-folk.json",
    "names": 369
+  },
+  "Cinderblood": {
+   "file": "lists/fantasy/cinderblood.json",
+   "names": 365
   }
  },
  "Sci Fi": {
@@ -557,6 +561,14 @@
   "Camp": {
    "file": "lists/place/camp.json",
    "names": 70
+  },
+  "Volcanic": {
+   "file": "lists/place/volcanic.json",
+   "names": 114
+  },
+  "Frozen": {
+   "file": "lists/place/frozen.json",
+   "names": 113
   }
  },
  "City": {
@@ -607,6 +619,10 @@
   "Jungle": {
    "file": "lists/city/jungle.json",
    "names": 340
+  },
+  "Volcanic": {
+   "file": "lists/city/volcanic.json",
+   "names": 335
   }
  },
  "Faction": {
@@ -868,6 +884,10 @@
   },
   "Jungle": {
    "file": "lists/town/jungle.json",
+   "names": 328
+  },
+  "Volcanic": {
+   "file": "lists/town/volcanic.json",
    "names": 328
   }
  },

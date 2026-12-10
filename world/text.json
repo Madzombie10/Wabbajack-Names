@@ -484,6 +484,38 @@
         "High Priest of the Sun|High Priestess of the Sun",
         "Feathered King|Feathered Queen"
       ]
+    },
+    {
+      "label": "Cinderblood",
+      "names": [
+        "Fantasy",
+        "Cinderblood"
+      ],
+      "city": [
+        "City",
+        "Volcanic"
+      ],
+      "town": [
+        "Town",
+        "Volcanic"
+      ],
+      "weight": 1,
+      "icon": "tower",
+      "gen": 18,
+      "volcano": true,
+      "dragons": true,
+      "realm": [
+        "The Dragon Seat of {c}|Dragon kingdom",
+        "The Ember Dominion of {c}|Ember dominion",
+        "The High Roost of {c}|Dragonlords’ seat",
+        "The Cinder Houses of {c}|League of dragon houses"
+      ],
+      "rulers": [
+        "Dragonlord|Dragonlady",
+        "Ember King|Ember Queen",
+        "Lord of the Roost|Lady of the Roost",
+        "Prince of Cinders|Princess of Cinders"
+      ]
     }
   ],
   "governments": [
@@ -6917,6 +6949,44 @@
           20
         ]
       ],
+      "cinderblood": [
+        [
+          "Dragonriders",
+          0.05,
+          "dragons",
+          200
+        ],
+        [
+          "Obsidian-glaive guard",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Ash-cloaked spearmen",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Firepot slingers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Basalt-shield bearers",
+          0.15,
+          "",
+          0
+        ],
+        [
+          "Fire-ships",
+          0.1,
+          "ships",
+          50
+        ]
+      ],
       "modern": [
         [
           "Infantry",
@@ -7047,7 +7117,8 @@
       "Barbarian tribes": "barbarian",
       "Eastern islanders": "islands",
       "Folk of the eastern dynasties": "dynasty",
-      "Sunstone folk": "sunstone"
+      "Sunstone folk": "sunstone",
+      "Cinderblood": "cinderblood"
     },
     "country": {
       "Italy": "roman",
@@ -7159,5 +7230,141 @@
         "All that is left of the old army, holding the last safe streets."
       ]
     }
+  },
+  "volcano": {
+    "note": "Volcanoes in the World. On a volcano’s card ({name}: “the X”): quiet, smoking (the day before it erupts), erupt, seaErupt, great, after ({days}: how long since it last erupted), rich, island, veil. Sky words (very short): ashfall, smokingSky. On a town’s card ({name}: the town): fled, uneasy, harvest. dragons: ends “Dragons: A and B, …” (lower case, no full stop; {realm} may be used). volcanicLand, hotSea, frozenLand: what a region is like.",
+    "quiet": [
+      "It sleeps, but steam still drifts from the vents of {name}.",
+      "Warm springs bubble at the foot of {name}; the old folk say it is only resting.",
+      "Snow never lies long on the summit of {name}; the rock is warm.",
+      "Shepherds graze their flocks on the slopes of {name}, and pay it no mind.",
+      "A thin thread of smoke rises from {name} on still mornings.",
+      "The crater of {name} holds a lake that is warm all winter."
+    ],
+    "smoking": [
+      "A dark plume rises from {name}, and the ground shakes every hour.",
+      "The birds have left the slopes of {name}; the wells nearby have gone sour.",
+      "Red light flickers in the crater of {name} after dark.",
+      "The ground round {name} groans and cracks; something is coming.",
+      "Smoke pours from {name}, thicker by the hour.",
+      "The springs below {name} have run dry overnight."
+    ],
+    "erupt": [
+      "Fire runs down the sides of {name}, and its ash darkens the sky.",
+      "Rivers of fire pour from {name} into the valleys below.",
+      "Stones as big as houses are thrown from {name}; no one goes near.",
+      "Ash from {name} falls like grey snow for miles around.",
+      "The night sky glows red above {name}.",
+      "Fire fountains from the crater of {name}, and its roar can be heard for days."
+    ],
+    "seaErupt": [
+      "The sea boils above {name}, and great clouds of steam rise from the waves.",
+      "Pumice from {name} floats on the water for miles; ships turn back.",
+      "Black cinders burst from the waves where {name} wakes beneath the sea.",
+      "Dead fish float on the hot water over {name}.",
+      "The waves hiss and roar above {name}, and the sky is full of steam."
+    ],
+    "great": [
+      "In tearing itself apart, {name} darkened the skies of the whole world.",
+      "The top of {name} was blown away with a sound heard across the sea.",
+      "Where the summit of {name} stood, there is now only a vast smoking hole.",
+      "The blast of {name} flattened forests for a day’s ride around.",
+      "Ash from {name} fell on every land, and the sun went dim for a year.",
+      "The heart of {name} collapsed, and the sea rushed in to fill the gap."
+    ],
+    "after": [
+      "It last erupted {days} ago, and the scars are still black on its sides.",
+      "{days} have passed since its last eruption; grass is creeping back over the lava.",
+      "The old folk remember when it last erupted, {days} ago.",
+      "Its last eruption was {days} ago; the village it buried has never been rebuilt.",
+      "Since it last woke, {days} ago, it has been quiet."
+    ],
+    "rich": [
+      "The ash of {name} has made the soil around it black and rich.",
+      "Vineyards climb the slopes of {name}; the old ash grows the sweetest grapes.",
+      "Farmers bless {name}: its ash grows the finest grain for miles.",
+      "Orchards crowd the warm slopes of {name}, heavy with fruit.",
+      "The fields below {name} give two harvests a year in its black earth."
+    ],
+    "island": [
+      "A new island, black and still steaming, was raised from the sea by {name}.",
+      "A new island rose where {name} broke the surface of the waves.",
+      "Out of the waves, {name} has built itself an island; seabirds already nest on it.",
+      "The sea floor above {name} pushed up a new rock, still warm to the touch.",
+      "Sailors watched {name} raise an island from the waves in a single season."
+    ],
+    "veil": [
+      "Haze from {name} hangs in the high sky, and the sun is pale everywhere.",
+      "Since {name} burst, the sun rises red and the summers are cold.",
+      "A veil of ash from {name} dims the sun across the whole world.",
+      "The sunsets have burned purple ever since {name} exploded.",
+      "Dust from {name} still dims the sun; the harvests are thin in every land."
+    ],
+    "ashfall": [
+      "Ash falling",
+      "Grey ash",
+      "Falling ash",
+      "Ash and darkness",
+      "Sulphur haze",
+      "Cinders falling"
+    ],
+    "smokingSky": [
+      "The mountain is smoking",
+      "A plume of smoke",
+      "Smoke on the peak",
+      "Smoky sky",
+      "The mountain rumbles"
+    ],
+    "fled": [
+      "Many in {name} have fled the ash.",
+      "Half the houses in {name} stand empty; their people have fled.",
+      "Families have left {name} with everything they could carry.",
+      "The roads out of {name} are full of carts fleeing the ash.",
+      "Only the stubborn have stayed in {name}.",
+      "The market of {name} is empty; its people have gone to kin far away."
+    ],
+    "uneasy": [
+      "The people of {name} watch the smoking mountain and pack their carts.",
+      "In {name}, no one sleeps well while the mountain smokes.",
+      "The priests of {name} make offerings to calm the mountain.",
+      "Every morning the people of {name} look first at the mountain.",
+      "{name} keeps a cart loaded by every door, in case the mountain wakes."
+    ],
+    "harvest": [
+      "Ash lies on the fields of {name}; this year’s harvest is lost, but the soil will be richer for it.",
+      "The crops of {name} are buried in grey ash; in a few years the fields will be the best in the land.",
+      "{name} lost its harvest to the ash; the old folk say it will repay them in time.",
+      "The orchards of {name} are stripped bare by the ash, but the black earth will feed them well.",
+      "Nothing grew in {name} under the ash this year; next year, the farmers hope, twice as much."
+    ],
+    "dragons": [
+      "tamed in the fire-mountains and ridden by its lords",
+      "hatched in the warm ash of the craters and ridden to war",
+      "raised by the great houses of {realm} and ridden by their lords",
+      "bred in the hot caves under the mountain and ridden by the dragonlords",
+      "who answer only to the riders of {realm}",
+      "fed on a hundred sheep a month and flown by the lords of {realm}"
+    ],
+    "volcanicLand": [
+      "A land of black rock and smoking peaks, where the ground is warm underfoot.",
+      "Old lava fields, hot springs and bare grey slopes, under a sky often hazy with ash.",
+      "Fire mountains stand in a ring here; between them the soil is black and very rich.",
+      "Steam rises from cracks in the earth, and the rivers run warm and smell of sulphur.",
+      "A chain of burning isles, each a mountain with its feet in the sea."
+    ],
+    "hotSea": [
+      "A warm, shallow sea over sleeping fire; steam drifts across it on still days.",
+      "Its water is warm and bitter with sulphur, and the fish are few.",
+      "Vents in the sea floor boil the water in places; sailors steer round the white patches.",
+      "Black islands rise and sink here, and the charts are never right for long.",
+      "Pumice floats on its waves, and at night the water glows red over the vents."
+    ],
+    "frozenLand": [
+      "A great waste of ice and snow where the sun barely rises in winter.",
+      "White plains without end, and a wind that never stops.",
+      "Ice a mile thick covers the land; only the tallest peaks break through it.",
+      "Nothing grows here; only bears, seals and the hardiest hunters cross it.",
+      "A frozen land of blue glaciers and dark winters, lit by the aurora."
+    ]
   }
 }
