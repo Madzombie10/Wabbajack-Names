@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.255",
+  "date": "10 Dec 2026",
+  "title": "Names that stand their ground",
+  "changes": [
+   "Names no longer vanish as you move away from them while they are still on screen: the map draws a little less sharply while it moves than when it rests, and each switch made it forget which names were already showing, so another name could take one's place."
+  ]
+ },
+ {
   "version": "1.254",
   "date": "10 Dec 2026",
   "title": "Hands off while the world is made",
