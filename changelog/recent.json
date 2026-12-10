@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.259",
+  "date": "10 Dec 2026",
+  "title": "Fix for 1.258",
+  "changes": [
+   "Fixes the browser version of 1.258, which could fail to start after the new world options were added."
+  ]
+ },
+ {
   "version": "1.258",
   "date": "10 Dec 2026",
   "title": "Fire, ice, storms and harbours",
