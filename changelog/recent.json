@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.250",
+  "date": "10 Dec 2026",
+  "title": "Made once, kept for good",
+  "changes": [
+   "Every picture the map can show is now made while the world is being drawn. The map is rehearsed at every step of the zoom, from six sides of the globe and with the wind both ways, and every name, town, castle, banner, harbour, boat, hill, reed bed and tree it uses is made and kept. Nothing is painted for the first time while you look around.",
+   "Travellers seen coming towards you or going away (walkers, riders, carts, wagons, caravans, cars, lorries, trains, boats and hovercraft) are painted with the rest of the close view, instead of the first time one turns your way.",
+   "Hills, mesas and dunes are no longer thrown away and painted again at every step of the zoom: each size is kept.",
+   "Watchtowers and cliff homes share one picture for each look, instead of a fresh copy for every spot they stand on.",
+   "The graphics chip keeps twice as many big pictures (the close-up summits and castles), so roaming the whole world never has to hand them over twice. If a phone's chip runs out of room, it keeps what fits and says so in the speed readout.",
+   "More summit sizes and mountain range plans are kept, so zooming back and forth never paints them again.",
+   "Names wait a moment for the map's own lettering before they are made, and are no longer all made again when some other page's font finishes loading.",
+   "The speed readout has a new line, \"since shown\": what has been made, handed to the chip again or let go since the world appeared. Nothing, everywhere, is the aim."
+  ]
+ },
+ {
   "version": "1.249",
   "date": "10 Dec 2026",
   "title": "Mountains made in the quiet",
