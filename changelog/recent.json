@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.263",
+  "date": "10 Dec 2026",
+  "title": "Less memory, and sharp when still",
+  "changes": [
+   "On phones the World map now keeps only the land around you at full size in the graphics chip's memory, about a quarter of what it used before. This should stop the long freezes where the whole map had to rebuild itself.",
+   "Sharpest map (Settings, Extras) now draws the map at full sharpness whenever it is still, and a little softer only while it moves, so it stays smooth."
+  ]
+ },
+ {
   "version": "1.262",
   "date": "10 Dec 2026",
   "title": "A lighter map for phones",
