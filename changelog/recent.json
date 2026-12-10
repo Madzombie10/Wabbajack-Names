@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.252",
+  "date": "10 Dec 2026",
+  "title": "Room for every name",
+  "changes": [
+   "Names no longer go missing from the map while you are looking right at them: the quiet run-through that makes every picture ahead of time was leaving behind its own list of names, and the ones on your screen lost their place to it.",
+   "Swamps keep off the roads: reed beds and bog no longer lie across a road or lane, at any zoom, so the way runs clear through the marsh.",
+   "On slower phones the world now finishes planning all its mountain ranges before it opens, instead of stopping after thirty seconds and finishing the rest while you zoom in, which is what made the closest zoom stutter."
+  ]
+ },
+ {
   "version": "1.251",
   "date": "10 Dec 2026",
   "title": "Feet on the road",
