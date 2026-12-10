@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.253",
+  "date": "10 Dec 2026",
+  "title": "The road ahead, already drawn",
+  "changes": [
+   "Dragging at close zoom no longer stops at the edge of the drawn area: while you move, the map quietly works out the next stretch ahead of you in tiny pieces between frames, and swaps it in when it is ready.",
+   "The close-up map is now made of two stacked layers instead of four, so the phone has less to blend together every frame. The picture looks the same as before."
+  ]
+ },
+ {
   "version": "1.252",
   "date": "10 Dec 2026",
   "title": "Room for every name",
