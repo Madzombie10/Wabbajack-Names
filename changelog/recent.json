@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.264",
+  "date": "10 Dec 2026",
+  "title": "A test of what slows the map",
+  "changes": [
+   "The speed readout's Run test button now measures what each part of the World map costs your device's graphics chip: trees and names, clouds, weather, travellers and the land itself.",
+   "Small speed-ups while dragging the map: the weather waits until the map stops, and the clock bar is updated less often."
+  ]
+ },
+ {
   "version": "1.263",
   "date": "10 Dec 2026",
   "title": "Less memory, and sharp when still",
