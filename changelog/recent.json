@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.261",
+  "date": "10 Dec 2026",
+  "title": "Moonlit nights and clouds that cover the land",
+  "changes": [
+   "Zoomed in at night, the land no longer lights up like day: the ground, mountains, canyons and trees all dim to the same moonlight, and the clouds are grey rather than black",
+   "Close-up clouds and their shadows now pass over trees, rocks, hills and canyons instead of sitting underneath them; names and towns stay clear on top",
+   "The weather up close now matches the globe: rain, snow, fog and clouds over the land were being lost wherever the ground was dry",
+   "Sandstorms only rise over deserts and dry plains, and a wall of dust thins away as it drifts onto green land"
+  ]
+ },
+ {
   "version": "1.260",
   "date": "10 Dec 2026",
   "title": "Smoother maps and pages",
