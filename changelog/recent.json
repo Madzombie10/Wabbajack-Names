@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.270",
+  "date": "10 Dec 2026",
+  "title": "World: never floods the phone's chip",
+  "changes": [
+   "World never hands the phone's graphics chip a new picture before it has finished the last one, so the rest of the phone should no longer slow down",
+   "The slowly turning globe now uses the fast path instead of working out every dot again for each picture",
+   "The fast path recovers by itself after the phone drops the graphics, instead of staying off for the whole visit",
+   "Mountain outlines, ridge lines and borders now sit under the clouds",
+   "The speed readout shows how long the chip takes and how often World waited for it"
+  ]
+ },
+ {
   "version": "1.269",
   "date": "10 Dec 2026",
   "title": "Clouds above everything, lighter weather",
