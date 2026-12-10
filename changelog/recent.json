@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.258",
+  "date": "10 Dec 2026",
+  "title": "Fire, ice, storms and harbours",
+  "changes": [
+   "New lands: volcanic lands of black rock with smoking fire mountains that erupt, arcs of volcanic islands in hot, steaming seas, and great frozen lands.",
+   "The Cinderblood: a new people of the volcanic lands. In fantasy worlds they tame dragons, and their realms name their dragons.",
+   "The Sunstone folk: a new jungle people with their own names and towns.",
+   "Weather worked out from the land and seasons: showers, storms, snow, fog and sandstorms.",
+   "Extreme weather: hurricanes, tornadoes, blizzards, river floods, wildfires, walls of dust and great waves, with towns and realms reporting them in their news.",
+   "Rogue waves on the sea lanes: wooden ships can sink and leave a wreck you can tap; modern ships ride them out but lose some cargo, left floating on the sea.",
+   "New harbours: fishing coves for villages, stone quays with cranes and ships at their berths for towns, and great ports with breakwaters for capitals. Container ports in the modern age, floating pads in the future. Tap a harbour to see its ships and trade.",
+   "More options when making a world: more or less land, no or many volcanic lands, no or more polar ice, leave any people out, and type a seed word to make the same world again. Share codes carry these choices."
+  ]
+ },
+ {
   "version": "1.257",
   "date": "10 Dec 2026",
   "title": "Every name in its place",
