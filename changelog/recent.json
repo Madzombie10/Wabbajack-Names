@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.247",
+  "date": "10 Dec 2026",
+  "title": "Canyons cut on the chip",
+  "changes": [
+   "World: the landforms (canyons, mesas, valleys, fjords, coves, crater lakes, deltas, lagoons, sea cliffs, escarpments and hill-town knolls) are now painted by the phone's graphics chip instead of dot by dot on the main processor.",
+   "They look the same as before. Side by side, out of about 285,000 dots across all eleven kinds, just one differed by more than a faint shade.",
+   "In testing, each landform picture took about 7 to 14 thousandths of a second instead of 50 to 150, so painting a new world's land finishes sooner and zooming in is less likely to wait on a landform.",
+   "The biggest close-up mountain peaks are smoother: the snow no longer shows faint blocky steps. The peaks keep the same shapes.",
+   "Phones that can't do this on their chip paint landforms and peaks the old way, exactly as before."
+  ]
+ },
+ {
   "version": "1.246",
   "date": "10 Dec 2026",
   "title": "The chip carves the mountains",
