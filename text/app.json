@@ -1916,7 +1916,7 @@
   "  {0}s {1} zoom {2} gap {3}: paint {4}, elsewhere {5}{6}",
   "Wabbajack {0}  speed readout (typical / worst, ms)",
   "chip: {0}{1}  middle dot {2}{3}",
-  "hidden sheet: {0}  strips {1}  sheets {2}  painted whole {3}",
+  "hidden sheet: {0}{1}  chip took {2} a strip, held back {3}  pictures waited {4}{5}  strips {6}  sheets {7}  painted whole {8}",
   "on the chip: marks {0}  landforms {1}  summits {2}  programs built {3}  chip lost {4} times",
   "window {0}x{1}  sharpness {2}  map {3}x{4}  zoom {5}",
   "globe {0}  scale {1}   drawings {2}x{3}  life {4}",
