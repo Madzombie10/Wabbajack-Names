@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.249",
+  "date": "10 Dec 2026",
+  "title": "Mountains made in the quiet",
+  "changes": [
+   "World: the stutter in the first half minute after a world appears is gone. The landform and mountain pictures painted on the graphics chip no longer make the map wait for it: the chip's programs are built in the background, and each finished picture is picked up a moment later, once the chip has done it, while the map carries on moving.",
+   "While the land is still being finished after the fly-over, touching the map makes that painting take small bites between pictures, so dragging stays smooth instead of catching every few moments.",
+   "The mountain ranges being got ready for every zoom no longer queue behind a summit the chip is still painting: the next range goes ahead and the summit is come back to.",
+   "Speed readout (type SPEED, then More): a new line shows whether the names, landforms and summits are drawn on the graphics chip or the old way, whether its programs are built in the background, and how many times the chip was lost. Late frames now also show time spent painting landforms and summits ahead."
+  ]
+ },
+ {
   "version": "1.248",
   "date": "10 Dec 2026",
   "title": "Nothing slips away",
