@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.272",
+  "date": "10 Dec 2026",
+  "title": "World: new worlds no longer go black",
+  "changes": [
+   "A new world no longer stops and goes black at 'All painted': a safety check was reading the wrong picture during the fly-over, decided the graphics had failed, and took the map down in the middle of a picture",
+   "The same mistake could switch the map's fast path off for the rest of a visit ('globe came out empty' in the speed readout); it no longer can",
+   "After a failed picture the chip is set up afresh first, and the map is painted without it only if that keeps failing"
+  ]
+ },
+ {
   "version": "1.271",
   "date": "10 Dec 2026",
   "title": "World: lighter on the phone's chip, and never stops on a failed picture",
