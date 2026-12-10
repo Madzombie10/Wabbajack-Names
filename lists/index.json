@@ -187,6 +187,10 @@
   "Nephilim": {
    "file": "lists/fantasy/nephilim.json",
    "names": 97
+  },
+  "Sunstone Folk": {
+   "file": "lists/fantasy/sunstone-folk.json",
+   "names": 369
   }
  },
  "Sci Fi": {
@@ -599,6 +603,10 @@
   "Arcology": {
    "file": "lists/city/arcology.json",
    "names": 175
+  },
+  "Jungle": {
+   "file": "lists/city/jungle.json",
+   "names": 340
   }
  },
  "Faction": {
@@ -857,6 +865,10 @@
   "Alien": {
    "file": "lists/town/alien.json",
    "names": 228
+  },
+  "Jungle": {
+   "file": "lists/town/jungle.json",
+   "names": 328
   }
  },
  "Pathogen": {

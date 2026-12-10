@@ -422,3 +422,45 @@ if (typeof sectionMarks !== 'undefined') Object.assign(sectionMarks, {
   };
   for (const [section, moves] of Object.entries(MOVED)) for (const [name, scene] of Object.entries(moves)) { const e = catalog[section]?.[name]; if (!e) throw new Error('MOVED: no ' + section + ' > ' + name); e.scene = scene; }
 }
+
+// ---------- The Sunstone Folk: an invented jungle people of stepped temples, their cities and their villages ----------
+// (World's "Sunstone folk": names from Fantasy > Sunstone Folk, capitals from City > Jungle, villages from Town > Jungle.)
+catalog.Fantasy['Sunstone Folk'] = people(
+  'Tzalcoc|Yaxtecan|Huitzaman|Ocelan|Cuetlac|Atzcal|Nexoc|Tozcan|Itzmalac|Quilotzin|Mazcuin|Chaxtli|Telcoan|Xantlac|Coyaltec|Ahuetlac|Ixcotal|Yolcan|' +
+  'Tzinoc|Ocomac|Huetzal|Pochal|Quetlan|Xicoal|Mixtaltzin|Zotlac|Tecalan|Cizal|Ayoxan|Chiloc|Itzcan|Tlacoxin|Xelocan|Atzolin|Coxcal|Yaxcotzin|Pilotec|' +
+  'Tzomal|Huexoc|Nantlac|Oztal|Cualtzin|Ichtac|Xomecan|Tepoxal|Zaltec|Malxoc|Chantec|Etzal|Tlaxomac|Quitlac|Ihuan|Cotzin|Yaxun|Ocotzal|Tzicoc|Xalmic|' +
+  'Huacoal|Amoxtec|Itzolac|Cuixan|Tlilac|Zacoal|Ehuan|Chicotl|Ixtzal|Tonxal|Mecal|Olcan|Pantzin|Yoxan|Xopal|Teczin|Huitlac|Cozcal|Amexal|Tizal|Acoltzin|' +
+  'Mixan|Chamoc|Tlexic|Quiyan|Ocuxtli|Ayacal|Necoxtli|Tepilan|Zolcan|Caxtlac|Huelac|Iztoc|Matzoc|Xicamal|Tochal|Yacaltzin|Cuezal|Ilcan|Nauxoc|Pazcal|' +
+  'Tleyan|Ozomac|Yeztac|Coltzin|Xoctlan|Tzicuan|Ahmal|Quexoc|Tlamac|Uxcal|Chicaxtli|Mazoc|Itzoxal|Nemotzin|Tecuix|Oxtal|Yalotzin|Hueyac|Patzal|Zinacoc|' +
+  'Xalan|Calmetzin|Ocualtzin|Coyamac|Acaxtli|Mitzal|Quilmac|Tozal|Xocan|Chiltzin|Iyac|Tecolan|Tzonoc|Huictzal|Emac|Atlaxoc|Yaxpoc',
+  'Tzaliya|Yaxili|Ixcalli|Ocelli|Cuetzi|Nexalli|Tozeli|Itzmaya|Quiloya|Mazali|Chaxia|Telxi|Xantli|Coyali|Ahuetzi|Ixcoya|Yolixa|Tzinali|Ocoyel|Huetzi|' +
+  'Pochitza|Queli|Xicaya|Mixeli|Zotlali|Tecaxi|Cizali|Ayoxi|Chilitza|Itzaya|Tlacoli|Xeloya|Atzoli|Coxitza|Yaxcalli|Pilxi|Tzomali|Huexi|Nantli|Oztaya|' +
+  'Cualya|Ichtaya|Xomeli|Tepoxi|Zalia|Malxi|Chantli|Etzali|Tlaxoya|Quilxi|Ihuali|Cotzi|Yaxuli|Ocotzi|Tzicali|Xalmia|Huacoli|Amoxi|Itzolya|Cuixa|Tlilia|' +
+  'Zacoli|Ehuali|Chicoya|Ixtzali|Tonxi|Mecali|Olcaya|Pantzi|Yoxali|Xopali|Huitlali|Cozeli|Amexi|Tizali|Acoli|Mixaya|Chamixa|Tlexia|Quiyali|Itzanoya|Ocuxi|' +
+  'Ayacali|Necoxi|Tepili|Zolya|Caxtli|Huelaya|Iztali|Matzi|Xicamali|Tochali|Yacalxi|Cuezali|Ilxi|Nauxi|Pazcali|Tleya|Ozomali|Yezali|Coltzi|Xoctli|Tzicuxa|' +
+  'Ahmali|Quexi|Tlamaya|Uxcali|Chicaxi|Mazoya|Itzumi|Nemoxi|Tecuixa|Oxtali|Yalotzi|Hueyali|Patzi|Zinaxa|Xalia|Calmexi|Ocualxi|Coyamali|Acaxi|Mitzali|' +
+  'Quilmaya|Tozali|Xocali|Chiltzi|Iyali|Tecoli|Tzonaxi|Huictzi|Emaya|Atlaxi|Yaxpeli',
+  'of the Jade Step|Jaguar-Tongue|of the Ninth Stair|Sun-Carver|of the Black Glass|Feather-Cloak|of the Deep Well|Cacao-Keeper|of the Red Terrace|' +
+  'Rain-Caller|of the Turquoise Gate|Serpent-Step|of the Hundred Stairs|Macaw-Voice|of the Morning Altar|of the Golden Canopy|Sunstone-Bearer|' +
+  'of the Fallen Star|Vine-Walker|of the Long Calendar|Stone-Reader|of the Painted Book|Jade-Hand|of the Eastern Stair|Cloud-Drinker|of the Smoking Hill|' +
+  'Copal-Bearer|of the River of Reeds|Quill-Holder|of the Four Winds|of the Ballcourt|Jaguar-Shadow|of the Seventh Sun|Flint-Heart|of the Green Steps|' +
+  'Sky-Watcher|of the Waterfall Temple|Monkey-Laugh|of the Sun Throne|Gold-Sandal|of the Moon Pool|Hummingbird-Quick|of the Night Market|Thunder-Drum|' +
+  'of the Red Macaw|Maize-Keeper|of the White Causeway|Ash-Painted|of the Twin Pyramids|Bright-Feather|of the Lower Terraces|Fire-Dancer|Ocelcatl|' +
+  'Tzaltecatl|Yaxpanoc|Huitzcalco|Cuetlaxco|Atzimal|Nexocal|Itzpanac|Quilmecatl|Chaxotzin|Telpixco|Xantecatl|Coyalco|Ixcuetla|Yolmacan|Tzinapan|Ocomaxtli|' +
+  'Huetzicalli|Pochtlan|Mixcalco|Zotlaxtli|Tecalmac|Ayocuitl|Chilcatl|Tlacoxtli|Xelpanoc|Atzocalli|Coxtecatl|Tepoxco|Zaltepan|Malxitlan|Etzacalli|' +
+  'Quitlaxco|Ihuacatl|Yaxuncal|Tzicomal|Xalmecatl|Amoxcal|Cuixtepan|Tlilcatl|Zacomal|Chicotlan|Tonxalco|Olcamac|Pantecatl|Xopalco|Tizcalli|Nauxtecatl',
+  'The Sunstone Folk are an invented people of the deep jungle who build stepped temples to the sun. A child is given one name, soft or sharp by its sounds (tz, tl, x, ch); -tzin on the end of a name is a mark of respect. The family name is the clan’s: an old clan word such as Ocelcatl or Huitzcalco, or a title the clan earned long ago, such as of the Jade Step or Jaguar-Tongue. The names take their sound from Nahuatl and Maya, but none of them is a real name.',
+  {aliases: 'sunstone jungle people jungle folk temple builders stepped temple pyramid rainforest mesoamerican aztec maya inspired', scene: 'deepwood'});
+catalog.City.Jungle = themedTitles({
+  stepped: ['Tzala|Yaxi|Huitza|Cuetzi|Itzo|Atzi|Nexa|Zotla|Coxi|Mazi|Chaxa|Quilo|Telpa|Xanqui|Tozi|Ocama|Pilo|Ehua|Cuixa|Yame', 'pan|tlan|co|xco|tepec|huac|cal|mal|tzalan|nalco', ''],
+  carved: ['Tzal|Ocel|Yax|Huetz|Nex|Xem|Coyal|Zot|Tepox|Itzal|Mazt|Olc|Tlax|Pochit', 'apan|oc|ixco|itlan|alco|ahuac|amal|aya', ''],
+  old: ['Itzapan|Tzalmocan|Huexolan|Ocomatlan|Xantepetl|Cuixacalli|Atzcalpan|Nexquetla|Coxitzalan|Mazatepoc|Ixtlamal|Yaxumal|Tzicapan|Ocelhuacan|Quilmaxtla|' +
+    'Chaxitepec|Telcomal|Zotlapan|Ayoxtla|Tecalxco|Huetzacoc|Xomitlan|Pochicalco|Ilcamapan|Tlacomal|Ehuatepec|Cozcuixtla|Amextlan|Ocuixco|Yacapantli|' +
+    'Tozamalco|Chiloxtla|Zinacomal|Itzcualtepec|Matzapan|Uxtecal|Necoxtlan|Huictepan|Xalmocan|Oztoyac', '', '']
+}, 'The temple cities of the Sunstone Folk are named the way real cities of Mexico and Central America were: a root and an ending that means a place, such as -pan (upon), -tlan (beside), -co (in) or -tepec (at the hill). The old names belong to the oldest stepped cities. All of them are invented.');
+catalog.Town.Jungle = themedTitles({
+  clearing: ['Tzime|Yaxu|Huipa|Ocuxa|Nemi|Coya|Zoli|Tepu|Ixa|Malo|Chilo|Quixa|Xami|Tola|Pazu|Amil', 'tla|co|pan|ya|tzin|loc|nal|chi|xa|mic', ''],
+  named: ['Jaguar|Macaw|Monkey|Cacao|Vine|Jade|Feather|Orchid|Rain|Howler|Firefly|Turtle|Hummingbird|Kapok', 'Clearing|Spring|Steps|Ford|Hollow|Mound|Well|Grove|Pool|Terrace|Landing|Shrine']
+}, 'Jungle villages are clearings cut from the forest around the temple cities. Some have short invented names in the same sound (-tla, -co, -pan, -tzin), and some are simply named for what is found there: Macaw Spring, Jaguar Steps, Cacao Landing. None is a real place.');
+Object.assign(catalog.City.Jungle, {displayName: 'Jungle City', aliases: 'jungle city temple city rainforest city stepped pyramid sunstone mesoamerican aztec maya inspired', scene: 'deepwood'});
+Object.assign(catalog.Town.Jungle, {displayName: 'Jungle Village', aliases: 'town towns village villages settlement jungle rainforest clearing tropical sunstone', scene: 'deepwood'});

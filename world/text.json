@@ -453,6 +453,37 @@
         "Night Lord|Night Lady",
         "Prince of the Deep|Princess of the Deep"
       ]
+    },
+    {
+      "label": "Sunstone folk",
+      "names": [
+        "Fantasy",
+        "Sunstone Folk"
+      ],
+      "city": [
+        "City",
+        "Jungle"
+      ],
+      "town": [
+        "Town",
+        "Jungle"
+      ],
+      "weight": 1,
+      "icon": "ziggurat",
+      "gen": 17,
+      "jungle": true,
+      "realm": [
+        "The Sun Throne of {c}|Sun kingdom",
+        "The Jaguar Dominion of {c}|Jaguar dominion",
+        "The Stepped City of {c}|Temple city",
+        "The Feathered League of {c}|Temple league"
+      ],
+      "rulers": [
+        "Sun Speaker",
+        "Jaguar Lord|Jaguar Lady",
+        "High Priest of the Sun|High Priestess of the Sun",
+        "Feathered King|Feathered Queen"
+      ]
     }
   ],
   "governments": [
@@ -6854,6 +6885,38 @@
           0.5
         ]
       ],
+      "sunstone": [
+        [
+          "Obsidian-blade guard",
+          0.3,
+          "",
+          0
+        ],
+        [
+          "Sling and dart throwers",
+          0.25,
+          "",
+          0
+        ],
+        [
+          "Feathered shield-bearers",
+          0.2,
+          "",
+          0
+        ],
+        [
+          "Canopy scouts",
+          0.1,
+          "",
+          0
+        ],
+        [
+          "River canoes",
+          0.15,
+          "canoes",
+          20
+        ]
+      ],
       "modern": [
         [
           "Infantry",
@@ -6983,7 +7046,8 @@
       "Amazonians": "amazon",
       "Barbarian tribes": "barbarian",
       "Eastern islanders": "islands",
-      "Folk of the eastern dynasties": "dynasty"
+      "Folk of the eastern dynasties": "dynasty",
+      "Sunstone folk": "sunstone"
     },
     "country": {
       "Italy": "roman",
