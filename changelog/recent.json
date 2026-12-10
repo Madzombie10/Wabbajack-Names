@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.265",
+  "date": "10 Dec 2026",
+  "title": "A lighter globe",
+  "changes": [
+   "The globe under the World map now reads its ripples, clouds and ground texture from a small ready-made block instead of working them out for every dot, which should make the map quicker on phones. It looks the same.",
+   "Zoomed out, the map no longer loads full-size land it is not showing.",
+   "The speed readout's Run test has a new row comparing the old way with the new."
+  ]
+ },
+ {
   "version": "1.264",
   "date": "10 Dec 2026",
   "title": "A test of what slows the map",
