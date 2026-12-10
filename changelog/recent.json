@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.248",
+  "date": "10 Dec 2026",
+  "title": "Nothing slips away",
+  "changes": [
+   "World: things no longer vanish at the edge of the screen while part of them still shows. Swamps, dunes, hills, volcanoes, mills, barns, trees, close-up houses and rocks, travellers and creatures are now kept until their whole picture has left the screen, however big they have grown with the zoom.",
+   "While you drag the map, the strip of land just off the screen is now really kept ready, as it was meant to be, so what slides into view is already there instead of popping in a moment later.",
+   "Swamp reeds and dune clumps are chosen the same way wherever you look from, so one no longer swaps for its neighbour as it comes into view.",
+   "Chimney and volcano smoke, lake gusts, snow blowing off the peaks and lighthouse beams now thin out smoothly towards the globe's rim instead of switching off part-way up it."
+  ]
+ },
+ {
   "version": "1.247",
   "date": "10 Dec 2026",
   "title": "Canyons cut on the chip",
