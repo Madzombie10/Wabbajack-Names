@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.256",
+  "date": "10 Dec 2026",
+  "title": "The road ahead, with every name kept",
+  "changes": [
+   "1.253's changes are back: the close-up map is two stacked layers instead of four, and while you drag, the next stretch is worked out ahead so the map doesn't stop to catch up.",
+   "The globe stays locked while a new world is being made; a tap still skips the fly-over.",
+   "Names on show keep their place whether the map is moving or resting."
+  ]
+ },
+ {
   "version": "1.255",
   "date": "10 Dec 2026",
   "title": "Names that stand their ground",
