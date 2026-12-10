@@ -2,10 +2,13 @@
  {
   "version": "1.271",
   "date": "10 Dec 2026",
-  "title": "World: a failed picture no longer stops the world",
+  "title": "World: lighter on the phone's chip, and never stops on a failed picture",
   "changes": [
-   "If the phone's graphics fail while World is painting, the map switches to a simpler way of drawing instead of showing 'The world could not be drawn'",
-   "If it ever still cannot be drawn, the message now says what went wrong, so it can be fixed"
+   "If the phone's graphics fail while World is painting, the map switches to a simpler way of drawing instead of showing 'The world could not be drawn'; if it ever still fails, the message says what went wrong",
+   "The globe does less work for every dot: the sea's ripples, swell and glitter are no longer worked out on dry land, the land's seasons not at sea, and eruptions, storms and great waves not at all when the world has none (the picture is exactly the same)",
+   "World no longer waits for the chip after every single picture, which could hold Firefox to a few pictures a second: two may be on their way before it waits",
+   "The clouds' shading up close is worked out in a way that is safe on every phone's chip",
+   "The speed readout now shows how sharp the map is drawn and whether Sharpest map is on, and its test has two new rows that show what the globe's sums really cost on this device"
   ]
  },
  {
