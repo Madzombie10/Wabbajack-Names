@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.267",
+  "date": "10 Dec 2026",
+  "title": "A map that slides instead of redrawing",
+  "changes": [
+   "Close in, the World map used to work out every dot of the globe and the land afresh for every single picture while you dragged it, which is what held a phone to fifteen or twenty pictures a second. Now the globe and land are painted onto a hidden sheet a little wider than the screen, a strip at a time, and each picture simply slides that sheet into place, which costs the phone very little. Dragging and zooming should be much smoother.",
+   "The names, towns, trees and peaks are still stamped straight onto the screen, so they stay crisp while the map moves.",
+   "When the map stands still it is painted for exactly the view on show, dot for dot, so the still picture is the same as before. While it moves the ground is a touch softer, and sharpens the moment you stop.",
+   "The chip test (SPEED, then Run test) now has a row for the old way, so one run shows how much the new way saves on your phone. The readout also has a line saying whether the hidden sheet is in use.",
+   "The trial that swapped the globe's patterns for a kept picture is switched off, as your phone measured it no faster."
+  ]
+ },
+ {
   "version": "1.266",
   "date": "10 Dec 2026",
   "title": "A fairer speed test",
