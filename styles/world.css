@@ -141,6 +141,13 @@ html[data-theme="light"] .w-rival{--rel:#76568a}
 /* Moved from the app’s settings.css. */
 #world .w-h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #world.w-busy #wGlobe{opacity:.35;transition:opacity .3s}
+/* While a world is being drawn only the globe shows: its name, the realms, the tabs, the year bar, the options and the
+   buttons come in once it is done (the name keeps its room, so the globe does not jump). */
+#world.w-making .w-head{visibility:hidden}
+#world.w-making :is(.w-qfacts,.w-tabs,.w-realms,.w-yearsbar,#wMore,.w-acts){display:none}
+#world:not(.w-making) :is(.w-head,.w-qfacts,.w-tabs,.w-realms,.w-yearsbar,#wMore,.w-acts){animation:wIn .35s ease-out}
+@keyframes wIn{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){#world:not(.w-making) :is(.w-head,.w-qfacts,.w-tabs,.w-realms,.w-yearsbar,#wMore,.w-acts){animation:none}}
 #world.w-card-open .w-realms:not(.w-chron),#world.w-card-open .w-chron>:not(#wYears),#world.w-card-open .w-chron,#world.w-card-open #wGuest,#world.w-card-open #wRealm>:not(.w-profile-slot){display:none}
 
 /* Zoom and full-screen buttons:small and see-through, out of the way of the map. */
