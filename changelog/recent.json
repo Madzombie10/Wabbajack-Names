@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.262",
+  "date": "10 Dec 2026",
+  "title": "A lighter map for phones",
+  "changes": [
+   "On phones the World map is now drawn a little softer, which is much less work, so it moves more smoothly. Turn on Sharpest map in Settings, Extras, for full sharpness.",
+   "When you stop dragging the map, the names, trees and travellers are now redrawn over a few frames instead of all at once, so there is no small stop as your finger lifts."
+  ]
+ },
+ {
   "version": "1.261",
   "date": "10 Dec 2026",
   "title": "Moonlit nights and clouds that cover the land",
