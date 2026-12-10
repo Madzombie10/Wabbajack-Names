@@ -1897,6 +1897,7 @@
   "the old way: every pattern worked out",
   "without the land (globe only)",
   "globe only, softer",
+  "  {0}\n      {1}  against {2} with everything:  {3} {4}",
   "chip test running: {0} of {1}...",
   "no WebGL (plain drawing)",
   "while dragging: (drag the map to fill this in)",
