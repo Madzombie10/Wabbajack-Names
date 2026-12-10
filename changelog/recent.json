@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.269",
+  "date": "10 Dec 2026",
+  "title": "Clouds above everything, lighter weather",
+  "changes": [
+   "Close-up clouds are now one layer above the ground, mountains, trees and houses, instead of each of those working out its own share of cloud. Names are still written over them.",
+   "The weather does less work: clouds are worked out once at a softer size, and snow, storms, cloud shadows and fog are only worked out where there are any.",
+   "A landmark on show always has its name: it takes its place before the names of ranges and rivers, moves above its picture if there is no room below, and appears a little sooner as you zoom in.",
+   "Names keep clear of the round tokens of rulers, people and monsters.",
+   "Sand dunes stay back from the sea, lakes and rivers, so their edges no longer lie in the water."
+  ]
+ },
+ {
   "version": "1.268",
   "date": "10 Dec 2026",
   "title": "The sliding map keeps up",
