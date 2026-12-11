@@ -1296,6 +1296,7 @@
   "Space Station",
   "globe came out empty on the small sheet: now painted full size",
   "globe came out empty: painted without the graphics chip",
+  "float vn(vec3 x)",
   "held up (long task)",
   "spare moments",
   "landforms ahead",
