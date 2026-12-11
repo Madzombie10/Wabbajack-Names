@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.275",
+  "date": "11 Dec 2026",
+  "title": "World: rain, snow, fog and clouds move smoothly at a steady pace",
+  "changes": [
+   "World: rain, falling snow, fog, dust and lightning are now drawn fresh on every picture, 60 times a second, instead of a few times a second at an uneven pace.",
+   "World: the heaped clouds drift smoothly. Their layer is repainted about 30 times a second on its own.",
+   "World: a still map with weather over it keeps the same steady pace as a moving one."
+  ]
+ },
+ {
   "version": "1.274",
   "date": "11 Dec 2026",
   "title": "World: steady 60 built in, edges ready when a drag starts, steadier clouds",
