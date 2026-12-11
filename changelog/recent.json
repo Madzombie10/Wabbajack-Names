@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.290",
+  "date": "11 Dec 2026",
+  "title": "Desktop freeze fixed",
+  "changes": [
+   "Making a new world no longer freezes Firefox on Windows desktops: the globe's drawing programs are much smaller, so the computer builds them quickly",
+   "The world looks the same as before"
+  ]
+ },
+ {
   "version": "1.289",
   "date": "11 Dec 2026",
   "title": "No more freeze while drawing a new world",
