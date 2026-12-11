@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.279",
+  "date": "11 Dec 2026",
+  "title": "Medieval travellers, ships and buildings",
+  "changes": [
+   "World: medieval sea trade is carried by cogs with striped square sails, and fishing boats work the rivers.",
+   "World: medieval roads now have packhorse trains, ox carts, drovers with cattle and sheep, monks and pilgrims, knights with squires, galloping messengers and villagers at work.",
+   "World: medieval homes come in eight different buildings: cottage, longhouse, town house, inn, barn, manor, smithy and church; and the watermills by towns are drawn anew.",
+   "Speed readout: More now shows the whole readout (scroll it with a finger), and a Copy button copies it as text."
+  ]
+ },
+ {
   "version": "1.278",
   "date": "11 Dec 2026",
   "title": "New futuristic travellers, ships and homes",
