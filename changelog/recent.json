@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.292",
+  "date": "11 Dec 2026",
+  "title": "Softer clouds and swipe between sections",
+  "changes": [
+   "Swipe left or right on a category page, like Bits n Bobs, to move between its sections",
+   "Clouds up close are softer and see-through, so they no longer look like snow or fog lying on the land",
+   "Zooming out on the map no longer leaves black patches or smeared stripes at the edges"
+  ]
+ },
+ {
   "version": "1.291",
   "date": "11 Dec 2026",
   "title": "Smooth clouds and sharper moving map",
