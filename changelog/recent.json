@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.284",
+  "date": "11 Dec 2026",
+  "title": "Smoother dragging at every zoom",
+  "changes": [
+   "At zoom 1.5 the names and marks near the edge are now worked out ahead while you drag, instead of all at once.",
+   "From zoom 3 in, the map stays filled to the edges on a quick drag when the phone's graphics are busy."
+  ]
+ },
+ {
   "version": "1.283",
   "date": "11 Dec 2026",
   "title": "Smoother moving map at zoom 1.5",
