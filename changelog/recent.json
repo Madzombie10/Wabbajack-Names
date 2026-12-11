@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.283",
+  "date": "11 Dec 2026",
+  "title": "Smoother moving map at zoom 1.5",
+  "changes": [
+   "At zoom 1.5 the map no longer runs past the edge of its ready-made picture while you drag it, so the edges stay filled in. It looks the same as before."
+  ]
+ },
+ {
   "version": "1.282",
   "date": "11 Dec 2026",
   "title": "Smoother map in Firefox",
