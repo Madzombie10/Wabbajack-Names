@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.286",
+  "date": "11 Dec 2026",
+  "title": "Smoother dragging at middle zoom",
+  "changes": [
+   "Dragging the map between zoom 1.5 and 3 no longer hitches now and then: when the graphics chip falls behind, the map past the screen edge is painted in smaller pieces",
+   "The zoom test now shows how long each piece takes the chip"
+  ]
+ },
+ {
   "version": "1.285",
   "date": "11 Dec 2026",
   "title": "Travellers drawn by the graphics chip",
