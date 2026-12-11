@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.293",
+  "date": "11 Dec 2026",
+  "title": "Livelier clouds and a smoother trip to the stars",
+  "changes": [
+   "Clouds drift across the world and change shape more quickly, far off and close up.",
+   "Dragging the map on the night side no longer makes the land flicker darker and lighter.",
+   "Zooming out to the solar system, your world shows the same side the globe did, lit the same way, and appears right where the globe was.",
+   "Pinching back in from the solar system brings you back facing exactly where you left, growing from where the planet was.",
+   "On a computer, Sharpest map is now on by default; on a phone or tablet the setting is no longer shown."
+  ]
+ },
+ {
   "version": "1.292",
   "date": "11 Dec 2026",
   "title": "Softer clouds and swipe between sections",
