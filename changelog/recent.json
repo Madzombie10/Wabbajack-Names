@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.274",
+  "date": "11 Dec 2026",
+  "title": "World: steady 60 built in, edges ready when a drag starts, steadier clouds",
+  "changes": [
+   "World: the steady 60 pictures a second pace is now how the map always works on fast screens, and the Steady 60 switch is gone from Settings.",
+   "World: when you start dragging a still map, the edges are already there. A slightly wider spare picture of the spot is kept ready while the map is still.",
+   "World: the heaped clouds keep the same sharpness while you drag, so they no longer change their look from one moment to the next.",
+   "World: the speed readout has a new line, map edge, counting how often the screen ran past the edge of its picture."
+  ]
+ },
+ {
   "version": "1.273",
   "date": "11 Dec 2026",
   "title": "World: smoother at about zoom 2, drawings ready at the edges, and a Steady 60 setting",
