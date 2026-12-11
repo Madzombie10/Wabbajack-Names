@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.273",
+  "date": "11 Dec 2026",
+  "title": "World: smoother at about zoom 2, drawings ready at the edges, and a Steady 60 setting",
+  "changes": [
+   "At about twice the whole globe on a tall phone, the mountains, trees and names are now carried along while you drag instead of being worked out afresh every few pictures. That zoom was the slowest.",
+   "Drawings are laid out for a wider strip past the edge of the screen, kept while the map is still, and the next stretch is begun sooner, so less should turn up late at the edges on a quick drag.",
+   "New setting under Extras, Steady 60: on a 90 or 120 a second screen the World map is drawn 60 times a second instead. Half the work, and an even pace where the faster one stutters. Off unless you turn it on.",
+   "The speed readout has two new lines, sky glow and edge drawings, to track down the square glow round the globe and anything still late at the edges."
+  ]
+ },
+ {
   "version": "1.272",
   "date": "10 Dec 2026",
   "title": "World: new worlds no longer go black",
