@@ -1,5 +1,19 @@
 [
  {
+  "version": "1.276",
+  "date": "11 Dec 2026",
+  "title": "Clouds give way to shadows close up, rain under clouds, varied tokens",
+  "changes": [
+   "World: zoomed in close, clouds fade away and leave only their shadows, sitting right under where each cloud is.",
+   "World: rain and snow now fall only under clouds, following each cloud's shape, with no rain in clear sky.",
+   "World: rain clouds have softer, ragged grey edges instead of blocky patches.",
+   "World: railways are drawn as proper track (sleepers on a gravel bed) instead of a black scalloped band.",
+   "World: futuristic worlds get futuristic town, city and village names with much more variety (new worlds).",
+   "World: no more doubled pass names like \"Gap Gap\".",
+   "Tokens: people's pictures vary much more (rays, hair, hats, facing, beards, collars), and each person keeps their own look."
+  ]
+ },
+ {
   "version": "1.275",
   "date": "11 Dec 2026",
   "title": "World: rain, snow, fog and clouds move smoothly at a steady pace",
