@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.281",
+  "date": "11 Dec 2026",
+  "title": "Desktop freeze fix and a zoom test",
+  "changes": [
+   "Fixed: on some desktops (Firefox above all) drawing a new world could hang. The travellers' drawing no longer waits on the graphics chip each picture, stays off during the fly-over, and falls back to the old way by itself if it is ever slow.",
+   "Speed readout: a new Zoom test button measures the map at every zoom, as it is really used, ready to copy and send.",
+   "Speed readout: a line showing where the travellers were drawn, and why any were not on the chip.",
+   "Speed readout: the chip test now measures each setting on its own, so its rows can be trusted."
+  ]
+ },
+ {
   "version": "1.280",
   "date": "11 Dec 2026",
   "title": "Smoother close-up map",
