@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.288",
+  "date": "11 Dec 2026",
+  "title": "New worlds no longer go black",
+  "changes": [
+   "A new world's globe no longer turns black in places during its fly-over",
+   "Quick zoom-outs by hand still keep their clean edges"
+  ]
+ },
+ {
   "version": "1.287",
   "date": "11 Dec 2026",
   "title": "Cleaner edges when zooming out",
