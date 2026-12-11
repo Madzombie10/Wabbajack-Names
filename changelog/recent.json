@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.280",
+  "date": "11 Dec 2026",
+  "title": "Smoother close-up map",
+  "changes": [
+   "Travellers, carts, ships, chimney smoke and snow off the peaks are now painted by the graphics chip straight onto the map, instead of on a see-through layer laid over the whole screen every frame. Close in, the phone has one fewer full-screen layer to put together, which was most of the cost there.",
+   "The empty layer above the map is also left out after a tap (it only shows its outline for keyboard use).",
+   "Speed readout: shows whether the travellers are painted by the chip, and the Run test no longer counts its own forced layouts as 'edge drawings worked out while moving'."
+  ]
+ },
+ {
   "version": "1.279",
   "date": "11 Dec 2026",
   "title": "Medieval travellers, ships and buildings",
