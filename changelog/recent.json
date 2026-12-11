@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.289",
+  "date": "11 Dec 2026",
+  "title": "No more freeze while drawing a new world",
+  "changes": [
+   "Drawing a new world no longer freezes the page on desktop or leaves the globe black in places: a trade-route marker was being drawn at less than nothing as it grew in"
+  ]
+ },
+ {
   "version": "1.288",
   "date": "11 Dec 2026",
   "title": "New worlds no longer go black",
