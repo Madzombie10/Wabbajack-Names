@@ -1964,7 +1964,7 @@
   "edge drawings: band {0}  worked out ahead {1}x  all at once while moving {2}x (worst {3} ms)  shown past the band {4}x",
   "map edge: past its hidden sheet in {0} of {1} moving pictures ({2} at the start of a drag, worst {3}% of the screen)  wide spare painted {4}x, used {5}x  sheets begun afresh {6}x",
   "window {0}x{1}  screen sharpness {2}  map drawn at {3} (Sharpest map {4})  map {5}x{6}  zoom {7}",
-  "globe {0}  scale {1}   drawings {2}x{3}  life {4}",
+  "globe {0}  scale {1}   drawings {2}x{3}  life {4}  travellers {5}",
   "frame gap   {0}   screen about {1} a second",
   "drawings    {0}   of which lines {1}  laying them on {2}",
   "on the map: {0} peaks, {1} trees, {2} ground, {3} roads, {4} rivers",
