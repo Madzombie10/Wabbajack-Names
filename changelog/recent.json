@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.287",
+  "date": "11 Dec 2026",
+  "title": "Cleaner edges when zooming out",
+  "changes": [
+   "Zooming out quickly no longer shows stretched stripes at the top and bottom of the map",
+   "Zooming no longer shows edge bugs from the last update's dragging change",
+   "The red route-closed marker on trade routes is drawn on the graphics chip, so zoom 1.5 runs lighter",
+   "The zoom test now shows how long the graphics chip takes at each zoom, to find what slows zoom 2"
+  ]
+ },
+ {
   "version": "1.286",
   "date": "11 Dec 2026",
   "title": "Smoother dragging at middle zoom",
