@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.278",
+  "date": "11 Dec 2026",
+  "title": "New futuristic travellers, ships and homes",
+  "changes": [
+   "World: futuristic trade caravans are now cargo haulers pulling coloured containers (with front and back views), and railways carry maglev freight trains.",
+   "World: futuristic homes come in eight different shapes: domes, twin domes, terraces, ring houses, solar A-frames, stacked cubes, stilt pods and garden towers.",
+   "World: futuristic lanes have people again: walkers in long coats, hover scooters and delivery drones (and the odd drone over the highways).",
+   "World: futuristic sea trade is a hydrofoil container ship, and river boats are water taxis.",
+   "Speed readout: a new 'touch to picture' line shows how long a finger's move waits before it is seen on the screen."
+  ]
+ },
+ {
   "version": "1.277",
   "date": "11 Dec 2026",
   "title": "Fewer travellers on the roads",
