@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.294",
+  "date": "11 Dec 2026",
+  "title": "Smoother dragging on phones",
+  "changes": [
+   "On phones, the map follows your finger more closely while dragging.",
+   "Fast drags no longer run past the edge of the painted map.",
+   "Fewer tiny pauses while dragging and zooming.",
+   "Zooming out to the solar system now stays on your world. Zoom out further or drag to look around the system."
+  ]
+ },
+ {
   "version": "1.293",
   "date": "11 Dec 2026",
   "title": "Livelier clouds and a smoother trip to the stars",
