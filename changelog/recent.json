@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.291",
+  "date": "11 Dec 2026",
+  "title": "Smooth clouds and sharper moving map",
+  "changes": [
+   "Clouds, sea, rain and snow are soft and smooth again: no more flat white slabs, hard-edged rain or blocky squares",
+   "Moving the map on a big desktop screen keeps it sharp instead of going pixely and flat",
+   "Firefox no longer pauses each time the weather or storms update",
+   "Fields are kept back from the sea and lakes"
+  ]
+ },
+ {
   "version": "1.290",
   "date": "11 Dec 2026",
   "title": "Desktop freeze fixed",
