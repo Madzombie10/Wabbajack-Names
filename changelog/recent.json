@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.285",
+  "date": "11 Dec 2026",
+  "title": "Travellers drawn by the graphics chip",
+  "changes": [
+   "Fishing boats and the ripples that cross lakes are now drawn by the graphics chip, so the map stays smooth near harbours and lakes.",
+   "When lots of travellers come onto the screen at once, they no longer slow the map down for a moment."
+  ]
+ },
+ {
   "version": "1.284",
   "date": "11 Dec 2026",
   "title": "Smoother dragging at every zoom",
