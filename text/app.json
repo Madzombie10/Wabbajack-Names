@@ -1970,7 +1970,7 @@
   "zoom {0}: picture every {1} / {2} / {3} ms (middle / 1 in 20 / 1 in 100), {4} pictures",
   "   page's own time {0} / {1} / {2} ms",
   "   per picture: {0} places worked out, {1} marks drawn, {2} traveller shapes on the chip",
-  "   travellers: {0} on the chip, {1} partly on the canvas, {2} on the canvas",
+  "   travellers: {0} on the chip, {1} partly on the canvas{2}, {3} on the canvas",
   "zoom test ({0} dots, sharpness {1}):",
   "no WebGL (plain drawing)",
   "while dragging: (drag the map to fill this in)",
