@@ -525,3 +525,11 @@ html[data-theme="light"] .fl-when{color:#7a5c10}
 .w-shelf-vault:hover{text-decoration:underline}
 #world.w-bench .w-bench-new .bp-chip{display:inline-flex;align-items:center;justify-content:center;gap:4px}
 @media (min-width:900px){.w-bench-grid{--bw:min(1100px,100vw - 340px);width:var(--bw);margin-inline:calc((100% - var(--bw)) / 2)}}
+/* Desktop: the Workshop home fits the window and does not scroll; the Your worlds shelf scrolls on its own, as tall as the build panel beside it. */
+@media (min-width:900px){
+html.w-bench-on[data-page="world"]{overflow:hidden}
+.w-bench-grid{align-items:stretch}
+.w-shelf{contain:size;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.w-shelf .w-bench-h{position:sticky;top:-22px;margin:-22px -22px 10px;padding:22px 22px 10px;background:inherit;z-index:1}
+}
+@media (max-width:899px){.w-shelf-list{max-height:50vh;overflow-y:auto;overscroll-behavior:contain}}
