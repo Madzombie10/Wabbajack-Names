@@ -1,5 +1,18 @@
 [
  {
+  "version": "1.302",
+  "date": "12 Dec 2026",
+  "title": "Snow that looks like snow",
+  "changes": [
+   "Falling snow is now soft white flakes drifting down instead of a grey haze, and snow on the ground is whiter with gentle blue drifts.",
+   "Modern cargo ships are now painted tankers: a green hull, a red deck with its pipes, a white bridge and a funnel in their realm’s colour.",
+   "No more smeared trails across the whole globe in Firefox when zoomed right out.",
+   "The map sharpens again smoothly after a drag or pinch, fading in instead of snapping.",
+   "Herds, modern ships and battle swords are drawn by the graphics chip, so busy maps stay smoother.",
+   "Fixes for news after a Fall or disaster, saved worlds from every era, worlds with no realms, fields at the date line, and years on dead worlds."
+  ]
+ },
+ {
   "version": "1.301",
   "date": "12 Dec 2026",
   "title": "Weather that stays with the land",
