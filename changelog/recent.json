@@ -1,5 +1,17 @@
 [
  {
+  "version": "1.296",
+  "date": "12 Dec 2026",
+  "title": "Smoother dragging in Firefox",
+  "changes": [
+   "Dragging the map close in no longer waits on Firefox's late reports from the graphics card, so the map keeps up instead of stopping to repaint",
+   "The sky's glow and the stars are redrawn less often while you drag zoomed in, saving a large share of each picture's time in Firefox",
+   "On desktop the World Workshop home fits the window and no longer scrolls",
+   "Your worlds now lists every saved world and scrolls on its own",
+   "The speed readout shows how many land squares are on the screen, how many your browser takes at once, and why they are not in use"
+  ]
+ },
+ {
   "version": "1.295",
   "date": "12 Dec 2026",
   "title": "A new World Workshop home",
