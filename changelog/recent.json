@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.300",
+  "date": "12 Dec 2026",
+  "title": "Sharp harbours, steadier drags",
+  "changes": [
+   "Harbours no longer turn into a huge blur when you zoom in close: they stay sharp and in scale with the town.",
+   "When a quick drag runs ahead of the map, the stand-in picture is much less blocky."
+  ]
+ },
+ {
   "version": "1.299",
   "date": "12 Dec 2026",
   "title": "A steady globe under your finger",
