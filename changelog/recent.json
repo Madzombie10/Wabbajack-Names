@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.297",
+  "date": "12 Dec 2026",
+  "title": "A sharp globe while it spins",
+  "changes": [
+   "Spinning the whole globe no longer turns the land and clouds into blocks on a phone: it stays as sharp as when it is still"
+  ]
+ },
+ {
   "version": "1.296",
   "date": "12 Dec 2026",
   "title": "Smoother dragging in Firefox",
