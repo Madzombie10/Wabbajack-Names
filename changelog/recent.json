@@ -1,5 +1,20 @@
 [
  {
+  "version": "1.295",
+  "date": "12 Dec 2026",
+  "title": "A new World Workshop home",
+  "changes": [
+   "The World Workshop home now has a Build a new world panel beside a Your worlds shelf, under the moving solar system",
+   "Your most recent saved worlds sit on the shelf, ready to open with one tap",
+   "The option you've chosen is now clearly filled in with a tick",
+   "More options no longer shows inside a world",
+   "A mouse's back button (or a phone's back gesture) now steps back inside the app instead of leaving it",
+   "Rain and other weather stay put on the map while you drag",
+   "Softer snow edges and steadier mountain lighting when zooming",
+   "Category tabs scroll with the mouse wheel or by dragging on desktop"
+  ]
+ },
+ {
   "version": "1.294",
   "date": "11 Dec 2026",
   "title": "Smoother dragging on phones",
