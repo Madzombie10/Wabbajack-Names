@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.298",
+  "date": "12 Dec 2026",
+  "title": "Sharp globe while it turns by itself",
+  "changes": [
+   "The globe no longer turns blocky when it spins slowly by itself after you let go: its picture is kept as sharp as the screen."
+  ]
+ },
+ {
   "version": "1.297",
   "date": "12 Dec 2026",
   "title": "A sharp globe while it spins",
