@@ -1,5 +1,13 @@
 [
  {
+  "version": "1.301",
+  "date": "12 Dec 2026",
+  "title": "Weather that stays with the land",
+  "changes": [
+   "Rain, snow and blowing dust now move with the land when you drag the map, instead of sliding along with your finger and seeming to speed up up close."
+  ]
+ },
+ {
   "version": "1.300",
   "date": "12 Dec 2026",
   "title": "Sharp harbours, steadier drags",
