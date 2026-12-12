@@ -1,5 +1,14 @@
 [
  {
+  "version": "1.299",
+  "date": "12 Dec 2026",
+  "title": "A steady globe under your finger",
+  "changes": [
+   "Dragging the globe no longer stutters: it no longer jumps a little ahead and back under a steady finger.",
+   "Spinning the whole globe by hand keeps up on a phone again: it is painted a touch softer while it moves and sharp the moment it rests."
+  ]
+ },
+ {
   "version": "1.298",
   "date": "12 Dec 2026",
   "title": "Sharp globe while it turns by itself",
