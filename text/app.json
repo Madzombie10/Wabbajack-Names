@@ -1447,6 +1447,7 @@
    "cs",
    "lt",
    "wq",
+   "wso",
    "wxT",
    "evT",
    "eg",
@@ -2022,6 +2023,13 @@
   "World copied",
   "Could not copy",
   "Leave full screen",
+  [
+   "wEra",
+   "wCount",
+   "wFate",
+   "wMore",
+   "wBuildWrap"
+  ],
   "Back to your last world",
   "World Workshop"
  ]
