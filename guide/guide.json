@@ -26,7 +26,7 @@
  "start": {
   "title": "Start here: three minutes",
   "steps": [
-   "Open Names, pick a deck and a category, and tap Roll six names. Tap a name you like to copy it.",
+   "Open Names, pick a deck and a category, and tap Roll six names. Tap a name you like, then Copy name.",
    "Open the Fable Forge, leave everything on Surprise me, and tap Forge it. That is a whole character.",
    "Open the World Workshop, tap Build a world, then tap a town and Watch the town live.",
    "Anything you like, save with ☆. It waits for you in the Vault."
@@ -76,9 +76,9 @@
     "Index opens the four parts: Names, Fable Forge, World Workshop and the Vault, and this Guide.",
     "Home goes back to Choose your path. On that page it becomes Cover.",
     "Help explains whatever is on screen right now.",
-    "Back goes back one step, the same as the page's own back."
+    "Back goes back one step, the same as the page's own back. A phone's back gesture, or a mouse's back button, does the same."
    ],
-   "tip": "The bar tucks itself away after a few quiet seconds. Tap the little handle at the bottom to bring it back, or keep it in Settings."
+   "tip": "The bar tucks itself away after a few quiet seconds. Tap the little handle at the bottom (or scroll up a little) to bring it back, or switch off Hide the bar in Settings, under Extras. On a wide screen the bar is a rail down the left and stays put."
   },
   {
    "id": "s-help",
@@ -93,7 +93,10 @@
     "Guide, at the bottom of the Index, holds everything, with a search box.",
     "The first time you reach something new, a short tip appears once. Show me opens its part of the Guide."
    ],
-   "tip": "Tired of tips? Tap No more tips on any of them, or use the switch at the bottom of the Guide."
+   "tip": "Tired of tips? Tap No more tips on any of them, or use the switch at the bottom of the Guide.",
+   "text": [
+    "A town or a building that fills the screen has its own ? button, which does the same as Help."
+   ]
   },
   {
    "id": "s-path",
@@ -104,8 +107,12 @@
    "icon": "📖",
    "title": "Choose your path",
    "steps": [
-    "Turn the page (tap the folded corner or swipe) to see each part.",
+    "On the cover, tap Explore Wabbajack.",
+    "Turn the page (tap the folded corner, swipe, or drag the page over) to see each part: Names, the Fable Forge, the World Workshop and the Vault.",
     "Tap Begin the tale to open it."
+   ],
+   "text": [
+    "The little scroll on the cover opens What's new, the list of every update. A dot on it means something has changed since you last looked."
    ]
   },
   {
@@ -118,11 +125,13 @@
    "title": "Finding a list",
    "steps": [
     "Swipe the deck to choose People and Creatures, Places and Worlds, Real World or Bits n Bobs, then tap the card.",
-    "Pick a group at the top (Fantasy, Mythology, Monsters…) and a category from A to Z.",
+    "Pick a section from the tabs at the top (Fantasy, Mythology, Monsters…), or swipe left or right across the page to move from one section to the next.",
+    "Pick a category. The A–Z letters down the side jump to a letter; you can slide your finger along them.",
     "Or type into Search every category. The dice button opens one at random."
    ],
    "text": [
-    "There are over 500 lists, from elves and dragons to every real country, taverns, ships, spells, inventions and more."
+    "There are over 500 lists, from elves and dragons to every real country, taverns, ships, spells, inventions and more.",
+    "Real World's tabs are parts of the world, each with a little map of its own."
    ]
   },
   {
@@ -136,9 +145,25 @@
    "steps": [
     "Choose Male, Female or Male & female (where a list has both).",
     "Tap Roll six names. Roll again as often as you like.",
-    "Tap a name to copy it, or to forge its fable in the Fable Forge."
+    "Tap a name for its menu: Copy name, Quick story, or Give it a spark to forge its fable in the Fable Forge."
    ],
    "tip": "Names you have just seen are not repeated for a while, so every roll is fresh."
+  },
+  {
+   "id": "n-tap",
+   "ch": "names",
+   "at": [
+    "names"
+   ],
+   "icon": "🔮",
+   "title": "Tapping a name",
+   "steps": [
+    "Tap any name you have rolled to open its menu.",
+    "Copy name copies it, ready to paste.",
+    "Quick story writes a few lines about it right there: what it is, how it came to be and what is said of it. Forge again writes another; Copy story copies it.",
+    "Give it a spark sends it to the Fable Forge for a whole sheet."
+   ],
+   "tip": "This works for any kind of name: a person, a tavern, a ship, a plague, a sword."
   },
   {
    "id": "n-engine",
@@ -156,6 +181,20 @@
    "tip": "The small i buttons explain each switch."
   },
   {
+   "id": "n-look",
+   "ch": "names",
+   "at": [
+    "names"
+   ],
+   "icon": "🖼️",
+   "title": "Backgrounds and sounds",
+   "steps": [
+    "Many categories have a moving scene behind them, such as dripping blood for vampires or a dragon's village.",
+    "Real World pages show the Earth drifting by, with day and night where they really are right now and the country's capital marked with a pin.",
+    "To turn the scenes off, switch off Additional animations in Settings, under Accessibility. Background sound, under Extras, adds a quiet sound to go with them."
+   ]
+  },
+  {
    "id": "f-make",
    "ch": "forge",
    "at": [
@@ -169,9 +208,11 @@
     "Tap Forge it."
    ],
    "text": [
-    "Kinds go well beyond humans: elves, dwarves, orcs, beastfolk, creatures and more, each with ages that suit their kind. A very old character gets a reason for it.",
-    "Scenario makes a whole situation to play in; Custom builds from a setting like cyberpunk, pirates, a haunted house or the Old West."
-   ]
+    "Character: a name, kind, age, country, woman or man, and anything else (a pirate, a nurse, a knight). Kinds go well beyond humans: elves, dwarves, orcs, beastfolk, creatures of myth, androids and more, each with ages that suit their kind. A very old character gets a reason for it.",
+    "Scenario makes a whole situation to play in. Pick its world (After the apocalypse, Fantasy kingdom, Cyberpunk city, Space colony, Small town, Haunted, or Custom… to describe your own), when it is set, its mood and its focus. More options adds what happened, a place, a ruler and your own notes.",
+    "Custom fleshes out any idea in a few words, such as a violin that plays itself or a town where it never stops raining. Say whether it is a person, creature, place, thing, group, event, nation or realm, or let the Forge guess."
+   ],
+   "tip": "Sheets you made lately wait under Sparked recently on the Forge page, and the ones you saved under In the Vault."
   },
   {
    "id": "f-sheet",
@@ -183,10 +224,60 @@
    "title": "Reading and changing a sheet",
    "steps": [
     "A sheet has their fable, who they are, daily life, voice, wants, flaw, what they carry, a secret, their people, a story arc and story hooks.",
-    "Shuffle a single part to change just that, or Shuffle all for a new take.",
-    "Tap someone under People to give them a sheet of their own, linked to this one."
+    "Tap a part's heading to open or fold it.",
+    "The die beside a part draws just that part again. The lock keeps a part as it is when you tap Shuffle all.",
+    "Tap the card at the top for a fresh take: a new calling and daily life for a character, a new beginning for a scenario.",
+    "← Change details goes back to the form."
    ],
    "tip": "Sheets follow their world: an apocalypse survivor has no money, a sailor's family waits at the harbour."
+  },
+  {
+   "id": "f-spark",
+   "ch": "forge",
+   "at": [
+    "forge",
+    "names"
+   ],
+   "icon": "✨",
+   "title": "Give it a spark",
+   "steps": [
+    "Tap a name in any list, then Give it a spark.",
+    "The Fable Forge writes a whole sheet for it, whatever it is: a person, a tavern, a sword, a plague, a ship or a spell.",
+    "In World, Give it a spark on a town, a person, a treasure or a creature does the same, and the sheet keeps what the world knows about it.",
+    "Back, in the bar, takes you straight back to where you were."
+   ],
+   "tip": "A thing from World gets the same sheet every time you open it. The die beside a part changes just that part."
+  },
+  {
+   "id": "f-rel",
+   "ch": "forge",
+   "at": [
+    "forge"
+   ],
+   "icon": "📚",
+   "title": "Family, relations and works",
+   "steps": [
+    "People, on a character's sheet, has their family tree.",
+    "Relations opens a page of their family, friends, rivals and more, and how they feel about each other. Tap anyone living to open their own page.",
+    "Tap a person named anywhere on a sheet for a small card, then Give them a full sheet → for a sheet of their own, linked to this one.",
+    "Writers, poets, bards and singers have their Works, under Who she is (or Who he is): books, plays, poems or songs. Tap one to read it."
+   ],
+   "tip": "☆ Keep in the Vault puts a book or a song on its own shelf in the Vault."
+  },
+  {
+   "id": "f-nation",
+   "ch": "forge",
+   "at": [
+    "forge"
+   ],
+   "icon": "🛡️",
+   "title": "Your own nation or realm",
+   "steps": [
+    "In Custom, choose Nation or Realm. (Or pick + New nation or realm in the Country menu.)",
+    "Choose its government and whose names its people's sound like: a real country or a kind, with a touch of a second if you like. Add a capital, faith, money and motto, or leave them to the Forge.",
+    "Tap Forge it, then ☆ Save as my nation or realm.",
+    "It now sits at the top of the Country menu in Character, so you can forge its people."
+   ]
   },
   {
    "id": "f-kin",
@@ -206,15 +297,18 @@
    "id": "f-world",
    "ch": "forge",
    "at": [
-    "forge",
-    "town"
+    "forge"
    ],
    "icon": "🌍",
    "title": "Forge characters in World",
    "steps": [
-    "On a sheet, tap Place in World and choose a world and a town.",
-    "They live there from then on: in the live town they are a purple dot with their name, with a home, a job and evenings out.",
+    "On a character's sheet, tap Place in World →. (A character kept in the Vault has Place in World too.)",
+    "World opens your current world, or your last one, and asks where they live. Tap a realm (a nation, in a modern world) in the list.",
+    "They live there from then on: in the live town they are a purple dot with their name, with a home, a job and evenings out. Their card is under Also here on the realm's card.",
     "Going the other way, Give it a spark on a town, a person or a treasure in World sends it to the Forge for a full sheet."
+   ],
+   "text": [
+    "Their card in World tells their story there, and has Open the full sheet, Go to their town, and Take out of this world."
    ]
   },
   {
@@ -226,14 +320,51 @@
    "icon": "🪐",
    "title": "Building a world",
    "steps": [
+    "Open the World Workshop. Build a new world sits under the moving solar system.",
     "Choose an Age: Fantasy, Medieval, Modern, Futuristic or Alien (or the dice).",
-    "Choose how many realms: None, Few, Some or Many.",
+    "Choose how many realms: None, Few, Some or Many. None makes a wild world, with only its creatures and plants.",
     "Choose its state: Thriving, or Ruined (by a plague, zombies, a curse, an asteroid…).",
-    "Tap Build a world."
+    "Tap Build a world, or the quill in the middle of the solar system."
    ],
    "text": [
-    "Have a world code? Tap it to bring back a world exactly as it was shared."
+    "While the land is painted, the globe turns, then flies from realm to realm and names each one. Tap to skip the fly-over.",
+    "Inside a world, the same Age, Realms and State buttons sit beside the globe. Tapping one there builds a new world straight away, so save the one you have first."
+   ],
+   "tip": "Left a world for the Workshop? Back to (its name) brings it straight back, just as it was."
+  },
+  {
+   "id": "w-shelf",
+   "ch": "world",
+   "at": [
+    "world"
+   ],
+   "icon": "🗝️",
+   "title": "Your worlds and world codes",
+   "steps": [
+    "Your worlds is the bar under Build a new world. The number beside it is how many worlds you have saved.",
+    "Tap the bar to open it: your saved worlds, newest first. Tap one to open it. Tap the bar again to fold it away.",
+    "Inside it, Have a world code? opens a box. Type or paste a code and tap Build it to get the very same world.",
+    "Open the Vault → takes you to every world you have kept."
+   ],
+   "text": [
+    "A world code keeps its Age, realms, state, More options and how many years have passed. Share world, inside a world, copies its code."
    ]
+  },
+  {
+   "id": "w-more",
+   "ch": "world",
+   "at": [
+    "world"
+   ],
+   "icon": "🎲",
+   "title": "More options and seeds",
+   "steps": [
+    "Under Build a new world, open More options.",
+    "Land: Less, Usual or More. Volcanic lands: None, Usual or Many. Polar ice: None, Usual or More.",
+    "Who lives there? Tap a people to leave them out of this world.",
+    "Seed: type a word or a number. The same word always makes the same world."
+   ],
+   "tip": "More options is only on the Workshop page, not inside a world."
   },
   {
    "id": "w-ages",
@@ -260,13 +391,66 @@
    "icon": "🗺️",
    "title": "The map",
    "steps": [
-    "Use + and − to zoom, and drag to look around.",
-    "Tap a realm, a town or a landmark to open it.",
-    "Full screen gives the map the whole screen. Tap something to see its card over the map."
+    "Drag to turn the globe. Pinch to zoom in and out; on a computer, use the mouse wheel or the + and − keys.",
+    "Tap a realm, a town, a landmark or a name on the map to open it.",
+    "The full screen button, at the corner of the map, gives the map the whole screen. Tap something to see its card over the map; ✕ leaves full screen.",
+    "Pinch out past the whole globe to fly out to its solar system."
    ],
    "text": [
-    "The facts row above the list counts wars, alliances and the biggest realm. Tap one to see who it is between."
+    "The side facing its star is in daylight; on the night side the towns glow. The land changes with the seasons."
    ]
+  },
+  {
+   "id": "w-close",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🔎",
+   "title": "Up close",
+   "steps": [
+    "Keep zooming in and the land fills in: houses round every town, woods, rocks, fields, mills and bridges.",
+    "Travellers, carts, caravans and boats move along the roads and rivers, each in the dress of its Age.",
+    "At the closest zoom, keep zooming in on a capital, town or village and you go straight into it: its live town opens out of that spot. Back, or zooming out, puts the map back as it was."
+   ],
+   "text": [
+    "Canyons, valleys, fjords, deltas, lagoons, mesas, crater lakes and other landforms are painted on the land, each with a name of its own. Tap one for its card."
+   ],
+   "tip": "Up close, the clouds fade away and leave only their shadows, so you can see the ground."
+  },
+  {
+   "id": "w-clock",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🕰️",
+   "title": "The clock, day and seasons",
+   "steps": [
+    "The clock above the wars and alliances shows the time, the season and the star, for the place in the middle of the map.",
+    "The line along its bottom is that place's day (night, dawn, day and dusk), with the sun or the moon on it.",
+    "Speed up, the round button beside it, makes an hour pass every minute. Tap it again for real time.",
+    "Tap the clock to see the world's whole solar system."
+   ],
+   "text": [
+    "Days are long in summer and short in winter, and the south has the opposite season to the north. Near the middle of the world there is a wet season and a dry one instead. Woods turn in autumn, snow creeps down in winter, and fields go green, then gold, then bare."
+   ]
+  },
+  {
+   "id": "w-facts",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🏆",
+   "title": "Wars, alliances and the largest realms",
+   "steps": [
+    "Under the clock, a strip counts the wars, alliances and outbreaks going on. Tap one to see who is in it.",
+    "Tap that line for the whole story.",
+    "Below, the three largest realms stand on a podium. Tap one to open it.",
+    "Below that are two tabs: Realms (Nations, in a modern world) and History."
+   ],
+   "tip": "A war's page has ⚔ Replay the battle, to watch it on the map."
   },
   {
    "id": "w-realm",
@@ -277,9 +461,48 @@
    "icon": "👑",
    "title": "Realms",
    "steps": [
-    "Tap a realm in the Realms list (or on the map).",
-    "Its card shows its ruler and their family, its towns, faith, treasure, armies and notable people.",
-    "Tap a town to open it. ‹ Back to Realms returns to the list."
+    "Tap a realm in the Realms list (or on the map, or on the podium). Each has its emblem beside its name, or its flag in a modern world.",
+    "Its card has a row of side buttons: About, News, Culture, Trade, Rule, Army, People, Houses, Legends, Journeys and Ties. Tap one to see that part.",
+    "About shows its ruler, capital, towns, people, language, faith, treasure and more. Tap a town, a ruler or a person to open them.",
+    "‹ Back to Realms, or Back in the bar, returns to the list."
+   ],
+   "tip": "Hide tucks the side buttons away, and arrows step through the parts instead; the three-line button brings them back. ☆ Save to the Vault keeps the realm and its notable people."
+  },
+  {
+   "id": "w-book",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🪙",
+   "title": "News, culture, trade and rule",
+   "steps": [
+    "News: in Fantasy and Medieval realms, the Guild Gazette, the adventurers' paper. Tap Contracts posted for every guildhall's quest board, and a quest for the full notice. Modern and Futuristic nations have their own news website; others have the notice sheet of their Age.",
+    "Culture: a traveller's leaflet (travel advice in a modern nation, an entry permit in the future), with manners, a few words to say, food and feast days. Tap a holiday to read how it began and how it is kept.",
+    "A realm with a tongue of its own shows how it is written and sounds, a phrasebook, and what its place names mean.",
+    "Trade: its money, what things cost, what it sells and buys, and who it trades with. Prices rise in wartime.",
+    "Rule: a chart of the ruler and their council, and a parliament, seat by seat, where people vote. Tap a person to open them in the Fable Forge."
+   ],
+   "tip": "Pass the years from inside a realm's news and the realm stays open, with the new stories in it."
+  },
+  {
+   "id": "w-deep",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🧳",
+   "title": "Army, houses, legends and journeys",
+   "steps": [
+    "Army: how many troops, and the kinds that fit its people.",
+    "People: the realm's notable people. Tap one for their card, their family and what they carry.",
+    "Houses: the ruling house and its rivals, with their seat, head, wealth and words, and what they have been up to lately. Modern and future worlds have families, firms and combines.",
+    "Legends: tales of the realm's rivers, mountains and ruins, the beast people fear, a hero's story, a saying and a song.",
+    "Journeys: pick a town or a neighbouring capital to see how far it is, how long it takes, what you pass on the way and what to fear. A war closes the border.",
+    "Ties: its neighbours, friends and enemies. Tap one to open it."
+   ],
+   "text": [
+    "Every place named in these parts is a button that takes you there."
    ]
   },
   {
@@ -291,11 +514,171 @@
    "icon": "📅",
    "title": "Passing the years",
    "steps": [
-    "Tap Pass the years.",
-    "Wars, alliances, borders, rulers and towns change. Tap Pass more years to keep going.",
-    "The Herald shows the latest news; All history shows everything that has happened."
+    "Tap Pass the years, under the Realms list or at the top of History.",
+    "Wars, alliances, borders, rulers and towns change, and History opens at what is new. Tap it again to keep going.",
+    "History shows the whole Chronicle, newest first, in stretches of years. Each realm's own news is under News on its card."
    ],
-   "tip": "Towns change with the years too: their rumours, quest boards and people."
+   "tip": "Towns change with the years too: their rumours, quest boards and people.",
+   "text": [
+    "Some years bring a drought, a flood, a hard winter or a bumper harvest. It shows in the realm's news and changes the price of food."
+   ]
+  },
+  {
+   "id": "w-battles",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "⚔️",
+   "title": "Battles and their replays",
+   "steps": [
+    "Open History and tap ⚔ Battles to replay: every battle the world remembers, newest first.",
+    "Pick one, then ⚔ Replay the battle. The map flies to where it happened, and the two armies draw up in their colours.",
+    "The small player shows each side's strength and what is happening. Play or pause, drag the timeline, or switch between normal and double speed.",
+    "Crossed swords on the map mark where battles were fought. Tap them to open the battle."
+   ],
+   "text": [
+    "Armies look like the people who fight in them: knights and longbows, orcs with their trolls, tanks and field guns, hover tanks and walkers. Nothing gory: the fallen are small crossed marks, and the losers run."
+   ],
+   "tip": "A legendary creature's hunts can be replayed too."
+  },
+  {
+   "id": "w-follow",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "⭐",
+   "title": "Following rulers, heroes and monsters",
+   "steps": [
+    "On a ruler's, a notable person's or a legendary creature's card, tap ☆ Follow.",
+    "The bell beside it turns their alerts on or off.",
+    "When years pass, big news about them (a death, a crowning, a lost throne, a hunt) shows once in a banner across the map. Show me opens their card.",
+    "The star button beside the clock counts what is new. Tap it for everyone you follow, what happened while you were away, and switches for which kinds of news you want."
+   ],
+   "text": [
+    "Rulers, notable people and legendary creatures each have a token: a dark cut-paper figure on rays of their realm's colour. It sits at the top of their card and on the map beside their town or lair; tap it on the map to open their card. The ones you follow have a gold star.",
+    "Their card shows their story since you started following. Who you follow is saved with the world."
+   ]
+  },
+  {
+   "id": "w-beasts",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🐉",
+   "title": "Legendary creatures and hunts",
+   "steps": [
+    "Legendary creatures live in lairs out in the wild. Tap a lair, or a creature's token, then Dwellers on its card.",
+    "Until someone meets it and lives, only its tracks are known: claw marks, footprints or a shed scale. After that its dark head shows on its token.",
+    "Its record says what it has killed and who has hunted it. As the years pass, heroes set out to slay it, and you can replay its last great hunt.",
+    "A hunter who slays one often takes a prize, such as a dragonscale shield or a hide cloak. It shows in their Equipment, and sometimes in their capital's treasury."
+   ],
+   "tip": "☆ Keep this creature puts it on the Creatures shelf in the Vault. ✦ Give it a spark writes it a full sheet."
+  },
+  {
+   "id": "w-places",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🏚️",
+   "title": "Landmarks, ruins and caves",
+   "steps": [
+    "Tap a landmark on the map: a ruin, a cave, a crypt, a tower, a lost city, a lighthouse…",
+    "Its card has About, Dwellers (who or what lives there) and Map.",
+    "See (and the place's name) opens its map: a cave's tunnels, a crypt's chambers, a ruined town's streets. Tap a spot to see what it is; pinch or + to zoom, then drag.",
+    "A treasure kept there is a link: tap it for its card."
+   ],
+   "text": [
+    "Tap a harbour to see the ships at its berths and what it trades. Cities in orbit have maps of their own too."
+   ]
+  },
+  {
+   "id": "w-treasure",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "💎",
+   "title": "Treasures and equipment",
+   "steps": [
+    "A capital's treasury shows each treasure's picture, the great treasure larger. Tap one for its card: what it is, how rare, and where it is kept.",
+    "Heroes, rulers wearing their regalia, champions and monster slayers show their Equipment: their legendary gear, with pictures and how they came by it.",
+    "Legendary things glow with their own magic: lit runes, cracks of fire or frost, and motes of light."
+   ],
+   "tip": "☆ Keep this treasure puts it on the Artifacts shelf in the Vault."
+  },
+  {
+   "id": "w-travel",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "⚓",
+   "title": "Travellers, trade and wildlife",
+   "steps": [
+    "Zoom in and you see ships, caravans, carts, lorries or trains carrying trade between realms.",
+    "Tap one to see where it is from, where it is bound and what it carries. Follow makes the view travel with it; Stop following (or the Following … Stop button) lets it go.",
+    "A war shuts the route between two realms: the line turns red and a red cross marks it.",
+    "Wildlife, the round paw button beside the clock, lists the world's wild creatures: migrating birds, wandering herds, whales off a coast. Tap a name to go and see, then Follow to travel with them."
+   ],
+   "text": [
+    "A rogue wave can sink a wooden ship and leave a wreck you can tap."
+   ]
+  },
+  {
+   "id": "w-weather",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🌳",
+   "title": "Weather and storms",
+   "steps": [
+    "Clouds drift over the world. Rain and snow fall under them, fog lies on the land, and sandstorms rise over the deserts.",
+    "Storms build and fade over a minute or so, with lightning flashing inside them. Great spiral storms turn slowly over the world, and auroras play over the poles at night.",
+    "Extreme weather comes too: hurricanes, tornadoes, blizzards, floods, wildfires, walls of dust and great waves. Towns and realms report them in their news.",
+    "A town's card shows its weather today. In a live town, rain stops outdoor hobbies and a storm sends people home early."
+   ]
+  },
+  {
+   "id": "w-events",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🔥",
+   "title": "Eruptions, plagues and great events",
+   "steps": [
+    "Volcanoes smoke, rumble and erupt. Tap one to see how it stands: fire running down its sides, ash falling downwind, or lava cooling into black rock.",
+    "Towns nearby talk about the ash, and some folk flee. An eruption can raise a new island, and a great one can dim the sun across the world.",
+    "Plagues and outbreaks spread from realm to realm. The strip under the clock counts them.",
+    "Other great events, from a falling star to a coup, are written into History."
+   ],
+   "text": [
+    "Very rarely, a rock from space strikes the world, and no one lives through it. A rock coming close shows in the night sky as a bright star that grows."
+   ]
+  },
+  {
+   "id": "w-space",
+   "ch": "world",
+   "at": [
+    "map"
+   ],
+   "icon": "🔭",
+   "title": "The solar system",
+   "steps": [
+    "Tap the clock, or pinch out past the whole globe, to fly out to the solar system.",
+    "The buttons on the left take you to the Star, the Inner planets or the Whole system.",
+    "Tap a planet (or its name in the list) and the view glides to it. Its card says how big it is, how long its year is, and what a visitor would find there.",
+    "A second living world has a Visit button. Back to the star, or the back button at the top, takes you back. Pinching in on your own world takes you home to its globe."
+   ],
+   "text": [
+    "Every world circles a star: a red dwarf, a yellow star, a blue giant, a white dwarf or twin suns. The green band is the living zone. There is a belt of rocks, and comets whose tails grow as they near the star: tap any of them.",
+    "Moons, satellites and space stations circle the globe itself; tap one to read about it. As the years pass, Futuristic worlds send rockets to mines and colonies, and Modern worlds send probes. Visit a world one reached to find where it came down."
+   ]
   },
   {
    "id": "w-save",
@@ -306,10 +689,11 @@
    "icon": "💾",
    "title": "Saving and sharing a world",
    "steps": [
-    "☆ Save this world keeps it in the Vault, with its notable people.",
-    "Share world gives a world code. Anyone with the code can build the same world.",
-    "New world starts again from the Workshop."
-   ]
+    "☆ Save this world keeps it in the Vault, with its notable people. Tap ★ Saved again later to save it as it is now.",
+    "Share world copies its world code. Anyone with the code can build the same world.",
+    "New world builds a fresh one straight away. Back goes to the Workshop."
+   ],
+   "tip": "These buttons step aside while you read History, and come back on the Realms tab."
   },
   {
    "id": "t-card",
@@ -321,12 +705,15 @@
    "icon": "🏘️",
    "title": "A town's card",
    "steps": [
-    "Tap a place to read about it: a tavern's musician, set list and menu, a library's treasures, a school's lessons, a guild's quest board.",
-    "Step inside (on the open place) shows its floor plan and who is there.",
-    "See the town shows its map. Watch the town live shows everyone's day.",
-    "The Rumour board says what people are talking about. Tap a place in a rumour to fly there."
+    "Tap a town or a capital on the map, or in its realm's card. Its side buttons pick a part: About, Taverns (Venues in modern and future towns), Holy, Learning, Guilds, More, Rumours and Map.",
+    "Tap a place to read about it: a tavern's musician, set list and menu, a library's treasures, a school's lessons, a guild's quest board. Step inside shows its floor plan and who is there.",
+    "See (and the town's name) shows its map; Hide the map puts it away. Watch the town live shows everyone's day.",
+    "The Rumour board says what people are talking about. Tap a place in a rumour to open its card; ‹ Back to … returns to the town."
    ],
-   "tip": "☆ Keep this town saves it to the Vault."
+   "tip": "☆ Keep this town in the Vault puts it, as it stands, on the Towns shelf.",
+   "text": [
+    "About also gives the town's time, weather and season, its shops and trades, and what has happened to it lately."
+   ]
   },
   {
    "id": "t-inside",
@@ -347,6 +734,21 @@
    ]
   },
   {
+   "id": "t-songs",
+   "ch": "town",
+   "at": [
+    "town",
+    "building"
+   ],
+   "icon": "🎶",
+   "title": "Taverns, music and songs",
+   "steps": [
+    "A tavern's card (a bar or a venue, in modern and future towns) names who is playing and tonight's set list.",
+    "Tap a song to read its words, sung in its own style: shanties in a port, marching songs in wartime, laments after a disaster.",
+    "☆ Keep this song, Keep this band or Keep this musician puts them on the Music shelf in the Vault."
+   ]
+  },
+  {
    "id": "t-live",
    "ch": "town",
    "at": [
@@ -355,9 +757,10 @@
    "icon": "🕰️",
    "title": "The live town",
    "steps": [
+    "Tap Watch the town live on a town's card. The town fills the screen.",
     "Everyone keeps their own day: home, work, errands, lunch, an evening out, home again.",
-    "The clock is your real time. Speed up runs a whole day in about twelve minutes.",
-    "Out and about lists who is going where."
+    "The bar along the bottom has Back, the clock and Speed up, the latest news, Follow, the zoom and Help. The clock is the town's own hour; Speed up runs a whole day in about twelve minutes.",
+    "Tap the latest news for Out and about: who is going where."
    ],
    "text": [
     "Dots: yellow townsfolk, white passers-by (blue at night, the night watch), gold the town's famous people, purple your Forge characters. A red number on a building says how many are inside."
@@ -372,12 +775,31 @@
    "icon": "👣",
    "title": "Following someone",
    "steps": [
-    "Tap a name under Follow someone, or tap a dot on the map.",
+    "Tap Follow in the bar at the bottom, then a name under Follow someone. Or tap a dot on the map.",
     "The view follows them. The line under the names says where they are and where they go next.",
     "Their list shows what they do and what is said when they meet someone.",
     "When they go indoors, the view goes in with them and shows the room they are in. When they leave, it zooms back out."
    ],
    "tip": "Tap Nobody to stop following."
+  },
+  {
+   "id": "t-street",
+   "ch": "town",
+   "at": [
+    "live"
+   ],
+   "icon": "🏮",
+   "title": "Zooming in on a live town",
+   "steps": [
+    "Zoom right in and the streets stand up around you: houses, shops, temples, walls and gates, with the townsfolk walking between them.",
+    "Folk stop in the street to chat, with what they say in little speech bubbles.",
+    "By day the watch stands at the gates; at night guards walk the streets in pairs with lanterns, and at dusk a lamplighter lights the lamps one by one.",
+    "Close in on a tavern and its front wall opens: the hearth, the bar and its keeper, the tables and, in the evening, a bard."
+   ],
+   "text": [
+    "Night in a fantasy town can bring danger: now and then something stalks a quiet street (footpads, in a medieval town), and the town's news tells of it.",
+    "Morning mist burns off, chimney smoke leans with the wind, and rain makes rings on the streets."
+   ]
   },
   {
    "id": "t-hobby",
@@ -488,11 +910,30 @@
    "icon": "🏛️",
    "title": "What the Vault keeps",
    "steps": [
-    "Tap ☆ on anything you like: a sheet, a world, a town, a song, a band, a creature, a treasure.",
-    "It goes onto its own shelf in the Vault.",
-    "Tap something on a shelf to open it again."
+    "Tap ☆ on anything you like: a world, a sheet, a realm, a town, a song, a band, a book, a treasure, a creature.",
+    "It goes on its own shelf: Worlds, Characters, Nations & Realms, Books, Music, Towns, Artifacts or Creatures.",
+    "The Vault is a cave of vaults. Each holds eight of each kind; when a shelf is full, the cave digs a new vault deeper down.",
+    "Tap a vault's door to go in, and tap anything to open it."
    ],
-   "tip": "Deleting is permanent, so it asks you to tap twice."
+   "tip": "Deleting is permanent, so it asks you to tap twice.",
+   "text": [
+    "Search every vault, at the top of the cave, finds anything by name. Inside a vault, tap its name to rename it, and hold anything to move it along its shelf."
+   ]
+  },
+  {
+   "id": "v-open",
+   "ch": "vault",
+   "at": [
+    "vault"
+   ],
+   "icon": "🪔",
+   "title": "Worlds and sheets in the Vault",
+   "steps": [
+    "A world spins as a little globe. Tap it for its realms, the characters living there and who you follow.",
+    "Open in World Workshop brings it back; Copy world code copies its code to share.",
+    "A character has Open the full sheet, Copy sheet and Place in World.",
+    "A kept band or town keeps its set lists: tap a song to read its words."
+   ]
   },
   {
    "id": "v-set",
@@ -504,13 +945,31 @@
    "icon": "⚙️",
    "title": "Settings",
    "steps": [
-    "The cog, top right, opens Settings.",
-    "Appearance: dark or light, four dark and three light themes, your own colour, and glow.",
-    "Accessibility: less motion. Extras: battery saver, and whether the bar tucks itself away."
+    "The cog opens Settings. It sits at the top right of every page, and on the cover too.",
+    "Appearance: Dark or Light, a theme for each or your own colour, and Background glow. On a computer, Size draws everything larger.",
+    "Accessibility: Reduce motion, and Additional animations (the scenes behind many categories).",
+    "Extras: Battery saver, Background sound and Hide the bar (and Sharpest map, on a computer).",
+    "Privacy: what the app fetches, and that nothing you make is ever sent out."
    ],
    "text": [
     "Everything you save and choose is kept in the app's own files, so it is all there next time."
    ]
+  },
+  {
+   "id": "v-quiet",
+   "ch": "vault",
+   "at": [
+    "vault",
+    "start"
+   ],
+   "icon": "🕯️",
+   "title": "Motion, battery and sound",
+   "steps": [
+    "Reduce motion stops the falling names, spinning and rolling. New worlds skip their fly-over, and battles step through instead of playing.",
+    "Battery saver is easier on the battery and on older phones: backgrounds hold still, World and the Workshop stop moving on their own, and blur effects are off.",
+    "Background sound is off until you switch it on: wind over the world, drips in the Vault, a fire, the sea, the hum of space. In World it follows where you look, and in a live town, the weather."
+   ],
+   "tip": "The sound is made on your device, so nothing extra is downloaded."
   }
  ],
  "tips": {
@@ -519,15 +978,15 @@
    "topic": "s-help"
   },
   "names": {
-   "text": "Pick a deck, then a category. Tap any name to copy it or forge its fable.",
-   "topic": "n-roll"
+   "text": "Pick a deck, then a category. Tap any name to copy it, read a quick story or give it a spark.",
+   "topic": "n-tap"
   },
   "forge": {
    "text": "Leave anything on Surprise me and tap Forge it. Copy as a Kin turns a sheet into a ready-made Kin.",
    "topic": "f-kin"
   },
   "world": {
-   "text": "Choose an Age and tap Build a world. A world code brings back one someone shared.",
+   "text": "Choose an Age and tap Build a world. Your saved worlds wait under Your worlds, and Have a world code? brings back one someone shared.",
    "topic": "w-build"
   },
   "map": {
