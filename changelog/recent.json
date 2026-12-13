@@ -1,5 +1,24 @@
 [
  {
+  "version": "2.0",
+  "date": "13 Dec 2026",
+  "title": "Wabbajack 2.0: the full release",
+  "changes": [
+   "Wabbajack is now a full release. Everything from the test versions up to 1.305 is here, finished and tidied, in one app.",
+   "Names: draw names for almost anything, from people, places and pets to spells, bands and starships, across hundreds of categories, each with its own animated scene.",
+   "Character sheets: every name can become a full character, with an era and kind, a story, family and family tree, health, works for writers and songwriters, and a token picture.",
+   "Fable Forge: write characters, creatures, countries and tales for every category, with themes and fuller descriptions to choose from.",
+   "World: build a whole world from a share code, with its own star, planets and moons, realms with rulers, faiths, languages, money and trade, and a history that keeps moving as the years pass.",
+   "A living map you can zoom from the whole globe right down into a capital’s streets: rivers, coasts, mountains, forests, fields and landforms, volcanoes and polar ice, seasons, weather with storms, snow, fog and sandstorms, wildlife, travellers, caravans and ships.",
+   "Towns and cities in the style of their age, medieval, modern or alien, laid out round their own rivers, roads and coasts, with a live town view of people going about their day.",
+   "Stories that happen by themselves: notable people and families, wars and battles you can replay, legendary creatures and hero hunts, and people and monsters you can follow across the map.",
+   "Beyond the world: the solar system with rockets, probes, space stations, and domed and orbital settlements on other planets.",
+   "The Vault: keep your worlds, characters, nations, books, music, towns, artifacts and creatures in vaults of your own, and share a world with a code.",
+   "Made to run well everywhere: smooth on phones and big screens, a battery saver, sound that is off unless you want it, and controls that work with screen readers and keyboards.",
+   "Thank you to everyone who tried the test versions and helped shape it."
+  ]
+ },
+ {
   "version": "1.305",
   "date": "13 Dec 2026",
   "title": "Smoother on big screens, suited to phones",
