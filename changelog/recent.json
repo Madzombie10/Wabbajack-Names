@@ -1,5 +1,15 @@
 [
  {
+  "version": "1.305",
+  "date": "13 Dec 2026",
+  "title": "Smoother on big screens, suited to phones",
+  "changes": [
+   "On a big, wide computer screen the close-up map keeps its ready-painted land while you drag, instead of repainting it all every moment, so dragging is much smoother.",
+   "The trees, mountains and names just past the edge of the screen are prepared ahead again while you drag on a wide screen, so they no longer have to be worked out all at once as you reach them.",
+   "The map now tells a phone or tablet from a computer by what it is, not by the shape of its screen. A phone turned on its side keeps a phone’s lighter load and runs smoothly, while a computer gets the fuller map it can handle."
+  ]
+ },
+ {
   "version": "1.304",
   "date": "13 Dec 2026",
   "title": "A tidier Workshop and a fuller Guide",
