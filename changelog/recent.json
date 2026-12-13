@@ -1,5 +1,16 @@
 [
  {
+  "version": "1.304",
+  "date": "13 Dec 2026",
+  "title": "A tidier Workshop and a fuller Guide",
+  "changes": [
+   "Your worlds, on the World Workshop page, is now a slim bar under Build a new world. It shows how many worlds you have saved and stays folded away until you tap it.",
+   "The Workshop page scrolls only when there is more on it than fits. On smaller laptop screens its bottom is no longer cut off.",
+   "In Neverending Names, tapping a section tab such as Fantasy no longer throws the row of tabs to its far end.",
+   "The Guide has 25 new topics (the solar system, battles, following, legendary creatures, landmarks, weather, the Forge’s sparks and relations, and more), and every older topic has been checked against the app and brought up to date."
+  ]
+ },
+ {
   "version": "1.303",
   "date": "12 Dec 2026",
   "title": "Steadier on wide, fast screens",
