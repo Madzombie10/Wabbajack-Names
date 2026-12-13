@@ -618,8 +618,10 @@ step on the threshold of the temple
 cut the old pine`}
   });
   FORGE.tales.place = (ctx, section, key) => {
-    const p = PLACES[key] || PLACES.Inland, f = FLAVOUR[p.flavour] || FLAVOUR.real;
-    const sights = FORGE.lines(p.sight);
+    // A town of an old or medieval world is told in the medieval voice (given.flavour), so no car park on the green
+    // or cable car to the summit turns up in an age of kings.
+    const p = PLACES[key] || PLACES.Inland, f = (p.flavour === 'real' && FLAVOUR[ctx.given?.flavour]) || FLAVOUR[p.flavour] || FLAVOUR.real;
+    const later = f !== FLAVOUR[p.flavour] ? /cable car|carousel/ : null, sights = FORGE.lines(p.sight).filter(s => !later?.test(s));
     Object.assign(ctx, p, f, {
       founder: () => (p.founder || f.founder)() || 'a wandering founder', seat: nameFrom('City', ['Inland', 'Elven', 'Dwarven']) || 'the old capital',
       edge: `the frozen north
