@@ -3892,7 +3892,7 @@
    ],
    "orphan": [
     [
-     "matron|matron",
+     "warden|matron",
      4
     ],
     [
@@ -4010,7 +4010,7 @@
      "v"
     ],
     [
-     "worried mother|worried father",
+     "worried father|worried mother",
      0,
      "v"
     ]
@@ -4133,7 +4133,7 @@
      "v"
     ],
     [
-     "fishwife|fisherman",
+     "fisherman|fishwife",
      0,
      "v"
     ]
@@ -5598,9 +5598,9 @@
    ],
    "done": {
     "won": [
-     "{who} brought back {beast}’s head and was paid in full",
+     "{who} brought back the head of {beast} and was paid in full",
      "{who} slew {beast}; the bards are already getting it wrong",
-     "Done: {who} killed {beast} and drank the reward the same night",
+     "{who} killed {beast} and drank the reward the same night",
      "{who} cornered {beast} at dawn and finished it"
     ],
     "hurt": [
