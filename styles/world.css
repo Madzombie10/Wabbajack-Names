@@ -508,7 +508,7 @@ html[data-theme="light"] .fl-when{color:#7a5c10}
 .w-shelf{padding:0}
 .w-bench-h{margin:0 0 10px;font:400 1.35rem/1.2 "Baskervville",Georgia,serif;color:var(--text,var(--l-text,#173e35));text-align:left}
 .w-bench-new .bp-chip{min-height:44px;border-radius:999px;padding:0 16px}
-#world.w-bench .bp-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff);font-weight:700}
+#world.w-bench .bp-chip[aria-pressed="true"],html[data-theme="light"] #world.w-bench .bp-chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink,#fff);font-weight:700}
 #world.w-bench .bp-chip[aria-pressed="true"]::before{content:"✓ "}
 .w-shelf-list{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:10px}
 .w-shelf-item{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:8px 12px;border:1px solid color-mix(in srgb,var(--text,#173e35) 16%,transparent);border-radius:14px;background:none;color:var(--text,var(--l-text,#173e35));text-align:left;cursor:pointer;font:inherit}

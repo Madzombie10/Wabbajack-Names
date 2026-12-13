@@ -939,7 +939,7 @@ someone worth trusting`
     return /^(in|on|at|beneath|above|deep|beyond|under|among|beside)\b/.test(h) ? 'who lives ' + h : h;
   };
   FORGE.tales.person = (ctx, section, key) => {
-    const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country
+    const bank = (section === 'Fantasy' ? FOLK[key] : MYTH[key]) || {role: / folk$/i.test(key) ? `one of the ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()}` : `a ${key.toLowerCase()}\na wanderer of the ${key.toLowerCase()} folk`, home: `from a far country
 from the old lands`, look: 'hard to describe, and harder to forget'};
     const beast = !!bank.creature;
     // A kitsune's story agrees with the tails on its age line (ctx.tails, counted in forge-core): only a nine-tailed one

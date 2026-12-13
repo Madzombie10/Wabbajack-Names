@@ -285,3 +285,4 @@ html[data-theme="light"] #vault .vt-ks{color:var(--sub)}
 html[data-theme="light"] #vault .vt-emptytext{color:var(--sub)}
 html[data-theme="light"] #vault .vt-plank{background:linear-gradient(color-mix(in srgb,var(--accent) 35%,#a07a4a),color-mix(in srgb,var(--accent) 25%,#5a3e22));box-shadow:0 4px 6px #0003}
 html[data-theme="light"] #vault .vt-pole{background:linear-gradient(color-mix(in srgb,var(--accent) 40%,#8a6a3a),color-mix(in srgb,var(--accent) 30%,#4a3216))}
+.vt-sheet>.vt-name{padding-right:84px}
